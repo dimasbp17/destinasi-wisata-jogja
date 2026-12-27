@@ -1,0 +1,31 @@
+# Destinasi Wisata Jogja
+
+Saat ini berisi 39 pantai di Gunungkidul, 24 candi, dan 26 wisata alam di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean.
+Dibuat dengan React, TypeScript, Tailwind CSS, dan Vite.
+
+## Menjalankan
+
+```
+pnpm install
+pnpm dev
+```
+
+Buka alamat yang tampil di terminal, biasanya http://localhost:5173.
+
+## Membuat versi jadi
+
+```
+pnpm build
+pnpm preview
+```
+
+Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun.
+
+## Mengubah data
+
+- `src/data/pantai.json`: data tiap pantai
+- `src/data/candi.json`: data tiap candi
+- `src/data/alam.json`: data tiap wisata alam
+- `src/data/umum.json`: isi halaman Panduan
+- `src/data/keluarga.ts`: isi halaman Untuk keluarga
+- `public/foto`: foto, dengan versi kecil berakhiran `-kecil`

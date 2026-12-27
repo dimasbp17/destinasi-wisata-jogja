@@ -1,0 +1,30 @@
+import type { Kategori } from '../data'
+
+const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
+  pantai: {
+    belakang: 'M0 190 Q50 172 100 190 T200 190 T300 190 T400 190 V300 H0Z',
+    depan: 'M0 232 Q50 212 100 232 T200 232 T300 232 T400 232 V300 H0Z',
+  },
+  candi: {
+    belakang: 'M60 300V222h18v-26h14v-24h12v-22l8-22 8 22v22h12v24h14v26h18v78Z M236 300V222h18v-26h14v-24h12v-22l8-22 8 22v22h12v24h14v26h18v78Z',
+    depan: 'M128 300V206h20v-32h16v-30h14v-28l22-40 22 40v28h14v30h16v32h20v94Z',
+  },
+  alam: {
+    belakang: 'M0 250 L120 120 L200 205 L280 95 L400 235 V300 H0Z',
+    depan: 'M0 275 L90 205 L190 270 L300 190 L400 265 V300 H0Z',
+  },
+}
+
+/** Pengganti foto pada kartu bila belum ada foto berlisensi bebas. */
+export default function TanpaFoto({ kategori }: { kategori: Kategori }) {
+  return (
+    <span className="relative block size-full">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" className="size-full">
+        <circle cx={310} cy={82} r={26} className="fill-white" />
+        <path d={bentuk[kategori].belakang} className="fill-laut/20" />
+        <path d={bentuk[kategori].depan} className="fill-laut/35" />
+      </svg>
+      <span className="absolute top-4 right-4 text-sm text-redup">Belum ada foto</span>
+    </span>
+  )
+}

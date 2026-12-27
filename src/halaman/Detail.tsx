@@ -1,0 +1,219 @@
+import { Link, useParams } from 'react-router-dom'
+import DaftarSumber from '../komponen/DaftarSumber'
+import Kartu from '../komponen/Kartu'
+import Keterangan from '../komponen/Keterangan'
+import Peta from '../komponen/Peta'
+import StatusMobil from '../komponen/StatusMobil'
+import { cariDestinasi, formatKm, perKategori, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
+import TidakAda from './TidakAda'
+
+export default function Detail({ kategori }: { kategori: Kategori }) {
+  const d = cariDestinasi(kategori, useParams().slug)
+  if (!d) return <TidakAda />
+  const sebelum = perKategori[kategori][d.urutan - 2]
+  const sesudah = perKategori[kategori][d.urutan]
+  const pantai = kategori === 'pantai'
+
+  return (
+    <article className="wadah py-8">
+      <title>{`${d.nama} | Destinasi Wisata Jogja`}</title>
+      <Link className="tombol-garis" to={`/${kategori}`}>
+        Semua {sebutan[kategori]}
+      </Link>
+      <h1 className="mt-5 text-4xl sm:text-5xl">{d.nama}</h1>
+      <p className="mt-2 text-redup">{d.alamat}</p>
+      {[d.tutup, d.peringatan].map(
+        (t) =>
+          t && (
+            <p key={t} className="mt-4 rounded-2xl bg-awas px-5 py-3 text-lg font-bold text-white">
+              {t}
+            </p>
+          ),
+      )}
+
+      <Galeri data={d} />
+
+      <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1fr_22rem]">
+        <aside className="rounded-3xl bg-laut-muda p-5 lg:sticky lg:top-6 lg:order-2" aria-label="Info singkat">
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
+            <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
+            <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>
+            <Ringkas label={pantai ? 'Retribusi' : 'Tiket'}>{d.retribusi}</Ringkas>
+            {d.jenis && <Ringkas label={kategori === 'candi' ? 'Corak' : 'Jenis'}>{d.jenis}</Ringkas>}
+            <Ringkas label="Akses" lebar>
+              <StatusMobil level={d.mobil.level} />
+            </Ringkas>
+            {d.mobil.singkat && (
+              <Ringkas label={pantai ? 'Dari parkiran' : 'Catatan akses'} lebar>
+                {d.mobil.singkat}
+              </Ringkas>
+            )}
+          </dl>
+          <a href={d.maps} target="_blank" rel="noreferrer" className="tombol mt-5 w-full">
+            Buka rute di Google Maps
+          </a>
+          <div className="mt-4 [&>svg]:bg-white">
+            <Peta kategori={kategori} terpilih={d} />
+          </div>
+        </aside>
+
+        <div className="min-w-0">
+          <p className="max-w-prose text-lg">{d.deskripsi}</p>
+          {d.abad && <p className="mt-3 text-redup">Perkiraan masa pembangunan: {d.abad.toLowerCase()}.</p>}
+          {d.keluarga && (
+            <p className="mt-3">
+              <Link className="tautan" to="/keluarga">
+                Masuk pilihan ke-{d.keluarga} untuk bayi dan yang susah jalan jauh
+              </Link>
+            </p>
+          )}
+
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            <div className="kotak p-5">
+              <Butir judul="Kelebihan" isi={d.kelebihan} />
+            </div>
+            <div className="kotak p-5">
+              <Butir judul="Kekurangan" isi={d.kekurangan} awas />
+            </div>
+          </div>
+
+          <section className="mt-6 rounded-2xl bg-awas-muda p-5">
+            <h2 className="text-xl text-awas">{pantai ? 'Keamanan' : 'Perhatikan'}</h2>
+            <p className="mt-2 max-w-prose">{d.keamanan}</p>
+          </section>
+
+          {!pantai && (
+            <section className="mt-10">
+              <h2 className="text-2xl">Untuk balita dan yang susah jalan</h2>
+              <p className="mt-3 max-w-prose">
+                {d.ramah ?? <span className="text-redup">Belum ada datanya. Tanyakan dulu ke pengelola.</span>}
+              </p>
+            </section>
+          )}
+
+          <section className="mt-10">
+            <h2 className="text-2xl">Akses dengan mobil</h2>
+            <Keterangan
+              isi={[
+                ['Status', d.mobil.status],
+                ...(d.mobil.saran ? ([['Saran', d.mobil.saran]] as [string, string][]) : []),
+                ['Rute', d.rute],
+                ['Jalan terakhir', d.mobil.jalan],
+                ['Parkiran mobil', d.mobil.parkiran],
+                [`Parkiran ke ${kategori === 'alam' ? 'lokasi' : kategori}`, d.mobil.jalanKaki],
+                ...(pantai ? ([['Keterangan lain', d.akses]] as [string, string | null][]) : []),
+                ['Koordinat', `${d.lat.toFixed(5)}, ${d.lon.toFixed(5)}`],
+              ]}
+            />
+          </section>
+
+          <section className="mt-10">
+            <h2 className="text-2xl">Biaya dan kabar</h2>
+            <Keterangan
+              isi={[
+                ['Tiket masuk', d.tiket],
+                ['Parkir', d.parkir],
+                ['Jam buka', d.jam],
+                ['Kabar terbaru', d.kabar],
+              ]}
+            />
+          </section>
+
+          <div className="mt-10 grid gap-8 md:grid-cols-2">
+            <Butir judul="Aktivitas" isi={d.aktivitas} />
+            <Butir judul="Fasilitas" isi={d.fasilitas} />
+            <Butir judul="Tips" isi={d.tips} />
+          </div>
+
+          <DaftarSumber sumber={d.sumber} />
+        </div>
+      </div>
+
+      <section className="mt-14">
+        <h2 className="text-3xl">Tempat lain di dekatnya</h2>
+        <ul className="mt-6 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+          {terdekatDari(d, 3).map((l) => (
+            <li key={l.slug}>
+              <Kartu data={l} tampilKategori />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <nav aria-label={`Urutan ${sebutan[kategori]}`} className="mt-12 flex flex-wrap justify-between gap-3">
+        {sebelum ? (
+          <Link className="tombol-garis" to={tautan(sebelum)}>
+            Lebih dekat: {sebelum.nama}
+          </Link>
+        ) : (
+          <span />
+        )}
+        {sesudah && (
+          <Link className="tombol-garis" to={tautan(sesudah)}>
+            Lebih jauh: {sesudah.nama}
+          </Link>
+        )}
+      </nav>
+    </article>
+  )
+}
+
+function Galeri({ data: d }: { data: Destinasi }) {
+  if (d.foto.length === 0)
+    return (
+      <p className="mt-6 rounded-3xl bg-laut-muda p-6">
+        Belum ada foto berlisensi bebas untuk tempat ini.{' '}
+        <a className="tautan" href={d.fotoMaps} target="_blank" rel="noreferrer">
+          Lihat foto pengunjung di Google Maps
+        </a>
+      </p>
+    )
+  return (
+    <div className={`mt-6 grid gap-4 ${d.foto.length > 1 ? 'md:grid-cols-[1.8fr_1fr]' : ''}`}>
+      {d.foto.map((f, i) => (
+        <figure key={f.file}>
+          <img
+            src={urlFoto(f.file)}
+            alt={`${d.nama}: ${f.judul}`}
+            width={f.lebar}
+            height={f.tinggi}
+            className={`w-full rounded-3xl object-cover md:h-112 ${i === 0 ? 'h-72' : 'h-56'}`}
+          />
+          <figcaption className="mt-2 text-sm text-redup">
+            Foto:{' '}
+            <a className="tautan" href={f.url} target="_blank" rel="noreferrer">
+              {f.judul}
+            </a>
+            , {f.pembuat}, {f.lisensi}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  )
+}
+
+function Ringkas({ label, lebar = false, children }: { label: string; lebar?: boolean; children: React.ReactNode }) {
+  return (
+    <div className={lebar ? 'col-span-2' : ''}>
+      <dt className="text-base text-redup">{label}</dt>
+      <dd className="text-lg leading-snug font-bold">{children}</dd>
+    </div>
+  )
+}
+
+function Butir({ judul, isi, awas = false }: { judul: string; isi: string[]; awas?: boolean }) {
+  return (
+    <section>
+      <h2 className={`text-2xl ${awas ? 'text-awas' : ''}`}>{judul}</h2>
+      {isi.length > 0 ? (
+        <ul className={`daftar mt-3 ${awas ? 'marker:text-awas' : ''}`}>
+          {isi.map((t) => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+      ) : (
+        <p className="mt-3 text-redup">Belum ada datanya.</p>
+      )}
+    </section>
+  )
+}

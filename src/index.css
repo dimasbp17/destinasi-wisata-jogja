@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Atkinson Hyperlegible', 'Segoe UI', sans-serif;
+  --font-judul: 'Bricolage Grotesque Variable', 'Atkinson Hyperlegible', sans-serif;
+  --color-laut: #0f4c55;
+  --color-laut-muda: #e6f0f0;
+  --color-tinta: #1c2b2e;
+  --color-redup: #52656a;
+  --color-garis: #d3dedd;
+  --color-rute: #c2571a;
+  --color-awas: #9f2d20;
+  --color-awas-muda: #fbeeea;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-[17px] leading-relaxed text-tinta antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-judul font-bold leading-tight text-laut;
+    text-wrap: balance;
+  }
+  a,
+  button,
+  input {
+    @apply outline-offset-2 focus-visible:outline-3 focus-visible:outline-rute;
+  }
+}
+
+@layer components {
+  .wadah {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  /* Bentuk dasar: kotak info 2xl, kolom isian dan tombol xl. */
+  .kotak {
+    @apply rounded-2xl border border-garis bg-white;
+  }
+  .isian {
+    @apply h-12 w-full rounded-xl border border-redup/60 bg-white px-4 text-base placeholder:text-redup hover:border-laut;
+  }
+  .tombol {
+    @apply inline-flex min-h-12 items-center justify-center rounded-xl bg-laut px-5 font-bold text-white hover:bg-tinta;
+  }
+  .tombol-garis {
+    @apply inline-flex min-h-12 items-center rounded-xl border border-garis px-4 font-bold text-laut hover:border-laut hover:bg-laut-muda;
+  }
+  .lencana {
+    @apply inline-flex items-center rounded-full bg-white px-3 py-1 text-sm font-bold text-tinta;
+  }
+  .tautan {
+    @apply text-laut underline decoration-laut/40 underline-offset-3 hover:decoration-laut;
+  }
+  .daftar {
+    @apply list-disc space-y-1 pl-5 marker:text-laut;
+  }
+}

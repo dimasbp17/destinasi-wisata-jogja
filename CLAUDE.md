@@ -1,0 +1,69 @@
+# Destinasi Wisata Jogja
+
+Web statis pribadi berisi daftar wisata di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean. Dipakai untuk merencanakan perjalanan dengan mobil. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
+
+## Perintah
+
+Pakai pnpm, bukan npm.
+
+- `pnpm dev`: server pengembangan
+- `pnpm typecheck`: cek tipe saja
+- `pnpm build`: cek tipe lalu build ke `dist`
+- `pnpm preview`: lihat hasil build
+
+Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `pnpm build`, lalu cek halaman yang berubah di lebar HP (390px) dan desktop.
+
+## Susunan
+
+- `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
+- `src/data/{pantai,candi,alam}.json`: data tiap tempat. `umum.json` untuk halaman Panduan, `keluarga.ts` untuk halaman Keluarga.
+- `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
+- `src/komponen`: bagian yang dipakai ulang.
+- `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.
+
+Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting statis mana pun. Path foto juga relatif, jadi pakai `urlFoto()`.
+
+## Aturan data
+
+- Tiap JSON harus urut menurut `km`, dan `urutan` bernomor 1 sampai habis. Kalau menyisipkan tempat, nomori ulang.
+- `pantai.json` memakai `kapanewon` dan `candi.json` memakai `corak`. Keduanya diubah menjadi `wilayah` dan `jenis` di `index.ts`.
+- `x`, `y`, dan `jalur` adalah koordinat peta SVG: `x = (lon - 110.25) * 1000`, `y = (-7.755 - lat) * 1000`.
+- Repo ini publik. Jangan menulis koordinat persis titik berangkat atau data pribadi lain di kode, data, maupun dokumen. Tautan `maps` memakai nama "Rewulu Kulon, Godean, Sleman", dan titik awal di peta (50, 30 di `Peta.tsx` dan awal tiap `jalur`) sengaja disamarkan.
+- `km`, `menit`, dan `rute` berasal dari OSRM, tanpa memperhitungkan macet. Kalau titik berangkat dipindah, hitung ulang semuanya beserta urutannya.
+- `mobil.level`: `bisa`, `hati`, `tidak`, atau `belum` (belum jelas).
+- `tutup` untuk tempat yang sedang ditutup, `peringatan` untuk bahaya yang perlu dicek sebelum berangkat. Keduanya tampil merah di kartu dan halaman detail.
+- `keluarga` adalah peringkat di halaman Keluarga. Samakan dengan urutan `pilihan` di `keluarga.ts`.
+
+### Isi harus bisa dipercaya
+
+- Jangan mengarang. Isi `null` atau "Belum pasti" kalau tidak ada sumbernya.
+- Cantumkan sumber di `sumber`, dan sebut tahunnya di teks untuk harga, jam buka, dan kondisi jalan.
+- Kalau sumber berbeda, tulis perbedaannya.
+- Tidak menemukan kabar penutupan bukan berarti tempatnya pasti buka.
+- Data dikumpulkan 27–28 Desember 2026 dan tidak diperbarui otomatis. Status Merapi, longsor, dan aturan Nataru cepat basi, jadi cek ulang sebelum mengandalkannya. Peringatannya ada di JSON dan di objek `isi` dalam `Daftar.tsx`. Kalau data diperbarui, ubah juga tanggal di footer `App.tsx`.
+
+## Foto
+
+- Tiap foto perlu dua berkas di `public/foto`: `<file>.webp` (sisi terpanjang 1280px) dan `<file>-kecil.webp` (640×480).
+- Ambil dari Wikimedia Commons dengan lisensi bebas, lalu isi `pembuat`, `lisensi`, dan `url`. Pastikan fotonya memang tempat yang dimaksud.
+- Kalau belum ada foto, biarkan `foto: []`. `TanpaFoto` akan menampilkan ilustrasi.
+
+## Tampilan
+
+- Sederhana, mudah dibaca, dan sudutnya membulat. Pakai warna dan kelas dasar dari `index.css`.
+- Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
+- Menu atas harus tetap muat di layar 390px.
+
+## Menambah kategori
+
+1. Buat `src/data/<kategori>.json`, lalu daftarkan di `src/data/index.ts` (`Kategori`, `perKategori`, `namaKategori`, `sebutan`, `semuaDestinasi`).
+2. Tambahkan menu dan dua rute di `App.tsx`.
+3. Lengkapi `Daftar.tsx` (`tab`, `isi`), `Beranda.tsx` (`kategori`, `pilihan`, `judulPilihan`, `sampul`), `Peta.tsx` (`bidang`), dan `TanpaFoto.tsx` (`bentuk`).
+4. Cari teks yang menyebut daftar kategori atau jumlah tempat, termasuk di `README.md` dan `index.html`.
+
+`pnpm build` akan menunjukkan sebagian besar yang terlewat, kecuali `tab` di `Daftar.tsx`, `kategori` di `Beranda.tsx`, menu, rute, dan teks.
+
+## Keputusan pemilik
+
+- Pantai Slili tidak dimasukkan ke halaman Keluarga.
+- PDF di `../Data Pantai Gunungkidul` terpisah dari web dan tidak ikut berubah saat JSON diubah.
