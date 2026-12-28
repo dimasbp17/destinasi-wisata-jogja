@@ -61,6 +61,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - `aksen` untuk tombol, pilihan aktif, dan jarak. `awas` hanya untuk bahaya dan penutupan, supaya tidak tertukar dengan tombol.
 - Beranda dan halaman daftar dibuka dengan `Sampul.tsx`, dan menunya menumpang di atas foto. Kalau menambah halaman seperti ini, daftarkan rutenya di `berfoto` dalam `App.tsx`.
 - Jangan menambah rating, ulasan, atau angka yang tidak ada sumbernya.
+- Menu bawah (`Kaki.tsx`) dibuka dengan `Pemandangan.tsx`: siluet dari Merapi sampai Parangtritis yang bisa diklik. Tanahnya di `y = 170`, menyambung dengan latar `tinta` di bawahnya.
 - Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
 - Menu atas (`Kepala.tsx`): di bawah `lg` semuanya ada di balik tombol ikon, di desktop berjajar. Kalau isinya lebih dari `maksBerjajar`, sisanya otomatis masuk dropdown "Lainnya". Baris atasnya harus tetap muat di layar 360px. Halaman Panduan disebut "Tips pantai" karena isinya khusus pantai.
 - Menu bersembunyi saat digulir turun dan muncul saat digulir naik (`Kepala.tsx`). Tingginya diatur `--tinggi-kepala` di `index.css`.

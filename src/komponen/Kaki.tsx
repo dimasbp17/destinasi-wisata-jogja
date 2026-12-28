@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import Pemandangan from './Pemandangan'
 
 const kolom = [
   {
@@ -32,35 +33,35 @@ const sumber = [
   ['https://cloudless.eox.at', 'Citra satelit EOxCloudless 2016, CC BY 4.0'],
 ]
 
-const gaya = 'inline-block py-1 text-redup underline-offset-3 hover:text-tinta hover:underline'
+const gaya = 'inline-block py-1 text-langit underline-offset-3 hover:text-white hover:underline'
 
 export default function Kaki() {
   return (
-    <footer className="border-t border-langit/40 bg-kabut py-12">
-      <div className="wadah grid gap-10 text-base sm:grid-cols-2 lg:grid-cols-[1.8fr_1fr_1.2fr_1.6fr]">
-        <div>
-          <p className="font-judul text-xl font-extrabold tracking-tight">Wisata Jogja</p>
-          <p className="mt-3 max-w-sm text-redup">
-            Data disusun 27–28 Desember 2026 dan tidak diperbarui otomatis.
-          </p>
+    <footer>
+      <Pemandangan />
+      <div className="bg-tinta pt-10 pb-10 text-base text-langit">
+        <div className="wadah grid gap-x-8 gap-y-10 sm:grid-cols-[1.4fr_1fr] lg:grid-cols-[1.6fr_1.5fr_1fr]">
+          <div className="sm:col-span-2 lg:col-span-1">
+            <p className="font-judul text-3xl font-extrabold tracking-tight text-white">Wisata Jogja</p>
+            <p className="mt-3 max-w-xs">Data disusun 27–28 Desember 2026 dan tidak diperbarui otomatis. Cek lagi sebelum berangkat.</p>
+          </div>
+          {kolom.map((k, i) => (
+            <nav key={k.judul} aria-label={k.judul}>
+              <p className="font-judul text-lg font-bold text-white">{k.judul}</p>
+              <ul className={`mt-2 ${i === 0 ? 'grid grid-cols-2 gap-x-6' : ''}`}>
+                {k.isi.map(([ke, label]) => (
+                  <li key={ke}>
+                    <Link to={ke} className={gaya}>
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
-        {kolom.map((k) => (
-          <nav key={k.judul} aria-label={k.judul}>
-            <p className="font-judul text-lg font-bold">{k.judul}</p>
-            <ul className="mt-2">
-              {k.isi.map(([ke, label]) => (
-                <li key={ke}>
-                  <Link to={ke} className={gaya}>
-                    {label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        ))}
-        <div>
-          <p className="font-judul text-lg font-bold">Sumber</p>
-          <ul className="mt-2">
+        <div className="wadah mt-12">
+          <ul className="flex flex-wrap gap-x-6 border-t border-white/15 pt-5 text-sm">
             {sumber.map(([url, label]) => (
               <li key={url}>
                 <a href={url} target="_blank" rel="noreferrer" className={gaya}>
@@ -68,8 +69,8 @@ export default function Kaki() {
                 </a>
               </li>
             ))}
+            <li className="py-1">Kredit foto ada di halaman tiap tempat.</li>
           </ul>
-          <p className="mt-1 text-redup">Kredit foto ada di halaman tiap tempat.</p>
         </div>
       </div>
     </footer>
