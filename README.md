@@ -42,7 +42,7 @@ Peta di halaman detail dan di halaman daftar (tombol "Lihat di peta") memakai ti
 
 ## Rencana perjalanan dan Firebase
 
-Rencana tersimpan di browser. Kalau masuk dengan Google, daftar tempat, jadwal, dan pilihan biayanya disinkronkan lewat Firestore, begitu juga tanda sudah dikunjungi dan catatan pribadi. Titik berangkat tidak ikut dikirim.
+Rencana tersimpan di browser. Kalau masuk dengan Google, daftar tempat, jadwal, dan pilihan biayanya disinkronkan lewat Firestore, begitu juga tanda sudah dikunjungi dan catatan pribadi. Titik berangkat tidak ikut dikirim. Akun dan isinya bisa dihapus pengguna sendiri lewat halaman Privasi.
 
 Konfigurasi di `src/data/firebase.ts` memang publik. Datanya dilindungi aturan Firestore ini, yang dipasang lewat Firebase Console:
 

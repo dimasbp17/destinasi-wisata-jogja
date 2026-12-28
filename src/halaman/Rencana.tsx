@@ -469,7 +469,10 @@ function Sinkron() {
         <p className="mt-1 text-base text-redup">
           {akun
             ? `Masuk sebagai ${akun.nama}. Rencana dan catatanmu ikut muncul di perangkat lain yang memakai akun yang sama. Kalau keluar, semuanya dihapus dari browser ini, tapi tetap ada di akunmu.`
-            : 'Tanpa masuk, rencana dan catatanmu hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya rencana, tanda dikunjungi, dan catatan, bukan titik berangkatmu.'}
+            : 'Tanpa masuk, rencana dan catatanmu hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya rencana, tanda dikunjungi, dan catatan, bukan titik berangkatmu.'}{' '}
+          <Link className="tautan" to="/privasi">
+            {akun ? 'Privasi dan hapus akun' : 'Baca soal privasi'}
+          </Link>
         </p>
         {galat && (
           <p role="alert" className="mt-2 text-base font-semibold text-awas">

@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { flushSync } from 'react-dom'
 import type { Destinasi } from '../data'
 import type { Biaya } from '../data/biaya'
 import type { Akun } from '../data/firebase'
@@ -27,6 +28,10 @@ type Nilai = {
   masuk: () => Promise<void>
   /** Keluar dan menghapus rencana serta catatan dari browser ini. Yang di akun tetap ada. */
   keluar: () => Promise<void>
+  /** Menghapus akun beserta isinya, di server dan di browser ini. Hasilnya `false` kalau dibatalkan, dan melempar pesan kalau gagal. */
+  hapusAkun: () => Promise<boolean>
+  /** Menghapus rencana dan catatan dari browser ini saja. */
+  kosongkan: () => void
   /** Memuat Firebase lebih awal, supaya jendela masuk tidak diblokir browser. */
   siapkanAkun: () => void
 }
@@ -52,9 +57,11 @@ const tulis = (nama: string, isi: string) => {
 const pesanMasuk: Record<string, string> = {
   'auth/popup-blocked': 'Jendela masuk diblokir browser. Izinkan pop-up, lalu coba lagi.',
   'auth/unauthorized-domain': 'Alamat web ini belum diizinkan di Firebase (Authentication, Settings, Authorized domains).',
+  'auth/user-mismatch': 'Akun Google yang dipilih berbeda. Pilih akun yang sedang dipakai di sini.',
   'auth/network-request-failed': 'Tidak ada sambungan. Cek internet, lalu coba lagi.',
 }
 
+const dibatalkan = ['auth/popup-closed-by-user', 'auth/cancelled-popup-request']
 const gagalSinkron = 'Belum bisa disinkronkan. Perubahanmu tetap tersimpan di perangkat ini.'
 const pustaka = () => import('../data/firebase')
 
@@ -67,8 +74,22 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
   const diAwan = useRef(0)
   /** Versi terakhir yang pasti sudah sampai di server. */
   const diterima = useRef(0)
-  const uid = akun?.uid
-  const catatan = useSimpanKunjungan(uid, () => setGalat(gagalSinkron))
+  // Selama akun dihapus, sinkron dihentikan supaya datanya tidak terkirim lagi.
+  const [menghapus, setMenghapus] = useState(false)
+  const uid = menghapus ? undefined : akun?.uid
+  const kosongkan = () => {
+    setSimpanan(bacaSimpanan(null))
+    catatan.kosongkan()
+  }
+  /** Akunnya dihapus dari perangkat lain: yang di sini ikut dihapus, bukan dikirim ulang. */
+  const saatDihapus = useRef(() => {})
+  saatDihapus.current = () => {
+    kosongkan()
+    pustaka()
+      .then((f) => f.keluar())
+      .catch(() => {})
+  }
+  const catatan = useSimpanKunjungan(uid, () => setGalat(gagalSinkron), () => saatDihapus.current())
 
   useEffect(() => tulis(tempat, JSON.stringify(simpanan)), [simpanan])
 
@@ -119,6 +140,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
           setGalat('')
         },
         () => setGalat(gagalSinkron),
+        () => saatDihapus.current(),
       )
     })
     return () => {
@@ -169,7 +191,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
           await (await pustaka()).masuk()
         } catch (e) {
           const kode = (e as { code?: string }).code ?? ''
-          if (kode === 'auth/popup-closed-by-user' || kode === 'auth/cancelled-popup-request') return
+          if (dibatalkan.includes(kode)) return
           setGalat(pesanMasuk[kode] ?? 'Belum bisa masuk. Kalau web ini dibuka dari dalam WhatsApp atau Instagram, buka lewat browser biasa.')
         }
       },
@@ -179,12 +201,29 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
         setGalat('')
         try {
           await (await pustaka()).keluar()
-          setSimpanan(bacaSimpanan(null))
-          catatan.kosongkan()
+          kosongkan()
         } catch {
           setGalat('Belum bisa keluar. Coba lagi.')
         }
       },
+      hapusAkun: async () => {
+        try {
+          const f = await pustaka()
+          await f.pastikanPemilik()
+          // Langsung diterapkan, supaya sinkronnya sudah berhenti sebelum datanya dihapus.
+          flushSync(() => setMenghapus(true))
+          await f.hapusAkun()
+          kosongkan()
+          return true
+        } catch (e) {
+          const kode = (e as { code?: string }).code ?? ''
+          if (dibatalkan.includes(kode)) return false
+          throw new Error(pesanMasuk[kode] ?? 'Akunmu belum bisa dihapus. Coba lagi.')
+        } finally {
+          setMenghapus(false)
+        }
+      },
+      kosongkan,
     }),
     [simpanan, akun, galat, ubah, catatan.kunjungan, catatan.belumTerkirim],
   )

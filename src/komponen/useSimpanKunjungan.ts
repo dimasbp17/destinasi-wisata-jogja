@@ -4,7 +4,7 @@ import { bacaKunjungan, gabungKunjungan, kunjunganKosong, lebihBaru, type Kunjun
 const tempat = 'kunjungan'
 
 /** Menyimpan tanda dikunjungi dan catatan di browser, lalu menyinkronkannya kalau `uid` terisi. */
-export function useSimpanKunjungan(uid: string | undefined, saatGagal: () => void) {
+export function useSimpanKunjungan(uid: string | undefined, saatGagal: () => void, saatDihapus: () => void) {
   const [simpanan, setSimpanan] = useState(() => {
     try {
       return bacaKunjungan(localStorage.getItem(tempat))
@@ -16,6 +16,8 @@ export function useSimpanKunjungan(uid: string | undefined, saatGagal: () => voi
   const [awan, setAwan] = useState<SemuaKunjungan | null>(null)
   const gagal = useRef(saatGagal)
   gagal.current = saatGagal
+  const dihapus = useRef(saatDihapus)
+  dihapus.current = saatDihapus
 
   // Penyimpanan bisa diblokir browser. Catatan tetap berlaku sampai halaman ditutup.
   useEffect(() => {
@@ -53,6 +55,7 @@ export function useSimpanKunjungan(uid: string | undefined, saatGagal: () => voi
           setSimpanan((s) => gabungKunjungan(s, isi, uid))
         },
         () => gagal.current(),
+        () => dihapus.current(),
       )
     })
     return () => {

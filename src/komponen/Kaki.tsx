@@ -22,6 +22,7 @@ const kolom = [
       ['/rencana', 'Rencana perjalanan'],
       ['/jelajah?kunjungan=sudah', 'Sudah dikunjungi'],
       ['/panduan', 'Tips sebelum ke pantai'],
+      ['/privasi', 'Privasi dan hapus data'],
     ],
   },
 ]
