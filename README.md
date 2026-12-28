@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Saat ini berisi 79 pantai di Kulon Progo, Bantul, dan Gunungkidul, 24 candi, 41 wisata alam, 18 museum, dan 16 wisata kota dan budaya di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean.
+Saat ini berisi 79 pantai di Kulon Progo, Bantul, dan Gunungkidul, 24 candi, 41 wisata alam, 18 museum, 16 wisata kota dan budaya, dan 13 tempat rekreasi di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean.
 Dibuat dengan React, TypeScript, Tailwind CSS, dan Vite.
 
 ## Menjalankan
@@ -34,5 +34,6 @@ Peta di halaman detail dan di halaman daftar (tombol "Lihat di peta") memakai ti
 - `src/data/alam.json`: data tiap wisata alam
 - `src/data/museum.json`: data tiap museum
 - `src/data/kota.json`: data tiap wisata kota dan budaya
+- `src/data/rekreasi.json`: data tiap tempat rekreasi
 - `src/data/umum.json`: isi halaman Panduan
 - `public/foto`: foto, dengan versi kecil berakhiran `-kecil`

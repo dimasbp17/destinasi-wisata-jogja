@@ -10,6 +10,7 @@ const kolom = [
       ['/alam', 'Wisata alam'],
       ['/museum', 'Museum'],
       ['/kota', 'Kota dan budaya'],
+      ['/rekreasi', 'Rekreasi'],
     ],
   },
   {

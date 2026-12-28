@@ -19,6 +19,7 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
   alam: { foto: 'sampul-alam', dari: ['alam', 'puncak-suroloyo'] },
   museum: { foto: 'museum-vredeburg-1', dari: ['museum', 'vredeburg'] },
   kota: { foto: 'kota-tamansari-1', dari: ['kota', 'tamansari'] },
+  rekreasi: { foto: 'rekreasi-heha-sky-view-1', dari: ['rekreasi', 'heha-sky-view'] },
 }
 
 // {asal} di `ket` diganti dengan nama titik berangkat.
@@ -26,7 +27,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Drini, senja, camping',
-    ket: 'Pantai, candi, wisata alam, museum, serta wisata kota dan budaya, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, serta tempat rekreasi, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
     judul: 'Pantai di Jogja',
@@ -93,6 +94,19 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ],
     catatan:
       'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. "Gratis" berarti tidak ada tiket kawasan, sedangkan parkir, kelas, dan paket tetap berbayar. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
+  },
+  rekreasi: {
+    judul: 'Tempat rekreasi',
+    contoh: 'satwa, kolam, senja',
+    ket: 'Kebun binatang, taman bermain, dan tempat melihat pemandangan di Kota Yogyakarta, Sleman, Bantul, dan Gunungkidul, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    penting: [
+      'Harga dan jam buka sering berubah saat libur sekolah dan Tahun Baru. Cek akun resmi tempatnya sebelum berangkat.',
+      'Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026. Jalur ini dipakai ke Bukit Bintang dan HeHa Sky View.',
+      'Tanjakan Paralayang menuju Obelix Sea View curam, dan pernah ada mobil yang tidak kuat menanjak.',
+      'Merapi berstatus Siaga per 27 Desember 2026. Cek info BPPTKG sebelum ke The Lost World Castle, Suraloka, dan Bhumi Merapi.',
+    ],
+    catatan:
+      'Harga untuk satu orang dan belum termasuk wahana, kecuali tertulis lain. Tanda ± berarti perkiraan. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
   },
 }
 
@@ -190,7 +204,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const asalFoto = cariTempat(...foto.dari)!
   const daftar = useRef<HTMLElement>(null)
   const pantai = kategori === 'pantai'
-  const berkota = kategori === 'museum' || kategori === 'kota'
+  const berkota = kategori === 'museum' || kategori === 'kota' || kategori === 'rekreasi'
   const berjenis = kategori && !pantai
   // Kapanewon milik kabupaten lain tidak ditawarkan, dan pilihannya dilepas kalau kabupatennya diganti.
   const pilihanKapanewon = unik(data.filter((d) => !wilayah || d.wilayah === wilayah).map((d) => d.kapanewon)).sort()

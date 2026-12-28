@@ -10,6 +10,7 @@ const tab: { id?: Kategori; label: string }[] = [
   { id: 'alam', label: 'Alam' },
   { id: 'museum', label: 'Museum' },
   { id: 'kota', label: 'Kota' },
+  { id: 'rekreasi', label: 'Rekreasi' },
 ]
 
 type Props = {
@@ -23,7 +24,7 @@ type Props = {
 /** Tab kategori di bagian atas kartu pencarian. */
 export default function TabKategori({ aktif, alamat, onPilih }: Props) {
   const gaya = (id?: Kategori) =>
-    `-mb-px flex min-h-12 cursor-pointer flex-col items-center gap-1 border-b-2 px-0.5 pb-2.5 text-sm font-semibold sm:flex-row sm:gap-2 sm:px-0 sm:text-base ${
+    `-mb-px flex min-h-12 cursor-pointer flex-col items-center gap-1 border-b-2 px-0.5 pb-2.5 text-xs font-semibold min-[390px]:text-[0.8rem] md:flex-row md:gap-2 md:px-0 md:text-base ${
       id === aktif ? 'border-aksen text-aksen' : 'border-transparent text-redup hover:text-tinta'
     }`
   const isi = (id: Kategori | undefined, label: string): ReactNode => (
@@ -36,7 +37,7 @@ export default function TabKategori({ aktif, alamat, onPilih }: Props) {
     <div
       role={alamat ? 'navigation' : 'group'}
       aria-label="Kategori"
-      className="flex justify-between border-b border-garis sm:justify-start sm:gap-8"
+      className="flex justify-between border-b border-garis max-[359px]:gap-1 max-[359px]:overflow-x-auto max-[359px]:overflow-y-hidden md:justify-start md:gap-4 lg:gap-8"
     >
       {tab.map(({ id, label }) =>
         alamat ? (
