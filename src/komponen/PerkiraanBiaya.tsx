@@ -50,7 +50,7 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
           return (
             <Baris
               key={t.kunci}
-              label={`Tiket ${d.nama}`}
+              label={`${d.kategori === 'kuliner' ? 'Makan di' : 'Tiket'} ${d.nama}`}
               ket={t.ikut ? `Satu tiket dengan ${tempat(t.ikut).nama}` : h ? `${d.retribusi} × ${biaya.orang}` : `Tertulis "${d.retribusi}", tidak ikut dihitung`}
             >
               {t.ikut ? 'Sudah termasuk' : !h ? '?' : h.maks === 0 ? 'Gratis' : `${h.mulai ? 'Mulai ' : ''}${rentang([h.min * biaya.orang, h.maks * biaya.orang])}`}
@@ -63,12 +63,12 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
         <Baris label="Bensin" ket={km === undefined ? 'Menunggu jaraknya dihitung' : `± ${Math.round(km)} km, ${jenis.nama} ${rupiah(jenis.harga)} per liter`}>
           {km === undefined ? '…' : `± ${rupiah(hasil.bensin)}`}
         </Baris>
-        <Baris label="Total" tebal ket={belum.length ? `Belum termasuk tiket ${belum.map((t) => tempat(t.kunci).pendek).join(', ')}` : undefined}>
+        <Baris label="Total" tebal ket={belum.length ? `Belum termasuk ${belum.map((t) => tempat(t.kunci).pendek).join(', ')}` : undefined}>
           {km === undefined ? '…' : `± ${rentang(hasil.total)}`}
         </Baris>
       </dl>
       <p className="mt-3 max-w-prose text-base text-redup">
-        Tiket memakai harga dewasa domestik yang tertulis di web ini, jadi harga anak dan harga libur bisa berbeda. Makan, wahana, dan sewa alat belum termasuk.
+        Tiket memakai harga dewasa domestik yang tertulis di web ini, jadi harga anak dan harga libur bisa berbeda. Makan hanya dihitung untuk tempat makan yang ada di rencana. Wahana dan sewa alat belum termasuk.
         Konsumsi bensin dan parkir masih anggapan awal, jadi sesuaikan dengan mobilmu. Harga bensin menurut{' '}
         <a className="tautan" href={sumberBbm.url} target="_blank" rel="noreferrer">
           {sumberBbm.judul}

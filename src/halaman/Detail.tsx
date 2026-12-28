@@ -26,6 +26,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
   const sebelum = perKategori[kategori][d.urutan - 2]
   const sesudah = perKategori[kategori][d.urutan]
   const pantai = kategori === 'pantai'
+  const kuliner = kategori === 'kuliner'
   const asal = daftarTerakhir()
   const kembali = asal && ['/jelajah', `/${kategori}`].includes(asal.pathname) ? asal : { pathname: `/${kategori}`, search: '' }
   const barisRute: [string, string][] = titik
@@ -71,7 +72,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
           <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
             <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
             <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>
-            <Ringkas label={pantai ? 'Retribusi' : 'Tiket'}>{d.retribusi}</Ringkas>
+            <Ringkas label={pantai ? 'Retribusi' : kuliner ? 'Makan per orang' : 'Tiket'}>{d.retribusi}</Ringkas>
             {d.jenis && <Ringkas label={kategori === 'candi' ? 'Corak' : 'Jenis'}>{d.jenis}</Ringkas>}
             <Ringkas label="Akses" lebar>
               <StatusMobil level={d.mobil.level} />
@@ -131,7 +132,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
                 ...barisRute,
                 ['Jalan terakhir', d.mobil.jalan],
                 ['Parkiran mobil', d.mobil.parkiran],
-                [`Parkiran ke ${kategori === 'alam' || kategori === 'kota' || kategori === 'rekreasi' ? 'lokasi' : kategori}`, d.mobil.jalanKaki],
+                [`Parkiran ke ${kategori === 'alam' || kategori === 'kota' || kategori === 'rekreasi' ? 'lokasi' : kuliner ? 'tempat makan' : kategori}`, d.mobil.jalanKaki],
                 ...(pantai ? ([['Keterangan lain', d.akses]] as [string, string | null][]) : []),
                 ['Koordinat', `${d.lat.toFixed(5)}, ${d.lon.toFixed(5)}`],
               ]}
@@ -142,7 +143,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
             <h2 className="text-2xl">Biaya dan kabar</h2>
             <Keterangan
               isi={[
-                ['Tiket masuk', d.tiket],
+                [kuliner ? 'Harga menu' : 'Tiket masuk', d.tiket],
                 ['Parkir', d.parkir],
                 ['Jam buka', d.jam],
                 ['Kabar terbaru', d.kabar],
@@ -151,7 +152,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
           </section>
 
           <div className="mt-10 grid gap-8 md:grid-cols-2">
-            <Butir judul="Aktivitas" isi={d.aktivitas} />
+            <Butir judul={kuliner ? 'Menu' : 'Aktivitas'} isi={d.aktivitas} />
             <Butir judul="Fasilitas" isi={d.fasilitas} />
             <Butir judul="Tips" isi={d.tips} />
           </div>
@@ -215,12 +216,13 @@ function Galeri({ data: d }: { data: Destinasi }) {
         <figure key={f.file}>
           <img
             src={urlFoto(f.file)}
-            alt={`${d.nama}: ${f.judul}`}
+            alt={f.contoh ? `Contoh menu: ${f.judul}` : `${d.nama}: ${f.judul}`}
             width={f.lebar}
             height={f.tinggi}
             className={`w-full rounded-2xl object-cover md:h-112 ${i === 0 ? 'h-72' : 'h-56'}`}
           />
           <figcaption className="mt-2 text-sm text-redup">
+            {f.contoh && 'Contoh menu, bukan foto dari tempat ini. '}
             Foto:{' '}
             <a className="tautan" href={f.url} target="_blank" rel="noreferrer">
               {f.judul}

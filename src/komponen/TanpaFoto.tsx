@@ -23,6 +23,10 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
     belakang: 'M0 300V226l50-34 50 34v-20l60-40 60 40v20l50-34 50 34v-14l40-26 40 26v88Z',
     depan: 'M130 300v-22h22v-24h20V160h-8v-12h14l22-92 22 92h14v12h-8v94h20v24h22v22Z',
   },
+  kuliner: {
+    belakang: 'M0 300V236h400v64Z',
+    depan: 'M96 170h208a104 92 0 0 1-66 86v14h-76v-14a104 92 0 0 1-66-86Z M150 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M196 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M242 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z',
+  },
   rekreasi: {
     belakang: 'M0 300V248q50-30 100 0t100 0 100 0 100 0v52Z',
     depan: 'M200 64a86 86 0 1 0 .1 0Z M200 74a76 76 0 1 0 .1 0Z M195 72h10v156h-10Z M122 145h156v10H122Z M196 150h8l52 150h-14L200 180l-42 120h-14Z',

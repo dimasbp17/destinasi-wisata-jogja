@@ -11,6 +11,7 @@ const kolom = [
       ['/museum', 'Museum'],
       ['/kota', 'Kota dan budaya'],
       ['/rekreasi', 'Rekreasi'],
+      ['/kuliner', 'Kuliner'],
     ],
   },
   {

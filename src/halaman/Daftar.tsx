@@ -21,6 +21,7 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
   alam: { foto: 'sampul-alam', dari: ['alam', 'puncak-suroloyo'] },
   museum: { foto: 'museum-vredeburg-1', dari: ['museum', 'vredeburg'] },
   kota: { foto: 'kota-tamansari-1', dari: ['kota', 'tamansari'] },
+  kuliner: { foto: 'kuliner-sate-klathak-pak-pong-1', dari: ['kuliner', 'sate-klathak-pak-pong'] },
   rekreasi: { foto: 'rekreasi-heha-sky-view-1', dari: ['rekreasi', 'heha-sky-view'] },
 }
 
@@ -29,7 +30,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Drini, senja, camping',
-    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, serta tempat rekreasi, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, tempat rekreasi, serta tempat makan, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
     judul: 'Pantai di Jogja',
@@ -96,6 +97,19 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ],
     catatan:
       'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. "Gratis" berarti tidak ada tiket kawasan, sedangkan parkir, kelas, dan paket tetap berbayar. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
+  },
+  kuliner: {
+    judul: 'Kuliner',
+    contoh: 'gudeg, sate, lesehan',
+    ket: 'Warung dan tempat makan khas di Jogja, Kulon Progo, Gunungkidul, dan Borobudur, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    penting: [
+      'Jam khusus libur Natal dan Tahun Baru umumnya tidak ditemukan. Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
+      'Banyak warung tutup saat dagangannya habis, kadang jauh sebelum jam tutup.',
+      'Sebagian harga berasal dari beberapa tahun lalu. Tanyakan harga lauk sebelum mengambil atau memesan.',
+      'Banyak warung punya cabang atau nama yang mirip. Cocokkan alamatnya sebelum berangkat.',
+    ],
+    catatan:
+      'Harga di kartu adalah perkiraan makan satu orang, kecuali tertulis per paket atau per bungkus. Foto berlabel "Contoh menu" menunjukkan jenis makanannya, bukan foto dari warung itu.',
   },
   rekreasi: {
     judul: 'Tempat rekreasi',
@@ -212,7 +226,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const asalFoto = cariTempat(...foto.dari)!
   const daftar = useRef<HTMLElement>(null)
   const pantai = kategori === 'pantai'
-  const berkota = kategori === 'museum' || kategori === 'kota' || kategori === 'rekreasi'
+  const berkota = kategori === 'museum' || kategori === 'kota' || kategori === 'rekreasi' || kategori === 'kuliner'
   const berjenis = kategori && !pantai
   // Kapanewon milik kabupaten lain tidak ditawarkan, dan pilihannya dilepas kalau kabupatennya diganti.
   const pilihanKapanewon = unik(data.filter((d) => !wilayah || d.wilayah === wilayah).map((d) => d.kapanewon)).sort()
@@ -231,7 +245,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         tindih="h-24"
         kredit={
           <Link className="underline underline-offset-3" to={tautan(asalFoto)}>
-            Foto: {asalFoto.nama}
+            {asalFoto.foto[0]?.contoh ? `Foto contoh menu, kreditnya di halaman ${asalFoto.nama}` : `Foto: ${asalFoto.nama}`}
           </Link>
         }
       >

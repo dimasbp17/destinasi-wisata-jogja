@@ -14,6 +14,7 @@ const menu: { ke: string; label: string; ikon: NamaIkon }[] = [
   { ke: '/museum', label: 'Museum', ikon: 'museum' },
   { ke: '/kota', label: 'Kota', ikon: 'kota' },
   { ke: '/rekreasi', label: 'Rekreasi', ikon: 'rekreasi' },
+  { ke: '/kuliner', label: 'Kuliner', ikon: 'kuliner' },
   { ke: '/panduan', label: 'Tips pantai', ikon: 'kabar' },
 ]
 

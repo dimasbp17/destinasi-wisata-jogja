@@ -24,6 +24,7 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
         ) : (
           <TanpaFoto data={d} />
         )}
+        {d.foto[0]?.contoh && <span className="absolute top-3 right-3 rounded-full bg-tinta/70 px-2.5 py-0.5 text-sm text-white">Contoh menu</span>}
         {tampilKategori && <span className="lencana absolute top-3 left-3">{namaKategori[d.kategori]}</span>}
         {(d.tutup || d.peringatan) && (
           <span className="absolute inset-x-0 bottom-0 flex gap-2 bg-awas px-4 py-2.5 text-base leading-snug font-semibold text-white">

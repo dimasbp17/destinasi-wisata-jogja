@@ -14,7 +14,7 @@ import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
 import { namaBawaan } from '../data/osrm'
 
-const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi']
+const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner']
 
 // Dipilih karena terkenal, bisa dicapai mobil, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
@@ -24,6 +24,7 @@ const pilihan: Record<Kategori, string[]> = {
   museum: ['sonobudoyo', 'vredeburg', 'dirgantara', 'ullen-sentalu'],
   kota: ['tamansari', 'malioboro', 'kotagede', 'tugu-jogja'],
   rekreasi: ['gembira-loka', 'heha-sky-view', 'taman-pintar', 'obelix-hills'],
+  kuliner: ['sate-klathak-pak-pong', 'gudeg-yu-djum-wijilan', 'kopi-joss-lik-man', 'mangut-lele-mbah-marto'],
 }
 
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
@@ -82,7 +83,7 @@ export default function Beranda() {
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
-          {semua.length} pantai, candi, wisata alam, museum, wisata kota, dan tempat rekreasi, diurutkan dari yang terdekat dari {asal}.
+          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, dan tempat makan, diurutkan dari yang terdekat dari {asal}.
         </p>
         <Link
           to="/jelajah"

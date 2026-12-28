@@ -4,6 +4,7 @@ import kotaJson from './kota.json'
 import museumJson from './museum.json'
 import pantaiJson from './pantai.json'
 import rekreasiJson from './rekreasi.json'
+import kulinerJson from './kuliner.json'
 import umumJson from './umum.json'
 
 export type Sumber = { judul: string; url: string; tahun?: number | string | null }
@@ -16,11 +17,13 @@ export type Foto = {
   url: string
   lebar: number
   tinggi: number
+  /** Foto menunya saja, bukan dari tempat ini. Hanya untuk kuliner, dan selalu diberi label. */
+  contoh?: boolean
 }
 
 export type LevelMobil = 'bisa' | 'hati' | 'tidak' | 'belum'
 
-export type Kategori = 'pantai' | 'candi' | 'alam' | 'museum' | 'kota' | 'rekreasi'
+export type Kategori = 'pantai' | 'candi' | 'alam' | 'museum' | 'kota' | 'rekreasi' | 'kuliner'
 
 export type Destinasi = {
   kategori: Kategori
@@ -35,6 +38,7 @@ export type Destinasi = {
   alamat: string
   km: number
   menit: number
+  /** Tiket per orang. Untuk kuliner, perkiraan harga makan per orang. */
   retribusi: string
   lat: number
   lon: number
@@ -66,7 +70,7 @@ export type Destinasi = {
     singkat: string | null
     saran: string | null
   }
-  /** Corak agama untuk candi, jenis tempat untuk alam, museum, kota, dan rekreasi. */
+  /** Corak agama untuk candi, jenis tempat untuk alam, museum, kota, rekreasi, dan kuliner. */
   jenis?: string | null
   abad?: string | null
   ramah?: string | null
@@ -99,6 +103,7 @@ export const daftarAlam = alamJson.map((a) => ({ ...a, kategori: 'alam' })) as D
 export const daftarMuseum = museumJson.map((m) => ({ ...m, kategori: 'museum' })) as Destinasi[]
 export const daftarKota = kotaJson.map((k) => ({ ...k, kategori: 'kota' })) as Destinasi[]
 export const daftarRekreasi = rekreasiJson.map((r) => ({ ...r, kategori: 'rekreasi' })) as Destinasi[]
+export const daftarKuliner = kulinerJson.map((k) => ({ ...k, kategori: 'kuliner' })) as Destinasi[]
 export const semuaDestinasi = [
   ...daftarPantai,
   ...daftarCandi,
@@ -106,6 +111,7 @@ export const semuaDestinasi = [
   ...daftarMuseum,
   ...daftarKota,
   ...daftarRekreasi,
+  ...daftarKuliner,
 ].sort((a, b) => a.km - b.km)
 export const umum = umumJson as Umum
 
@@ -117,6 +123,7 @@ export const perKategori: Record<Kategori, Destinasi[]> = {
   museum: daftarMuseum,
   kota: daftarKota,
   rekreasi: daftarRekreasi,
+  kuliner: daftarKuliner,
 }
 export const namaKategori: Record<Kategori, string> = {
   pantai: 'Pantai',
@@ -125,6 +132,7 @@ export const namaKategori: Record<Kategori, string> = {
   museum: 'Museum',
   kota: 'Kota',
   rekreasi: 'Rekreasi',
+  kuliner: 'Kuliner',
 }
 /** Dipakai di tengah kalimat. */
 export const sebutan: Record<Kategori, string> = {
@@ -134,6 +142,7 @@ export const sebutan: Record<Kategori, string> = {
   museum: 'museum',
   kota: 'wisata kota dan budaya',
   rekreasi: 'tempat rekreasi',
+  kuliner: 'tempat makan',
 }
 
 export const tautan = (d: Destinasi) => `/${d.kategori}/${d.slug}`

@@ -16,13 +16,13 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 ## Susunan
 
 - `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
-- `src/data/{pantai,candi,alam,museum,kota,rekreasi}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
+- `src/data/{pantai,candi,alam,museum,kota,rekreasi,kuliner}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
 - `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Data di JSON dihitung dari `titikBawaan` di `osrm.ts` (Tugu Jogja).
 - `src/komponen/PetaJalan.tsx` (halaman detail) dan `PetaDaftar.tsx` (halaman daftar, lewat tombol "Lihat di peta" atau `?tampilan=peta`): peta Leaflet dengan tile OpenStreetMap dari `petaDasar.ts`. Atribusinya wajib tampil. `Peta.tsx` (SVG) hanya cadangan saat peta dimuat atau tile gagal. Di `PetaJalan`, perbesaran untuk titik bawaan dibatasi sampai 13 karena jalurnya disederhanakan.
 - `src/data/rencana.ts`, `src/data/firebase.ts`, dan `src/komponen/Rencana.tsx`: rencana perjalanan. Tersimpan di `localStorage`, dan ikut ke Firestore (`pengguna/{uid}/rencana/utama`) kalau pengguna masuk dengan Google. Yang disimpan hanya kunci tempat seperti `pantai/drini` per hari, tanggal, jam berangkat, lama singgah, dan pilihan biaya, jadi mengganti `slug` akan menghilangkan tempat itu dari rencana lama. Titik berangkat jangan pernah ikut dikirim ke Firestore atau tautan. Impor `firebase.ts` hanya secara dinamis, karena ukurannya besar.
 - `src/data/kunjungan.ts`, `src/komponen/useSimpanKunjungan.ts`, dan `KunjunganSaya.tsx`: tanda sudah dikunjungi dan catatan pribadi, disimpan terpisah dari rencana (`pengguna/{uid}/kunjungan/utama`) dan digabung per tempat menurut `diubah`.
 - `src/data/cuaca.ts`, `useCuaca.ts`, dan `PrakiraanCuaca.tsx`: prakiraan dari Open-Meteo (gratis untuk pemakaian nonkomersial, atribusinya wajib tampil). Yang dikirim hanya koordinat tempat wisata, jangan titik berangkat.
-- `src/data/biaya.ts`: perkiraan biaya. Harga tiket dibaca dari teks `retribusi`, jadi tulis dengan pola yang sudah ada (`Rp15.000`, `Rp5–10 ribu`, `± Rp5.000`, `Mulai Rp15.000`, `Gratis`, `Belum pasti`). Harga BBM dan daftar `sekawasan` (satu tiket untuk beberapa tempat) juga di sana, dan perlu dicek ulang saat data diperbarui.
+- `src/data/biaya.ts`: perkiraan biaya. Harga tiket dibaca dari teks `retribusi`, jadi tulis dengan pola yang sudah ada (`Rp15.000`, `Rp5–10 ribu`, `± Rp5.000`, `Mulai Rp15.000`, `Gratis`, `Belum pasti`; harga yang bukan per orang diberi satuan seperti `Rp20 ribu/bungkus` dan tidak ikut dihitung). Harga BBM dan daftar `sekawasan` (satu tiket untuk beberapa tempat) juga di sana, dan perlu dicek ulang saat data diperbarui.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
 - `src/komponen`: bagian yang dipakai ulang.
 - `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.
@@ -51,6 +51,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 
 - Tiap foto perlu dua berkas di `public/foto`: `<file>.webp` (sisi terpanjang 1280px) dan `<file>-kecil.webp` (640×480).
 - Ambil dari Wikimedia Commons dengan lisensi bebas, lalu isi `pembuat`, `lisensi`, dan `url`. Pastikan fotonya memang tempat yang dimaksud.
+- Khusus kuliner, foto menunya boleh dipakai kalau foto tempatnya tidak ada, dengan `contoh: true` supaya diberi label "Contoh menu".
 - Kalau belum ada foto, biarkan `foto: []`. `TanpaFoto` akan menampilkan citra satelit dari `public/satelit/<kategori>-<slug>.webp`, atau ilustrasi kalau berkasnya tidak ada. Citranya dari WMS EOX, lapisan `s2cloudless` (Sentinel-2 2016, CC BY 4.0), 640×480 dengan lebar 3,5 km dan titik tempatnya tepat di tengah. Hapus berkasnya kalau tempat itu sudah punya foto.
 
 ## Tampilan

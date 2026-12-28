@@ -27,7 +27,8 @@ export type Harga = { min: number; maks: number; /** Harga terendah, bisa lebih 
 
 /** Membaca teks `retribusi` menjadi harga per orang. `null` kalau tidak pasti atau tidak dihitung per orang. */
 export function bacaHarga(teks: string): Harga | null {
-  if (/\/(jip|wahana)/.test(teks)) return null
+  // Harga per jip, wahana, paket, atau bungkus tidak bisa dikalikan jumlah orang.
+  if (/\/[a-z]/.test(teks)) return null
   const kali = /ribu/.test(teks) ? 1000 : 1
   const angka = (teks.match(/\d[\d.]*(?:,\d+)?/g) ?? []).map((a) => Number(a.replaceAll('.', '').replace(',', '.')) * kali)
   if (/^Gratis/.test(teks)) angka.unshift(0)
