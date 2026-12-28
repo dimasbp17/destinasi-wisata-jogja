@@ -13,6 +13,10 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
     belakang: 'M0 250 L120 120 L200 205 L280 95 L400 235 V300 H0Z',
     depan: 'M0 275 L90 205 L190 270 L300 190 L400 265 V300 H0Z',
   },
+  museum: {
+    belakang: 'M20 300V190h360v110Z',
+    depan: 'M90 300V286h16V196H90v-16l110-62 110 62v16h-16v90h16v14Z M134 196v90h22v-90Z M189 196v90h22v-90Z M244 196v90h22v-90Z',
+  },
 }
 
 /** Pengganti foto pada kartu bila belum ada foto berlisensi bebas. */
@@ -22,7 +26,7 @@ export default function TanpaFoto({ kategori }: { kategori: Kategori }) {
       <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" className="size-full">
         <circle cx={310} cy={82} r={26} className="fill-white" />
         <path d={bentuk[kategori].belakang} className="fill-laut/20" />
-        <path d={bentuk[kategori].depan} className="fill-laut/35" />
+        <path d={bentuk[kategori].depan} fillRule="evenodd" className="fill-laut/35" />
       </svg>
       <span className="absolute top-4 right-4 text-sm text-redup">Belum ada foto</span>
     </span>

@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Saat ini berisi 39 pantai di Gunungkidul, 24 candi, dan 26 wisata alam di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean.
+Saat ini berisi 39 pantai di Gunungkidul, 24 candi, 26 wisata alam, dan 18 museum di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean.
 Dibuat dengan React, TypeScript, Tailwind CSS, dan Vite.
 
 ## Menjalankan
@@ -26,6 +26,7 @@ Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun.
 - `src/data/pantai.json`: data tiap pantai
 - `src/data/candi.json`: data tiap candi
 - `src/data/alam.json`: data tiap wisata alam
+- `src/data/museum.json`: data tiap museum
 - `src/data/umum.json`: isi halaman Panduan
 - `src/data/keluarga.ts`: isi halaman Untuk keluarga
 - `public/foto`: foto, dengan versi kecil berakhiran `-kecil`

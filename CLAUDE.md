@@ -16,7 +16,7 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 ## Susunan
 
 - `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
-- `src/data/{pantai,candi,alam}.json`: data tiap tempat. `umum.json` untuk halaman Panduan, `keluarga.ts` untuk halaman Keluarga.
+- `src/data/{pantai,candi,alam,museum}.json`: data tiap tempat. `umum.json` untuk halaman Panduan, `keluarga.ts` untuk halaman Keluarga.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
 - `src/komponen`: bagian yang dipakai ulang.
 - `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.

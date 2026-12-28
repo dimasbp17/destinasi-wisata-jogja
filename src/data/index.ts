@@ -1,5 +1,6 @@
 import alamJson from './alam.json'
 import candiJson from './candi.json'
+import museumJson from './museum.json'
 import pantaiJson from './pantai.json'
 import umumJson from './umum.json'
 
@@ -17,7 +18,7 @@ export type Foto = {
 
 export type LevelMobil = 'bisa' | 'hati' | 'tidak' | 'belum'
 
-export type Kategori = 'pantai' | 'candi' | 'alam'
+export type Kategori = 'pantai' | 'candi' | 'alam' | 'museum'
 
 export type Destinasi = {
   kategori: Kategori
@@ -62,7 +63,7 @@ export type Destinasi = {
     saran: string | null
   }
   keluarga: number | null
-  /** Corak agama untuk candi, jenis tempat untuk alam. */
+  /** Corak agama untuk candi, jenis tempat untuk alam dan museum. */
   jenis?: string | null
   abad?: string | null
   ramah?: string | null
@@ -90,17 +91,24 @@ export const daftarPantai = pantaiJson.map(({ kapanewon, ...p }) => ({
 })) as Destinasi[]
 export const daftarCandi = candiJson.map(({ corak, ...c }) => ({ ...c, jenis: corak, kategori: 'candi' })) as Destinasi[]
 export const daftarAlam = alamJson.map((a) => ({ ...a, kategori: 'alam' })) as Destinasi[]
-export const semuaDestinasi = [...daftarPantai, ...daftarCandi, ...daftarAlam].sort((a, b) => a.km - b.km)
+export const daftarMuseum = museumJson.map((m) => ({ ...m, kategori: 'museum' })) as Destinasi[]
+export const semuaDestinasi = [...daftarPantai, ...daftarCandi, ...daftarAlam, ...daftarMuseum].sort((a, b) => a.km - b.km)
 export const umum = umumJson as Umum
 
 export const perKategori: Record<Kategori, Destinasi[]> = {
   pantai: daftarPantai,
   candi: daftarCandi,
   alam: daftarAlam,
+  museum: daftarMuseum,
 }
-export const namaKategori: Record<Kategori, string> = { pantai: 'Pantai', candi: 'Candi', alam: 'Alam' }
+export const namaKategori: Record<Kategori, string> = { pantai: 'Pantai', candi: 'Candi', alam: 'Alam', museum: 'Museum' }
 /** Dipakai di tengah kalimat. */
-export const sebutan: Record<Kategori, string> = { pantai: 'pantai', candi: 'candi', alam: 'wisata alam' }
+export const sebutan: Record<Kategori, string> = {
+  pantai: 'pantai',
+  candi: 'candi',
+  alam: 'wisata alam',
+  museum: 'museum',
+}
 
 export const cariDestinasi = (kategori: Kategori, slug: string | undefined) =>
   perKategori[kategori].find((d) => d.slug === slug)

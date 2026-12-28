@@ -19,6 +19,7 @@ const bidang: Record<Kategori | 'semua', { kotak: [number, number, number, numbe
   pantai: { kotak: [0, 0, 580, 495], skala: 1 },
   candi: { kotak: [-120, -355, 430, 445], skala: 0.85 },
   alam: { kotak: [-215, -300, 700, 610], skala: 1.2 },
+  museum: { kotak: [-85, -200, 465, 370], skala: 0.85 },
   semua: { kotak: [-215, -355, 815, 830], skala: 1.4 },
 }
 

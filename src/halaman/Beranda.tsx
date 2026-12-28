@@ -7,18 +7,21 @@ const kategori: { id: Kategori; judul: string; ket: string }[] = [
   { id: 'pantai', judul: 'Pantai', ket: 'Sepanjang pesisir Gunungkidul, dari Gesing sampai Sadeng' },
   { id: 'candi', judul: 'Candi', ket: 'Sleman, Klaten, dan Magelang, termasuk Borobudur' },
   { id: 'alam', judul: 'Wisata alam', ket: 'Gunung, gua, air terjun, dan hutan, dari Merapi sampai Gunungkidul' },
+  { id: 'museum', judul: 'Museum', ket: 'Sejarah, budaya, seni, dan ilmu, dari pusat kota sampai lereng Merapi' },
 ]
 
 // Dipilih karena terkenal, bisa dicapai mobil, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
   candi: ['prambanan', 'plaosan', 'sambisari', 'borobudur'],
   alam: ['tebing-breksi', 'kaliurang', 'pinus-pengger', 'nglanggeran'],
+  museum: ['sonobudoyo', 'vredeburg', 'dirgantara', 'ullen-sentalu'],
   pantai: ['drini', 'kukup', 'krakal', 'indrayanti'],
 }
 
 const judulPilihan: Record<Kategori, string> = {
   candi: 'Mulai dari candi ini',
   alam: 'Mulai dari wisata alam ini',
+  museum: 'Mulai dari museum ini',
   pantai: 'Mulai dari pantai ini',
 }
 
@@ -26,6 +29,7 @@ const sampul: Record<Kategori, string> = {
   pantai: 'sampul-pantai',
   candi: 'candi-prambanan-1',
   alam: 'sampul-alam',
+  museum: 'museum-sonobudoyo-1',
 }
 
 export default function Beranda() {
@@ -48,7 +52,7 @@ export default function Beranda() {
         <div className="wadah flex min-h-128 flex-col justify-end py-10 sm:min-h-144 sm:py-14">
           <h1 className="max-w-3xl text-4xl text-white sm:text-6xl">Mau jalan-jalan ke mana di Jogja?</h1>
           <p className="mt-4 max-w-xl text-lg text-white">
-            {semuaDestinasi.length} pantai, candi, dan wisata alam, lengkap dengan jarak dari Rewulu Kulon, akses mobil, biaya, dan
+            {semuaDestinasi.length} pantai, candi, wisata alam, dan museum, lengkap dengan jarak dari Rewulu Kulon, akses mobil, biaya, dan
             kondisi terbarunya.
           </p>
           <form
@@ -87,12 +91,12 @@ export default function Beranda() {
       </section>
 
       <div className="wadah">
-        <section className="mt-12 grid gap-4 md:grid-cols-3 md:gap-5">
+        <section className="mt-12 grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-4">
           {kategori.map((k) => (
             <Link
               key={k.id}
               to={`/${k.id}`}
-              className="group relative isolate flex min-h-56 flex-col justify-end overflow-hidden rounded-3xl p-6 md:min-h-96"
+              className="group relative isolate flex min-h-56 flex-col justify-end overflow-hidden rounded-3xl p-6 lg:min-h-96"
             >
               <img
                 src={urlFoto(sampul[k.id])}
@@ -101,7 +105,7 @@ export default function Beranda() {
                 className="absolute inset-0 -z-10 size-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
               />
               <span className="absolute inset-0 -z-10 bg-linear-to-t from-tinta/85 via-tinta/20 to-transparent" />
-              <h2 className="text-3xl text-white lg:text-4xl">
+              <h2 className="text-3xl text-white xl:text-4xl">
                 {perKategori[k.id].length} {k.judul}
               </h2>
               <p className="mt-1 text-white">{k.ket}</p>
@@ -109,7 +113,7 @@ export default function Beranda() {
           ))}
         </section>
 
-        {(['candi', 'alam', 'pantai'] as const).map((k) => (
+        {(['candi', 'alam', 'museum', 'pantai'] as const).map((k) => (
           <section key={k} className="mt-14">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>

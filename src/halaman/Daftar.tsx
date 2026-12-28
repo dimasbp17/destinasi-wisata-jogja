@@ -11,13 +11,14 @@ const tab = [
   { ke: '/pantai', id: 'pantai', label: 'Pantai' },
   { ke: '/candi', id: 'candi', label: 'Candi' },
   { ke: '/alam', id: 'alam', label: 'Alam' },
+  { ke: '/museum', id: 'museum', label: 'Museum' },
 ] as const
 
 const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Contoh: Drini, senja, camping',
-    ket: 'Pantai, candi, dan wisata alam, diurutkan dari yang terdekat dari Rewulu Kulon. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari Rewulu Kulon. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
     judul: 'Pantai Gunungkidul',
@@ -58,6 +59,19 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ],
     catatan:
       'Harga untuk satu orang dewasa domestik dan belum termasuk wahana, kecuali tertulis lain. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
+  },
+  museum: {
+    judul: 'Museum di sekitar Jogja',
+    contoh: 'Contoh: wayang, pesawat, batik',
+    ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten, diurutkan dari yang terdekat dari Rewulu Kulon, Godean. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    penting: [
+      'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum, terutama untuk 1 Januari 2027.',
+      'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Pengumuman resminya tidak ditemukan.',
+      'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG sebelum ke Ullen Sentalu, Museum Gunungapi Merapi, dan Sisa Hartaku.',
+      'Kawasan Malioboro dan Keraton macet selama libur Nataru, dan jalannya bisa ditutup sewaktu-waktu pada malam Tahun Baru.',
+    ],
+    catatan:
+      'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. Tidak adanya kabar penutupan bukan jaminan museumnya buka.',
   },
 }
 
@@ -112,7 +126,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   }, [data, cari, wilayah, jenis, mobil])
 
   const satuan = kategori ? sebutan[kategori] : 'destinasi'
-  const berjenis = kategori === 'candi' || kategori === 'alam'
+  const berjenis = kategori && kategori !== 'pantai'
 
   return (
     <div className="wadah py-10">
@@ -141,7 +155,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             key={t.ke}
             to={cari ? `${t.ke}?cari=${encodeURIComponent(cari)}` : t.ke}
             aria-current={t.id === kategori ? 'page' : undefined}
-            className={`rounded-xl px-4 py-2 font-bold ${t.id === kategori ? 'bg-laut text-white' : 'text-laut hover:bg-white'}`}
+            className={`rounded-xl px-2 py-2 text-base font-bold sm:px-4 sm:text-[length:inherit] ${t.id === kategori ? 'bg-laut text-white' : 'text-laut hover:bg-white'}`}
           >
             {t.label}
           </Link>
@@ -163,8 +177,8 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         </label>
         {kategori && (
           <Pilihan
-            label={kategori === 'pantai' ? 'Kapanewon' : 'Kabupaten'}
-            opsi={opsi(kategori === 'pantai' ? 'Semua kapanewon' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
+            label={kategori === 'pantai' ? 'Kapanewon' : kategori === 'museum' ? 'Kabupaten/kota' : 'Kabupaten'}
+            opsi={opsi(kategori === 'pantai' ? 'Semua kapanewon' : kategori === 'museum' ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
             nilai={wilayah}
             onGanti={setWilayah}
           />
