@@ -1,6 +1,7 @@
 import { initializeApp } from 'firebase/app'
 import { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut } from 'firebase/auth'
-import { doc, getFirestore, onSnapshot, setDoc } from 'firebase/firestore'
+import { doc, getFirestore, onSnapshot, setDoc, type DocumentData } from 'firebase/firestore'
+import { rapikanKunjungan, type SemuaKunjungan } from './kunjungan'
 import { bacaAwan, type Awan } from './rencana'
 
 // Bukan rahasia: konfigurasi web Firebase memang terlihat publik. Yang melindungi datanya adalah aturan Firestore di README.
@@ -16,7 +17,7 @@ const auth = getAuth(app)
 const db = getFirestore(app)
 auth.languageCode = 'id'
 
-const dokumen = (uid: string) => doc(db, 'pengguna', uid, 'rencana', 'utama')
+const dokumen = (uid: string, jenis: 'rencana' | 'kunjungan') => doc(db, 'pengguna', uid, jenis, 'utama')
 
 export type Akun = { uid: string; nama: string }
 
@@ -26,16 +27,23 @@ export const pantauAkun = (saat: (akun: Akun | null) => void) =>
   onAuthStateChanged(auth, (u) => saat(u && { uid: u.uid, nama: u.displayName ?? u.email ?? 'akunmu' }))
 
 /** Memanggil `saat` hanya dengan data dari server, bukan tebakan saat sinyal hilang. */
-export const pantauRencana = (uid: string, saat: (awan: Awan | null) => void, gagal: () => void) =>
+const pantau = (uid: string, jenis: 'rencana' | 'kunjungan', saat: (data: DocumentData | undefined) => void, gagal: () => void) =>
   onSnapshot(
-    dokumen(uid),
+    dokumen(uid, jenis),
     { includeMetadataChanges: true },
     (s) => {
-      if (s.metadata.fromCache || s.metadata.hasPendingWrites) return
-      const d = s.data()
-      saat(d ? bacaAwan(d) : null)
+      if (!s.metadata.fromCache && !s.metadata.hasPendingWrites) saat(s.data())
     },
     gagal,
   )
 
-export const kirimRencana = (uid: string, { hari, singgah, biaya, diubah }: Awan) => setDoc(dokumen(uid), { hari, singgah, biaya, diubah })
+export const pantauRencana = (uid: string, saat: (awan: Awan | null) => void, gagal: () => void) =>
+  pantau(uid, 'rencana', (d) => saat(d ? bacaAwan(d) : null), gagal)
+
+export const kirimRencana = (uid: string, { hari, singgah, biaya, diubah }: Awan) => setDoc(dokumen(uid, 'rencana'), { hari, singgah, biaya, diubah })
+
+export const pantauKunjungan = (uid: string, saat: (awan: SemuaKunjungan) => void, gagal: () => void) =>
+  pantau(uid, 'kunjungan', (d) => saat(rapikanKunjungan(d?.tempat)), gagal)
+
+/** Hanya menulis tempat yang ada di `tempat`. Catatan lain di server tidak tersentuh. */
+export const kirimKunjungan = (uid: string, tempat: SemuaKunjungan) => setDoc(dokumen(uid, 'kunjungan'), { tempat }, { merge: true })

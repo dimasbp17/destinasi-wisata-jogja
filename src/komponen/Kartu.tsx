@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import { formatKm, namaKategori, tautan, urlFoto, type Destinasi } from '../data'
+import { kunci } from '../data/osrm'
 import Ikon from './Ikon'
-import { TombolRencana } from './Rencana'
+import { TombolRencana, useRencana } from './Rencana'
 import StatusMobil from './StatusMobil'
 import TanpaFoto from './TanpaFoto'
 
@@ -14,6 +15,7 @@ type Props = {
 
 /** Kartu foto untuk daftar dan rekomendasi. */
 export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect-4/3' }: Props) {
+  const sudah = useRencana().kunjungan[kunci(d)]?.sudah
   return (
     <div className="group relative">
       <span className={`relative block overflow-hidden rounded-2xl bg-kabut ${rasio}`}>
@@ -47,6 +49,12 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
           </span>
           <TombolRencana data={d} className="relative z-1 shrink-0" />
         </span>
+        {sudah && (
+          <span className="mt-1 flex items-center gap-1.5 text-base font-semibold text-aman">
+            <Ikon nama="centang" className="size-5" />
+            Sudah dikunjungi
+          </span>
+        )}
         <span className="mt-1 flex items-start gap-1.5 text-base text-redup">
           <Ikon nama="pin" className="mt-0.5 size-5" />
           {[d.kapanewon, d.wilayah, d.jenis].filter(Boolean).join(', ')}

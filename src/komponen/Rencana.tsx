@@ -2,9 +2,11 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { Destinasi } from '../data'
 import type { Biaya } from '../data/biaya'
 import type { Akun } from '../data/firebase'
+import type { Kunjungan, SemuaKunjungan } from '../data/kunjungan'
 import { kunci } from '../data/osrm'
 import { bacaSimpanan, bersihkan, gabung, maksRencana, rapikan, semuaIsi, sesuaikanIsi, type Hari, type Simpanan } from '../data/rencana'
 import Ikon from './Ikon'
+import { useSimpanKunjungan } from './useSimpanKunjungan'
 
 type Nilai = {
   isi: string[]
@@ -17,11 +19,13 @@ type Nilai = {
   aturSinggah: (kunci: string, menit: number) => void
   biaya: Biaya
   aturBiaya: (ubahan: Partial<Biaya>) => void
+  kunjungan: SemuaKunjungan
+  aturKunjungan: (kunci: string, ubahan: Partial<Kunjungan>) => void
   akun: Akun | null
   /** Pesan kalau masuk atau sinkron gagal. */
   galat: string
   masuk: () => Promise<void>
-  /** Keluar dan menghapus rencana dari browser ini. Yang di akun tetap ada. */
+  /** Keluar dan menghapus rencana serta catatan dari browser ini. Yang di akun tetap ada. */
   keluar: () => Promise<void>
   /** Memuat Firebase lebih awal, supaya jendela masuk tidak diblokir browser. */
   siapkanAkun: () => void
@@ -51,6 +55,7 @@ const pesanMasuk: Record<string, string> = {
   'auth/network-request-failed': 'Tidak ada sambungan. Cek internet, lalu coba lagi.',
 }
 
+const gagalSinkron = 'Belum bisa disinkronkan. Perubahanmu tetap tersimpan di perangkat ini.'
 const pustaka = () => import('../data/firebase')
 
 export function PenyediaRencana({ children }: { children: ReactNode }) {
@@ -63,6 +68,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
   /** Versi terakhir yang pasti sudah sampai di server. */
   const diterima = useRef(0)
   const uid = akun?.uid
+  const catatan = useSimpanKunjungan(uid, () => setGalat(gagalSinkron))
 
   useEffect(() => tulis(tempat, JSON.stringify(simpanan)), [simpanan])
 
@@ -112,7 +118,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
           setSiap(true)
           setGalat('')
         },
-        () => setGalat('Rencana belum bisa disinkronkan. Perubahanmu tetap tersimpan di perangkat ini.'),
+        () => setGalat(gagalSinkron),
       )
     })
     return () => {
@@ -129,7 +135,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
       .then(() => {
         diterima.current = Math.max(diterima.current, simpanan.diubah)
       })
-      .catch(() => setGalat('Rencana belum bisa disinkronkan. Perubahanmu tetap tersimpan di perangkat ini.'))
+      .catch(() => setGalat(gagalSinkron))
   }, [simpanan, siap, uid])
 
   const ubah = useCallback(
@@ -151,6 +157,8 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
         }),
       aturHari: (hari) => ubah(() => ({ hari: rapikan(hari) })),
       aturSinggah: (k, menit) => ubah((s) => ({ singgah: { ...s.singgah, [k]: menit } })),
+      kunjungan: catatan.kunjungan,
+      aturKunjungan: catatan.ubah,
       akun,
       galat,
       siapkanAkun: () => setPakaiAkun(true),
@@ -166,18 +174,19 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
         }
       },
       keluar: async () => {
-        const belumTerkirim = simpanan.diubah > diterima.current
+        const belumTerkirim = simpanan.diubah > diterima.current || catatan.belumTerkirim
         if (belumTerkirim && !window.confirm('Perubahan terakhir mungkin belum tersimpan di akunmu dan akan hilang. Tetap keluar?')) return
         setGalat('')
         try {
           await (await pustaka()).keluar()
           setSimpanan(bacaSimpanan(null))
+          catatan.kosongkan()
         } catch {
           setGalat('Belum bisa keluar. Coba lagi.')
         }
       },
     }),
-    [simpanan, akun, galat, ubah],
+    [simpanan, akun, galat, ubah, catatan.kunjungan, catatan.belumTerkirim],
   )
 
   return <Konteks value={nilai}>{children}</Konteks>

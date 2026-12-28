@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
+import { kunci } from '../data/osrm'
 import { useBerangkat } from '../komponen/Berangkat'
 import Kartu from '../komponen/Kartu'
 import Ikon from '../komponen/Ikon'
 import PetaHasil from '../komponen/PetaHasil'
 import Pilihan from '../komponen/Pilihan'
+import { useRencana } from '../komponen/Rencana'
 import Sampul from '../komponen/Sampul'
 import { catatDaftar } from '../komponen/daftarTerakhir'
 import { labelMobil } from '../komponen/StatusMobil'
@@ -126,6 +128,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const { asal, semua, perKategori, cari: cariTempat } = useBerangkat()
   const data = kategori ? perKategori[kategori] : semua
   const teks = isi[kategori ?? 'semua']
+  const { kunjungan: catatan } = useRencana()
 
   // Saringan disalin ke URL agar tetap ada saat kembali dari halaman detail.
   const [param, setParam] = useSearchParams()
@@ -134,6 +137,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const [kapanewon, setKapanewon] = useState(param.get('kapanewon') ?? '')
   const [jenis, setJenis] = useState(param.get('jenis') ?? '')
   const [mobil, setMobil] = useState(param.get('mobil') ?? '')
+  const [kunjungan, setKunjungan] = useState(param.get('kunjungan') ?? '')
   const [tampilan, setTampilan] = useState(param.get('tampilan') ?? '')
 
   const tertulis = useRef(param.toString())
@@ -149,11 +153,12 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     setKapanewon(param.get('kapanewon') ?? '')
     setJenis(param.get('jenis') ?? '')
     setMobil(param.get('mobil') ?? '')
+    setKunjungan(param.get('kunjungan') ?? '')
     setTampilan(param.get('tampilan') ?? '')
   }, [param])
 
   useEffect(() => {
-    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, mobil, tampilan }).filter(([, nilai]) => nilai))
+    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, mobil, kunjungan, tampilan }).filter(([, nilai]) => nilai))
     if (terisi.toString() === tertulis.current) return
     const jeda = setTimeout(() => {
       tertulis.current = terisi.toString()
@@ -161,7 +166,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     }, 150)
     return () => clearTimeout(jeda)
     // setParam berganti identitas setiap URL berubah, jadi sengaja tidak dipantau.
-  }, [cari, wilayah, kapanewon, jenis, mobil, tampilan])
+  }, [cari, wilayah, kapanewon, jenis, mobil, kunjungan, tampilan])
 
   const pilihanMobil = useMemo(() => {
     const ada = new Set(data.map((d) => d.mobil.level))
@@ -180,9 +185,10 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         (!wilayah || d.wilayah === wilayah) &&
         (!kapanewon || d.kapanewon === kapanewon) &&
         (!jenis || d.jenis === jenis) &&
-        (!mobil || d.mobil.level === mobil),
+        (!mobil || d.mobil.level === mobil) &&
+        (!kunjungan || !!catatan[kunci(d)]?.sudah === (kunjungan === 'sudah')),
     )
-  }, [data, cari, wilayah, kapanewon, jenis, mobil])
+  }, [data, cari, wilayah, kapanewon, jenis, mobil, kunjungan, catatan])
 
   const lebar = useRef(matchMedia('(min-width: 64rem)').matches).current
   const diPeta = tampilan === 'peta'
@@ -190,15 +196,17 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     setTampilan(diPeta ? '' : 'peta')
     if (!diPeta) requestAnimationFrame(() => daftar.current?.scrollIntoView())
   }
-  const adaSaringan = !!(cari || wilayah || kapanewon || jenis || mobil)
+  const adaSaringan = !!(cari || wilayah || kapanewon || jenis || mobil || kunjungan)
   const hapusSaringan = () => {
     setCari('')
     setWilayah('')
     setKapanewon('')
     setJenis('')
     setMobil('')
+    setKunjungan('')
   }
 
+  const jumlahSudah = data.filter((d) => catatan[kunci(d)]?.sudah).length
   const satuan = kategori ? sebutan[kategori] : 'destinasi'
   const foto = sampul[kategori ?? 'semua']
   const asalFoto = cariTempat(...foto.dari)!
@@ -236,7 +244,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
           <TabKategori
             aktif={kategori}
             alamat={(id) => {
-              const bawa = new URLSearchParams(Object.entries({ cari, tampilan }).filter(([, nilai]) => nilai))
+              const bawa = new URLSearchParams(Object.entries({ cari, kunjungan, tampilan }).filter(([, nilai]) => nilai))
               return `/${id ?? 'jelajah'}${bawa.size ? `?${bawa}` : ''}`
             }}
           />
@@ -312,6 +320,19 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
               </button>
             )}
           </div>
+          {(jumlahSudah > 0 || kunjungan) && (
+            <div role="group" aria-label="Kunjungan" className="mt-3 -ml-2.5 flex flex-wrap gap-1 sm:ml-0">
+              {[
+                ['', 'Semua'],
+                ['belum', 'Belum dikunjungi'],
+                ['sudah', `Sudah (${jumlahSudah})`],
+              ].map(([nilai, label]) => (
+                <button key={nilai} type="button" className="pil" aria-pressed={kunjungan === nilai} onClick={() => setKunjungan(nilai)}>
+                  {label}
+                </button>
+              ))}
+            </div>
+          )}
           {hasil.length > 0 && diPeta ? (
             <div className="mt-5">
               <PetaHasil kategori={kategori} tampil={hasil} />
@@ -326,7 +347,11 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             </ol>
           ) : (
             <div className="kotak mt-3 p-6">
-              <p>Tidak ada {satuan} yang cocok. Coba kata lain atau hapus saringannya.</p>
+              <p>
+                {kunjungan === 'sudah' && !jumlahSudah
+                  ? `Belum ada ${satuan} yang kamu tandai. Tombolnya ada di halaman tiap tempat.`
+                  : `Tidak ada ${satuan} yang cocok. Coba kata lain atau hapus saringannya.`}
+              </p>
               <button
                 type="button"
                 onClick={hapusSaringan}

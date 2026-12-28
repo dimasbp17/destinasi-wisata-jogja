@@ -43,7 +43,7 @@ const jarak = (km: number) => `± ${Math.max(1, Math.round(km))} km`
 
 export default function Rencana() {
   const { titik, asal, semua } = useBerangkat()
-  const { isi, hari: tersimpan, singgah, biaya, atur, aturHari, aturSinggah, siapkanAkun } = useRencana()
+  const { isi, hari: tersimpan, singgah, biaya, kunjungan, atur, aturHari, aturSinggah, siapkanAkun } = useRencana()
   const [param, setParam] = useSearchParams()
   const [pesan, setPesan] = useState('')
   const [mengurutkan, setMengurutkan] = useState(false)
@@ -278,6 +278,10 @@ export default function Rencana() {
                               {(d.tutup || d.peringatan) && (
                                 <p className="mt-1 text-base leading-snug font-semibold text-awas">{d.tutup ?? d.peringatan}</p>
                               )}
+                              {kunjungan[k]?.sudah && <p className="mt-1 text-base font-semibold text-aman">Sudah pernah dikunjungi</p>}
+                              {kunjungan[k]?.catatan && (
+                                <p className="mt-1 text-base leading-snug wrap-anywhere whitespace-pre-line">Catatanmu: {kunjungan[k].catatan}</p>
+                              )}
                               <div className="mt-2 w-40">
                                 <Pilihan
                                   label="Lama singgah"
@@ -412,8 +416,8 @@ function Sinkron() {
         <h2 className="text-xl">{akun ? 'Tersinkron dengan akunmu' : 'Pakai rencana ini di HP dan laptop'}</h2>
         <p className="mt-1 text-base text-redup">
           {akun
-            ? `Masuk sebagai ${akun.nama}. Rencana ini ikut muncul di perangkat lain yang memakai akun yang sama. Kalau keluar, rencananya dihapus dari browser ini, tapi tetap ada di akunmu.`
-            : 'Tanpa masuk, rencana hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya daftar tempat, jadwal, dan pilihan biayanya, bukan titik berangkatmu.'}
+            ? `Masuk sebagai ${akun.nama}. Rencana dan catatanmu ikut muncul di perangkat lain yang memakai akun yang sama. Kalau keluar, semuanya dihapus dari browser ini, tapi tetap ada di akunmu.`
+            : 'Tanpa masuk, rencana dan catatanmu hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya rencana, tanda dikunjungi, dan catatan, bukan titik berangkatmu.'}
         </p>
         {galat && (
           <p role="alert" className="mt-2 text-base font-semibold text-awas">

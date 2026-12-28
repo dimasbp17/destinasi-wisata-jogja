@@ -5,6 +5,7 @@ import DaftarSumber from '../komponen/DaftarSumber'
 import Ikon from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
 import Keterangan from '../komponen/Keterangan'
+import KunjunganSaya from '../komponen/KunjunganSaya'
 import PetaDetail from '../komponen/PetaDetail'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { TombolRencana } from '../komponen/Rencana'
@@ -114,6 +115,8 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
               </p>
             </section>
           )}
+
+          <KunjunganSaya data={d} />
 
           <section className="mt-10">
             <h2 className="text-2xl">Akses dengan mobil</h2>
