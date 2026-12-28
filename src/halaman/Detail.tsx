@@ -119,7 +119,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
 
           {!pantai && (
             <section className="mt-10">
-              <h2 className="text-2xl">Untuk balita dan yang susah jalan</h2>
+              <h2 className="text-2xl">Akses untuk anak, lansia, dan difabel</h2>
               <p className="mt-3 max-w-prose">
                 {d.ramah ?? <span className="text-redup">Belum ada datanya. Tanyakan dulu ke pengelola.</span>}
               </p>

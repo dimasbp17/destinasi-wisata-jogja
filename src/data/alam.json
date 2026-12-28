@@ -20,7 +20,7 @@
   "jenis": "Gua",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Tidak cocok untuk stroller, kursi roda, dan orang yang susah berjalan karena ada ratusan anak tangga curam.",
+  "ramah": "Tidak cocok untuk stroller, kursi roda, dan orang dengan keterbatasan gerak karena ada ratusan anak tangga curam.",
   "deskripsi": "Goa Selarong dikenal sebagai tempat persembunyian Pangeran Diponegoro pada Perang Jawa (1825-1830), setelah kediamannya di Tegalrejo dibakar Belanda. Ada dua gua: Gua Kakung untuk Diponegoro dan Gua Putri untuk istrinya, Raden Ayu Ratnaningsih. Di sekitarnya ada air terjun yang mengalir saat musim hujan.",
   "kelebihan": [
    "Tempat bersejarah Pangeran Diponegoro",
@@ -220,7 +220,7 @@
   "jenis": "Air terjun dan sungai",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Dari parkiran harus menuruni sejumlah anak tangga ke tepi sungai, jadi menyulitkan stroller dan orang yang susah berjalan.",
+  "ramah": "Dari parkiran harus menuruni sejumlah anak tangga ke tepi sungai, jadi menyulitkan stroller dan orang dengan keterbatasan gerak.",
   "deskripsi": "Ledok Sambi adalah lembah hijau di tepi Kali Kuning, di jalur menuju Kaliurang. Pengunjung bisa piknik di rumput, bermain air di sungai dangkal, dan jajan di warung kopi. Di sekelilingnya ada sawah dan pepohonan. Tempat ini juga melayani outbound dan berkemah.",
   "kelebihan": [
    "Masuk gratis, cukup sukarela",
@@ -1319,7 +1319,7 @@
   "jenis": "Hutan dan kebun",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Jalan setapak berbatu dan menanjak, sehingga kurang cocok untuk stroller dan orang yang susah berjalan.",
+  "ramah": "Jalan setapak berbatu dan menanjak, sehingga kurang cocok untuk stroller dan orang dengan keterbatasan gerak.",
   "deskripsi": "Hutan pinus di perbukitan Dlingo ini terkenal dengan karya anyaman ranting berbentuk tangan raksasa. Dari sana terlihat Kota Yogyakarta dari ketinggian. Tempat ini juga disukai pada malam hari karena pemandangan lampu kota.",
   "kelebihan": [
    "Pemandangan kota dan lampu malam",
@@ -1725,7 +1725,7 @@
   "jenis": "Gunung dan bukit",
   "tutup": null,
   "peringatan": "Merapi Siaga, dekat puncak. Cek info BPPTKG dulu.",
-  "ramah": "Kurang cocok untuk stroller dan orang yang susah berjalan: jalur akhir berbatu dan berpasir, dan jip berguncang. Satu media menyarankan anak minimal 10 tahun, tetapi itu bukan aturan resmi.",
+  "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak: jalur akhir berbatu dan berpasir, dan jip berguncang. Satu media menyarankan anak minimal 10 tahun, tetapi itu bukan aturan resmi.",
   "deskripsi": "Lava tour adalah wisata naik jip menyusuri bekas terjangan erupsi Merapi di Cangkringan. Tujuan terkenalnya adalah Bunker Kaliadem, sekitar 4,5 km dari puncak Merapi. Bunker ini dibangun mulai 2001 sebagai tempat berlindung dari awan panas. Dua relawan meninggal di dalamnya saat erupsi Juni 2006, dan kini bunker menjadi tempat wisata sejarah. Rute jip juga bisa melewati Museum Sisa Hartaku, Batu Alien, dan Kali Kuning.",
   "kelebihan": [
    "Merapi terlihat sangat dekat",
@@ -1957,7 +1957,7 @@
   "jenis": "Gunung dan bukit",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Embung harus dicapai lewat tangga, sehingga sulit untuk stroller, kursi roda, dan orang yang susah berjalan.",
+  "ramah": "Embung harus dicapai lewat tangga, sehingga sulit untuk stroller, kursi roda, dan orang dengan keterbatasan gerak.",
   "deskripsi": "Gunung Api Purba Nglanggeran adalah bukit batu besar sisa gunung api purba dengan puncak sekitar 700 meter di atas permukaan laut. Di dekatnya ada Embung Nglanggeran, waduk kecil di atas bukit yang selesai dibangun pada 2013 untuk mengairi kebun buah. Tempat ini cocok untuk mendaki ringan serta melihat matahari terbit atau terbenam.",
   "kelebihan": [
    "Pemandangan luas dari bukit batu",
@@ -2558,7 +2558,7 @@
   "jenis": "Gumuk pasir",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Harus berjalan di atas pasir, sehingga sulit untuk stroller dan orang yang susah berjalan.",
+  "ramah": "Harus berjalan di atas pasir, sehingga sulit untuk stroller dan orang dengan keterbatasan gerak.",
   "deskripsi": "Gumuk pasir ini terbentuk dari pasir Gunung Merapi yang terbawa sungai ke pantai selatan lalu tertiup angin. Tipenya barchan, bentuk yang langka di dunia. Luasnya menyusut dari sekitar 417 hektare pada 1976 menjadi sekitar 17 hektare pada 2024 menurut detik. Pengunjung datang untuk berseluncur di pasir, berfoto, dan menikmati sore.",
   "kelebihan": [
    "Bentang gumuk pasir yang langka",
@@ -2674,7 +2674,7 @@
   "jenis": "Gunung dan bukit",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Kurang cocok untuk stroller dan orang yang susah berjalan karena ada jalan menanjak dan jalan setapak di hutan.",
+  "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak karena ada jalan menanjak dan jalan setapak di hutan.",
   "deskripsi": "Kalibiru adalah bukit di ketinggian sekitar 450 mdpl dengan pemandangan Waduk Sermo, Perbukitan Menoreh, dan pantai selatan saat cerah. Kawasan ini dulu hutan negara yang rusak karena pembalakan, lalu dihijaukan kembali dan dikelola kelompok masyarakat. Tempat ini pernah viral karena foto di panggung pohon. Pada September 2026 Harian Jogja melaporkan Kalibiru sepi dan sebagian spot foto tidak lagi beroperasi.",
   "kelebihan": [
    "Pemandangan Waduk Sermo dari atas bukit",
@@ -2925,7 +2925,7 @@
   "jenis": "Gunung dan bukit",
   "tutup": null,
   "peringatan": "Jalurnya longsor 18 Desember 2026. Cek kondisi jalan dulu.",
-  "ramah": "Tidak cocok untuk stroller dan orang yang susah berjalan karena harus naik ratusan anak tangga.",
+  "ramah": "Tidak cocok untuk stroller dan orang dengan keterbatasan gerak karena harus naik ratusan anak tangga.",
   "deskripsi": "Puncak Suroloyo disebut sebagai puncak tertinggi di Perbukitan Menoreh, sekitar 1.017 mdpl menurut detik (Wikipedia menulis 981 mdpl). Dari sini pengunjung bisa melihat Candi Borobudur serta Gunung Merapi, Merbabu, Sumbing, dan Sindoro saat cerah. Tempat ini dipercaya pernah menjadi lokasi bertapa Sultan Agung. Ada tiga pendopo untuk menikmati pemandangan, terutama saat matahari terbit.",
   "kelebihan": [
    "Pemandangan Borobudur dan empat gunung",
@@ -3516,7 +3516,7 @@
   "jenis": "Air terjun dan sungai",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Kurang cocok untuk stroller dan orang yang susah berjalan karena jalurnya turun ke lembah lalu menanjak saat kembali.",
+  "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak karena jalurnya turun ke lembah lalu menanjak saat kembali.",
   "deskripsi": "Kembang Soka memiliki dua air terjun alami yang mengisi satu kolam besar berair kebiruan. Letaknya di lembah sungai yang dikelilingi Perbukitan Menoreh. Di samping kolam utama ada kolam lebih kecil yang cocok untuk anak. Air disebut tetap ada saat kemarau panjang.",
   "kelebihan": [
    "Dua air terjun dalam satu kolam besar",
@@ -3621,7 +3621,7 @@
   "jenis": "Air terjun dan sungai",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Tidak cocok untuk stroller atau orang yang susah berjalan: jalan setapak alami sekitar 500 meter.",
+  "ramah": "Tidak cocok untuk stroller atau orang dengan keterbatasan gerak: jalan setapak alami sekitar 500 meter.",
   "deskripsi": "Kedung Pedut adalah air terjun dengan lima kolam alami berair biru toska di tengah pepohonan rindang. Tempat ini dibuka untuk wisata sejak 15 Februari 2015. Pengunjung berjalan melewati jalan setapak dan jembatan kayu atau bambu di antara kolam. Letaknya berdekatan dengan Kembang Soka dan Sungai Mudal.",
   "kelebihan": [
    "Lima kolam berwarna biru toska",
@@ -3851,7 +3851,7 @@
   "jenis": "Gunung dan bukit",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Kurang cocok untuk stroller dan orang yang susah berjalan karena harus mendaki 10-20 menit lewat tangga. Ada ojek dari parkiran ke atas.",
+  "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak karena harus mendaki 10-20 menit lewat tangga. Ada ojek dari parkiran ke atas.",
   "deskripsi": "Punthuk Setumbu adalah bukit untuk melihat matahari terbit, sekitar 4 km dari Candi Borobudur. Dulunya bukit ini hanya ladang warga. Tempat ini terkenal setelah foto Borobudur berselimut kabut pagi dari sini tersebar luas. Saat cerah, siluet candi dan gunung terlihat dari area pandang.",
   "kelebihan": [
    "Pemandangan matahari terbit dan Borobudur",
@@ -4407,7 +4407,7 @@
   "jenis": "Gua",
   "tutup": null,
   "peringatan": "Sering ditutup saat musim hujan. Hubungi pengelola dulu.",
-  "ramah": "Tidak cocok untuk balita dan orang yang susah berjalan karena tangga batu curam dan perlu badan sehat.",
+  "ramah": "Tidak cocok untuk balita dan orang dengan keterbatasan gerak karena tangga batu curam dan perlu badan sehat.",
   "deskripsi": "Kalisuci adalah wisata menyusuri sungai bawah tanah dengan ban, melewati beberapa gua yang saling terhubung. Jaraknya sekitar 500 meter dengan waktu 1,5-2 jam. Dibanding Goa Pindul, perjalanannya lebih menantang karena ada jalan turun curam dan arus sungai.",
   "kelebihan": [
    "Gabungan susur gua dan sungai",
@@ -4511,7 +4511,7 @@
   "jenis": "Gua",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Tidak cocok untuk balita, ibu hamil, dan orang yang susah berjalan karena harus turun dengan tali.",
+  "ramah": "Tidak cocok untuk balita, ibu hamil, dan orang dengan keterbatasan gerak karena harus turun dengan tali.",
   "deskripsi": "Goa Jomblang adalah gua vertikal berbentuk lubang besar. Pengunjung diturunkan dengan tali sekitar 60 meter ke dasarnya, lalu berjalan sekitar 300 meter ke Luweng Grubug. Di sana sinar matahari masuk dari atas dan sering disebut cahaya surga.",
   "kelebihan": [
    "Cahaya matahari di dalam gua sangat khas",
