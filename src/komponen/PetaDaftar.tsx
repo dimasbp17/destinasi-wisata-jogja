@@ -2,7 +2,7 @@ import L from 'leaflet'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { formatKm, namaKategori, tautan, urlFoto, type Destinasi } from '../data'
-import { dariSvg, kunci } from '../data/osrm'
+import { kunci, namaBawaan, titikBawaan } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 import { buatPeta } from './petaDasar'
@@ -96,17 +96,15 @@ export default function PetaDaftar({ tampil, tampilKategori, onGagal }: PropsPet
     const berfokus = document.activeElement?.classList.contains('leaflet-marker-icon')
     g.clearLayers()
 
-    const mulai = titik ?? dariSvg({ x: 50, y: 30 })
-    // Titik bawaan disamarkan, jadi tidak ditampilkan saat peta diperbesar.
-    if (titik || zoom <= 13)
-      L.marker([mulai.lat, mulai.lon], { icon: ikon(titikMulai, 20), interactive: false, keyboard: false, zIndexOffset: 500 })
-        .bindTooltip(titik ? 'Titik berangkat' : 'Rewulu Kulon', {
-          permanent: true,
-          direction: 'top',
-          offset: [0, -8],
-          className: 'font-sans font-bold',
-        })
-        .addTo(g)
+    const mulai = titik ?? titikBawaan
+    L.marker([mulai.lat, mulai.lon], { icon: ikon(titikMulai, 20), interactive: false, keyboard: false, zIndexOffset: 500 })
+      .bindTooltip(titik ? 'Titik berangkat' : namaBawaan, {
+        permanent: true,
+        direction: 'top',
+        offset: [0, -8],
+        className: 'font-sans font-bold',
+      })
+      .addTo(g)
 
     const tambah = (di: L.LatLngExpression, i: L.DivIcon, nama: string, saatKlik: () => void, depan = 0) => {
       const m = L.marker(di, { icon: i, zIndexOffset: depan }).on('click', saatKlik).addTo(g)

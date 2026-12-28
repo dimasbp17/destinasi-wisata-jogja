@@ -4,6 +4,7 @@ import { useBerangkat } from './Berangkat'
 import Ikon, { type NamaIkon } from './Ikon'
 import { useRencana } from './Rencana'
 import { bukaTitikBerangkat } from './TitikBerangkat'
+import { namaBawaan } from '../data/osrm'
 
 const menu: { ke: string; label: string; ikon: NamaIkon }[] = [
   { ke: '/jelajah', label: 'Semua', ikon: 'semua' },
@@ -189,7 +190,7 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
         >
           <Ikon nama="pin" />
           <span className="sr-only">Ganti titik berangkat: </span>
-          <span className="truncate">{titik ? 'Titik pilihanmu' : 'Rewulu Kulon'}</span>
+          <span className="truncate">{titik ? 'Titik pilihanmu' : namaBawaan}</span>
         </button>
         <div ref={hp.wadah} className="lg:hidden">
           <button

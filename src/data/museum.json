@@ -1,142 +1,565 @@
 [
  {
   "urutan": 1,
-  "slug": "soeharto",
-  "pendek": "Museum Soeharto",
-  "nama": "Museum Memorial Jenderal Besar HM Soeharto",
-  "wilayah": "Bantul",
-  "alamat": "Jl. Nulis-Puluhan, Kemusuk Lor, Argomulyo, Sedayu, Bantul",
-  "km": 3.1,
-  "menit": 10,
+  "slug": "sandi",
+  "pendek": "Museum Sandi",
+  "nama": "Museum Sandi",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Faridan M. Noto No. 21, Kotabaru, Gondokusuman, Kota Yogyakarta",
+  "km": 0.9,
+  "menit": 5,
   "retribusi": "Gratis",
-  "lat": -7.79141,
-  "lon": 110.28047,
-  "x": 30.5,
-  "y": 36.4,
-  "jalur": "50.0,30.0 40.8,24.7 35.5,30.7 31.8,32.3 30.3,36.3",
-  "rute": "Jalan utama yang dilalui: Jalan Bibis.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Memorial+Jenderal+Besar+HM+Soeharto%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Memorial%20Jenderal%20Besar%20HM%20Soeharto%20Bantul",
-  "jenis": "Sejarah",
+  "lat": -7.78465,
+  "lon": 110.37109,
+  "x": 121.1,
+  "y": 29.7,
+  "jalur": "117.1,27.9 122.7,28.0 121.5,28.0 120.9,29.5",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Faridan Muridan Noto.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Sandi%2C+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Sandi%20Yogyakarta",
+  "jenis": "Militer dan perjuangan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Disebut punya jalur untuk kursi roda (Explore Jogja, 2025) dan taman bermain anak (Salsa Wisata). Rombongan TK dan SD sering datang (Harian Jogja, 2025). Belum ada sumber khusus tentang stroller.",
-  "deskripsi": "Museum ini berdiri di Kemusuk, tempat kelahiran Presiden ke-2 RI Soeharto. Museum dibangun keluarganya di lahan 3.620 meter persegi dan diresmikan pada 8 Juni 2013. Isinya foto, arsip, film, dan diorama tentang masa kecil, karier militer, sampai masa jabatannya sebagai presiden. Di dalam kompleks ada pendopo, Rumah Notosudiro, Rumah Atmosudiro, dan petilasan tempat ia dilahirkan.",
+  "ramah": null,
+  "deskripsi": "Museum Sandi bercerita tentang sejarah kode rahasia di Indonesia dan dunia. Museum ini dikelola Badan Siber dan Sandi Negara dan dibuka pada 29 Januari 2014. Gedungnya bangunan lama dua lantai di Kotabaru, bekas kantor Kementerian Luar Negeri. Isinya antara lain mesin sandi, buku kode, dan diorama Rumah Sandi. Kunjungan ditemani pemandu, dan pengunjung bisa mencoba membaca sandi sederhana.",
   "kelebihan": [
-   "Masuk gratis, cukup mengisi buku tamu",
-   "Diorama dan film mudah diikuti anak sekolah",
-   "Berada langsung di tempat kelahiran Soeharto"
+   "Masuk gratis dan ditemani pemandu",
+   "Tema unik yang jarang ada",
+   "Bisa mencoba memecahkan sandi"
   ],
   "kekurangan": [
-   "Hari dan jam buka berbeda antarsumber",
-   "Beberapa ruang tidak ber-AC dan terasa panas (ulasan, 2025)",
-   "Angkutan umum ke museum masih terbatas"
+   "Jam buka antar sumber sangat berbeda",
+   "Sebagian ruang ada di lantai dua",
+   "Kemungkinan tutup pada hari libur nasional"
   ],
   "aktivitas": [
-   "Melihat diorama perjalanan hidup Soeharto",
-   "Menonton film dokumenter di pendopo",
-   "Melihat rumah keluarga dan petilasan",
-   "Berfoto di patung besar di halaman depan"
+   "Menonton video pengantar",
+   "Melihat mesin sandi dan buku kode",
+   "Melihat diorama Rumah Sandi",
+   "Mencoba membaca sandi di Ruang Edukasi"
   ],
   "fasilitas": [
-   "Tempat parkir",
+   "Pemandu",
+   "Halaman luas untuk parkir",
+   "Perpustakaan",
+   "Gazebo",
+   "Musala",
    "Toilet",
-   "Mushola",
-   "Pendopo",
-   "Wi-Fi gratis",
-   "Taman bermain anak"
+   "Wi-Fi"
   ],
-  "tiket": "Gratis (IDN Times, 2025; Explore Jogja, 2025; Dinas Kebudayaan DIY).",
-  "parkir": "Tempat parkir tersedia. Tarif berbeda antarsumber: gratis (Salsa Wisata) atau mobil Rp5.000 (Wira Jogja Wisata), keduanya tanpa tahun yang jelas.",
-  "jam": "Sumber berbeda: Selasa-Minggu 08.30-15.00, Senin tutup (IDN Times, 2025; Explore Jogja, 2025); Senin-Sabtu 08.00-16.00 (Dinas Kebudayaan DIY, tanpa tahun). Kepala museum menyebut biasanya libur setiap Senin (Harian Jogja, 2025). Jadwal hari libur nasional belum pasti.",
+  "tiket": "Gratis (IDN Times, Desember 2025; Explore Jogja, April 2026; data Disbud DIY).",
+  "parkir": "Halaman museum luas dan dipakai untuk parkir (IDN Times, Desember 2025). Tarifnya tidak disebutkan. Parkir tepi jalan resmi untuk mobil: Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Sumber berbeda. IDN Times (Desember 2025): Selasa-Kamis 09.00-18.00, Jumat 09.00-21.00, Sabtu-Minggu 09.00-15.00, tutup Senin dan hari libur nasional. Data Disbud DIY (tanpa tahun), dikutip Explore Jogja (April 2026): Senin-Kamis 08.00-16.00, Jumat 08.00-16.30, Sabtu-Minggu 09.00-15.00. Paling aman Selasa-Minggu pukul 09.00-15.00, bukan tanggal merah.",
   "akses": null,
-  "kabar": "Menteri Kebudayaan mengunjungi museum ini pada 5 Juni 2026 dan rombongan pramuka berkunjung pada 19 Juni 2026. Pengunjung ramai sejak Soeharto ditetapkan sebagai pahlawan nasional pada 10 November 2025. Tidak ditemukan jadwal khusus Nataru 2026/2027 maupun kabar penutupan.",
-  "keamanan": "Tidak ditemukan peringatan bahaya khusus. Museum bisa ramai saat ada rombongan sekolah, jadi awasi anak kecil.",
+  "kabar": "Tidak ditemukan pengumuman jam khusus Nataru 2026/2027, termasuk untuk 1 Januari 2027. IDN Times (Desember 2025) menulis museum tutup pada hari libur nasional, jadi 1 Januari 2027 kemungkinan tutup. Tidak ditemukan kabar penutupan lain, tetapi itu bukan jaminan buka. Pada 20 Desember 2026, antrean kendaraan ke arah Malioboro sampai ke Kotabaru (detik).",
+  "keamanan": "Tiga ruang ada di lantai dua, jadi dampingi anak dan lansia di tangga. Jangan menyentuh koleksi tanpa izin pemandu.",
   "tips": [
-   "Hindari hari Senin karena museum biasanya libur.",
-   "Datang sebelum pukul 14.00 karena jam tutupnya tidak seragam.",
-   "Siapkan uang kecil untuk parkir."
+   "Datang pagi supaya sempat berkeliling bersama pemandu.",
+   "Hubungi museum dulu untuk memastikan jam buka, terutama saat Nataru.",
+   "Rombongan sebaiknya reservasi dulu."
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Bisa dicapai lewat Jalan Wates atau Jalan Godean, lalu masuk ke kawasan permukiman Kemusuk (Salsa Wisata). Kondisi jalan terbaru tidak ditemukan.",
-   "parkiran": "Disebut luas dan cukup untuk mobil dan bus (Explore Jogja, 2025).",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
-   "singkat": "Bisa, parkir luas",
-   "saran": null
+   "jalan": "Jalan kota beraspal di Kotabaru. Sore hari saat libur bisa ikut macet karena antrean ke Malioboro (detik, 20 Desember 2026).",
+   "parkiran": "Bisa parkir di halaman museum yang luas (IDN Times, 2025).",
+   "jalanKaki": "Dekat, parkirnya di halaman museum.",
+   "singkat": "Mudah, parkir di halaman",
+   "saran": "Datang pagi untuk menghindari antrean kendaraan ke Malioboro."
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "museum-sandi-1",
+    "judul": "Museum Sandi",
+    "pembuat": "Museum Sandi",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Sandi.jpg",
+    "lebar": 1280,
+    "tinggi": 853
+   },
+   {
+    "file": "museum-sandi-2",
+    "judul": "Mesin Sandi SN-011 di Museum Sandi Yogyakarta",
+    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mesin_Sandi_SN-011_di_Museum_Sandi_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
   "sumber": [
    {
-    "judul": "Jadi Pahlawan Nasional, Museum Soeharto di Bantul Ramai Pengunjung (Harian Jogja)",
-    "url": "https://jogjapolitan.harianjogja.com/r-1235108/jadi-pahlawan-nasional-museum-soeharto-di-bantul-ramai-pengunjung",
+    "judul": "Museum Sandi Yogyakarta: Lokasi, Rute, dan Tips Wisata (IDN Times)",
+    "url": "https://www.idntimes.com/travel/destination/museum-sandi-yogyakarta-c1c2-01-gcvvx-k1x1m2",
     "tahun": 2025
    },
    {
-    "judul": "Memorial Jenderal Besar HM Soeharto: Lokasi sampai Harga Tiket (IDN Times)",
-    "url": "https://jogja.idntimes.com/travel/destination/memorial-jenderal-besar-hm-soeharto-lokasi-sampai-harga-tiket-c1c2-01-5fz5v-87sq6z",
-    "tahun": 2025
-   },
-   {
-    "judul": "Data Museum Memorial Jenderal Besar HM. Suharto (Dinas Kebudayaan DIY)",
-    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=40",
-    "tahun": null
-   },
-   {
-    "judul": "Soeharto Museum Fosters Historical Learning for Youth (RRI)",
-    "url": "https://rri.co.id/en/national/2476622/soeharto-museum-fosters-historical-learning-for-youth",
+    "judul": "Museum Sandi Jogja: Wisata Unik Sejarah Persandian & Kode Rahasia (Explore Jogja)",
+    "url": "https://xplorejogja.com/museum-sandi/",
     "tahun": 2026
    },
    {
-    "judul": "Menelusuri Jejak Sejarah di Museum Memorial Soeharto (VIVA)",
-    "url": "https://wisata.viva.co.id/wisata/28493-menelusuri-jejak-sejarah-di-museum-memorial-soeharto-upaya-menghidupkan-warisan-tokoh-bangsa",
-    "tahun": 2026
-   },
-   {
-    "judul": "Kunjungan Edukatif ke Museum Soeharto dan Makam Somenggalan (Pramuka Bantul)",
-    "url": "https://www.pramukabantul.or.id/2026/06/kunjungan-edukatif-ke-museum-soeharto-dan-makam-somenggalan-salah-satu-agenda-menarik-di-raimuna-ranting-sedayu-2026.html",
-    "tahun": 2026
-   },
-   {
-    "judul": "Melihat Jejak Pak Harto di Kemusuk Bantul (detikJogja)",
-    "url": "https://www.detik.com/jogja/foto/d-8186207/melihat-jejak-pak-harto-di-kemusuk-bantul",
-    "tahun": 2025
-   },
-   {
-    "judul": "Museum HM Soeharto Yogyakarta (Explore Jogja)",
-    "url": "https://xplorejogja.com/museum-hm-soeharto/",
-    "tahun": 2025
-   },
-   {
-    "judul": "Museum Soeharto (Salsa Wisata)",
-    "url": "https://salsawisata.com/museum-soeharto/",
+    "judul": "Data Museum Sandi di Wajib Kunjung Museum (Dinas Kebudayaan DIY)",
+    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=39",
     "tahun": null
    },
    {
-    "judul": "Museum Suharto (Wira Jogja Wisata)",
-    "url": "https://www.wirajogjawisata.com/museum-suharto/",
+    "judul": "Mengenal Museum Sandi Hingga Sejarahnya (Indonesia Travel)",
+    "url": "https://www.indonesia.travel/id-id/destination/java/yogyakarta/museum-sandi/",
     "tahun": null
+   },
+   {
+    "judul": "Liburan ke Jogja, Ini 5 Museum Seru yang Enggak Boleh Dilewatkan (Metro TV)",
+    "url": "https://www.metrotvnews.com/read/kqYCYrO3-liburan-ke-jogja-ini-5-museum-seru-yang-enggak-boleh-dilewatkan",
+    "tahun": 2025
+   },
+   {
+    "judul": "Lalu Lintas Arah Malioboro Macet Sore Ini (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-8806363/lalu-lintas-arah-malioboro-macet-sore-ini",
+    "tahun": 2026
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
    }
   ]
  },
  {
   "urutan": 2,
+  "slug": "diponegoro",
+  "pendek": "Museum Diponegoro",
+  "nama": "Museum Monumen Pangeran Diponegoro Sasana Wiratama",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. HOS Cokroaminoto TR III/430, Tegalrejo, Kota Yogyakarta",
+  "km": 2.7,
+  "menit": 5,
+  "retribusi": "Gratis",
+  "lat": -7.78652,
+  "lon": 110.35149,
+  "x": 101.5,
+  "y": 31.5,
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.5,35.2 103.9,35.1 103.9,32.8 102.6,31.4 101.9,31.9",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Tentara Rakyat Mataram, Jalan Pembela Tanah Air, Jalan Haji Oemar Said Cokroaminoto.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Monumen+Pangeran+Diponegoro+Sasana+Wiratama%2C+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Monumen%20Pangeran%20Diponegoro%20Sasana%20Wiratama%20Yogyakarta",
+  "jenis": "Militer dan perjuangan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Museum ini menempati bekas kediaman Pangeran Diponegoro di Tegalrejo. Ia tinggal di sini sejak umur tujuh tahun sampai Perang Jawa pecah pada 1825. Peninggalan yang paling dikenal adalah Tembok Jebol, dinding berlubang yang dipercaya dijebol sang pangeran untuk lolos dari kepungan Belanda. Museum menyimpan 413 koleksi, sebagian besar senjata laskar seperti keris dan tombak. Di pendopo ada relief sepanjang 20 meter tentang perjuangan Diponegoro.",
+  "kelebihan": [
+   "Masuk gratis",
+   "Tembok Jebol dan batu comboran bisa dilihat langsung",
+   "Berada di dalam kota"
+  ],
+  "kekurangan": [
+   "Tutup hari Minggu",
+   "Buka hari Sabtu tidak pasti",
+   "Ruang pamernya tidak terlalu besar"
+  ],
+  "aktivitas": [
+   "Melihat Tembok Jebol",
+   "Melihat keris, tombak, dan senjata laskar",
+   "Melihat relief perjuangan di pendopo",
+   "Melihat kereta kuda dan gamelan"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Mushola",
+   "Pendopo yang bisa disewa"
+  ],
+  "tiket": "Gratis (Dinas Kebudayaan DIY; detik, 2025). Ada kotak sumbangan sukarela (detik, 2023).",
+  "parkir": "Tempat parkir tersedia (Kumparan). Tarif mobil belum pasti.",
+  "jam": "Sumber berbeda: Senin-Jumat 09.00-15.00, rombongan bisa akhir pekan dengan reservasi (kepala museum di detik, 2025); Senin-Kamis 08.00-14.30 dan Jumat-Sabtu 08.00-13.00 (Dinas Kebudayaan DIY; Harian Jogja, 2024); Senin-Kamis 08.00-14.00 dan Jumat-Sabtu 08.00-13.00 (registrasi Kementerian Kebudayaan, dibaca Desember 2026). Semua menyebut Minggu tutup untuk kunjungan biasa. Dinas Kebudayaan DIY dan detik (2023) menyebut libur nasional tutup, tetapi registrasi kementerian menulis buka tanpa jam yang jelas.",
+  "akses": null,
+  "kabar": "Museum masih menerima rombongan pada Sabtu, 21 November 2026, dan menjadi titik napak tilas Dinas Pariwisata Sleman pada 22 November 2026. Tidak ditemukan jadwal khusus Nataru 2026/2027 maupun kabar renovasi atau penutupan. Kemungkinan tutup pada 1 Januari 2027 karena hari libur nasional.",
+  "keamanan": "Tidak ditemukan peringatan bahaya khusus. Koleksinya banyak berupa senjata asli dan tembok tua, jadi jangan disentuh dan awasi anak kecil.",
+  "tips": [
+   "Datang Senin-Jumat antara pukul 09.00 dan 13.00, saat semua sumber menyebut museum buka.",
+   "Untuk rombongan atau akhir pekan, hubungi 082223242398 dulu (detik, 2025).",
+   "Minta petugas menceritakan kisah Tembok Jebol."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Dari Jalan HOS Cokroaminoto masuk ke Jalan Wiratama (Kumparan). Lebar dan kondisi jalan masuk tidak ditemukan.",
+   "parkiran": "Ada area parkir, tetapi daya tampungnya tidak ditemukan.",
+   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
+   "singkat": "Bisa, di dalam kota",
+   "saran": null
+  },
+  "foto": [
+   {
+    "file": "museum-diponegoro-1",
+    "judul": "Gate of Monumen Pangeran Diponegoro Museum",
+    "pembuat": "Sabjan Badio",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gate_of_Monumen_Pangeran_Diponegoro_Museum.jpg",
+    "lebar": 1280,
+    "tinggi": 861
+   },
+   {
+    "file": "museum-diponegoro-2",
+    "judul": "Tembok jebol at Monumen Pangeran Diponegoro Museum",
+    "pembuat": "Sabjan Badio",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tembok_jebol_at_Monumen_Pangeran_Diponegoro_Museum.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Melihat Rumah Masa Kecil Pangeran Diponegoro di Tegalrejo Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/budaya/d-8019799/melihat-rumah-masa-kecil-pangeran-diponegoro-di-tegalrejo-jogja",
+    "tahun": 2025
+   },
+   {
+    "judul": "Berkunjung ke Rumah Masa Kecil Pangeran Diponegoro (detikJogja)",
+    "url": "https://www.detik.com/jogja/budaya/d-6957826/berkunjung-ke-rumah-masa-kecil-pangeran-diponegoro-di-jogja-kini-jadi-museum",
+    "tahun": 2023
+   },
+   {
+    "judul": "Data Museum Monumen Pangeran Diponegoro (Dinas Kebudayaan DIY)",
+    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=31",
+    "tahun": null
+   },
+   {
+    "judul": "Registrasi Nasional Museum: Sasana Wiratama (Kementerian Kebudayaan)",
+    "url": "https://museum.kemenbud.go.id/museum/profile/museum+monumen+pangeran+diponegoro+sasana+wiratama",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Diponegoro: Jam Buka dan Harga Tiket Masuk (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/read/2024/01/24/510/1162604/museum-diponegoro-jam-buka-dan-harga-tiket-masuk",
+    "tahun": 2024
+   },
+   {
+    "judul": "Uncovering Java War Stories at Prince Diponegoro Museum (RRI)",
+    "url": "https://rri.co.id/en/entertainment/2145674/uncovering-java-war-stories-at-prince-diponegoro-museum",
+    "tahun": 2026
+   },
+   {
+    "judul": "Museum Pangeran Diponegoro Sasana Wiratama (Mabur.co)",
+    "url": "https://mabur.co/budaya/museum-pangeran-diponegoro-sasana-wiratama-jejak-belanda-lakukan-penyerbuan/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Menelusuri Jejak Perjuangan Pangeran Diponegoro (Pesantren At-Taqwa)",
+    "url": "https://attaqwa.id/liputan/baca/menelusuri-jejak-perjuangan-pangeran-diponegoro-di-sasana-wiratama",
+    "tahun": 2026
+   },
+   {
+    "judul": "Napak Tilas Perjuangan Diponegoro (Republika)",
+    "url": "https://rejogja.republika.co.id/berita/toztas291/napak-tilas-perjuangan-diponegoro-upayadispar-sleman-hidupkan-wisata-sejarah-dan-religi",
+    "tahun": 2026
+   },
+   {
+    "judul": "Museum Sasana Wiratama (Kumparan)",
+    "url": "https://kumparan.com/seputar-yogyakarta/museum-sasana-wiratama-tempat-barang-bersejarah-milik-pangeran-diponegoro-21t6BRBO40O",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "urutan": 3,
+  "slug": "batik",
+  "pendek": "Museum Batik",
+  "nama": "Museum Batik Yogyakarta",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Dr. Sutomo No. 13A, Bausasran, Danurejan, Kota Yogyakarta",
+  "km": 2.9,
+  "menit": 5,
+  "retribusi": "Rp30.000",
+  "lat": -7.7954,
+  "lon": 110.37735,
+  "x": 127.4,
+  "y": 40.4,
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.7,41.0 127.2,40.4",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Suroto, Jalan Atmosukarto, Jalan Dokter Sutomo.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Batik+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Batik%20Yogyakarta",
+  "jenis": "Budaya dan seni",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Popmama (Desember 2026) menyebut museum ini ramah kursi roda, tetapi rinciannya tidak ada. Informasi untuk stroller dan balita tidak ditemukan.",
+  "deskripsi": "Museum Batik Yogyakarta dirintis pasangan Hadi Nugroho dan Dewi Sukaningsih, lalu diresmikan pada 12 Mei 1979. Koleksinya sekitar 1.200 benda, termasuk batik tulis, batik cap, canting, dan wajan. Ada batik karya Van Zuylen dan Oey Soe Tjoen, juga koleksi sulaman. Pengunjung bisa ikut belajar membatik dan membawa pulang hasilnya. Museum ini satu tempat dengan kafe dan hotel.",
+  "kelebihan": [
+   "Bisa belajar membatik langsung",
+   "Koleksi batik lama dari berbagai daerah",
+   "Ada kafe dan toko suvenir"
+  ],
+  "kekurangan": [
+   "Tiket lebih mahal dari museum lain di kota",
+   "Jam buka Minggu dan hari libur tidak seragam",
+   "Tidak semua ruang boleh difoto"
+  ],
+  "aktivitas": [
+   "Melihat batik tulis, batik cap, dan sulaman",
+   "Melihat alat membatik",
+   "Ikut kelas membatik",
+   "Belanja suvenir batik",
+   "Bersantai di kafe"
+  ],
+  "fasilitas": [
+   "Pemandu",
+   "Kelas membatik",
+   "Toko suvenir",
+   "Kafe",
+   "Musala",
+   "Toilet",
+   "Wi-Fi",
+   "Area parkir"
+  ],
+  "tiket": "Rp30.000 per orang untuk semua umur, kelas membatik mulai Rp90.000 (RRI, Januari 2026; Bulatan Times, Oktober 2026, mengutip situs resmi museum). Popmama (Desember 2026) dan data Disbud DIY masih menulis Rp20.000 dan kelas mulai Rp40.000, kemungkinan tarif lama.",
+  "parkir": "Ada area parkir, disebut luas (Viva Bali, Desember 2025). Tarif mobil Rp5.000 menurut Campa Tour, tetapi itu data lama (2020-2023).",
+  "jam": "Senin-Sabtu 09.00-15.00. Sumber berbeda soal Minggu: Disbud DIY meminta reservasi dulu untuk Minggu dan hari besar, sedangkan Viva Bali (2025) menulis Senin-Minggu. Jam tutup juga berbeda: 15.00 di kebanyakan sumber, 16.00 menurut Ambarrukmo (2025) dan data Kementerian Pariwisata yang dikutip Bulatan Times (2026).",
+  "akses": null,
+  "kabar": "Tidak ditemukan pengumuman jam khusus Nataru 2026/2027, termasuk untuk 1 Januari 2027. Beberapa sumber menyarankan reservasi dulu untuk hari libur. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan buka.",
+  "keamanan": "Dampingi anak saat kelas membatik karena memakai malam panas dan kompor. Jangan makan atau minum di dalam museum.",
+  "tips": [
+   "Hubungi museum dulu kalau datang hari Minggu, tanggal merah, atau ingin ikut kelas membatik.",
+   "Datang sebelum pukul 14.00 karena jam tutupnya tidak seragam.",
+   "Tanyakan ruang mana yang boleh difoto."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan kota beraspal, di luar Malioboro. Kondisi jalan khusus pada libur Nataru 2026 tidak ditemukan.",
+   "parkiran": "Ada area parkir di museum, disebut luas (Viva Bali, 2025). Daya tampungnya tidak ditemukan.",
+   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
+   "singkat": "Bisa, ada parkir",
+   "saran": null
+  },
+  "foto": [
+   {
+    "file": "museum-batik-1",
+    "judul": "Museum Batik Yogyakarta pajangan",
+    "pembuat": "Hernawanwan",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Batik_Yogyakarta_pajangan.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "museum-batik-2",
+    "judul": "Museum Batik Yogyakarta",
+    "pembuat": "Hernawanwan",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Batik_Yogyakarta.jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Explore Yogyakarta's Batik Museum Honoring Batik as a World Heritage (RRI)",
+    "url": "https://rri.co.id/voice-of-indonesia/art-and-culture/2145542/explore-yogyakarta-s-batik-museum-honoring-batik-as-a-world-heritage",
+    "tahun": 2026
+   },
+   {
+    "judul": "Jam Buka dan Harga Tiket Museum Batik Yogyakarta (Bulatan Times)",
+    "url": "https://www.bulatantimes.com/travel/harga-tiket-jam-buka-museum-batik-yogyakarta/",
+    "tahun": 2026
+   },
+   {
+    "judul": "7 Museum di Jogja, Ada Wisata Sejarah hingga Seni! (Popmama)",
+    "url": "https://www.popmama.com/life/health/museum-di-jogja-ada-wisata-sejarah-hingga-seni-00-1pn9s-8qjp2k",
+    "tahun": 2026
+   },
+   {
+    "judul": "Museum Batik Yogyakarta, Wisata Edukasi Sejarah Batik Nusantara (Viva Bali)",
+    "url": "https://bali.viva.co.id/wisata/9203-museum-batik-yogyakarta-wisata-edukasi-sejarah-batik-nusantara",
+    "tahun": 2025
+   },
+   {
+    "judul": "Data Museum Batik Yogyakarta di Wajib Kunjung Museum (Dinas Kebudayaan DIY)",
+    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=11",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Batik Yogyakarta (Ambarrukmo)",
+    "url": "https://ambarrukmo.com/museum-batik-yogyakarta/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Museum Batik Yogyakarta, harga tiket, fasilitas, dan rute (Campa Tour)",
+    "url": "https://campatour.com/museum-batik-yogyakarta-harga-tiket-fasilitas-dan-rute/",
+    "tahun": 2023
+   },
+   {
+    "judul": "Museum Batik Koleksi Batik Terlengkap Jogja (Idetrips)",
+    "url": "https://idetrips.com/museum-batik-yogyakarta/",
+    "tahun": 2018
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "slug": "biologi-ugm",
+  "pendek": "Biologi UGM",
+  "nama": "Museum Biologi UGM",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Sultan Agung No. 22, Wirogunan, Mergangsan, Kota Yogyakarta",
+  "km": 3.6,
+  "menit": 5,
+  "retribusi": "±Rp10.000",
+  "lat": -7.80186,
+  "lon": 110.3744,
+  "x": 124.4,
+  "y": 46.9,
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.3,32.6 122.9,35.1 124.1,35.6 122.6,42.4 123.1,46.6 124.5,46.9",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Suroto, Jalan Hayam Wuruk, Jalan Gajah Mada.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Biologi+UGM%2C+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Biologi%20UGM%20Yogyakarta",
+  "jenis": "Ilmu dan alam",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Fakultas Biologi UGM (2023) menyebut pengunjungnya mulai dari anak TK sampai umum. Keterangan untuk stroller, kursi roda, dan lansia tidak ditemukan.",
+  "deskripsi": "Museum Biologi UGM menyimpan sekitar 4.000 awetan hewan dan tumbuhan. Museum ini diresmikan pada 20 September 1969 dan dibuka untuk umum sejak 1 Januari 1970. Koleksi terkenalnya adalah kerangka gajah Nyi Bodro dari Keraton Yogyakarta, kerangka badak jawa, dan kerangka dugong. Ada juga awetan komodo, harimau, dan burung cenderawasih. Sebagian hewan dipajang dalam diorama yang menggambarkan tempat hidupnya.",
+  "kelebihan": [
+   "Koleksi hewan dan kerangka menarik untuk anak",
+   "Tiket murah",
+   "Berada di dalam kota"
+  ],
+  "kekurangan": [
+   "Umumnya tidak melayani pengunjung biasa pada Sabtu, Minggu, dan hari libur",
+   "Harga dan jam di tiap sumber berbeda",
+   "Keterangan akses kursi roda dan stroller tidak ditemukan"
+  ],
+  "aktivitas": [
+   "Melihat kerangka gajah, badak jawa, dan dugong",
+   "Melihat awetan komodo, harimau, dan burung",
+   "Melihat diorama habitat hewan",
+   "Mengenal awetan tumbuhan dan biji-bijian"
+  ],
+  "fasilitas": [
+   "Toilet",
+   "Area parkir",
+   "Layanan rombongan"
+  ],
+  "tiket": "Umum Rp10.000, pelajar Rp7.000, dan wisatawan asing Rp15.000, berlaku sejak Januari 2023 (situs resmi museum). Dinas Kebudayaan DIY masih menulis tarif lama: umum Rp7.000 dan pelajar Rp5.000 (tanpa tahun). Tarif resmi 2026 tidak ditemukan.",
+  "parkir": "Area parkir tercatat ada (Museum.co.id, tanpa tahun). Tarif dan daya tampung mobil tidak ditemukan.",
+  "jam": "Senin-Kamis 08.00-16.00 dan Jumat 08.00-15.00 (Fakultas Biologi UGM); Dinas Kebudayaan DIY menulis buka mulai 07.30. Untuk Sabtu-Minggu sumbernya berbeda: hanya rombongan yang mengajukan permintaan (Fakultas Biologi, 2023; Dinas Kebudayaan DIY), atau buka 08.00-14.00 (artikel lain Fakultas Biologi). Hari libur nasional tutup (Dinas Kebudayaan DIY).",
+  "akses": null,
+  "kabar": "Museum aktif sepanjang 2026, misalnya ikut pameran di Surakarta pada Juli dan di Pantai Congot (September). Jadwal khusus libur akhir tahun 2026 tidak ditemukan. Karena hari libur nasional tutup, anggap 1 Januari 2027 tutup. Tidak ditemukan kabar renovasi atau penutupan.",
+  "keamanan": "Banyak koleksi berupa awetan dan kerangka yang mudah rusak, jadi dampingi anak dan jangan menyentuhnya. Anak kecil mungkin takut melihat kerangka dan hewan awetan.",
+  "tips": [
+   "Datang pada hari kerja",
+   "Tanyakan jadwal akhir tahun lewat WhatsApp 0851-9685-3199 atau telepon (0274) 376740",
+   "Hubungi dulu bila ingin datang Sabtu atau Minggu"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Berada di Jalan Sultan Agung, jalan kota yang bisa dilalui mobil dan dilewati Trans Jogja (Saka Tour, 2023).",
+   "parkiran": "Area parkir tercatat ada, tetapi daya tampung mobil tidak ditemukan.",
+   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
+   "singkat": "Mudah, luas parkir belum pasti",
+   "saran": "Tanyakan tempat parkir mobil saat menghubungi museum."
+  },
+  "foto": [
+   {
+    "file": "museum-biologi-ugm-1",
+    "judul": "Museum Biologi Universitas Gadjah Mada Yogyakarta",
+    "pembuat": "Sabjan Badio",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Biologi_Universitas_Gadjah_Mada_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 726
+   },
+   {
+    "file": "museum-biologi-ugm-2",
+    "judul": "Koleksi ikan Museum Biologi UGM",
+    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koleksi_ikan_Museum_Biologi_UGM.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Museum Biologi UGM (situs resmi)",
+    "url": "https://museum.biologi.ugm.ac.id/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Profil Museum Biologi (situs resmi)",
+    "url": "https://museum.biologi.ugm.ac.id/profil-museum-biologi/",
+    "tahun": null
+   },
+   {
+    "judul": "Sejarah Singkat Berdirinya Museum Biologi (situs resmi)",
+    "url": "https://museum.biologi.ugm.ac.id/sejarah-singkat-berdirinya-museum-biologi/",
+    "tahun": null
+   },
+   {
+    "judul": "Changes of Ticket Prices of the Museum (situs resmi)",
+    "url": "https://museum.biologi.ugm.ac.id/?p=1037",
+    "tahun": 2023
+   },
+   {
+    "judul": "Museum Biologi UGM, Wisata Edukasi Semua Kalangan (Fakultas Biologi UGM)",
+    "url": "https://biologi.ugm.ac.id/?p=27289",
+    "tahun": 2023
+   },
+   {
+    "judul": "Abadikan Lebih dari 4000 Voucher Specimen (Fakultas Biologi UGM)",
+    "url": "https://biologi.ugm.ac.id/?p=32190",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Biologi UGM di Pameran Abhinawa Bhumi #2 (Fakultas Biologi UGM)",
+    "url": "https://biologi.ugm.ac.id/?p=59887",
+    "tahun": 2026
+   },
+   {
+    "judul": "Data Museum Biologi UGM (Wajib Kunjung Museum, Dinas Kebudayaan DIY)",
+    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=22",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Biologi Yogyakarta (Dinas Kebudayaan DIY)",
+    "url": "https://budaya.jogjaprov.go.id/artikel/detail/533-museum-biologi-yogyakarta",
+    "tahun": null
+   },
+   {
+    "judul": "Melihat Keanekaragaman Hayati Indonesia Lewat Museum Biologi UGM (UGM)",
+    "url": "https://ugm.ac.id/?p=19612",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Biologi UGM, Mergangsan (Museum.co.id)",
+    "url": "https://museum.co.id/museum/museum-biologi-ugm-mergangsan/",
+    "tahun": null
+   },
+   {
+    "judul": "Tentang Museum Biologi UGM (Saka Tour)",
+    "url": "https://sakatourtravel.com/museum-biologi-ugm/",
+    "tahun": 2023
+   }
+  ]
+ },
+ {
+  "urutan": 5,
   "slug": "vredeburg",
   "pendek": "Vredeburg",
   "nama": "Museum Benteng Vredeburg",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jl. Margo Mulyo No. 6, Ngupasan, Gondomanan, Kota Yogyakarta",
-  "km": 8.6,
-  "menit": 10,
+  "km": 4.2,
+  "menit": 5,
   "retribusi": "Mulai Rp15.000",
   "lat": -7.8003,
   "lon": 110.36634,
   "x": 116.3,
   "y": 45.3,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.6,44.9 116.5,46.0",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Benteng+Vredeburg%2C+Yogyakarta",
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.3 106.2,46.1 116.5,46.0",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Benteng+Vredeburg%2C+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Benteng%20Vredeburg%20Yogyakarta",
   "jenis": "Militer dan perjuangan",
   "tutup": null,
@@ -291,22 +714,22 @@
   ]
  },
  {
-  "urutan": 3,
+  "urutan": 6,
   "slug": "wahanarata",
   "pendek": "Wahanarata",
   "nama": "Kagungan Dalem Wahanarata (Museum Kereta Keraton)",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jl. Rotowijayan, Kadipaten, Kraton, Kota Yogyakarta",
-  "km": 8.6,
-  "menit": 10,
+  "km": 4.2,
+  "menit": 5,
   "retribusi": "Rp20.000",
   "lat": -7.80546,
   "lon": 110.36266,
   "x": 112.7,
   "y": 50.5,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 111.0,46.2 110.5,49.5 113.1,50.5",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Kagungan+Dalem+Wahanarata%2C+Yogyakarta",
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.2,46.1 111.0,46.2 110.5,49.5 113.3,49.7 113.1,50.5",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Kagungan+Dalem+Wahanarata%2C+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kagungan%20Dalem%20Wahanarata%20Yogyakarta",
   "jenis": "Sejarah",
   "tutup": null,
@@ -442,160 +865,143 @@
   ]
  },
  {
-  "urutan": 4,
-  "slug": "diponegoro",
-  "pendek": "Museum Diponegoro",
-  "nama": "Museum Monumen Pangeran Diponegoro Sasana Wiratama",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jl. HOS Cokroaminoto TR III/430, Tegalrejo, Kota Yogyakarta",
-  "km": 8.7,
-  "menit": 10,
-  "retribusi": "Gratis",
-  "lat": -7.78652,
-  "lon": 110.35149,
-  "x": 101.5,
-  "y": 31.5,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,34.3 103.7,32.6 101.9,31.9",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Monumen+Pangeran+Diponegoro+Sasana+Wiratama%2C+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Monumen%20Pangeran%20Diponegoro%20Sasana%20Wiratama%20Yogyakarta",
-  "jenis": "Militer dan perjuangan",
-  "tutup": null,
+  "urutan": 7,
+  "slug": "affandi",
+  "pendek": "Affandi",
+  "nama": "Museum Affandi",
+  "wilayah": "Sleman",
+  "alamat": "Jl. Laksda Adisucipto No. 167, Papringan, Caturtunggal, Depok, Sleman",
+  "km": 4.2,
+  "menit": 5,
+  "retribusi": "Rp50.000",
+  "lat": -7.78277,
+  "lon": 110.39634,
+  "x": 146.3,
+  "y": 27.8,
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 130.4,32.6 132.4,31.1 137.1,31.1 138.1,30.0 138.0,28.0 146.2,27.7",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Suroto, Jalan Langensari, Jalan Laksda Adisucipto.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Affandi%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Affandi%20Sleman",
+  "jenis": "Budaya dan seni",
+  "tutup": "Dikabarkan tutup sementara sampai 4 Januari 2027. Pastikan ke museum dulu.",
   "peringatan": null,
-  "ramah": null,
-  "deskripsi": "Museum ini menempati bekas kediaman Pangeran Diponegoro di Tegalrejo. Ia tinggal di sini sejak umur tujuh tahun sampai Perang Jawa pecah pada 1825. Peninggalan yang paling dikenal adalah Tembok Jebol, dinding berlubang yang dipercaya dijebol sang pangeran untuk lolos dari kepungan Belanda. Museum menyimpan 413 koleksi, sebagian besar senjata laskar seperti keris dan tombak. Di pendopo ada relief sepanjang 20 meter tentang perjuangan Diponegoro.",
+  "ramah": "Situs resmi menyebut museum bisa diakses kursi roda, dengan ram, toilet difabel, dan parkir khusus dekat pintu masuk. Lansia 60 tahun ke atas mendapat potongan harga dengan kartu identitas. Keterangan khusus stroller tidak ditemukan.",
+  "deskripsi": "Museum Affandi adalah bekas rumah dan galeri pelukis Affandi di tepi Sungai Gajah Wong. Bangunannya dirancang sendiri oleh Affandi, dengan atap melengkung seperti daun pisang. Koleksinya sekitar 300 lukisan dan sketsa Affandi yang dipamerkan bergantian, ditambah karya keluarga dan seniman lain. Pengunjung juga bisa melihat barang pribadi dan kamar tidurnya di rumah panggung. Affandi dan istrinya, Maryati, dimakamkan di kompleks ini.",
   "kelebihan": [
-   "Masuk gratis",
-   "Tembok Jebol dan batu comboran bisa dilihat langsung",
-   "Berada di dalam kota"
+   "Melihat langsung karya asli maestro lukis Indonesia",
+   "Bangunan unik dan taman yang teduh",
+   "Ada ram, toilet difabel, dan parkir khusus menurut situs resmi"
   ],
   "kekurangan": [
-   "Tutup hari Minggu",
-   "Buka hari Sabtu tidak pasti",
-   "Ruang pamernya tidak terlalu besar"
+   "Dikabarkan tutup sementara sampai 4 Januari 2027",
+   "Tiket lebih mahal daripada kebanyakan museum di Jogja",
+   "Memotret dengan kamera atau HP dikenai biaya tambahan"
   ],
   "aktivitas": [
-   "Melihat Tembok Jebol",
-   "Melihat keris, tombak, dan senjata laskar",
-   "Melihat relief perjuangan di pendopo",
-   "Melihat kereta kuda dan gamelan"
+   "Melihat lukisan dan sketsa Affandi",
+   "Melihat barang pribadi dan kamar tidur Affandi",
+   "Bersantai di taman dan Café Loteng",
+   "Membeli cendera mata"
   ],
   "fasilitas": [
-   "Tempat parkir",
-   "Toilet",
+   "Parkir mobil dan motor",
+   "Toilet, termasuk toilet difabel",
    "Mushola",
-   "Pendopo yang bisa disewa"
+   "Kafe",
+   "Toko cendera mata",
+   "Pemandu untuk rombongan"
   ],
-  "tiket": "Gratis (Dinas Kebudayaan DIY; detik, 2025). Ada kotak sumbangan sukarela (detik, 2023).",
-  "parkir": "Tempat parkir tersedia (Kumparan). Tarif mobil belum pasti.",
-  "jam": "Sumber berbeda: Senin-Jumat 09.00-15.00, rombongan bisa akhir pekan dengan reservasi (kepala museum di detik, 2025); Senin-Kamis 08.00-14.30 dan Jumat-Sabtu 08.00-13.00 (Dinas Kebudayaan DIY; Harian Jogja, 2024); Senin-Kamis 08.00-14.00 dan Jumat-Sabtu 08.00-13.00 (registrasi Kementerian Kebudayaan, dibaca Desember 2026). Semua menyebut Minggu tutup untuk kunjungan biasa. Dinas Kebudayaan DIY dan detik (2023) menyebut libur nasional tutup, tetapi registrasi kementerian menulis buka tanpa jam yang jelas.",
+  "tiket": "Domestik Rp50.000 dan mancanegara Rp100.000, termasuk minuman ringan dan suvenir (situs resmi, dibaca Desember 2026). Biaya kamera DSLR Rp30.000 dan kamera HP Rp20.000. Pelajar dan mahasiswa domestik Rp25.000 (Travelspromo, Mei 2026). Lansia 60 tahun ke atas mendapat potongan dengan kartu identitas.",
+  "parkir": "Parkir mobil dan motor tersedia di lokasi (situs resmi). Tarifnya tidak ditemukan.",
+  "jam": "Jam biasa 09.00-16.00. Hari bukanya berbeda: beranda situs resmi menulis Senin-Sabtu, sedangkan halaman kunjungannya menulis setiap hari. World Museum Guide (September 2026) dan Travelspromo (Mei 2026) menulis Senin-Sabtu, jadi anggap Minggu tutup.",
   "akses": null,
-  "kabar": "Museum masih menerima rombongan pada Sabtu, 21 November 2026, dan menjadi titik napak tilas Dinas Pariwisata Sleman pada 22 November 2026. Tidak ditemukan jadwal khusus Nataru 2026/2027 maupun kabar renovasi atau penutupan. Kemungkinan tutup pada 1 Januari 2027 karena hari libur nasional.",
-  "keamanan": "Tidak ditemukan peringatan bahaya khusus. Koleksinya banyak berupa senjata asli dan tembok tua, jadi jangan disentuh dan awasi anak kecil.",
+  "kabar": "Popmama (6 Desember 2026) menulis museum tutup sementara hingga 4 Januari 2027, tanpa menyebut alasannya. Tidak jelas apakah tanggal 4 Januari sudah buka. Situs resmi masih menampilkan jam buka biasa dan tidak memuat pengumuman penutupan. Pastikan ke museum sebelum berangkat.",
+  "keamanan": "Jangan menyentuh atau terlalu dekat dengan lukisan. Kompleksnya berada di tepi sungai, jadi awasi anak di area luar.",
   "tips": [
-   "Datang Senin-Jumat antara pukul 09.00 dan 13.00, saat semua sumber menyebut museum buka.",
-   "Untuk rombongan atau akhir pekan, hubungi 082223242398 dulu (detik, 2025).",
-   "Minta petugas menceritakan kisah Tembok Jebol."
+   "Telepon museum dulu untuk memastikan sudah buka kembali",
+   "Simpan tiket untuk ditukar minuman di Café Loteng",
+   "Bawa kartu pelajar atau KTP lansia untuk potongan harga",
+   "Jangan membawa makanan dan minuman ke dalam galeri"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Dari Jalan HOS Cokroaminoto masuk ke Jalan Wiratama (Kumparan). Lebar dan kondisi jalan masuk tidak ditemukan.",
-   "parkiran": "Ada area parkir, tetapi daya tampungnya tidak ditemukan.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
-   "singkat": "Bisa, di dalam kota",
+   "jalan": "Di tepi Jalan Laksda Adisucipto, jalan utama Jogja-Solo.",
+   "parkiran": "Situs resmi menyebut parkir di lokasi cukup luas dan diawasi, termasuk parkir difabel dekat pintu masuk.",
+   "jalanKaki": "Parkir berada di lokasi museum; jarak pastinya tidak disebut.",
+   "singkat": "Mudah, parkir di lokasi",
    "saran": null
   },
   "foto": [
    {
-    "file": "museum-diponegoro-1",
-    "judul": "Gate of Monumen Pangeran Diponegoro Museum",
-    "pembuat": "Sabjan Badio",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Gate_of_Monumen_Pangeran_Diponegoro_Museum.jpg",
-    "lebar": 1280,
-    "tinggi": 861
+    "file": "museum-affandi-1",
+    "judul": "Cone-Shaped Roof of Affandi Museum",
+    "pembuat": "Izhar s. hafni",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cone-Shaped_Roof_of_Affandi_Museum.jpg",
+    "lebar": 960,
+    "tinggi": 1280
    },
    {
-    "file": "museum-diponegoro-2",
-    "judul": "Tembok jebol at Monumen Pangeran Diponegoro Museum",
-    "pembuat": "Sabjan Badio",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Tembok_jebol_at_Monumen_Pangeran_Diponegoro_Museum.jpg",
+    "file": "museum-affandi-2",
+    "judul": "Affandi Museum Exhibition Room",
+    "pembuat": "Izhar s. hafni",
+    "lisensi": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Affandi_Museum_Exhibition_Room.jpg",
     "lebar": 1280,
     "tinggi": 960
    }
   ],
   "sumber": [
    {
-    "judul": "Melihat Rumah Masa Kecil Pangeran Diponegoro di Tegalrejo Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/budaya/d-8019799/melihat-rumah-masa-kecil-pangeran-diponegoro-di-tegalrejo-jogja",
+    "judul": "Visit (situs resmi Museum Affandi)",
+    "url": "https://www.affandi.org/en/visit/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Beranda Museum Affandi (situs resmi)",
+    "url": "https://www.affandi.org/",
+    "tahun": 2026
+   },
+   {
+    "judul": "About Museum Affandi (situs resmi)",
+    "url": "https://www.affandi.org/?p=1537",
     "tahun": 2025
    },
    {
-    "judul": "Berkunjung ke Rumah Masa Kecil Pangeran Diponegoro (detikJogja)",
-    "url": "https://www.detik.com/jogja/budaya/d-6957826/berkunjung-ke-rumah-masa-kecil-pangeran-diponegoro-di-jogja-kini-jadi-museum",
-    "tahun": 2023
-   },
-   {
-    "judul": "Data Museum Monumen Pangeran Diponegoro (Dinas Kebudayaan DIY)",
-    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=31",
-    "tahun": null
-   },
-   {
-    "judul": "Registrasi Nasional Museum: Sasana Wiratama (Kementerian Kebudayaan)",
-    "url": "https://museum.kemenbud.go.id/museum/profile/museum+monumen+pangeran+diponegoro+sasana+wiratama",
-    "tahun": null
-   },
-   {
-    "judul": "Museum Diponegoro: Jam Buka dan Harga Tiket Masuk (Harian Jogja)",
-    "url": "https://jogjapolitan.harianjogja.com/read/2024/01/24/510/1162604/museum-diponegoro-jam-buka-dan-harga-tiket-masuk",
-    "tahun": 2024
-   },
-   {
-    "judul": "Uncovering Java War Stories at Prince Diponegoro Museum (RRI)",
-    "url": "https://rri.co.id/en/entertainment/2145674/uncovering-java-war-stories-at-prince-diponegoro-museum",
+    "judul": "7 Museum di Jogja, Ada Wisata Sejarah hingga Seni (Popmama)",
+    "url": "https://www.popmama.com/life/health/museum-di-jogja-ada-wisata-sejarah-hingga-seni-00-1pn9s-8qjp2k",
     "tahun": 2026
    },
    {
-    "judul": "Museum Pangeran Diponegoro Sasana Wiratama (Mabur.co)",
-    "url": "https://mabur.co/budaya/museum-pangeran-diponegoro-sasana-wiratama-jejak-belanda-lakukan-penyerbuan/",
+    "judul": "Affandi Museum 2026: Hours, Tickets & What to See (World Museum Guide)",
+    "url": "https://worldmuseumguide.org/museums/affandi-museum/",
     "tahun": 2026
    },
    {
-    "judul": "Menelusuri Jejak Perjuangan Pangeran Diponegoro (Pesantren At-Taqwa)",
-    "url": "https://attaqwa.id/liputan/baca/menelusuri-jejak-perjuangan-pangeran-diponegoro-di-sasana-wiratama",
+    "judul": "Museum Affandi (Travelspromo)",
+    "url": "https://travelspromo.com/htm-wisata/museum-affandi-yogyakarta/",
     "tahun": 2026
-   },
-   {
-    "judul": "Napak Tilas Perjuangan Diponegoro (Republika)",
-    "url": "https://rejogja.republika.co.id/berita/toztas291/napak-tilas-perjuangan-diponegoro-upayadispar-sleman-hidupkan-wisata-sejarah-dan-religi",
-    "tahun": 2026
-   },
-   {
-    "judul": "Museum Sasana Wiratama (Kumparan)",
-    "url": "https://kumparan.com/seputar-yogyakarta/museum-sasana-wiratama-tempat-barang-bersejarah-milik-pangeran-diponegoro-21t6BRBO40O",
-    "tahun": null
    }
   ]
  },
  {
-  "urutan": 5,
+  "urutan": 8,
   "slug": "sonobudoyo",
   "pendek": "Sonobudoyo",
   "nama": "Museum Sonobudoyo Unit I",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jl. Pangurakan (Trikora) No. 6, Ngupasan, Gondomanan, Kota Yogyakarta",
-  "km": 8.8,
-  "menit": 10,
+  "km": 4.4,
+  "menit": 5,
   "retribusi": "Rp10.000",
   "lat": -7.80214,
   "lon": 110.36402,
   "x": 114,
   "y": 47.1,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.6,44.9 114.8,46.4 114.0,47.5",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Sonobudoyo+Unit+I%2C+Yogyakarta",
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.2,46.1 114.8,46.4 114.6,47.9 113.4,48.4 114.0,47.5",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Sonobudoyo+Unit+I%2C+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Sonobudoyo%20Unit%20I%20Yogyakarta",
   "jenis": "Budaya dan seni",
   "tutup": null,
@@ -736,22 +1142,22 @@
   ]
  },
  {
-  "urutan": 6,
+  "urutan": 9,
   "slug": "keraton",
   "pendek": "Keraton",
   "nama": "Museum Keraton Yogyakarta",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Kagungan Dalem Kedhaton, Jl. Rotowijayan Blok No. 1, Panembahan, Kraton, Kota Yogyakarta",
-  "km": 8.8,
-  "menit": 10,
+  "km": 4.4,
+  "menit": 5,
   "retribusi": "Rp15.000",
   "lat": -7.80691,
   "lon": 110.36391,
   "x": 113.9,
   "y": 51.9,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.6,44.9 111.0,46.2 110.5,49.5 113.3,49.7 113.5,51.7",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Keraton+Yogyakarta",
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.9,37.5 106.2,46.1 111.0,46.2 110.5,49.5 113.3,49.7 113.5,51.7",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Keraton+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Keraton%20Yogyakarta",
   "jenis": "Budaya dan seni",
   "tutup": null,
@@ -913,428 +1319,22 @@
   ]
  },
  {
-  "urutan": 7,
-  "slug": "biologi-ugm",
-  "pendek": "Biologi UGM",
-  "nama": "Museum Biologi UGM",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jl. Sultan Agung No. 22, Wirogunan, Mergangsan, Kota Yogyakarta",
-  "km": 9.5,
-  "menit": 15,
-  "retribusi": "±Rp10.000",
-  "lat": -7.80186,
-  "lon": 110.3744,
-  "x": 124.4,
-  "y": 46.9,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.6,44.9 124.5,46.9",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Biologi+UGM%2C+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Biologi%20UGM%20Yogyakarta",
-  "jenis": "Ilmu dan alam",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Fakultas Biologi UGM (2023) menyebut pengunjungnya mulai dari anak TK sampai umum. Keterangan untuk stroller, kursi roda, dan lansia tidak ditemukan.",
-  "deskripsi": "Museum Biologi UGM menyimpan sekitar 4.000 awetan hewan dan tumbuhan. Museum ini diresmikan pada 20 September 1969 dan dibuka untuk umum sejak 1 Januari 1970. Koleksi terkenalnya adalah kerangka gajah Nyi Bodro dari Keraton Yogyakarta, kerangka badak jawa, dan kerangka dugong. Ada juga awetan komodo, harimau, dan burung cenderawasih. Sebagian hewan dipajang dalam diorama yang menggambarkan tempat hidupnya.",
-  "kelebihan": [
-   "Koleksi hewan dan kerangka menarik untuk anak",
-   "Tiket murah",
-   "Berada di dalam kota"
-  ],
-  "kekurangan": [
-   "Umumnya tidak melayani pengunjung biasa pada Sabtu, Minggu, dan hari libur",
-   "Harga dan jam di tiap sumber berbeda",
-   "Keterangan akses kursi roda dan stroller tidak ditemukan"
-  ],
-  "aktivitas": [
-   "Melihat kerangka gajah, badak jawa, dan dugong",
-   "Melihat awetan komodo, harimau, dan burung",
-   "Melihat diorama habitat hewan",
-   "Mengenal awetan tumbuhan dan biji-bijian"
-  ],
-  "fasilitas": [
-   "Toilet",
-   "Area parkir",
-   "Layanan rombongan"
-  ],
-  "tiket": "Umum Rp10.000, pelajar Rp7.000, dan wisatawan asing Rp15.000, berlaku sejak Januari 2023 (situs resmi museum). Dinas Kebudayaan DIY masih menulis tarif lama: umum Rp7.000 dan pelajar Rp5.000 (tanpa tahun). Tarif resmi 2026 tidak ditemukan.",
-  "parkir": "Area parkir tercatat ada (Museum.co.id, tanpa tahun). Tarif dan daya tampung mobil tidak ditemukan.",
-  "jam": "Senin-Kamis 08.00-16.00 dan Jumat 08.00-15.00 (Fakultas Biologi UGM); Dinas Kebudayaan DIY menulis buka mulai 07.30. Untuk Sabtu-Minggu sumbernya berbeda: hanya rombongan yang mengajukan permintaan (Fakultas Biologi, 2023; Dinas Kebudayaan DIY), atau buka 08.00-14.00 (artikel lain Fakultas Biologi). Hari libur nasional tutup (Dinas Kebudayaan DIY).",
-  "akses": null,
-  "kabar": "Museum aktif sepanjang 2026, misalnya ikut pameran di Surakarta pada Juli dan di Pantai Congot (September). Jadwal khusus libur akhir tahun 2026 tidak ditemukan. Karena hari libur nasional tutup, anggap 1 Januari 2027 tutup. Tidak ditemukan kabar renovasi atau penutupan.",
-  "keamanan": "Banyak koleksi berupa awetan dan kerangka yang mudah rusak, jadi dampingi anak dan jangan menyentuhnya. Anak kecil mungkin takut melihat kerangka dan hewan awetan.",
-  "tips": [
-   "Datang pada hari kerja",
-   "Tanyakan jadwal akhir tahun lewat WhatsApp 0851-9685-3199 atau telepon (0274) 376740",
-   "Hubungi dulu bila ingin datang Sabtu atau Minggu"
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Berada di Jalan Sultan Agung, jalan kota yang bisa dilalui mobil dan dilewati Trans Jogja (Saka Tour, 2023).",
-   "parkiran": "Area parkir tercatat ada, tetapi daya tampung mobil tidak ditemukan.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
-   "singkat": "Mudah, luas parkir belum pasti",
-   "saran": "Tanyakan tempat parkir mobil saat menghubungi museum."
-  },
-  "foto": [
-   {
-    "file": "museum-biologi-ugm-1",
-    "judul": "Museum Biologi Universitas Gadjah Mada Yogyakarta",
-    "pembuat": "Sabjan Badio",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Museum_Biologi_Universitas_Gadjah_Mada_Yogyakarta.jpg",
-    "lebar": 1280,
-    "tinggi": 726
-   },
-   {
-    "file": "museum-biologi-ugm-2",
-    "judul": "Koleksi ikan Museum Biologi UGM",
-    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Koleksi_ikan_Museum_Biologi_UGM.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Museum Biologi UGM (situs resmi)",
-    "url": "https://museum.biologi.ugm.ac.id/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Profil Museum Biologi (situs resmi)",
-    "url": "https://museum.biologi.ugm.ac.id/profil-museum-biologi/",
-    "tahun": null
-   },
-   {
-    "judul": "Sejarah Singkat Berdirinya Museum Biologi (situs resmi)",
-    "url": "https://museum.biologi.ugm.ac.id/sejarah-singkat-berdirinya-museum-biologi/",
-    "tahun": null
-   },
-   {
-    "judul": "Changes of Ticket Prices of the Museum (situs resmi)",
-    "url": "https://museum.biologi.ugm.ac.id/?p=1037",
-    "tahun": 2023
-   },
-   {
-    "judul": "Museum Biologi UGM, Wisata Edukasi Semua Kalangan (Fakultas Biologi UGM)",
-    "url": "https://biologi.ugm.ac.id/?p=27289",
-    "tahun": 2023
-   },
-   {
-    "judul": "Abadikan Lebih dari 4000 Voucher Specimen (Fakultas Biologi UGM)",
-    "url": "https://biologi.ugm.ac.id/?p=32190",
-    "tahun": null
-   },
-   {
-    "judul": "Museum Biologi UGM di Pameran Abhinawa Bhumi #2 (Fakultas Biologi UGM)",
-    "url": "https://biologi.ugm.ac.id/?p=59887",
-    "tahun": 2026
-   },
-   {
-    "judul": "Data Museum Biologi UGM (Wajib Kunjung Museum, Dinas Kebudayaan DIY)",
-    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=22",
-    "tahun": null
-   },
-   {
-    "judul": "Museum Biologi Yogyakarta (Dinas Kebudayaan DIY)",
-    "url": "https://budaya.jogjaprov.go.id/artikel/detail/533-museum-biologi-yogyakarta",
-    "tahun": null
-   },
-   {
-    "judul": "Melihat Keanekaragaman Hayati Indonesia Lewat Museum Biologi UGM (UGM)",
-    "url": "https://ugm.ac.id/?p=19612",
-    "tahun": null
-   },
-   {
-    "judul": "Museum Biologi UGM, Mergangsan (Museum.co.id)",
-    "url": "https://museum.co.id/museum/museum-biologi-ugm-mergangsan/",
-    "tahun": null
-   },
-   {
-    "judul": "Tentang Museum Biologi UGM (Saka Tour)",
-    "url": "https://sakatourtravel.com/museum-biologi-ugm/",
-    "tahun": 2023
-   }
-  ]
- },
- {
-  "urutan": 8,
-  "slug": "batik",
-  "pendek": "Museum Batik",
-  "nama": "Museum Batik Yogyakarta",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jl. Dr. Sutomo No. 13A, Bausasran, Danurejan, Kota Yogyakarta",
-  "km": 10.5,
-  "menit": 15,
-  "retribusi": "Rp30.000",
-  "lat": -7.7954,
-  "lon": 110.37735,
-  "x": 127.4,
-  "y": 40.4,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.0,44.7 94.6,45.8 128.0,46.7 127.2,40.4",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Batik+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Batik%20Yogyakarta",
-  "jenis": "Budaya dan seni",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Popmama (Desember 2026) menyebut museum ini ramah kursi roda, tetapi rinciannya tidak ada. Informasi untuk stroller dan balita tidak ditemukan.",
-  "deskripsi": "Museum Batik Yogyakarta dirintis pasangan Hadi Nugroho dan Dewi Sukaningsih, lalu diresmikan pada 12 Mei 1979. Koleksinya sekitar 1.200 benda, termasuk batik tulis, batik cap, canting, dan wajan. Ada batik karya Van Zuylen dan Oey Soe Tjoen, juga koleksi sulaman. Pengunjung bisa ikut belajar membatik dan membawa pulang hasilnya. Museum ini satu tempat dengan kafe dan hotel.",
-  "kelebihan": [
-   "Bisa belajar membatik langsung",
-   "Koleksi batik lama dari berbagai daerah",
-   "Ada kafe dan toko suvenir"
-  ],
-  "kekurangan": [
-   "Tiket lebih mahal dari museum lain di kota",
-   "Jam buka Minggu dan hari libur tidak seragam",
-   "Tidak semua ruang boleh difoto"
-  ],
-  "aktivitas": [
-   "Melihat batik tulis, batik cap, dan sulaman",
-   "Melihat alat membatik",
-   "Ikut kelas membatik",
-   "Belanja suvenir batik",
-   "Bersantai di kafe"
-  ],
-  "fasilitas": [
-   "Pemandu",
-   "Kelas membatik",
-   "Toko suvenir",
-   "Kafe",
-   "Musala",
-   "Toilet",
-   "Wi-Fi",
-   "Area parkir"
-  ],
-  "tiket": "Rp30.000 per orang untuk semua umur, kelas membatik mulai Rp90.000 (RRI, Januari 2026; Bulatan Times, Oktober 2026, mengutip situs resmi museum). Popmama (Desember 2026) dan data Disbud DIY masih menulis Rp20.000 dan kelas mulai Rp40.000, kemungkinan tarif lama.",
-  "parkir": "Ada area parkir, disebut luas (Viva Bali, Desember 2025). Tarif mobil Rp5.000 menurut Campa Tour, tetapi itu data lama (2020-2023).",
-  "jam": "Senin-Sabtu 09.00-15.00. Sumber berbeda soal Minggu: Disbud DIY meminta reservasi dulu untuk Minggu dan hari besar, sedangkan Viva Bali (2025) menulis Senin-Minggu. Jam tutup juga berbeda: 15.00 di kebanyakan sumber, 16.00 menurut Ambarrukmo (2025) dan data Kementerian Pariwisata yang dikutip Bulatan Times (2026).",
-  "akses": null,
-  "kabar": "Tidak ditemukan pengumuman jam khusus Nataru 2026/2027, termasuk untuk 1 Januari 2027. Beberapa sumber menyarankan reservasi dulu untuk hari libur. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan buka.",
-  "keamanan": "Dampingi anak saat kelas membatik karena memakai malam panas dan kompor. Jangan makan atau minum di dalam museum.",
-  "tips": [
-   "Hubungi museum dulu kalau datang hari Minggu, tanggal merah, atau ingin ikut kelas membatik.",
-   "Datang sebelum pukul 14.00 karena jam tutupnya tidak seragam.",
-   "Tanyakan ruang mana yang boleh difoto."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan kota beraspal, di luar Malioboro. Kondisi jalan khusus pada libur Nataru 2026 tidak ditemukan.",
-   "parkiran": "Ada area parkir di museum, disebut luas (Viva Bali, 2025). Daya tampungnya tidak ditemukan.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
-   "singkat": "Bisa, ada parkir",
-   "saran": null
-  },
-  "foto": [
-   {
-    "file": "museum-batik-1",
-    "judul": "Museum Batik Yogyakarta pajangan",
-    "pembuat": "Hernawanwan",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Museum_Batik_Yogyakarta_pajangan.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   },
-   {
-    "file": "museum-batik-2",
-    "judul": "Museum Batik Yogyakarta",
-    "pembuat": "Hernawanwan",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Museum_Batik_Yogyakarta.jpg",
-    "lebar": 960,
-    "tinggi": 1280
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Explore Yogyakarta's Batik Museum Honoring Batik as a World Heritage (RRI)",
-    "url": "https://rri.co.id/voice-of-indonesia/art-and-culture/2145542/explore-yogyakarta-s-batik-museum-honoring-batik-as-a-world-heritage",
-    "tahun": 2026
-   },
-   {
-    "judul": "Jam Buka dan Harga Tiket Museum Batik Yogyakarta (Bulatan Times)",
-    "url": "https://www.bulatantimes.com/travel/harga-tiket-jam-buka-museum-batik-yogyakarta/",
-    "tahun": 2026
-   },
-   {
-    "judul": "7 Museum di Jogja, Ada Wisata Sejarah hingga Seni! (Popmama)",
-    "url": "https://www.popmama.com/life/health/museum-di-jogja-ada-wisata-sejarah-hingga-seni-00-1pn9s-8qjp2k",
-    "tahun": 2026
-   },
-   {
-    "judul": "Museum Batik Yogyakarta, Wisata Edukasi Sejarah Batik Nusantara (Viva Bali)",
-    "url": "https://bali.viva.co.id/wisata/9203-museum-batik-yogyakarta-wisata-edukasi-sejarah-batik-nusantara",
-    "tahun": 2025
-   },
-   {
-    "judul": "Data Museum Batik Yogyakarta di Wajib Kunjung Museum (Dinas Kebudayaan DIY)",
-    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=11",
-    "tahun": null
-   },
-   {
-    "judul": "Museum Batik Yogyakarta (Ambarrukmo)",
-    "url": "https://ambarrukmo.com/museum-batik-yogyakarta/",
-    "tahun": 2025
-   },
-   {
-    "judul": "Museum Batik Yogyakarta, harga tiket, fasilitas, dan rute (Campa Tour)",
-    "url": "https://campatour.com/museum-batik-yogyakarta-harga-tiket-fasilitas-dan-rute/",
-    "tahun": 2023
-   },
-   {
-    "judul": "Museum Batik Koleksi Batik Terlengkap Jogja (Idetrips)",
-    "url": "https://idetrips.com/museum-batik-yogyakarta/",
-    "tahun": 2018
-   }
-  ]
- },
- {
-  "urutan": 9,
-  "slug": "sandi",
-  "pendek": "Museum Sandi",
-  "nama": "Museum Sandi",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jl. Faridan M. Noto No. 21, Kotabaru, Gondokusuman, Kota Yogyakarta",
-  "km": 11,
-  "menit": 15,
-  "retribusi": "Gratis",
-  "lat": -7.78465,
-  "lon": 110.37109,
-  "x": 121.1,
-  "y": 29.7,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,35.1 107.5,34.4 109.6,32.2 110.8,27.8 122.7,28.0 120.9,29.5",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Sandi%2C+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Sandi%20Yogyakarta",
-  "jenis": "Militer dan perjuangan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": null,
-  "deskripsi": "Museum Sandi bercerita tentang sejarah kode rahasia di Indonesia dan dunia. Museum ini dikelola Badan Siber dan Sandi Negara dan dibuka pada 29 Januari 2014. Gedungnya bangunan lama dua lantai di Kotabaru, bekas kantor Kementerian Luar Negeri. Isinya antara lain mesin sandi, buku kode, dan diorama Rumah Sandi. Kunjungan ditemani pemandu, dan pengunjung bisa mencoba membaca sandi sederhana.",
-  "kelebihan": [
-   "Masuk gratis dan ditemani pemandu",
-   "Tema unik yang jarang ada",
-   "Bisa mencoba memecahkan sandi"
-  ],
-  "kekurangan": [
-   "Jam buka antar sumber sangat berbeda",
-   "Sebagian ruang ada di lantai dua",
-   "Kemungkinan tutup pada hari libur nasional"
-  ],
-  "aktivitas": [
-   "Menonton video pengantar",
-   "Melihat mesin sandi dan buku kode",
-   "Melihat diorama Rumah Sandi",
-   "Mencoba membaca sandi di Ruang Edukasi"
-  ],
-  "fasilitas": [
-   "Pemandu",
-   "Halaman luas untuk parkir",
-   "Perpustakaan",
-   "Gazebo",
-   "Musala",
-   "Toilet",
-   "Wi-Fi"
-  ],
-  "tiket": "Gratis (IDN Times, Desember 2025; Explore Jogja, April 2026; data Disbud DIY).",
-  "parkir": "Halaman museum luas dan dipakai untuk parkir (IDN Times, Desember 2025). Tarifnya tidak disebutkan. Parkir tepi jalan resmi untuk mobil: Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Sumber berbeda. IDN Times (Desember 2025): Selasa-Kamis 09.00-18.00, Jumat 09.00-21.00, Sabtu-Minggu 09.00-15.00, tutup Senin dan hari libur nasional. Data Disbud DIY (tanpa tahun), dikutip Explore Jogja (April 2026): Senin-Kamis 08.00-16.00, Jumat 08.00-16.30, Sabtu-Minggu 09.00-15.00. Paling aman Selasa-Minggu pukul 09.00-15.00, bukan tanggal merah.",
-  "akses": null,
-  "kabar": "Tidak ditemukan pengumuman jam khusus Nataru 2026/2027, termasuk untuk 1 Januari 2027. IDN Times (Desember 2025) menulis museum tutup pada hari libur nasional, jadi 1 Januari 2027 kemungkinan tutup. Tidak ditemukan kabar penutupan lain, tetapi itu bukan jaminan buka. Pada 20 Desember 2026, antrean kendaraan ke arah Malioboro sampai ke Kotabaru (detik).",
-  "keamanan": "Tiga ruang ada di lantai dua, jadi dampingi anak dan lansia di tangga. Jangan menyentuh koleksi tanpa izin pemandu.",
-  "tips": [
-   "Datang pagi supaya sempat berkeliling bersama pemandu.",
-   "Hubungi museum dulu untuk memastikan jam buka, terutama saat Nataru.",
-   "Rombongan sebaiknya reservasi dulu."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan kota beraspal di Kotabaru. Sore hari saat libur bisa ikut macet karena antrean ke Malioboro (detik, 20 Desember 2026).",
-   "parkiran": "Bisa parkir di halaman museum yang luas (IDN Times, 2025).",
-   "jalanKaki": "Dekat, parkirnya di halaman museum.",
-   "singkat": "Mudah, parkir di halaman",
-   "saran": "Datang pagi untuk menghindari antrean kendaraan ke Malioboro."
-  },
-  "foto": [
-   {
-    "file": "museum-sandi-1",
-    "judul": "Museum Sandi",
-    "pembuat": "Museum Sandi",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Museum_Sandi.jpg",
-    "lebar": 1280,
-    "tinggi": 853
-   },
-   {
-    "file": "museum-sandi-2",
-    "judul": "Mesin Sandi SN-011 di Museum Sandi Yogyakarta",
-    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Mesin_Sandi_SN-011_di_Museum_Sandi_Yogyakarta.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Museum Sandi Yogyakarta: Lokasi, Rute, dan Tips Wisata (IDN Times)",
-    "url": "https://www.idntimes.com/travel/destination/museum-sandi-yogyakarta-c1c2-01-gcvvx-k1x1m2",
-    "tahun": 2025
-   },
-   {
-    "judul": "Museum Sandi Jogja: Wisata Unik Sejarah Persandian & Kode Rahasia (Explore Jogja)",
-    "url": "https://xplorejogja.com/museum-sandi/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Data Museum Sandi di Wajib Kunjung Museum (Dinas Kebudayaan DIY)",
-    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=39",
-    "tahun": null
-   },
-   {
-    "judul": "Mengenal Museum Sandi Hingga Sejarahnya (Indonesia Travel)",
-    "url": "https://www.indonesia.travel/id-id/destination/java/yogyakarta/museum-sandi/",
-    "tahun": null
-   },
-   {
-    "judul": "Liburan ke Jogja, Ini 5 Museum Seru yang Enggak Boleh Dilewatkan (Metro TV)",
-    "url": "https://www.metrotvnews.com/read/kqYCYrO3-liburan-ke-jogja-ini-5-museum-seru-yang-enggak-boleh-dilewatkan",
-    "tahun": 2025
-   },
-   {
-    "judul": "Lalu Lintas Arah Malioboro Macet Sore Ini (detikJogja)",
-    "url": "https://www.detik.com/jogja/berita/d-8806363/lalu-lintas-arah-malioboro-macet-sore-ini",
-    "tahun": 2026
-   },
-   {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   }
-  ]
- },
- {
   "urutan": 10,
   "slug": "monjali",
   "pendek": "Monjali",
   "nama": "Monumen Jogja Kembali (Monjali)",
   "wilayah": "Sleman",
   "alamat": "Jl. Ring Road Utara (Jl. Padjajaran), Jongkang, Sariharjo, Ngaglik, Sleman",
-  "km": 11.6,
-  "menit": 15,
+  "km": 5.4,
+  "menit": 5,
   "retribusi": "Rp15.000",
   "lat": -7.74962,
   "lon": 110.36964,
   "x": 119.6,
   "y": -5.4,
-  "jalur": "50.0,30.0 53.3,15.1 81.3,22.1 90.7,-5.2 94.3,-10.7 115.8,-4.6 118.2,-4.4 118.9,-5.9",
-  "rute": "Jalan utama yang dilalui: Jalan Godean, Jalan Siliwangi.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Monumen+Jogja+Kembali%2C+Sleman",
+  "jalur": "117.1,27.9 110.8,27.8 112.0,-5.8 118.2,-4.4 118.9,-5.9",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Magelang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Monumen+Jogja+Kembali%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Monumen%20Jogja%20Kembali%20Sleman",
   "jenis": "Sejarah",
   "tutup": null,
@@ -1455,142 +1455,21 @@
  },
  {
   "urutan": 11,
-  "slug": "affandi",
-  "pendek": "Affandi",
-  "nama": "Museum Affandi",
-  "wilayah": "Sleman",
-  "alamat": "Jl. Laksda Adisucipto No. 167, Papringan, Caturtunggal, Depok, Sleman",
-  "km": 13.9,
-  "menit": 20,
-  "retribusi": "Rp50.000",
-  "lat": -7.78277,
-  "lon": 110.39634,
-  "x": 146.3,
-  "y": 27.8,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,35.1 107.5,34.4 109.4,32.3 118.9,34.7 123.3,31.9 126.2,33.6 132.4,31.1 136.9,31.2 138.0,28.0 146.2,27.7",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Affandi%2C+Sleman",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Affandi%20Sleman",
-  "jenis": "Budaya dan seni",
-  "tutup": "Dikabarkan tutup sementara sampai 4 Januari 2027. Pastikan ke museum dulu.",
-  "peringatan": null,
-  "ramah": "Situs resmi menyebut museum bisa diakses kursi roda, dengan ram, toilet difabel, dan parkir khusus dekat pintu masuk. Lansia 60 tahun ke atas mendapat potongan harga dengan kartu identitas. Keterangan khusus stroller tidak ditemukan.",
-  "deskripsi": "Museum Affandi adalah bekas rumah dan galeri pelukis Affandi di tepi Sungai Gajah Wong. Bangunannya dirancang sendiri oleh Affandi, dengan atap melengkung seperti daun pisang. Koleksinya sekitar 300 lukisan dan sketsa Affandi yang dipamerkan bergantian, ditambah karya keluarga dan seniman lain. Pengunjung juga bisa melihat barang pribadi dan kamar tidurnya di rumah panggung. Affandi dan istrinya, Maryati, dimakamkan di kompleks ini.",
-  "kelebihan": [
-   "Melihat langsung karya asli maestro lukis Indonesia",
-   "Bangunan unik dan taman yang teduh",
-   "Ada ram, toilet difabel, dan parkir khusus menurut situs resmi"
-  ],
-  "kekurangan": [
-   "Dikabarkan tutup sementara sampai 4 Januari 2027",
-   "Tiket lebih mahal daripada kebanyakan museum di Jogja",
-   "Memotret dengan kamera atau HP dikenai biaya tambahan"
-  ],
-  "aktivitas": [
-   "Melihat lukisan dan sketsa Affandi",
-   "Melihat barang pribadi dan kamar tidur Affandi",
-   "Bersantai di taman dan Café Loteng",
-   "Membeli cendera mata"
-  ],
-  "fasilitas": [
-   "Parkir mobil dan motor",
-   "Toilet, termasuk toilet difabel",
-   "Mushola",
-   "Kafe",
-   "Toko cendera mata",
-   "Pemandu untuk rombongan"
-  ],
-  "tiket": "Domestik Rp50.000 dan mancanegara Rp100.000, termasuk minuman ringan dan suvenir (situs resmi, dibaca Desember 2026). Biaya kamera DSLR Rp30.000 dan kamera HP Rp20.000. Pelajar dan mahasiswa domestik Rp25.000 (Travelspromo, Mei 2026). Lansia 60 tahun ke atas mendapat potongan dengan kartu identitas.",
-  "parkir": "Parkir mobil dan motor tersedia di lokasi (situs resmi). Tarifnya tidak ditemukan.",
-  "jam": "Jam biasa 09.00-16.00. Hari bukanya berbeda: beranda situs resmi menulis Senin-Sabtu, sedangkan halaman kunjungannya menulis setiap hari. World Museum Guide (September 2026) dan Travelspromo (Mei 2026) menulis Senin-Sabtu, jadi anggap Minggu tutup.",
-  "akses": null,
-  "kabar": "Popmama (6 Desember 2026) menulis museum tutup sementara hingga 4 Januari 2027, tanpa menyebut alasannya. Tidak jelas apakah tanggal 4 Januari sudah buka. Situs resmi masih menampilkan jam buka biasa dan tidak memuat pengumuman penutupan. Pastikan ke museum sebelum berangkat.",
-  "keamanan": "Jangan menyentuh atau terlalu dekat dengan lukisan. Kompleksnya berada di tepi sungai, jadi awasi anak di area luar.",
-  "tips": [
-   "Telepon museum dulu untuk memastikan sudah buka kembali",
-   "Simpan tiket untuk ditukar minuman di Café Loteng",
-   "Bawa kartu pelajar atau KTP lansia untuk potongan harga",
-   "Jangan membawa makanan dan minuman ke dalam galeri"
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Di tepi Jalan Laksda Adisucipto, jalan utama Jogja-Solo.",
-   "parkiran": "Situs resmi menyebut parkir di lokasi cukup luas dan diawasi, termasuk parkir difabel dekat pintu masuk.",
-   "jalanKaki": "Parkir berada di lokasi museum; jarak pastinya tidak disebut.",
-   "singkat": "Mudah, parkir di lokasi",
-   "saran": null
-  },
-  "foto": [
-   {
-    "file": "museum-affandi-1",
-    "judul": "Cone-Shaped Roof of Affandi Museum",
-    "pembuat": "Izhar s. hafni",
-    "lisensi": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Cone-Shaped_Roof_of_Affandi_Museum.jpg",
-    "lebar": 960,
-    "tinggi": 1280
-   },
-   {
-    "file": "museum-affandi-2",
-    "judul": "Affandi Museum Exhibition Room",
-    "pembuat": "Izhar s. hafni",
-    "lisensi": "CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Affandi_Museum_Exhibition_Room.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Visit (situs resmi Museum Affandi)",
-    "url": "https://www.affandi.org/en/visit/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Beranda Museum Affandi (situs resmi)",
-    "url": "https://www.affandi.org/",
-    "tahun": 2026
-   },
-   {
-    "judul": "About Museum Affandi (situs resmi)",
-    "url": "https://www.affandi.org/?p=1537",
-    "tahun": 2025
-   },
-   {
-    "judul": "7 Museum di Jogja, Ada Wisata Sejarah hingga Seni (Popmama)",
-    "url": "https://www.popmama.com/life/health/museum-di-jogja-ada-wisata-sejarah-hingga-seni-00-1pn9s-8qjp2k",
-    "tahun": 2026
-   },
-   {
-    "judul": "Affandi Museum 2026: Hours, Tickets & What to See (World Museum Guide)",
-    "url": "https://worldmuseumguide.org/museums/affandi-museum/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Museum Affandi (Travelspromo)",
-    "url": "https://travelspromo.com/htm-wisata/museum-affandi-yogyakarta/",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 12,
   "slug": "wayang-kekayon",
   "pendek": "Wayang Kekayon",
   "nama": "Museum Wayang Kekayon",
   "wilayah": "Bantul",
   "alamat": "Jl. Raya Yogya-Wonosari Km 7 No. 277, Baturetno, Banguntapan, Bantul",
-  "km": 15.7,
-  "menit": 20,
+  "km": 9.5,
+  "menit": 10,
   "retribusi": "Rp20.000",
   "lat": -7.81511,
   "lon": 110.4128,
   "x": 162.8,
   "y": 60.1,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 156.8,55.8 162.7,60.2",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Wayang+Kekayon%2C+Bantul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 160.5,28.3 158.7,54.6 159.2,57.0 162.7,60.2",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Majapahit.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Wayang+Kekayon%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Wayang%20Kekayon%20Bantul",
   "jenis": "Budaya dan seni",
   "tutup": null,
@@ -1690,22 +1569,22 @@
   ]
  },
  {
-  "urutan": 13,
+  "urutan": 12,
   "slug": "dirgantara",
   "pendek": "Dirgantara",
   "nama": "Museum Pusat TNI AU Dirgantara Mandala",
   "wilayah": "Bantul",
   "alamat": "Kompleks Lanud Adisutjipto, Wonocatur, Banguntapan, Bantul",
-  "km": 19.2,
-  "menit": 25,
+  "km": 9.6,
+  "menit": 10,
   "retribusi": "Mulai Rp8.500",
   "lat": -7.78972,
   "lon": 110.4162,
   "x": 166.2,
   "y": 34.7,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,35.1 107.5,34.4 109.5,32.3 118.9,34.7 123.3,31.9 126.2,33.6 132.4,31.1 136.9,31.2 138.0,28.0 177.5,28.4 166.3,28.4 166.1,34.1",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto, Jalan Laksda Adisucipto.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Pusat+TNI+AU+Dirgantara+Mandala%2C+Bantul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 177.5,28.4 166.3,28.4 166.7,33.8 166.1,34.1",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Pusat+TNI+AU+Dirgantara+Mandala%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Pusat%20TNI%20AU%20Dirgantara%20Mandala%20Bantul",
   "jenis": "Militer dan perjuangan",
   "tutup": null,
@@ -1847,22 +1726,22 @@
   ]
  },
  {
-  "urutan": 14,
+  "urutan": 13,
   "slug": "pleret",
   "pendek": "Museum Pleret",
   "nama": "Museum Sejarah Purbakala Pleret",
   "wilayah": "Bantul",
   "alamat": "Jl. Raya Pleret, Kedaton, Pleret, Bantul",
-  "km": 20.2,
-  "menit": 20,
+  "km": 13.4,
+  "menit": 15,
   "retribusi": "Gratis",
   "lat": -7.86853,
   "lon": 110.4053,
   "x": 155.3,
   "y": 113.5,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.6,44.9 77.8,49.7 78.2,67.1 84.9,70.6 107.0,73.0 108.6,78.1 116.4,80.8 126.5,81.4 138.5,79.2 142.0,81.8 139.2,108.0 141.0,115.0 155.3,113.4",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Ahmad Yani, Jalan Imogiri Timur, Jalan Jejeran - Pleret.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Sejarah+Purbakala+Pleret%2C+Bantul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 130.2,43.3 130.0,46.8 133.9,61.8 136.7,62.2 140.3,68.6 140.1,77.6 142.0,81.9 139.2,108.0 141.0,115.0 144.1,114.0 150.6,114.3 155.3,113.4",
+  "rute": "Jalan utama yang dilalui: Jalan Batikan, Jalan Imogiri Timur, Jalan Jejeran - Pleret.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Sejarah+Purbakala+Pleret%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Sejarah%20Purbakala%20Pleret%20Bantul",
   "jenis": "Sejarah",
   "tutup": null,
@@ -1960,22 +1839,143 @@
   ]
  },
  {
+  "urutan": 14,
+  "slug": "soeharto",
+  "pendek": "Museum Soeharto",
+  "nama": "Museum Memorial Jenderal Besar HM Soeharto",
+  "wilayah": "Bantul",
+  "alamat": "Jl. Nulis-Puluhan, Kemusuk Lor, Argomulyo, Sedayu, Bantul",
+  "km": 15.2,
+  "menit": 15,
+  "retribusi": "Gratis",
+  "lat": -7.79141,
+  "lon": 110.28047,
+  "x": 30.5,
+  "y": 36.4,
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 101.8,46.1 79.9,44.9 78.2,46.2 75.6,45.4 51.3,49.7 28.3,56.2 21.1,57.2 27.4,37.3 28.9,35.9 30.3,36.3",
+  "rute": "Jalan utama yang dilalui: Jalan Haji Oemar Said Cokroaminoto, Jalan Wates, Jalan Raya Wates, Jalan Pedes-Godean.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Memorial+Jenderal+Besar+HM+Soeharto%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Memorial%20Jenderal%20Besar%20HM%20Soeharto%20Bantul",
+  "jenis": "Sejarah",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Disebut punya jalur untuk kursi roda (Explore Jogja, 2025) dan taman bermain anak (Salsa Wisata). Rombongan TK dan SD sering datang (Harian Jogja, 2025). Belum ada sumber khusus tentang stroller.",
+  "deskripsi": "Museum ini berdiri di Kemusuk, tempat kelahiran Presiden ke-2 RI Soeharto. Museum dibangun keluarganya di lahan 3.620 meter persegi dan diresmikan pada 8 Juni 2013. Isinya foto, arsip, film, dan diorama tentang masa kecil, karier militer, sampai masa jabatannya sebagai presiden. Di dalam kompleks ada pendopo, Rumah Notosudiro, Rumah Atmosudiro, dan petilasan tempat ia dilahirkan.",
+  "kelebihan": [
+   "Masuk gratis, cukup mengisi buku tamu",
+   "Diorama dan film mudah diikuti anak sekolah",
+   "Berada langsung di tempat kelahiran Soeharto"
+  ],
+  "kekurangan": [
+   "Hari dan jam buka berbeda antarsumber",
+   "Beberapa ruang tidak ber-AC dan terasa panas (ulasan, 2025)",
+   "Angkutan umum ke museum masih terbatas"
+  ],
+  "aktivitas": [
+   "Melihat diorama perjalanan hidup Soeharto",
+   "Menonton film dokumenter di pendopo",
+   "Melihat rumah keluarga dan petilasan",
+   "Berfoto di patung besar di halaman depan"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Mushola",
+   "Pendopo",
+   "Wi-Fi gratis",
+   "Taman bermain anak"
+  ],
+  "tiket": "Gratis (IDN Times, 2025; Explore Jogja, 2025; Dinas Kebudayaan DIY).",
+  "parkir": "Tempat parkir tersedia. Tarif berbeda antarsumber: gratis (Salsa Wisata) atau mobil Rp5.000 (Wira Jogja Wisata), keduanya tanpa tahun yang jelas.",
+  "jam": "Sumber berbeda: Selasa-Minggu 08.30-15.00, Senin tutup (IDN Times, 2025; Explore Jogja, 2025); Senin-Sabtu 08.00-16.00 (Dinas Kebudayaan DIY, tanpa tahun). Kepala museum menyebut biasanya libur setiap Senin (Harian Jogja, 2025). Jadwal hari libur nasional belum pasti.",
+  "akses": null,
+  "kabar": "Menteri Kebudayaan mengunjungi museum ini pada 5 Juni 2026 dan rombongan pramuka berkunjung pada 19 Juni 2026. Pengunjung ramai sejak Soeharto ditetapkan sebagai pahlawan nasional pada 10 November 2025. Tidak ditemukan jadwal khusus Nataru 2026/2027 maupun kabar penutupan.",
+  "keamanan": "Tidak ditemukan peringatan bahaya khusus. Museum bisa ramai saat ada rombongan sekolah, jadi awasi anak kecil.",
+  "tips": [
+   "Hindari hari Senin karena museum biasanya libur.",
+   "Datang sebelum pukul 14.00 karena jam tutupnya tidak seragam.",
+   "Siapkan uang kecil untuk parkir."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Bisa dicapai lewat Jalan Wates atau Jalan Godean, lalu masuk ke kawasan permukiman Kemusuk (Salsa Wisata). Kondisi jalan terbaru tidak ditemukan.",
+   "parkiran": "Disebut luas dan cukup untuk mobil dan bus (Explore Jogja, 2025).",
+   "jalanKaki": "Jarak dari parkiran tidak ditemukan.",
+   "singkat": "Bisa, parkir luas",
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Jadi Pahlawan Nasional, Museum Soeharto di Bantul Ramai Pengunjung (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/r-1235108/jadi-pahlawan-nasional-museum-soeharto-di-bantul-ramai-pengunjung",
+    "tahun": 2025
+   },
+   {
+    "judul": "Memorial Jenderal Besar HM Soeharto: Lokasi sampai Harga Tiket (IDN Times)",
+    "url": "https://jogja.idntimes.com/travel/destination/memorial-jenderal-besar-hm-soeharto-lokasi-sampai-harga-tiket-c1c2-01-5fz5v-87sq6z",
+    "tahun": 2025
+   },
+   {
+    "judul": "Data Museum Memorial Jenderal Besar HM. Suharto (Dinas Kebudayaan DIY)",
+    "url": "https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=40",
+    "tahun": null
+   },
+   {
+    "judul": "Soeharto Museum Fosters Historical Learning for Youth (RRI)",
+    "url": "https://rri.co.id/en/national/2476622/soeharto-museum-fosters-historical-learning-for-youth",
+    "tahun": 2026
+   },
+   {
+    "judul": "Menelusuri Jejak Sejarah di Museum Memorial Soeharto (VIVA)",
+    "url": "https://wisata.viva.co.id/wisata/28493-menelusuri-jejak-sejarah-di-museum-memorial-soeharto-upaya-menghidupkan-warisan-tokoh-bangsa",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kunjungan Edukatif ke Museum Soeharto dan Makam Somenggalan (Pramuka Bantul)",
+    "url": "https://www.pramukabantul.or.id/2026/06/kunjungan-edukatif-ke-museum-soeharto-dan-makam-somenggalan-salah-satu-agenda-menarik-di-raimuna-ranting-sedayu-2026.html",
+    "tahun": 2026
+   },
+   {
+    "judul": "Melihat Jejak Pak Harto di Kemusuk Bantul (detikJogja)",
+    "url": "https://www.detik.com/jogja/foto/d-8186207/melihat-jejak-pak-harto-di-kemusuk-bantul",
+    "tahun": 2025
+   },
+   {
+    "judul": "Museum HM Soeharto Yogyakarta (Explore Jogja)",
+    "url": "https://xplorejogja.com/museum-hm-soeharto/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Museum Soeharto (Salsa Wisata)",
+    "url": "https://salsawisata.com/museum-soeharto/",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Suharto (Wira Jogja Wisata)",
+    "url": "https://www.wirajogjawisata.com/museum-suharto/",
+    "tahun": null
+   }
+  ]
+ },
+ {
   "urutan": 15,
   "slug": "gunungapi-merapi",
   "pendek": "Gunungapi Merapi",
   "nama": "Museum Gunungapi Merapi",
   "wilayah": "Sleman",
   "alamat": "Jl. Kaliurang Km 22, Banteng, Hargobinangun, Pakem, Sleman",
-  "km": 30.2,
-  "menit": 35,
+  "km": 21.4,
+  "menit": 25,
   "retribusi": "Rp5.000",
   "lat": -7.61641,
   "lon": 110.42426,
   "x": 174.3,
   "y": -138.6,
-  "jalur": "50.0,30.0 53.3,15.1 81.6,22.0 90.7,-5.2 95.2,-11.1 115.1,-4.8 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-127.8 175.6,-135.7 173.6,-136.4 174.2,-138.3",
-  "rute": "Jalan utama yang dilalui: Jalan Godean, Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Gunungapi+Merapi%2C+Sleman",
+  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-127.8 175.6,-135.7 173.6,-136.4 174.2,-138.3",
+  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Gunungapi+Merapi%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Gunungapi%20Merapi%20Sleman",
   "jenis": "Ilmu dan alam",
   "tutup": null,
@@ -2121,16 +2121,16 @@
   "nama": "Museum Ullen Sentalu",
   "wilayah": "Sleman",
   "alamat": "Jl. Boyong Km 25, Kaliurang Barat, Hargobinangun, Pakem, Sleman",
-  "km": 32.9,
-  "menit": 35,
+  "km": 24.1,
+  "menit": 25,
   "retribusi": "Mulai Rp50.000",
   "lat": -7.59765,
   "lon": 110.4234,
   "x": 173.4,
   "y": -157.4,
-  "jalur": "50.0,30.0 53.3,15.1 81.6,22.0 90.7,-5.2 95.2,-11.1 115.1,-4.8 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.9,-134.8 176.2,-145.3 178.4,-150.1 176.4,-156.2 173.0,-155.8 172.9,-157.5",
-  "rute": "Jalan utama yang dilalui: Jalan Godean, Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Ullen+Sentalu%2C+Sleman",
+  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-127.8 175.6,-133.5 174.9,-134.8 175.9,-136.2 176.8,-143.9 176.2,-145.3 177.5,-146.3 177.3,-149.1 178.4,-150.1 177.1,-151.5 177.5,-154.2 176.4,-156.2 173.0,-155.8 172.9,-157.5",
+  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Ullen+Sentalu%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Ullen%20Sentalu%20Sleman",
   "jenis": "Budaya dan seni",
   "tutup": null,
@@ -2277,16 +2277,16 @@
   "nama": "Museum Gula Gondang Winangoen (The Gondang Park)",
   "wilayah": "Klaten",
   "alamat": "Jl. Raya Solo-Yogyakarta Km 25, Plawikan, Jogonalan, Klaten",
-  "km": 34.4,
-  "menit": 35,
+  "km": 24.8,
+  "menit": 20,
   "retribusi": "Rp10.000",
   "lat": -7.7212,
   "lon": 110.56153,
   "x": 311.5,
   "y": -33.8,
-  "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,35.1 107.5,34.4 109.5,32.3 118.9,34.7 123.3,31.9 126.2,33.6 132.4,31.1 136.9,31.2 138.0,28.0 197.1,28.4 216.3,18.0 230.4,2.3 240.7,0.2 265.3,-0.8 300.3,-27.7 312.2,-33.2",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto, Jalan Laksda Adisucipto, Jalan Jogja - Solo.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Gula+Gondang+Winangoen%2C+Klaten",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 197.1,28.4 216.3,18.0 230.4,2.3 240.7,0.2 265.3,-0.8 300.3,-27.7 312.2,-33.2",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Jogja - Solo.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Gula+Gondang+Winangoen%2C+Klaten",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Gula%20Gondang%20Winangoen%20Klaten",
   "jenis": "Sejarah",
   "tutup": null,
@@ -2414,16 +2414,16 @@
   "nama": "Museum Mini Sisa Hartaku",
   "wilayah": "Sleman",
   "alamat": "Jl. Petung Merapi, Petung, Kepuharjo, Cangkringan, Sleman",
-  "km": 34.4,
-  "menit": 40,
+  "km": 25.6,
+  "menit": 30,
   "retribusi": "Gratis/±Rp5.000",
   "lat": -7.60047,
   "lon": 110.44911,
   "x": 199.1,
   "y": -154.5,
-  "jalur": "50.0,30.0 53.3,15.1 81.6,22.0 90.7,-5.2 95.2,-11.1 115.1,-4.8 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.5,-130.6 177.0,-131.6 183.6,-129.0 185.9,-147.5 190.1,-147.3 194.3,-151.9 198.1,-152.3 199.0,-154.5",
-  "rute": "Jalan utama yang dilalui: Jalan Godean, Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang, Jalan Raya Merapi Golf.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Museum+Mini+Sisa+Hartaku%2C+Sleman",
+  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.5,-130.6 177.0,-131.6 178.7,-130.1 183.6,-129.0 183.3,-133.3 185.9,-147.5 190.1,-147.3 193.6,-150.1 194.3,-151.9 196.0,-152.7 198.1,-152.3 199.0,-154.5",
+  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang, Jalan Raya Merapi Golf.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Museum+Mini+Sisa+Hartaku%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Museum%20Mini%20Sisa%20Hartaku%20Sleman",
   "jenis": "Sejarah",
   "tutup": null,

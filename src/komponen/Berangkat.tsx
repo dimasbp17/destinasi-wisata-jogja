@@ -1,11 +1,11 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { perKategori, semuaDestinasi, type Destinasi, type Kategori } from '../data'
-import { ambilRute, hitungTabel, kunci, type Rute, type Tabel, type Titik } from '../data/osrm'
+import { ambilRute, hitungTabel, kunci, namaBawaan, type Rute, type Tabel, type Titik } from '../data/osrm'
 
 type Tersimpan = { titik: Titik; tabel: Tabel }
 
 type Nilai = {
-  /** `null` berarti memakai titik bawaan, Rewulu Kulon. */
+  /** `null` berarti memakai `titikBawaan`. */
   titik: Titik | null
   /** Nama titik berangkat untuk dipakai di tengah kalimat. */
   asal: string
@@ -71,7 +71,7 @@ export function PenyediaBerangkat({ children }: { children: ReactNode }) {
       : perKategori
     return {
       titik: aktif?.titik ?? null,
-      asal: aktif ? 'titik berangkatmu' : 'Rewulu Kulon',
+      asal: aktif ? 'titik berangkatmu' : namaBawaan,
       semua: aktif ? Object.values(per).flat().sort((a, b) => a.km - b.km) : semuaDestinasi,
       perKategori: per,
       cari: (kategori, slug) => per[kategori].find((d) => d.slug === slug),

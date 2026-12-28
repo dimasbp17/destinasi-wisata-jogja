@@ -12,6 +12,7 @@ import { TombolRencana } from '../komponen/Rencana'
 import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
 import StatusMobil from '../komponen/StatusMobil'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
+import { namaBawaan } from '../data/osrm'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
 
@@ -30,7 +31,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
   const barisRute: [string, string][] = titik
     ? [
         ['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan],
-        ['Rute dari Rewulu Kulon', d.rute],
+        [`Rute dari ${namaBawaan}`, d.rute],
       ]
     : [['Rute', d.rute]]
 

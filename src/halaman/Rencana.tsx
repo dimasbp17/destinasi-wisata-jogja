@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { tautan, urlFoto } from '../data'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
 import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
-import { dariSvg, hitungPerjalanan, kunci, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
+import { alamatBawaan, hitungPerjalanan, kunci, titikBawaan, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
 import {
   dariTeksTautan,
   geser,
@@ -62,7 +62,7 @@ export default function Rencana() {
   )
   const tempat = useMemo(() => semuaIsi(hari).map((k) => peta.get(k)!), [hari, peta])
   const hilang = isi.length - tempat.length
-  const mulai = useMemo(() => titik ?? dariSvg({ x: 50, y: 30 }), [titik])
+  const mulai = useMemo(() => titik ?? titikBawaan, [titik])
 
   // Rencana dari tautan yang dibagikan. Tempat yang tidak dikenal dibuang.
   const dariTautan = param.get('isi')
@@ -139,7 +139,7 @@ export default function Rencana() {
   // Google Maps di browser HP hanya menerima 3 titik singgah, di desktop 9.
   const maps = hari.flatMap((h, n) =>
     tautanMaps(
-      titik ? `${titik.lat},${titik.lon}` : 'Rewulu Kulon, Godean, Sleman',
+      titik ? `${titik.lat},${titik.lon}` : alamatBawaan,
       h.isi.map((k) => new URL(peta.get(k)!.maps).searchParams.get('destination')!),
       matchMedia('(pointer: coarse)').matches ? 3 : 9,
     ).map((url, i, bagian) => ({

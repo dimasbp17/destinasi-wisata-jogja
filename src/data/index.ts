@@ -109,7 +109,7 @@ export const semuaDestinasi = [
 ].sort((a, b) => a.km - b.km)
 export const umum = umumJson as Umum
 
-/** Data bawaan dari Rewulu Kulon. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
+/** Jaraknya dihitung dari `titikBawaan`. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
 export const perKategori: Record<Kategori, Destinasi[]> = {
   pantai: daftarPantai,
   candi: daftarCandi,

@@ -6,6 +6,12 @@ export type Tabel = Record<string, [km: number, menit: number]>
 /** `garis` untuk peta OpenStreetMap, `jalur` versi ringkasnya untuk peta SVG. */
 export type Rute = { garis: Titik[]; jalur: string; jalan: string }
 
+/** Titik berangkat sebelum pengguna memilih sendiri. Jarak, waktu, dan rute di JSON dihitung dari sini. */
+export const titikBawaan: Titik = { lat: -7.78291, lon: 110.36707 }
+export const namaBawaan = 'Tugu Jogja'
+/** Nama titik bawaan yang dikenali Google Maps, sama dengan `origin` di tautan `maps`. */
+export const alamatBawaan = 'Tugu Yogyakarta (Tugu Pal Putih), Kota Yogyakarta'
+
 const server = 'https://router.project-osrm.org'
 /** Server demo OSRM menerima paling banyak 100 koordinat, termasuk titik berangkat. */
 const maksimal = 99

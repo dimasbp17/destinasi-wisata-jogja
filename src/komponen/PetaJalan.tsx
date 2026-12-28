@@ -1,7 +1,7 @@
 import L from 'leaflet'
 import { useEffect, useRef, useState } from 'react'
 import { formatKm, type Destinasi } from '../data'
-import { dariJalur, dariSvg, type Rute } from '../data/osrm'
+import { dariJalur, namaBawaan, titikBawaan, type Rute } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import { buatPeta } from './petaDasar'
 
@@ -44,10 +44,10 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
   useEffect(() => {
     const p = peta.current!
     const grup = isi.current!
-    const mulai = titik ?? dariSvg({ x: 50, y: 30 })
+    const mulai = titik ?? titikBawaan
     const garis = titik ? (rute && typeof rute === 'object' ? rute.garis : []) : dariJalur(d.jalur)
     const pasangan = (t: { lat: number; lon: number }): L.LatLngTuple => [t.lat, t.lon]
-    // Jalur bawaan disederhanakan dan titik awalnya disamarkan, jadi perbesarannya dibatasi.
+    // Jalur bawaan disederhanakan, jadi perbesarannya dibatasi.
     p.setMaxZoom(titik ? 18 : 13)
     grup.clearLayers()
     L.polyline(garis.map(pasangan), { className: 'stroke-aksen', weight: 5, opacity: 0.85, interactive: false }).addTo(grup)
@@ -56,7 +56,7 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
         .bindTooltip(nama, { permanent: true, direction: diAtas ? 'top' : 'bottom', offset: [0, diAtas ? -8 : 8], className: 'font-sans font-bold' })
         .addTo(grup)
     const mulaiDiUtara = mulai.lat > d.lat
-    tanda(mulai, titik ? 'Titik berangkat' : 'Rewulu Kulon', 'fill-tinta', mulaiDiUtara)
+    tanda(mulai, titik ? 'Titik berangkat' : namaBawaan, 'fill-tinta', mulaiDiUtara)
     tanda(d, d.pendek, 'fill-aksen', !mulaiDiUtara)
     p.fitBounds(L.latLngBounds([mulai, d, ...garis].map(pasangan)), { paddingTopLeft: [45, 45], paddingBottomRight: [45, 65], animate: false })
   }, [d, titik, rute])

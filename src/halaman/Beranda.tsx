@@ -12,6 +12,7 @@ import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
+import { namaBawaan } from '../data/osrm'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi']
 
@@ -108,7 +109,7 @@ export default function Beranda() {
               <button type="button" onClick={bukaTitikBerangkat} className="isian flex cursor-pointer items-center gap-2 text-left">
                 <Ikon nama="pin" className="size-5 text-aksen" />
                 <span className="sr-only">Ganti titik berangkat: </span>
-                <span className="truncate">{titik ? `${titik.lat}, ${titik.lon}` : 'Rewulu Kulon'}</span>
+                <span className="truncate">{titik ? `${titik.lat}, ${titik.lon}` : namaBawaan}</span>
               </button>
             </div>
             <label>

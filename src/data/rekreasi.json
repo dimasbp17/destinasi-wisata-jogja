@@ -1,21 +1,118 @@
 [
  {
   "urutan": 1,
+  "slug": "sindu-kusuma-edupark",
+  "pendek": "SKE City Park",
+  "nama": "SKE City Park (Sindu Kusuma Edupark)",
+  "wilayah": "Sleman",
+  "alamat": "Jalan Jambon, Kragilan, Sinduadi, Mlati, Sleman",
+  "km": 2.8,
+  "menit": 5,
+  "retribusi": "Rp35–100 ribu",
+  "lat": -7.76788,
+  "lon": 110.355,
+  "x": 105,
+  "y": 12.9,
+  "jalur": "117.1,27.9 110.8,27.9 111.2,17.9 104.8,12.9",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Magelang, Jalan Jambon.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=SKE+City+Park+(Sindu+Kusuma+Edupark)%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=SKE%20City%20Park%20(Sindu%20Kusuma%20Edupark)%20Sleman",
+  "jenis": "Taman bermain dan wahana",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Ada wahana untuk anak kecil dan kolam anak. Anak wajib didampingi orang dewasa. Info stroller dan kursi roda tidak ditemukan.",
+  "deskripsi": "SKE City Park, dulu dikenal sebagai Sindu Kusuma Edupark, adalah taman hiburan keluarga di Sinduadi. Ciri khasnya bianglala besar bernama Cakra Manggilingan. Ada juga taman air kecil dan wahana permainan. Beberapa pengunjung menulis bahwa sebagian wahananya kurang terawat.",
+  "kelebihan": [
+   "Ada bianglala dan taman air dalam satu tempat",
+   "Parkir mobil tersedia",
+   "Di dalam wilayah kota, tidak perlu lewat tanjakan"
+  ],
+  "kekurangan": [
+   "Ada keluhan wahana rusak dan perlu diperbaiki (ulasan 2025 dan 2026)",
+   "Tutup pada hari Senin biasa",
+   "Tidak boleh membawa makanan dari luar"
+  ],
+  "aktivitas": [
+   "Naik bianglala Cakra Manggilingan",
+   "Berenang di taman air",
+   "Mencoba wahana permainan",
+   "Melihat Dino Park"
+  ],
+  "fasilitas": [
+   "Tempat makan",
+   "Musala",
+   "Toilet",
+   "Loker (Rp10.000 per hari)",
+   "Gazebo",
+   "Pos kesehatan",
+   "Area parkir"
+  ],
+  "tiket": "Menurut situs resminya (dibuka 28 Desember 2026): tiket terusan Rp100.000, tiket promo Rp55.000, dan tiket taman air Rp35.000. Anak di bawah 80 cm gratis. Tanggal harga itu tidak tertulis, jadi tanyakan dulu. Harga khusus Nataru tidak ditemukan.",
+  "parkir": "Ada parkir mobil dan motor berbayar yang dijaga petugas (situs resmi, 2026). Tarifnya tidak disebutkan.",
+  "jam": "Selasa–Minggu 08.30–17.00 WIB, taman air mulai 09.00. Senin tutup, kecuali Senin libur nasional (situs resmi, dibuka 28 Desember 2026). Traveloka menulis jam yang sedikit berbeda.",
+  "akses": "Di Jalan Jambon, sebelah barat Jalan Magelang.",
+  "kabar": "Situs resminya masih menawarkan tiket dan ada ulasan pengunjung bertanggal 29 Juni 2026. Namun tiket di Traveloka tertulis habis, dan tidak ditemukan berita Desember 2026 tentang tempat ini. Hubungi pengelola di 0881-0100-89990 sebelum berangkat.",
+  "keamanan": "Tanyakan wahana mana yang sedang beroperasi, dan jangan naik kalau pengamannya terlihat rusak. Seorang pengunjung menulis banyak bagian yang rusak (Wanderlog, Juni 2026). Dampingi anak di kolam.",
+  "tips": [
+   "Telepon dulu untuk memastikan buka dan wahana mana yang jalan.",
+   "Jangan datang hari Senin, kecuali libur nasional.",
+   "Lihat kondisi wahana dulu sebelum membeli tiket terusan."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan kota beraspal dan datar. Simpang Monjali di sekitar ring road utara rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
+   "parkiran": "Ada parkir berbayar khusus pengunjung. Tarif belum pasti.",
+   "jalanKaki": "Dekat. Parkiran berada di samping taman (peta OpenStreetMap).",
+   "singkat": "Parkir di lokasi",
+   "saran": "Mudah dicapai dengan mobil, tetapi pastikan dulu tempatnya buka."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Situs resmi SKE City Park",
+    "url": "https://skecitypark.com/",
+    "tahun": 2026
+   },
+   {
+    "judul": "SKE City Park, jam dan ulasan (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/134521/ske-city-park",
+    "tahun": 2026
+   },
+   {
+    "judul": "Sindu Kusuma Edupark (Traveloka)",
+    "url": "https://www.traveloka.com/en-en/activities/indonesia/product/2001647221624",
+    "tahun": 2026
+   },
+   {
+    "judul": "Nataru 2026, Dishub Sleman Petakan 15 Titik Macet (TIMES Indonesia)",
+    "url": "https://timesindonesia.co.id/peristiwa-daerah/621806/nataru-2026-dishub-sleman-petakan-15-titik-macet-dan-siapkan-6-jalur-alternatif",
+    "tahun": 2026
+   },
+   {
+    "judul": "Peta OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=17/-7.76788/110.355",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 2,
   "slug": "taman-pintar",
   "pendek": "Taman Pintar",
   "nama": "Taman Pintar Yogyakarta",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jalan Panembahan Senopati No. 1–3, Prawirodirjan, Gondomanan, Kota Yogyakarta",
-  "km": 8.6,
-  "menit": 10,
+  "km": 4.2,
+  "menit": 5,
   "retribusi": "Rp5–25 ribu/wahana",
   "lat": -7.80105,
   "lon": 110.36765,
   "x": 117.6,
   "y": 46.1,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 117.6,46.5",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan R.E. Martadinata, Jalan Kyai Haji Ahmad Dahlan.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Taman+Pintar+Yogyakarta%2C+Kota+Yogyakarta",
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.3 106.2,46.1 117.6,46.5",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Taman+Pintar+Yogyakarta%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Taman%20Pintar%20Yogyakarta%20Kota%20Yogyakarta",
   "jenis": "Taman bermain dan wahana",
   "tutup": null,
@@ -123,22 +220,22 @@
   ]
  },
  {
-  "urutan": 2,
+  "urutan": 3,
   "slug": "gembira-loka",
   "pendek": "Gembira Loka",
   "nama": "Gembira Loka Zoo",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jalan Kebun Raya No. 2, Rejowinangun, Kotagede, Kota Yogyakarta",
-  "km": 12.7,
-  "menit": 20,
+  "km": 6.2,
+  "menit": 10,
   "retribusi": "Rp70–85 ribu",
   "lat": -7.80414,
   "lon": 110.3979,
   "x": 147.9,
   "y": 49.1,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 150.2,46.8 148.2,47.3 148.0,48.8",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Kusumanegara.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Gembira+Loka+Zoo%2C+Kota+Yogyakarta",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 134.8,42.6 145.4,45.4 145.2,47.2 150.2,46.8 148.2,47.3 148.0,48.8",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Dokter Sutomo, Jalan Kenari, Jalan Kusumanegara.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Gembira+Loka+Zoo%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gembira%20Loka%20Zoo%20Kota%20Yogyakarta",
   "jenis": "Kebun binatang dan satwa",
   "tutup": null,
@@ -243,223 +340,22 @@
   ]
  },
  {
-  "urutan": 3,
-  "slug": "sindu-kusuma-edupark",
-  "pendek": "SKE City Park",
-  "nama": "SKE City Park (Sindu Kusuma Edupark)",
-  "wilayah": "Sleman",
-  "alamat": "Jalan Jambon, Kragilan, Sinduadi, Mlati, Sleman",
-  "km": 12.7,
-  "menit": 15,
-  "retribusi": "Rp35–100 ribu",
-  "lat": -7.76788,
-  "lon": 110.355,
-  "x": 105,
-  "y": 12.9,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.5,22.5 90.0,-3.1 89.0,0.4 91.3,1.0 95.4,6.6 104.8,12.9",
-  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Jambon.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=SKE+City+Park+(Sindu+Kusuma+Edupark)%2C+Sleman",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=SKE%20City%20Park%20(Sindu%20Kusuma%20Edupark)%20Sleman",
-  "jenis": "Taman bermain dan wahana",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Ada wahana untuk anak kecil dan kolam anak. Anak wajib didampingi orang dewasa. Info stroller dan kursi roda tidak ditemukan.",
-  "deskripsi": "SKE City Park, dulu dikenal sebagai Sindu Kusuma Edupark, adalah taman hiburan keluarga di Sinduadi. Ciri khasnya bianglala besar bernama Cakra Manggilingan. Ada juga taman air kecil dan wahana permainan. Beberapa pengunjung menulis bahwa sebagian wahananya kurang terawat.",
-  "kelebihan": [
-   "Ada bianglala dan taman air dalam satu tempat",
-   "Parkir mobil tersedia",
-   "Di dalam wilayah kota, tidak perlu lewat tanjakan"
-  ],
-  "kekurangan": [
-   "Ada keluhan wahana rusak dan perlu diperbaiki (ulasan 2025 dan 2026)",
-   "Tutup pada hari Senin biasa",
-   "Tidak boleh membawa makanan dari luar"
-  ],
-  "aktivitas": [
-   "Naik bianglala Cakra Manggilingan",
-   "Berenang di taman air",
-   "Mencoba wahana permainan",
-   "Melihat Dino Park"
-  ],
-  "fasilitas": [
-   "Tempat makan",
-   "Musala",
-   "Toilet",
-   "Loker (Rp10.000 per hari)",
-   "Gazebo",
-   "Pos kesehatan",
-   "Area parkir"
-  ],
-  "tiket": "Menurut situs resminya (dibuka 28 Desember 2026): tiket terusan Rp100.000, tiket promo Rp55.000, dan tiket taman air Rp35.000. Anak di bawah 80 cm gratis. Tanggal harga itu tidak tertulis, jadi tanyakan dulu. Harga khusus Nataru tidak ditemukan.",
-  "parkir": "Ada parkir mobil dan motor berbayar yang dijaga petugas (situs resmi, 2026). Tarifnya tidak disebutkan.",
-  "jam": "Selasa–Minggu 08.30–17.00 WIB, taman air mulai 09.00. Senin tutup, kecuali Senin libur nasional (situs resmi, dibuka 28 Desember 2026). Traveloka menulis jam yang sedikit berbeda.",
-  "akses": "Di Jalan Jambon, sebelah barat Jalan Magelang.",
-  "kabar": "Situs resminya masih menawarkan tiket dan ada ulasan pengunjung bertanggal 29 Juni 2026. Namun tiket di Traveloka tertulis habis, dan tidak ditemukan berita Desember 2026 tentang tempat ini. Hubungi pengelola di 0881-0100-89990 sebelum berangkat.",
-  "keamanan": "Tanyakan wahana mana yang sedang beroperasi, dan jangan naik kalau pengamannya terlihat rusak. Seorang pengunjung menulis banyak bagian yang rusak (Wanderlog, Juni 2026). Dampingi anak di kolam.",
-  "tips": [
-   "Telepon dulu untuk memastikan buka dan wahana mana yang jalan.",
-   "Jangan datang hari Senin, kecuali libur nasional.",
-   "Lihat kondisi wahana dulu sebelum membeli tiket terusan."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan kota beraspal dan datar. Simpang Monjali di sekitar ring road utara rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
-   "parkiran": "Ada parkir berbayar khusus pengunjung. Tarif belum pasti.",
-   "jalanKaki": "Dekat. Parkiran berada di samping taman (peta OpenStreetMap).",
-   "singkat": "Parkir di lokasi",
-   "saran": "Mudah dicapai dengan mobil, tetapi pastikan dulu tempatnya buka."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Situs resmi SKE City Park",
-    "url": "https://skecitypark.com/",
-    "tahun": 2026
-   },
-   {
-    "judul": "SKE City Park, jam dan ulasan (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/134521/ske-city-park",
-    "tahun": 2026
-   },
-   {
-    "judul": "Sindu Kusuma Edupark (Traveloka)",
-    "url": "https://www.traveloka.com/en-en/activities/indonesia/product/2001647221624",
-    "tahun": 2026
-   },
-   {
-    "judul": "Nataru 2026, Dishub Sleman Petakan 15 Titik Macet (TIMES Indonesia)",
-    "url": "https://timesindonesia.co.id/peristiwa-daerah/621806/nataru-2026-dishub-sleman-petakan-15-titik-macet-dan-siapkan-6-jalur-alternatif",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=17/-7.76788/110.355",
-    "tahun": 2026
-   }
-  ]
- },
- {
   "urutan": 4,
-  "slug": "kids-fun",
-  "pendek": "Kids Fun",
-  "nama": "Kids Fun Park",
-  "wilayah": "Bantul",
-  "alamat": "Jalan Wonosari Km 10, Piyungan, Bantul",
-  "km": 19.2,
-  "menit": 20,
-  "retribusi": "Rp130.000",
-  "lat": -7.82832,
-  "lon": 110.44114,
-  "x": 191.1,
-  "y": 73.3,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 165.3,62.5 174.3,67.4 184.5,71.9 191.2,72.9",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Kids+Fun+Park%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kids%20Fun%20Park%20Bantul",
-  "jenis": "Taman bermain dan wahana",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Cocok untuk anak, dengan wahana anak, keluarga, dan wahana menantang. Info stroller dan kursi roda tidak ditemukan.",
-  "deskripsi": "Kids Fun adalah taman bermain keluarga di Jalan Wonosari Km 10. Satu tiket berlaku untuk 29 wahana, termasuk roller coaster kecil, komidi putar, dan kereta. Di tempat yang sama ada kolam renang Aqua Splash dan sirkuit Yogya Gokart, dengan tiket terpisah.",
-  "kelebihan": [
-   "Satu tiket untuk 29 wahana (Desember 2026)",
-   "Ada kolam renang dan gokart di tempat yang sama",
-   "Ada acara khusus sampai 3 Januari 2027"
-  ],
-  "kekurangan": [
-   "Tiketnya cukup mahal untuk satu keluarga",
-   "Gokart dan kolam renang dibayar terpisah",
-   "Tarif parkir belum jelas"
-  ],
-  "aktivitas": [
-   "Mencoba 29 wahana",
-   "Berenang di Aqua Splash",
-   "Naik gokart",
-   "Menonton drama musikal dan pertunjukan dinosaurus"
-  ],
-  "fasilitas": [
-   "Restoran dan kios makanan",
-   "Toko suvenir",
-   "Kolam renang",
-   "Sirkuit gokart"
-  ],
-  "tiket": "Daftar harga di situs resmi (gambar diunggah 15 Desember 2026): taman bermain Rp130.000, kolam Aqua Splash Rp30.000, dan paket keduanya Rp155.000. Anak usia 2 tahun ke atas atau tinggi minimal 85 cm perlu tiket. Teks di halaman yang sama masih menulis Rp100.000, Rp24.000, dan Rp120.000, kemungkinan harga di luar libur. Gokart 8 menit mulai Rp99.000 (2026).",
-  "parkir": "Tarif dan kapasitas parkir mobil tidak ditemukan sumbernya.",
-  "jam": "Taman bermain Senin–Jumat 10.00–17.00 WIB; akhir pekan dan libur nasional 09.00–17.00. Aqua Splash setiap hari 08.00–17.00 (situs resmi, 2026). Traveloka mencantumkan 09.00–18.00 untuk 19 Desember 2026–3 Januari 2027.",
-  "akses": "Di tepi kawasan Jalan Wonosari Km 10, jalan utama menuju Gunungkidul.",
-  "kabar": "Buka selama libur Nataru dengan acara khusus 19 Desember 2026–3 Januari 2027: pertunjukan dinosaurus pukul 12.00 dan drama musikal pukul 14.00. Tidak ada wahana yang tercatat sedang diperbaiki di situs resmi (dibuka 28 Desember 2026).",
-  "keamanan": "Ikuti batas tinggi dan umur di tiap wahana. Sopir gokart jenis Talon minimal 6 tahun dengan tinggi 120 cm. Dampingi anak di kolam renang.",
-  "tips": [
-   "Datang saat buka supaya sempat mencoba banyak wahana.",
-   "Bawa baju renang kalau mau ke Aqua Splash, karena wajib dipakai.",
-   "Pilih cabang di Jalan Wonosari, bukan Kids Fun di Galeria Mall."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan Wonosari beraspal dan lebar sekitar 8 meter (OpenStreetMap). Ini jalan utama ke Gunungkidul, jadi bisa padat saat libur.",
-   "parkiran": "Tarif dan kapasitas belum ditemukan sumbernya.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya.",
-   "singkat": "Di Jalan Wonosari Km 10",
-   "saran": "Berangkat pagi sebelum Jalan Wonosari ramai oleh wisatawan ke Gunungkidul."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Harga tiket Kids Fun (situs resmi)",
-    "url": "https://www.kidsfun.co.id/tickets",
-    "tahun": 2026
-   },
-   {
-    "judul": "Jadwal acara Natal dan Tahun Baru Kids Fun (situs resmi)",
-    "url": "https://www.kidsfun.co.id/events",
-    "tahun": 2026
-   },
-   {
-    "judul": "Lokasi dan jam buka Kids Fun (situs resmi)",
-    "url": "https://www.kidsfun.co.id/find_us",
-    "tahun": 2026
-   },
-   {
-    "judul": "Jadwal perawatan wahana Kids Fun (situs resmi)",
-    "url": "https://www.kidsfun.co.id/maintenance",
-    "tahun": 2026
-   },
-   {
-    "judul": "Kids Fun Parcs Yogyakarta (Traveloka)",
-    "url": "https://www.traveloka.com/en-en/activities/indonesia/product/2000681560888",
-    "tahun": 2026
-   },
-   {
-    "judul": "Lokasi Wisata di Jogja yang Ramah Anak (Tirto)",
-    "url": "https://tirto.id/daftar-lokasi-wisata-di-jogja-yang-ramah-anak-harga-tiket-masuk-gs3b",
-    "tahun": 2022
-   },
-   {
-    "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=17/-7.82832/110.44114",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 5,
   "slug": "jogja-bay",
   "pendek": "Waterboom Jogja",
   "nama": "Waterboom Jogja (dulu Jogja Bay)",
   "wilayah": "Sleman",
   "alamat": "Jalan Utara Stadion, Jenengan, Maguwoharjo, Depok, Sleman",
-  "km": 20.7,
-  "menit": 25,
+  "km": 9.2,
+  "menit": 10,
   "retribusi": "Rp80.000 (libur)",
   "lat": -7.74683,
   "lon": 110.41774,
   "x": 167.7,
   "y": -8.2,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 95.1,-11.1 115.1,-4.8 129.4,-2.7 132.5,-1.0 138.0,4.3 139.7,4.8 149.4,3.1 157.1,5.1 160.8,-1.2 162.7,-9.9 167.6,-8.8 167.4,-8.3",
-  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Waterboom+Jogja+(dulu+Jogja+Bay)%2C+Sleman",
+  "jalur": "117.1,27.9 124.9,27.9 126.0,20.8 138.6,22.8 140.0,15.9 145.7,3.4 150.5,3.1 157.1,5.1 160.8,-1.2 162.7,-9.9 167.6,-8.8 167.4,-8.3",
+  "rute": "Jalan utama yang dilalui: Jalan Colombo, Jalan Affandi, Jalan Padjajaran, Jalan Nusa Indah.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Waterboom+Jogja+(dulu+Jogja+Bay)%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Waterboom%20Jogja%20(dulu%20Jogja%20Bay)%20Sleman",
   "jenis": "Taman bermain dan wahana",
   "tutup": null,
@@ -568,22 +464,242 @@
   ]
  },
  {
+  "urutan": 5,
+  "slug": "kids-fun",
+  "pendek": "Kids Fun",
+  "nama": "Kids Fun Park",
+  "wilayah": "Bantul",
+  "alamat": "Jalan Wonosari Km 10, Piyungan, Bantul",
+  "km": 13,
+  "menit": 10,
+  "retribusi": "Rp130.000",
+  "lat": -7.82832,
+  "lon": 110.44114,
+  "x": 191.1,
+  "y": 73.3,
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 160.5,28.3 158.7,54.2 159.2,57.0 165.3,62.5 174.3,67.4 184.5,71.9 191.2,72.9",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Majapahit, Jalan Wonosari.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Kids+Fun+Park%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kids%20Fun%20Park%20Bantul",
+  "jenis": "Taman bermain dan wahana",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Cocok untuk anak, dengan wahana anak, keluarga, dan wahana menantang. Info stroller dan kursi roda tidak ditemukan.",
+  "deskripsi": "Kids Fun adalah taman bermain keluarga di Jalan Wonosari Km 10. Satu tiket berlaku untuk 29 wahana, termasuk roller coaster kecil, komidi putar, dan kereta. Di tempat yang sama ada kolam renang Aqua Splash dan sirkuit Yogya Gokart, dengan tiket terpisah.",
+  "kelebihan": [
+   "Satu tiket untuk 29 wahana (Desember 2026)",
+   "Ada kolam renang dan gokart di tempat yang sama",
+   "Ada acara khusus sampai 3 Januari 2027"
+  ],
+  "kekurangan": [
+   "Tiketnya cukup mahal untuk satu keluarga",
+   "Gokart dan kolam renang dibayar terpisah",
+   "Tarif parkir belum jelas"
+  ],
+  "aktivitas": [
+   "Mencoba 29 wahana",
+   "Berenang di Aqua Splash",
+   "Naik gokart",
+   "Menonton drama musikal dan pertunjukan dinosaurus"
+  ],
+  "fasilitas": [
+   "Restoran dan kios makanan",
+   "Toko suvenir",
+   "Kolam renang",
+   "Sirkuit gokart"
+  ],
+  "tiket": "Daftar harga di situs resmi (gambar diunggah 15 Desember 2026): taman bermain Rp130.000, kolam Aqua Splash Rp30.000, dan paket keduanya Rp155.000. Anak usia 2 tahun ke atas atau tinggi minimal 85 cm perlu tiket. Teks di halaman yang sama masih menulis Rp100.000, Rp24.000, dan Rp120.000, kemungkinan harga di luar libur. Gokart 8 menit mulai Rp99.000 (2026).",
+  "parkir": "Tarif dan kapasitas parkir mobil tidak ditemukan sumbernya.",
+  "jam": "Taman bermain Senin–Jumat 10.00–17.00 WIB; akhir pekan dan libur nasional 09.00–17.00. Aqua Splash setiap hari 08.00–17.00 (situs resmi, 2026). Traveloka mencantumkan 09.00–18.00 untuk 19 Desember 2026–3 Januari 2027.",
+  "akses": "Di tepi kawasan Jalan Wonosari Km 10, jalan utama menuju Gunungkidul.",
+  "kabar": "Buka selama libur Nataru dengan acara khusus 19 Desember 2026–3 Januari 2027: pertunjukan dinosaurus pukul 12.00 dan drama musikal pukul 14.00. Tidak ada wahana yang tercatat sedang diperbaiki di situs resmi (dibuka 28 Desember 2026).",
+  "keamanan": "Ikuti batas tinggi dan umur di tiap wahana. Sopir gokart jenis Talon minimal 6 tahun dengan tinggi 120 cm. Dampingi anak di kolam renang.",
+  "tips": [
+   "Datang saat buka supaya sempat mencoba banyak wahana.",
+   "Bawa baju renang kalau mau ke Aqua Splash, karena wajib dipakai.",
+   "Pilih cabang di Jalan Wonosari, bukan Kids Fun di Galeria Mall."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan Wonosari beraspal dan lebar sekitar 8 meter (OpenStreetMap). Ini jalan utama ke Gunungkidul, jadi bisa padat saat libur.",
+   "parkiran": "Tarif dan kapasitas belum ditemukan sumbernya.",
+   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya.",
+   "singkat": "Di Jalan Wonosari Km 10",
+   "saran": "Berangkat pagi sebelum Jalan Wonosari ramai oleh wisatawan ke Gunungkidul."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Harga tiket Kids Fun (situs resmi)",
+    "url": "https://www.kidsfun.co.id/tickets",
+    "tahun": 2026
+   },
+   {
+    "judul": "Jadwal acara Natal dan Tahun Baru Kids Fun (situs resmi)",
+    "url": "https://www.kidsfun.co.id/events",
+    "tahun": 2026
+   },
+   {
+    "judul": "Lokasi dan jam buka Kids Fun (situs resmi)",
+    "url": "https://www.kidsfun.co.id/find_us",
+    "tahun": 2026
+   },
+   {
+    "judul": "Jadwal perawatan wahana Kids Fun (situs resmi)",
+    "url": "https://www.kidsfun.co.id/maintenance",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kids Fun Parcs Yogyakarta (Traveloka)",
+    "url": "https://www.traveloka.com/en-en/activities/indonesia/product/2000681560888",
+    "tahun": 2026
+   },
+   {
+    "judul": "Lokasi Wisata di Jogja yang Ramah Anak (Tirto)",
+    "url": "https://tirto.id/daftar-lokasi-wisata-di-jogja-yang-ramah-anak-harga-tiket-masuk-gs3b",
+    "tahun": 2022
+   },
+   {
+    "judul": "Peta OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=17/-7.82832/110.44114",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
   "urutan": 6,
+  "slug": "bhumi-merapi",
+  "pendek": "Bhumi Merapi",
+  "nama": "Agrowisata Bhumi Merapi",
+  "wilayah": "Sleman",
+  "alamat": "Jalan Kaliurang Km 20, Sawungan, Hargobinangun, Pakem, Sleman",
+  "km": 18.6,
+  "menit": 20,
+  "retribusi": "Rp30–35 ribu",
+  "lat": -7.64005,
+  "lon": 110.42635,
+  "x": 176.3,
+  "y": -115,
+  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.3 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 174.4,-109.7 175.5,-115.0 176.3,-115.0",
+  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Agrowisata+Bhumi+Merapi%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Agrowisata%20Bhumi%20Merapi%20Sleman",
+  "jenis": "Kebun binatang dan satwa",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Cocok untuk anak karena bisa memberi makan satwa. Ringkasan Wanderlog menyebutnya ramah kursi roda, tetapi rinciannya tidak ada.",
+  "deskripsi": "Bhumi Merapi adalah tempat wisata keluarga di Jalan Kaliurang Km 20. Anak bisa memberi makan kambing, kelinci, dan rusa, serta belajar memerah susu kambing etawa. Ada juga kebun sayur, taman air, dan bangunan bergaya Santorini dan Swiss untuk berfoto.",
+  "kelebihan": [
+   "Banyak kegiatan dengan satwa",
+   "Spot foto sudah termasuk tiket (Orami, 2024)",
+   "Dekat dengan Jalan Kaliurang"
+  ],
+  "kekurangan": [
+   "Pakan, berkuda, dan kostum dibayar terpisah",
+   "Ada keluhan soal perawatan satwa (ulasan Juni 2026)",
+   "Ramai saat akhir pekan dan libur"
+  ],
+  "aktivitas": [
+   "Memberi makan kambing, kelinci, dan rusa",
+   "Belajar memerah susu kambing",
+   "Berfoto di bangunan bergaya Eropa",
+   "Berkuda",
+   "Melihat kebun sayur dan hidroponik"
+  ],
+  "fasilitas": [
+   "Area parkir",
+   "Toilet",
+   "Restoran",
+   "Gazebo",
+   "Taman air"
+  ],
+  "tiket": "Sekitar Rp30.000 per orang (RRI, September 2026). GNFI (Desember 2025) dan Telkomsel (Maret 2025) menulis Rp35.000 untuk semua hari. Pengunjung dengan tinggi mulai 100 cm perlu tiket (Orami, 2024). Pakan satwa Rp5.000 dan berkuda Rp20.000 (Telkomsel, 2025). Tiket taman air dan harga Nataru 2026/2027 tidak ditemukan.",
+  "parkir": "Ada area parkir. Seorang pengunjung menulis parkirnya luas dengan tarif Rp10.000 (Wanderlog, 2023). Tarif terbaru belum pasti.",
+  "jam": "Setiap hari 09.00–17.00 WIB (GNFI, Desember 2025). Jam khusus libur Nataru tidak ditemukan.",
+  "akses": "Lewat Jalan Kaliurang ke utara sampai Km 20, dekat Kantor Desa Hargobinangun. Pintunya sekitar 50 meter dari jalan raya (ulasan Wanderlog, 2025).",
+  "kabar": "Masih diberitakan sebagai tempat wisata keluarga oleh RRI pada 4 September 2026. Per 26 Desember 2026 Merapi masih Siaga (Level III). Potensi bahaya menurut BPPTKG: Sungai Boyong sampai 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Pada 18-24 Desember 2026 tercatat 15 awan panas dengan jarak terjauh 2,5 km, lalu satu lagi pada 26 Desember sejauh 1,7 km. Tempat ini sekitar 11 km dari puncak (perkiraan garis lurus dari koordinat peta). Tidak ditemukan kabar penutupan.",
+  "keamanan": "Merapi berstatus Siaga, jadi cek info BPPTKG sebelum berangkat. Awasi anak saat memberi makan satwa dan berkuda, lalu cuci tangan.",
+  "tips": [
+   "Datang sekitar pukul 09.00 pada hari kerja supaya tidak ramai.",
+   "Siapkan uang tunai untuk parkir dan pakan satwa.",
+   "Gabungkan dengan tempat lain di Kaliurang."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan beraspal sampai Km 20 (GNFI, 2025) dan menanjak pelan. Ruas Jalan Kaliurang–Pasar Pakem rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
+   "parkiran": "Ada area parkir di lokasi. Tarif terbaru belum pasti.",
+   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya.",
+   "singkat": "Jalan aspal, parkir di lokasi",
+   "saran": "Berangkat pagi supaya tidak terjebak macet di sekitar Pasar Pakem."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Bhumi Merapi Tawarkan Wisata Lengkap untuk Keluarga (RRI)",
+    "url": "https://rri.co.id/yogyakarta/wisata/2705696/bhumi-merapi-tawarkan-wisata-lengkap-untuk-keluarga",
+    "tahun": 2026
+   },
+   {
+    "judul": "Agrowisata Bhumi Merapi (Good News From Indonesia)",
+    "url": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/agrowisata-bhumi-merapi-rekreasi-keluarga-di-sejuknya-lereng-gunung",
+    "tahun": 2025
+   },
+   {
+    "judul": "Serba-serbi Agrowisata Bhumi Merapi (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/serba-serbi-agrowisata-bhumi-merapi-yang-harus-kamu-ketahui",
+    "tahun": 2025
+   },
+   {
+    "judul": "Agro Wisata Bhumi Merapi (Orami)",
+    "url": "https://www.orami.co.id/magazine/agro-wisata-bhumi-merapi",
+    "tahun": 2024
+   },
+   {
+    "judul": "Agro Tourism Bhumi Merapi, jam dan ulasan (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/734879",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bhumi Merapi (Rumah123)",
+    "url": "https://www.rumah123.com/explore/kab-sleman/bhumi-merapi/",
+    "tahun": null
+   },
+   {
+    "judul": "Aktivitas Gunung Merapi Masih Tinggi, Wisatawan Libur Nataru Diminta Waspada (Suara.com)",
+    "url": "https://www.suara.com/news/2026/12/26/082630/aktivitas-gunung-merapi-masih-tinggi-wisatawan-libur-nataru-diminta-waspada",
+    "tahun": 2026
+   },
+   {
+    "judul": "Merapi 14 Kali Semburkan Awan Panas Selama 3 Hari, Status Siaga (CNN Indonesia)",
+    "url": "https://www.cnnindonesia.com/nasional/20261221125131-20-1441331/merapi-14-kali-semburkan-awan-panas-selama-3-hari-status-siaga",
+    "tahun": 2026
+   },
+   {
+    "judul": "Nataru 2026, Dishub Sleman Petakan 15 Titik Macet (TIMES Indonesia)",
+    "url": "https://timesindonesia.co.id/peristiwa-daerah/621806/nataru-2026-dishub-sleman-petakan-15-titik-macet-dan-siapkan-6-jalur-alternatif",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 7,
   "slug": "bukit-bintang",
   "pendek": "Bukit Bintang",
   "nama": "Bukit Bintang Patuk",
   "wilayah": "Gunungkidul",
   "alamat": "Tepi Jalan Jogja-Wonosari, perbatasan Piyungan (Bantul) dan Patuk (Gunungkidul)",
-  "km": 26.2,
-  "menit": 25,
+  "km": 20,
+  "menit": 15,
   "retribusi": "Gratis",
   "lat": -7.84608,
   "lon": 110.4797,
   "x": 229.7,
   "y": 91.1,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.8,91.2",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Bukit+Bintang+Patuk%2C+Gunungkidul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 160.5,28.3 158.7,54.6 159.2,57.0 164.4,61.9 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.8,91.2",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Majapahit, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Bukit+Bintang+Patuk%2C+Gunungkidul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bukit%20Bintang%20Patuk%20Gunungkidul",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
@@ -691,22 +807,22 @@
   ]
  },
  {
-  "urutan": 7,
+  "urutan": 8,
   "slug": "heha-sky-view",
   "pendek": "HeHa Sky View",
   "nama": "HeHa Sky View",
   "wilayah": "Gunungkidul",
   "alamat": "Jalan Dlingo-Patuk Nomor 2, Patuk, Gunungkidul",
-  "km": 27.5,
-  "menit": 25,
+  "km": 21.3,
+  "menit": 20,
   "retribusi": "Rp30–35 ribu",
   "lat": -7.84913,
   "lon": 110.47823,
   "x": 228.2,
   "y": 94.1,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.4,91.9 230.2,92.8 229.5,94.0 231.5,92.9 230.6,95.2 228.8,95.2 228.5,94.4",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=HeHa+Sky+View%2C+Gunungkidul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 160.5,28.3 158.7,54.2 159.2,57.0 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.3,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.4,91.9 230.2,92.8 229.5,94.0 231.5,92.9 230.6,95.2 228.8,95.2 228.5,94.4",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Majapahit, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=HeHa+Sky+View%2C+Gunungkidul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=HeHa%20Sky%20View%20Gunungkidul",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
@@ -815,138 +931,22 @@
   ]
  },
  {
-  "urutan": 8,
-  "slug": "bhumi-merapi",
-  "pendek": "Bhumi Merapi",
-  "nama": "Agrowisata Bhumi Merapi",
-  "wilayah": "Sleman",
-  "alamat": "Jalan Kaliurang Km 20, Sawungan, Hargobinangun, Pakem, Sleman",
-  "km": 29.6,
-  "menit": 30,
-  "retribusi": "Rp30–35 ribu",
-  "lat": -7.64005,
-  "lon": 110.42635,
-  "x": 176.3,
-  "y": -115,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 94.2,-10.7 96.3,-11.1 115.8,-4.6 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 174.4,-109.7 175.5,-115.0 176.3,-115.0",
-  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Agrowisata+Bhumi+Merapi%2C+Sleman",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Agrowisata%20Bhumi%20Merapi%20Sleman",
-  "jenis": "Kebun binatang dan satwa",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Cocok untuk anak karena bisa memberi makan satwa. Ringkasan Wanderlog menyebutnya ramah kursi roda, tetapi rinciannya tidak ada.",
-  "deskripsi": "Bhumi Merapi adalah tempat wisata keluarga di Jalan Kaliurang Km 20. Anak bisa memberi makan kambing, kelinci, dan rusa, serta belajar memerah susu kambing etawa. Ada juga kebun sayur, taman air, dan bangunan bergaya Santorini dan Swiss untuk berfoto.",
-  "kelebihan": [
-   "Banyak kegiatan dengan satwa",
-   "Spot foto sudah termasuk tiket (Orami, 2024)",
-   "Dekat dengan Jalan Kaliurang"
-  ],
-  "kekurangan": [
-   "Pakan, berkuda, dan kostum dibayar terpisah",
-   "Ada keluhan soal perawatan satwa (ulasan Juni 2026)",
-   "Ramai saat akhir pekan dan libur"
-  ],
-  "aktivitas": [
-   "Memberi makan kambing, kelinci, dan rusa",
-   "Belajar memerah susu kambing",
-   "Berfoto di bangunan bergaya Eropa",
-   "Berkuda",
-   "Melihat kebun sayur dan hidroponik"
-  ],
-  "fasilitas": [
-   "Area parkir",
-   "Toilet",
-   "Restoran",
-   "Gazebo",
-   "Taman air"
-  ],
-  "tiket": "Sekitar Rp30.000 per orang (RRI, September 2026). GNFI (Desember 2025) dan Telkomsel (Maret 2025) menulis Rp35.000 untuk semua hari. Pengunjung dengan tinggi mulai 100 cm perlu tiket (Orami, 2024). Pakan satwa Rp5.000 dan berkuda Rp20.000 (Telkomsel, 2025). Tiket taman air dan harga Nataru 2026/2027 tidak ditemukan.",
-  "parkir": "Ada area parkir. Seorang pengunjung menulis parkirnya luas dengan tarif Rp10.000 (Wanderlog, 2023). Tarif terbaru belum pasti.",
-  "jam": "Setiap hari 09.00–17.00 WIB (GNFI, Desember 2025). Jam khusus libur Nataru tidak ditemukan.",
-  "akses": "Lewat Jalan Kaliurang ke utara sampai Km 20, dekat Kantor Desa Hargobinangun. Pintunya sekitar 50 meter dari jalan raya (ulasan Wanderlog, 2025).",
-  "kabar": "Masih diberitakan sebagai tempat wisata keluarga oleh RRI pada 4 September 2026. Per 26 Desember 2026 Merapi masih Siaga (Level III). Potensi bahaya menurut BPPTKG: Sungai Boyong sampai 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Pada 18-24 Desember 2026 tercatat 15 awan panas dengan jarak terjauh 2,5 km, lalu satu lagi pada 26 Desember sejauh 1,7 km. Tempat ini sekitar 11 km dari puncak (perkiraan garis lurus dari koordinat peta). Tidak ditemukan kabar penutupan.",
-  "keamanan": "Merapi berstatus Siaga, jadi cek info BPPTKG sebelum berangkat. Awasi anak saat memberi makan satwa dan berkuda, lalu cuci tangan.",
-  "tips": [
-   "Datang sekitar pukul 09.00 pada hari kerja supaya tidak ramai.",
-   "Siapkan uang tunai untuk parkir dan pakan satwa.",
-   "Gabungkan dengan tempat lain di Kaliurang."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan beraspal sampai Km 20 (GNFI, 2025) dan menanjak pelan. Ruas Jalan Kaliurang–Pasar Pakem rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
-   "parkiran": "Ada area parkir di lokasi. Tarif terbaru belum pasti.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya.",
-   "singkat": "Jalan aspal, parkir di lokasi",
-   "saran": "Berangkat pagi supaya tidak terjebak macet di sekitar Pasar Pakem."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Bhumi Merapi Tawarkan Wisata Lengkap untuk Keluarga (RRI)",
-    "url": "https://rri.co.id/yogyakarta/wisata/2705696/bhumi-merapi-tawarkan-wisata-lengkap-untuk-keluarga",
-    "tahun": 2026
-   },
-   {
-    "judul": "Agrowisata Bhumi Merapi (Good News From Indonesia)",
-    "url": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/agrowisata-bhumi-merapi-rekreasi-keluarga-di-sejuknya-lereng-gunung",
-    "tahun": 2025
-   },
-   {
-    "judul": "Serba-serbi Agrowisata Bhumi Merapi (Telkomsel)",
-    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/serba-serbi-agrowisata-bhumi-merapi-yang-harus-kamu-ketahui",
-    "tahun": 2025
-   },
-   {
-    "judul": "Agro Wisata Bhumi Merapi (Orami)",
-    "url": "https://www.orami.co.id/magazine/agro-wisata-bhumi-merapi",
-    "tahun": 2024
-   },
-   {
-    "judul": "Agro Tourism Bhumi Merapi, jam dan ulasan (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/734879",
-    "tahun": 2026
-   },
-   {
-    "judul": "Bhumi Merapi (Rumah123)",
-    "url": "https://www.rumah123.com/explore/kab-sleman/bhumi-merapi/",
-    "tahun": null
-   },
-   {
-    "judul": "Aktivitas Gunung Merapi Masih Tinggi, Wisatawan Libur Nataru Diminta Waspada (Suara.com)",
-    "url": "https://www.suara.com/news/2026/12/26/082630/aktivitas-gunung-merapi-masih-tinggi-wisatawan-libur-nataru-diminta-waspada",
-    "tahun": 2026
-   },
-   {
-    "judul": "Merapi 14 Kali Semburkan Awan Panas Selama 3 Hari, Status Siaga (CNN Indonesia)",
-    "url": "https://www.cnnindonesia.com/nasional/20261221125131-20-1441331/merapi-14-kali-semburkan-awan-panas-selama-3-hari-status-siaga",
-    "tahun": 2026
-   },
-   {
-    "judul": "Nataru 2026, Dishub Sleman Petakan 15 Titik Macet (TIMES Indonesia)",
-    "url": "https://timesindonesia.co.id/peristiwa-daerah/621806/nataru-2026-dishub-sleman-petakan-15-titik-macet-dan-siapkan-6-jalur-alternatif",
-    "tahun": 2026
-   }
-  ]
- },
- {
   "urutan": 9,
   "slug": "obelix-hills",
   "pendek": "Obelix Hills",
   "nama": "Obelix Hills",
   "wilayah": "Sleman",
   "alamat": "Klumprit 1 dan 2, Wukirharjo, Prambanan, Sleman",
-  "km": 32.4,
-  "menit": 40,
+  "km": 22.7,
+  "menit": 30,
   "retribusi": "Rp25–30 ribu",
   "lat": -7.80665,
   "lon": 110.5198,
   "x": 269.8,
   "y": 51.7,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,35.1 107.5,34.4 107.5,33.2 109.5,32.3 118.9,34.7 123.1,32.8 123.3,31.9 126.2,33.6 128.5,33.0 128.6,32.1 131.9,32.2 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 197.0,28.5 216.2,18.1 218.5,15.6 226.1,25.1 229.0,17.9 231.0,17.6 232.8,21.6 238.2,21.9 245.5,28.6 259.5,28.4 264.4,30.2 267.1,32.4 268.7,35.5 268.2,37.9 271.0,40.6 271.4,42.9 270.5,44.7 271.9,51.0 271.7,52.1 269.9,51.6",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto, Jalan Laksda Adisucipto, Jalan Jogja - Solo, Jalan Opak Raya, Lintas Bokoharjo-Gayamharjo, Jalan Candi Ijo.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Obelix+Hills%2C+Sleman",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 196.9,28.5 216.2,18.1 218.5,15.6 226.1,25.1 229.0,17.9 231.0,17.6 232.8,21.6 238.2,21.9 245.5,28.6 259.5,28.4 264.4,30.2 267.1,32.4 268.7,35.5 268.2,37.9 271.0,40.6 271.4,42.9 270.5,44.7 271.9,51.0 271.7,52.1 269.9,51.6",
+  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Jogja - Solo, Jalan Opak Raya, Lintas Bokoharjo-Gayamharjo, Jalan Candi Ijo.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Obelix+Hills%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Obelix%20Hills%20Sleman",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
@@ -1047,16 +1047,16 @@
   "nama": "Suraloka Interactive Zoo",
   "wilayah": "Sleman",
   "alamat": "Jalan Boyong No. 97, Kaliurang, Hargobinangun, Pakem, Sleman",
-  "km": 34,
-  "menit": 35,
+  "km": 23,
+  "menit": 25,
   "retribusi": "± Rp30–35 ribu",
   "lat": -7.60746,
   "lon": 110.4211,
   "x": 171.1,
   "y": -147.5,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 94.2,-10.7 96.3,-11.1 115.8,-4.6 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-130.0 176.7,-142.3 176.2,-145.2 177.5,-146.5 177.4,-147.3 171.1,-147.3",
-  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Suraloka+Interactive+Zoo%2C+Sleman",
+  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-130.0 176.7,-142.3 176.2,-145.2 177.5,-146.5 177.4,-147.3 171.1,-147.3",
+  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Suraloka+Interactive+Zoo%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Suraloka%20Interactive%20Zoo%20Sleman",
   "jenis": "Kebun binatang dan satwa",
   "tutup": null,
@@ -1156,16 +1156,16 @@
   "nama": "The Lost World Castle",
   "wilayah": "Sleman",
   "alamat": "Jl. Petung Merapi, Petung, Kepuharjo, Cangkringan, Sleman",
-  "km": 36.7,
-  "menit": 40,
+  "km": 25.7,
+  "menit": 30,
   "retribusi": "± Rp25–35 ribu",
   "lat": -7.6038,
   "lon": 110.45125,
   "x": 201.3,
   "y": -151.2,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 94.2,-10.7 96.3,-11.1 115.8,-4.6 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.5,-130.6 177.0,-131.6 178.7,-130.1 183.6,-129.0 183.3,-133.3 185.9,-147.5 190.1,-147.3 195.6,-152.7 201.4,-151.1",
-  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang, Jalan Raya Merapi Golf.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=The+Lost+World+Castle%2C+Sleman",
+  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.5,-130.6 177.0,-131.6 178.7,-130.1 183.6,-129.0 183.3,-133.3 185.9,-147.5 190.1,-147.3 195.6,-152.7 201.4,-151.1",
+  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang, Jalan Raya Merapi Golf.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=The+Lost+World+Castle%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=The%20Lost%20World%20Castle%20Sleman",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
@@ -1276,16 +1276,16 @@
   "nama": "Obelix Sea View",
   "wilayah": "Gunungkidul",
   "alamat": "Jalan Paralayang, Giricahyo, Purwosari, Gunungkidul",
-  "km": 37.7,
-  "menit": 40,
+  "km": 34.5,
+  "menit": 35,
   "retribusi": "Rp30–50 ribu",
   "lat": -8.02181,
   "lon": 110.34195,
   "x": 91.9,
   "y": 266.8,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 104.2,72.7 103.1,79.7 100.8,83.6 96.8,86.8 93.0,94.5 90.3,106.3 83.7,124.6 97.1,128.1 96.3,132.7 97.4,134.9 94.6,152.8 102.1,154.8 100.5,172.6 79.8,190.6 70.5,209.8 65.4,232.6 65.2,245.2 70.8,259.0 78.3,266.3 85.9,268.1 87.1,267.9 88.5,265.4 89.8,267.4 92.0,266.8",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Bantul, Jalan Tentara Pelajar, Jalan Parangtritis. Rute ini naik lewat tanjakan Paralayang yang curam. Tanyakan jalur yang boleh dipakai selama Nataru.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Obelix+Sea+View%2C+Gunungkidul",
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 99.5,56.9 106.1,58.1 103.3,79.3 100.8,83.6 96.8,86.8 93.1,94.3 90.3,106.3 83.7,124.6 97.1,128.1 96.3,132.7 97.4,134.9 94.6,152.8 102.1,154.8 100.5,172.7 79.8,190.6 70.5,209.8 65.4,232.2 65.2,245.2 70.8,259.0 78.3,266.3 85.9,268.1 87.1,267.9 88.5,265.4 89.8,267.4 92.0,266.8",
+  "rute": "Jalan utama yang dilalui: Jalan Tentara Pelajar, Jalan Haji Oemar Said Cokroaminoto, Jalan Bantul, Jalan Parangtritis. Rute ini naik lewat tanjakan Paralayang yang curam. Tanyakan jalur yang boleh dipakai selama Nataru.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Obelix+Sea+View%2C+Gunungkidul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Obelix%20Sea%20View%20Gunungkidul",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
@@ -1413,16 +1413,16 @@
   "nama": "HeHa Ocean View",
   "wilayah": "Gunungkidul",
   "alamat": "Bolang, Girikarto, Panggang, Gunungkidul",
-  "km": 52.1,
+  "km": 47.5,
   "menit": 55,
   "retribusi": "± Rp20–30 ribu",
   "lat": -8.10443,
   "lon": 110.46048,
   "x": 210.5,
   "y": 349.4,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 128.8,163.4 126.7,164.6 123.4,170.4 124.6,191.2 128.9,196.8 135.3,197.4 136.7,199.1 141.4,196.9 146.2,197.6 146.2,201.6 146.8,201.8 147.8,199.4 152.3,202.4 159.2,211.7 159.1,215.8 163.2,217.0 164.3,221.1 166.0,222.6 168.5,228.7 167.6,231.2 167.2,241.2 168.8,248.9 168.4,251.1 170.4,255.3 169.9,260.5 171.4,260.9 172.8,265.3 175.0,267.1 175.0,268.1 176.9,268.6 178.6,272.2 182.6,275.4 184.4,280.6 188.2,279.2 199.5,283.6 206.3,282.6 205.7,286.4 206.3,287.3 204.5,290.2 205.8,294.3 204.3,295.2 207.3,299.5 208.3,304.5 207.3,307.5 205.8,308.6 205.0,314.2 204.1,314.4 203.1,316.5 200.9,316.3 200.9,317.7 202.0,318.2 204.6,326.2 207.6,328.5 210.1,332.2 209.5,340.1 212.3,342.9 212.9,345.2 213.1,349.1 211.3,348.7",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Imogiri Siluk Panggang, Jalan Panggang, Jalan Lintas Selatan, Jalan Pantai Gesing.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=HeHa+Ocean+View%2C+Gunungkidul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.7,42.6 130.2,43.3 130.0,46.8 128.7,46.7 126.2,60.8 123.2,60.4 124.5,90.4 124.5,125.9 122.6,145.9 122.8,158.6 128.8,163.4 126.7,164.6 123.4,170.4 124.5,191.0 128.9,196.8 135.3,197.4 136.7,199.1 141.4,196.9 146.2,197.6 146.2,201.6 146.8,201.8 147.8,199.4 152.3,202.4 159.2,211.7 159.1,215.8 163.2,217.0 164.3,221.1 166.0,222.6 168.5,228.7 167.6,231.2 167.2,241.2 168.8,248.9 168.4,251.1 170.4,255.3 169.9,260.5 171.4,260.9 172.8,265.3 175.0,267.1 175.0,268.1 176.9,268.6 178.6,272.2 182.6,275.4 184.4,280.6 188.2,279.2 199.5,283.6 206.3,282.6 205.7,286.4 206.3,287.3 204.5,290.2 205.8,294.3 204.3,295.2 207.3,299.5 208.3,304.5 207.3,307.5 205.8,308.6 205.0,314.2 204.1,314.4 203.1,316.5 200.9,316.3 200.9,317.7 202.0,318.2 204.6,326.2 207.6,328.5 210.1,332.2 209.5,340.1 212.3,342.9 212.9,345.2 213.1,349.1 211.3,348.7",
+  "rute": "Jalan utama yang dilalui: Jalan Taman Siswa, Jalan Imogiri Barat, Jalan Imogiri Siluk Panggang, Jalan Panggang, Jalan Lintas Selatan, Jalan Pantai Gesing.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=HeHa+Ocean+View%2C+Gunungkidul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=HeHa%20Ocean%20View%20Gunungkidul",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,

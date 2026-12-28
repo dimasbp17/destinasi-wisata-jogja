@@ -1,12 +1,12 @@
 import L from 'leaflet'
 import { useEffect, useRef } from 'react'
 import type { Destinasi } from '../data'
-import type { Titik } from '../data/osrm'
+import { namaBawaan, type Titik } from '../data/osrm'
 import { buatPeta } from './petaDasar'
 
 type Props = {
   mulai: Titik
-  /** `true` kalau titik berangkatnya bawaan, yang posisinya disamarkan. */
+  /** `true` kalau titik berangkatnya bawaan. */
   bawaan: boolean
   tempat: Destinasi[]
   garis: Titik[]
@@ -42,14 +42,13 @@ export default function PetaRencana({ mulai, bawaan, tempat, garis }: Props) {
     const p = peta.current!
     const g = grup.current!.clearLayers()
     const di = (t: Titik): L.LatLngTuple => [t.lat, t.lon]
-    p.setMaxZoom(bawaan ? 13 : 18)
     L.polyline(garis.map(di), { className: 'stroke-aksen', weight: 4, opacity: 0.8, interactive: false }).addTo(g)
     L.marker(di(mulai), {
       icon: ikon('<span class="block size-full rounded-full border-3 border-white bg-tinta"></span>', 20),
       interactive: false,
       keyboard: false,
     })
-      .bindTooltip(bawaan ? 'Rewulu Kulon' : 'Titik berangkat', { permanent: true, direction: 'top', offset: [0, -8], className: 'font-sans font-bold' })
+      .bindTooltip(bawaan ? namaBawaan : 'Titik berangkat', { permanent: true, direction: 'top', offset: [0, -8], className: 'font-sans font-bold' })
       .addTo(g)
     tempat.forEach((d, i) =>
       L.marker(di(d), {

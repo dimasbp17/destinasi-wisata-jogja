@@ -1,6 +1,6 @@
 import { useId, useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { keSvg, type Rute } from '../data/osrm'
+import { keSvg, namaBawaan, titikBawaan, type Rute } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 import { formatKm, sebutan, tautan, type Destinasi, type Kategori } from '../data'
@@ -79,7 +79,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
   const id = useId()
   const [aktif, setAktif] = useState<string>()
   const { titik, asal } = useBerangkat()
-  const mulai = titik ? keSvg(titik) : { x: 50, y: 30 }
+  const mulai = keSvg(titik ?? titikBawaan)
   const dasar = bidang[kategori ?? 'semua']
   const garis = titik && terpilih && typeof hasilRute === 'object' ? hasilRute?.jalur : undefined
   const titikJalur = (garis?.split(' ') ?? []).map((t) => {
@@ -184,7 +184,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
           paintOrder="stroke"
           className={`fill-tinta font-bold ${terpilih ? 'stroke-white' : 'stroke-kabut'}`}
         >
-          {titik ? 'Titik berangkat' : 'Rewulu Kulon'}
+          {titik ? 'Titik berangkat' : namaBawaan}
         </text>
         {terpilih && (
           <g className="fill-aksen">

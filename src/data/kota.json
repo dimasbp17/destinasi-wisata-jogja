@@ -1,320 +1,91 @@
 [
  {
   "urutan": 1,
-  "slug": "masjid-gedhe-kauman",
-  "pendek": "Masjid Gedhe",
-  "nama": "Masjid Gedhe Kauman",
+  "slug": "tugu-jogja",
+  "pendek": "Tugu Jogja",
+  "nama": "Tugu Yogyakarta (Tugu Pal Putih)",
   "wilayah": "Kota Yogyakarta",
-  "alamat": "Sebelah barat Alun-Alun Utara, Kauman, Ngupasan, Gondomanan, Kota Yogyakarta",
-  "km": 8.5,
-  "menit": 10,
-  "retribusi": "Belum pasti",
-  "lat": -7.80382,
-  "lon": 110.36239,
-  "x": 112.4,
-  "y": 48.8,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.0,44.7 111.0,46.2 110.5,49.5 112.3,49.6",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan R.E. Martadinata.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Masjid+Gedhe+Kauman%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Masjid%20Gedhe%20Kauman%20Kota%20Yogyakarta",
-  "jenis": "Makam dan masjid",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Halaman depannya luas.",
-  "deskripsi": "Masjid Gedhe Kauman adalah masjid utama Kesultanan Yogyakarta. Masjid ini dibangun pada 29 Mei 1773 oleh Sultan Hamengku Buwono I bersama Kyai Faqih Ibrahim Diponingrat, dengan arsitek Kyai Wiryokusumo. Atapnya bersusun tiga khas Jawa dan tidak punya menara. Di halamannya ada dua pagongan, tempat gamelan saat Sekaten.",
-  "kelebihan": [
-   "Bangunan Jawa kuno yang masih dipakai",
-   "Dekat Keraton dan Alun-Alun Utara",
-   "Bisa sekalian salat"
-  ],
-  "kekurangan": [
-   "Aturan kunjungan wisatawan belum ditemukan",
-   "Parkir mobil di masjid belum jelas"
-  ],
-  "aktivitas": [
-   "Salat",
-   "Melihat arsitektur masjid dan serambi",
-   "Berfoto dari halaman"
-  ],
-  "fasilitas": [
-   "Serambi",
-   "Tempat wudu"
-  ],
-  "tiket": "Tidak ditemukan sumber yang menyebut tiket masuk. Belum pasti apakah wisatawan diminta mengisi donasi.",
-  "parkir": "Parkir mobil di masjid tidak ditemukan sumbernya. OpenStreetMap mencatat Parkir Wisata Kraton di selatan masjid. Parkir resmi di sekitarnya antara lain Sor Pelem di Jalan Ahmad Dahlan (50 mobil), Senopati (200 mobil), dan Ngabean (80 mobil). Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Belum pasti. Jam kunjungan wisatawan tidak ditemukan. Hindari berkunjung saat salat berjamaah dan salat Jumat.",
-  "akses": null,
-  "kabar": "Tidak ditemukan kabar penutupan atau renovasi terbaru, tetapi itu bukan jaminan. Kawasan Titik Nol di dekatnya macet saat libur dan bisa ditutup sewaktu-waktu pada malam Tahun Baru (Joglosemar, Desember 2026).",
-  "keamanan": "Ini tempat ibadah, jadi jaga suara dan jangan memotret orang yang sedang salat.",
-  "tips": [
-   "Pakai baju sopan dan lepas alas kaki sebelum masuk serambi.",
-   "Minta izin pengurus sebelum masuk ke ruang salat untuk melihat-lihat.",
-   "Gabungkan dengan Keraton atau Museum Sonobudoyo."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir belum pasti",
-   "jalan": "Jalan kota beraspal. Sekitar Titik Nol dan Alun-Alun Utara padat saat libur.",
-   "parkiran": "Parkir di masjid belum jelas. Pakai Parkir Wisata Kraton atau Senopati.",
-   "jalanKaki": "Dari Parkir Wisata Kraton sekitar 400 meter, dari Senopati sekitar 850 meter, dan dari Ngabean sekitar 1 km (hitungan rute OpenStreetMap).",
-   "singkat": "Parkir di dekat Keraton",
-   "saran": "Parkir sekali di dekat Keraton, lalu jalan kaki ke masjid dan tempat lain di sekitarnya."
-  },
-  "foto": [
-   {
-    "file": "kota-masjid-gedhe-kauman-1",
-    "judul": "Jogja - Mesjid Gedhe Kauman Karaton Ngayogyakarta Hadiningrat (2025) - img 13",
-    "pembuat": "Chainwit.",
-    "lisensi": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Jogja_-_Mesjid_Gedhe_Kauman_Karaton_Ngayogyakarta_Hadiningrat_(2025)_-_img_13.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   },
-   {
-    "file": "kota-masjid-gedhe-kauman-2",
-    "judul": "Masjid Gedhe Kauman 2022 - serambi area",
-    "pembuat": "Aisha Tanduk",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Masjid_Gedhe_Kauman_2022_-_serambi_area.jpg",
-    "lebar": 1280,
-    "tinggi": 720
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Masjid Gedhe Kauman (Wikipedia bahasa Indonesia)",
-    "url": "https://id.wikipedia.org/wiki/Masjid_Gedhe_Kauman",
-    "tahun": null
-   },
-   {
-    "judul": "Kauman Great Mosque (Wikipedia bahasa Inggris)",
-    "url": "https://en.wikipedia.org/wiki/Kauman_Great_Mosque",
-    "tahun": null
-   },
-   {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   },
-   {
-    "judul": "Malioboro Tanpa Car Free Night, Penutupan Jalan Malam Tahun Baru Bersifat Situasional (Joglosemar)",
-    "url": "https://joglosemar.co/malioboro-tanpa-car-free-night-penutupan-situasional/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta dan rute jalan kaki OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 2,
-  "slug": "tamansari",
-  "pendek": "Tamansari",
-  "nama": "Taman Sari Yogyakarta",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jl. Taman, Patehan, Kraton, Kota Yogyakarta",
-  "km": 8.6,
-  "menit": 10,
-  "retribusi": "± Rp15.000",
-  "lat": -7.81003,
-  "lon": 110.35915,
-  "x": 109.1,
-  "y": 55,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 100.4,52.8 108.0,53.7 107.9,54.8",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Taman+Sari+Yogyakarta%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Taman%20Sari%20Yogyakarta%20Kota%20Yogyakarta",
-  "jenis": "Bangunan dan situs bersejarah",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Di dalam kompleks ada tangga dan lorong bawah tanah, jadi siapkan gendongan untuk balita.",
-  "deskripsi": "Taman Sari adalah bekas taman istana Keraton Yogyakarta. Taman ini dibangun pada masa Sultan Hamengku Buwono I, tahun 1758-1765. Bagian yang terkenal adalah kolam pemandian Umbul Pasiraman dan Sumur Gumuling, masjid bawah tanah yang bentuknya melingkar. Dulu luasnya lebih dari 12 hektare, tetapi yang masih bisa dilihat sekarang hanya sebagian.",
-  "kelebihan": [
-   "Bangunannya unik, ada kolam dan masjid bawah tanah",
-   "Tiketnya murah",
-   "Dekat dengan Keraton dan Alun-Alun Kidul"
-  ],
-  "kekurangan": [
-   "Tutup sore, sekitar pukul 15.00",
-   "Parkir mobil dan tarifnya belum jelas",
-   "Kantong parkir resmi terdekat yang tercatat cukup jauh untuk jalan kaki"
-  ],
-  "aktivitas": [
-   "Melihat kolam pemandian Umbul Pasiraman",
-   "Masuk ke Sumur Gumuling",
-   "Melihat ukiran di gapura",
-   "Berfoto di bangunan tua"
-  ],
-  "fasilitas": [
-   "Loket tiket",
-   "Paket foto berbayar"
-  ],
-  "tiket": "Dewasa Rp15.000, anak 2-12 tahun Rp10.000. Wisatawan asing dewasa Rp25.000, anak Rp20.000 (detik, Desember 2023, mengutip Instagram Taman Sari). Harga resmi Desember 2026 tidak ditemukan.",
-  "parkir": "Lokasi dan daya tampung parkir mobil di dekat gerbang tidak ditemukan sumber resminya. Cadangannya parkir resmi Ngabean di Jalan Wahid Hasyim, muat 80 mobil. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Setiap hari 09.00-15.00 (detik, 2023). Jam khusus Nataru 2026/2027 tidak ditemukan.",
-  "akses": null,
-  "kabar": "Tidak ditemukan kabar penutupan atau renovasi, tetapi itu bukan jaminan buka. Tidak ditemukan pengumuman untuk 1 Januari 2027.",
-  "keamanan": "Awasi anak di dekat kolam dan tangga. Jangan memanjat bangunan tua.",
-  "tips": [
-   "Datang saat baru buka supaya tidak terlalu ramai.",
-   "Siapkan uang tunai pas.",
-   "Cek akun Instagram Taman Sari untuk jam dan harga terbaru.",
-   "Bisa digabung dengan Alun-Alun Kidul, sekitar 700 meter jalan kaki."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir belum pasti",
-   "jalan": "Jalan kota beraspal. Lebar jalan di sekitar gerbang belum ditemukan sumbernya.",
-   "parkiran": "Parkir dekat gerbang belum jelas. Cadangannya Ngabean, 80 mobil.",
-   "jalanKaki": "Dari parkir Ngabean sekitar 1,6 km ke gerbang (hitungan rute OpenStreetMap).",
-   "singkat": "Bisa, parkir belum pasti",
-   "saran": "Datang sebelum pukul 09.00. Kalau penuh, parkir di Ngabean lalu naik becak atau ojek."
-  },
-  "foto": [
-   {
-    "file": "kota-tamansari-1",
-    "judul": "Taman Sari Water Castle, Yogyakarta, 20220818 1045 8990",
-    "pembuat": "Jakub Hałun",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Taman_Sari_Water_Castle,_Yogyakarta,_20220818_1045_8990.jpg",
-    "lebar": 1280,
-    "tinggi": 854
-   },
-   {
-    "file": "kota-tamansari-2",
-    "judul": "Eastern face of west gate, Taman Sari, Yogyakarta, 2014-04-24 (from 19 images)",
-    "pembuat": "Crisco 1492",
-    "lisensi": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Eastern_face_of_west_gate,_Taman_Sari,_Yogyakarta,_2014-04-24_(from_19_images).jpg",
-    "lebar": 1280,
-    "tinggi": 985
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Harga Tiket Masuk Taman Sari Yogyakarta dan Daya Tariknya (detikJogja)",
-    "url": "https://www.detik.com/jogja/plesir/d-7091026/harga-tiket-masuk-taman-sari-yogyakarta-dan-daya-tariknya",
-    "tahun": 2023
-   },
-   {
-    "judul": "Taman Sari Yogyakarta (Wikipedia bahasa Indonesia)",
-    "url": "https://id.wikipedia.org/wiki/Taman_Sari_Yogyakarta",
-    "tahun": null
-   },
-   {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta dan rute jalan kaki OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 3,
-  "slug": "titik-nol",
-  "pendek": "Titik Nol",
-  "nama": "Titik Nol Kilometer Yogyakarta",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Simpang Jl. Pangurakan, Jl. Ahmad Dahlan, dan Jl. Panembahan Senopati, Gondomanan, Kota Yogyakarta",
-  "km": 9.1,
-  "menit": 10,
+  "alamat": "Perempatan Jl. Jenderal Sudirman dan Jl. Margo Utomo, Kota Yogyakarta",
+  "km": 0,
+  "menit": 0,
   "retribusi": "Gratis",
-  "lat": -7.80137,
-  "lon": 110.36475,
-  "x": 114.8,
-  "y": 46.4,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 112.0,46.3 112.1,42.8 113.0,42.8 113.4,44.2 115.0,44.5 114.8,46.4",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan R.E. Martadinata.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Titik+Nol+Kilometer+Yogyakarta%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Titik%20Nol%20Kilometer%20Yogyakarta%20Kota%20Yogyakarta",
+  "lat": -7.78291,
+  "lon": 110.36707,
+  "x": 117.1,
+  "y": 27.9,
+  "jalur": "117.1,27.9 117.0,27.8",
+  "rute": "Jarak di web ini dihitung dari sini.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Tugu%20Yogyakarta%20(Tugu%20Pal%20Putih)%20Kota%20Yogyakarta",
   "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
-  "ramah": "Belum ditemukan sumber khusus soal stroller dan kursi roda. Kawasannya sangat ramai saat libur.",
-  "deskripsi": "Titik Nol adalah persimpangan di ujung selatan kawasan Malioboro. Di sekelilingnya ada bangunan lama seperti Kantor Pos, Bank Indonesia, dan gedung BNI 1946. Dari sini dekat ke Benteng Vredeburg, Museum Sonobudoyo, Pasar Beringharjo, dan Alun-Alun Utara.",
+  "ramah": "Belum ditemukan sumber soal kursi roda. Tugu berada di tengah perempatan, jadi balita harus digandeng.",
+  "deskripsi": "Tugu Jogja adalah lambang Kota Yogyakarta. Letaknya di tengah perempatan, di garis lurus antara Keraton dan Gunung Merapi. Tugu pertama dibangun tahun 1755 dan bernama Tugu Golong Gilig. Tugu itu roboh karena gempa 10 Juni 1867, lalu diganti dengan bentuk yang sekarang.",
   "kelebihan": [
    "Gratis",
-   "Dekat banyak tempat wisata lain",
-   "Dekat parkir Senopati"
+   "Bisa dilihat siang dan malam",
+   "Tidak butuh waktu lama"
   ],
   "kekurangan": [
-   "Sangat ramai saat libur dan malam hari",
-   "Lalu lintasnya padat",
-   "Menjadi pusat keramaian malam Tahun Baru"
+   "Berada di tengah perempatan yang ramai",
+   "Tidak ada tempat parkir khusus pengunjung yang jelas",
+   "Menjadi titik kumpul saat malam Tahun Baru"
   ],
   "aktivitas": [
-   "Melihat bangunan peninggalan Belanda",
-   "Berfoto",
-   "Jalan kaki ke Malioboro atau Alun-Alun Utara"
+   "Berfoto dari trotoar",
+   "Jalan kaki malam di sekitar tugu"
   ],
-  "fasilitas": [
-   "Parkir resmi Senopati di dekatnya"
-  ],
-  "tiket": "Ruang terbuka di persimpangan jalan, tidak ditemukan sumber yang menyebut tiket masuk.",
-  "parkir": "Parkir resmi terdekat ada di Jalan Panembahan Senopati, muat 200 mobil. Sejak 14 Maret 2026 bus pariwisata tidak boleh masuk Senopati, tetapi mobil pribadi tetap boleh (Times Indonesia). Cadangannya Ngabean, 80 mobil. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Ruang terbuka, bisa didatangi kapan saja.",
+  "fasilitas": [],
+  "tiket": "Tugu berada di ruang jalan umum, tidak ditemukan sumber yang menyebut tiket masuk.",
+  "parkir": "Dalam daftar parkir resmi ada Jalan Margo Utomo dekat Grand Zuri (50 mobil), eks Trio PLN di Jalan Margo Utomo (300 mobil), dan Parkiran Komando di Jalan Sudirman (60 mobil). OpenStreetMap juga mencatat satu parkir berbayar sekitar 160 meter di timur tugu. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Berada di jalan umum, bisa dilihat kapan saja.",
   "akses": null,
-  "kabar": "Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Polisi menyebut Titik Nol dan Tugu sebagai pusat keramaian. Selama libur, arus ke Malioboro juga bisa dialihkan mulai pukul 17.00 (detik, 20 Desember 2026).",
-  "keamanan": "Menyeberang lewat tempat penyeberangan dan gandeng anak. Saat ramai, jaga barang bawaan.",
+  "kabar": "Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Di kawasan Tugu, penutupan bisa dimulai dari Gondolayu.",
+  "keamanan": "Lalu lintas ramai dari empat arah. Berfoto dari trotoar, jangan berdiri di badan jalan.",
   "tips": [
-   "Parkir di Senopati, lalu kunjungi Vredeburg dan Beringharjo sekalian.",
-   "Datang pagi supaya lebih sepi.",
-   "Pada malam Tahun Baru, tinggalkan mobil di penginapan."
+   "Datang pagi buta atau larut malam supaya jalan lebih sepi.",
+   "Jangan berhenti di perempatan untuk menurunkan penumpang.",
+   "Bisa dilanjutkan ke Malioboro, tetapi jaraknya cukup jauh untuk jalan kaki dengan anak kecil."
   ],
   "mobil": {
-   "level": "bisa",
-   "status": "Bisa, macet saat libur",
-   "jalan": "Jalan kota beraspal. Padat saat libur dan bisa ditutup pada malam Tahun Baru.",
-   "parkiran": "Parkir resmi Senopati, 200 mobil. Cadangannya Ngabean, 80 mobil.",
-   "jalanKaki": "Dari parkir Senopati sekitar 300 meter. Dari Ngabean sekitar 1,1 km (hitungan rute OpenStreetMap).",
-   "singkat": "Parkir di Senopati, macet saat libur",
-   "saran": "Langsung menuju parkir Senopati dan datang pagi."
+   "level": "hati",
+   "status": "Bisa, parkir agak jauh",
+   "jalan": "Jalan kota beraspal dan ramai. Bisa ditutup pada malam Tahun Baru.",
+   "parkiran": "Tidak ada parkir di tugu. Pakai parkir resmi di Jalan Margo Utomo atau Jalan Sudirman.",
+   "jalanKaki": "Parkir berbayar terdekat di OpenStreetMap sekitar 160 meter garis lurus. Jarak dari parkir resmi belum ditemukan.",
+   "singkat": "Parkir di jalan sekitar tugu",
+   "saran": "Parkir dulu di Margo Utomo atau Sudirman, lalu jalan kaki ke tugu."
   },
   "foto": [
    {
-    "file": "kota-titik-nol-1",
-    "judul": "BNI KM 0 Yogyakarta",
-    "pembuat": "Aqilla Rahmi",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:BNI_KM_0_Yogyakarta.jpg",
-    "lebar": 1280,
-    "tinggi": 720
-   },
-   {
-    "file": "kota-titik-nol-2",
-    "judul": "Gedung Bank BNI 1946 Yogyakarta",
-    "pembuat": "Fandy Aprianto Rohman",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Gedung_Bank_BNI_1946_Yogyakarta.jpg",
+    "file": "kota-tugu-jogja-1",
+    "judul": "Jogja - Tugu Monument (2025) - img 06",
+    "pembuat": "Chainwit.",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jogja_-_Tugu_Monument_(2025)_-_img_06.jpg",
     "lebar": 1280,
     "tinggi": 960
+   },
+   {
+    "file": "kota-tugu-jogja-2",
+    "judul": "Yogyakarta Indonesia Tugu-Yogyakarta-02",
+    "pembuat": "CEphoto, Uwe Aranas",
+    "lisensi": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg",
+    "lebar": 1280,
+    "tinggi": 761
    }
   ],
   "sumber": [
    {
-    "judul": "Titik Nol Kilometer Yogyakarta (Wikipedia bahasa Indonesia)",
-    "url": "https://id.wikipedia.org/wiki/Titik_Nol_Kilometer_Yogyakarta",
+    "judul": "Tugu Yogyakarta (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Tugu_Yogyakarta",
     "tahun": null
    },
    {
     "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
     "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   },
-   {
-    "judul": "Mulai 14 Maret 2026, Bus Pariwisata Dilarang Masuk TKP Senopati Yogyakarta (Times Indonesia)",
-    "url": "https://timesindonesia.co.id/peristiwa-daerah/582440/mulai-14-maret-2026-bus-pariwisata-dilarang-masuk-tkp-senopati-yogyakarta",
-    "tahun": 2026
-   },
-   {
-    "judul": "Lalu Lintas Arah Malioboro Macet Sore Ini (detikJogja)",
-    "url": "https://www.detik.com/jogja/berita/d-8806363/lalu-lintas-arah-malioboro-macet-sore-ini",
     "tahun": 2026
    },
    {
@@ -328,264 +99,29 @@
     "tahun": 2026
    },
    {
-    "judul": "Peta dan rute jalan kaki OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
+    "judul": "Peta sekitar Tugu (OpenStreetMap)",
+    "url": "https://www.openstreetmap.org/#map=18/-7.7829/110.3671",
     "tahun": 2026
    }
   ]
  },
  {
-  "urutan": 4,
-  "slug": "alun-alun-kidul",
-  "pendek": "Alun-Alun Kidul",
-  "nama": "Alun-Alun Kidul Yogyakarta (Alkid)",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Patehan, Kraton, Kota Yogyakarta",
-  "km": 9.4,
-  "menit": 10,
-  "retribusi": "Gratis",
-  "lat": -7.81184,
-  "lon": 110.3632,
-  "x": 113.2,
-  "y": 56.8,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 111.0,46.2 110.1,53.0 111.0,53.3 110.5,56.9 112.6,56.7",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan R.E. Martadinata.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Alun-Alun+Kidul+Yogyakarta+(Alkid)%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Alun-Alun%20Kidul%20Yogyakarta%20(Alkid)%20Kota%20Yogyakarta",
-  "jenis": "Kawasan dan landmark",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Lapangannya luas untuk anak bermain. Odong-odong bisa dinaiki bersama sampai enam orang. Soal kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Alun-Alun Kidul adalah lapangan di belakang Keraton Yogyakarta. Di tengahnya ada dua pohon beringin besar. Pengunjung biasa bermain masangin, yaitu berjalan melewati celah kedua beringin dengan mata tertutup. Malam hari lebih ramai karena ada odong-odong dan sepeda dengan lampu warna-warni.",
-  "kelebihan": [
-   "Gratis",
-   "Cocok untuk keluarga pada sore dan malam",
-   "Banyak jajanan"
-  ],
-  "kekurangan": [
-   "Siang hari tidak banyak kegiatan",
-   "Tarif parkir dan odong-odong tidak pasti",
-   "Ramai pada malam hari"
-  ],
-  "aktivitas": [
-   "Bermain masangin",
-   "Naik odong-odong atau sepeda tandem",
-   "Makan jagung bakar dan wedang ronde",
-   "Duduk santai di lapangan"
-  ],
-  "fasilitas": [
-   "Sewa odong-odong dan sepeda tandem",
-   "Pedagang makanan"
-  ],
-  "tiket": "Gratis, cukup membayar parkir kalau membawa kendaraan (CNN Indonesia, Maret 2026). Tarif odong-odong 2026 tidak ditemukan. Pada 2017 pernah ada keluhan tarif Rp150.000, dan saat itu belum ada tarif baku (Liputan6).",
-  "parkir": "Ada parkir berbayar, tetapi lokasi, daya tampung, dan tarif resminya tidak ditemukan. Alun-Alun Kidul juga tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, 23 Desember 2026). Patokannya, tarif resmi mobil di tepi jalan kota mulai Rp5.000 untuk 2 jam pertama di kawasan I; kawasan lain bisa lebih murah (detik, 22 Desember 2026).",
-  "jam": "Lapangan terbuka, bisa didatangi kapan saja. Paling ramai sore sampai malam.",
-  "akses": null,
-  "kabar": "Pada September 2026 pemilik food truck mengeluhkan pungutan parkir Rp1 juta per hari dari juru parkir di sini. Keraton menyatakan itu bukan pungutan resmi, dan Gubernur DIY meminta kasusnya diselesaikan (Antara dan Mojok). Kabar khusus Nataru 2026/2027 tidak ditemukan.",
-  "keamanan": "Saat bermain masangin, minta satu orang menemani supaya tidak menabrak. Awasi anak karena banyak odong-odong lewat pada malam hari.",
-  "tips": [
-   "Datang sore supaya sempat bermain masangin sebelum ramai.",
-   "Tanya harga odong-odong dan parkir sebelum setuju.",
-   "Bisa digabung dengan Tamansari, sekitar 700 meter jalan kaki."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, tarif parkir belum pasti",
-   "jalan": "Jalan kota beraspal. Malam hari ramai odong-odong yang mengitari alun-alun.",
-   "parkiran": "Ada parkir berbayar, tetapi titik dan tarif resminya belum jelas.",
-   "jalanKaki": "Jarak dari tempat parkir belum ditemukan sumbernya.",
-   "singkat": "Bisa, tanya tarif parkir dulu",
-   "saran": "Datang sore, dan pastikan tarif parkir sebelum meninggalkan mobil."
-  },
-  "foto": [
-   {
-    "file": "kota-alun-alun-kidul-1",
-    "judul": "Alun-Alun Kidul Yogyakarta",
-    "pembuat": "Aqilla Rahmi",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Kidul_Yogyakarta.jpg",
-    "lebar": 1280,
-    "tinggi": 720
-   },
-   {
-    "file": "kota-alun-alun-kidul-2",
-    "judul": "Alun Alun Kidul in Yogyakarta",
-    "pembuat": "Christophe95",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Alun_Alun_Kidul_in_Yogyakarta.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Deretan Tempat Wisata di Yogyakarta, Bikin Libur Lebaran Lebih Seru (CNN Indonesia)",
-    "url": "https://www.cnnindonesia.com/gaya-hidup/20260317132840-269-1338999/deretan-tempat-wisata-di-yogyakarta-bikin-libur-lebaran-lebih-seru",
-    "tahun": 2026
-   },
-   {
-    "judul": "South Square, a Charming Backyard of the Yogyakarta Palace (Visiting Jogja)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=18014",
-    "tahun": 2022
-   },
-   {
-    "judul": "Keraton Yogyakarta pastikan food truck di Alkid kantongi izin resmi (Antara)",
-    "url": "https://jogja.antaranews.com/berita/854864/keraton-yogyakarta-pastikan-food-truck-di-alkid-kantongi-izin-resmi",
-    "tahun": 2026
-   },
-   {
-    "judul": "Sri Sultan Geram dengan Jukir Pungli di Alkid: Terlalu! (Mojok)",
-    "url": "https://mojok.co/kilas/pemda-diy-minta-jukir-pungli-di-alkid-segera-ditindak/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Tarif Odong-Odong Rp 150 Ribu, Wisatawan di Jogja Kecewa (Liputan6)",
-    "url": "https://www.liputan6.com/lifestyle/read/2732886/tarif-odong-odong-rp-150-ribu-wisatawan-di-jogja-kecewa",
-    "tahun": 2017
-   },
-   {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   },
-   {
-    "judul": "Daftar Tarif Parkir Jogja 2026 Resmi untuk Motor, Mobil, dan Bus, Berapa? (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8807258/daftar-tarif-parkir-jogja-2026-resmi-untuk-motor-mobil-dan-bus-berapa",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta dan rute jalan kaki OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 5,
-  "slug": "puro-pakualaman",
-  "pendek": "Pakualaman",
-  "nama": "Puro Pakualaman",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jl. Sultan Agung, Purwokinanti, Pakualaman, Kota Yogyakarta",
-  "km": 9.6,
-  "menit": 10,
-  "retribusi": "Belum pasti",
-  "lat": -7.80103,
-  "lon": 110.37619,
-  "x": 126.2,
-  "y": 46,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 119.0,46.5 126.2,46.7 126.2,46.0",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan R.E. Martadinata.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Puro+Pakualaman%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Puro%20Pakualaman%20Kota%20Yogyakarta",
-  "jenis": "Bangunan dan situs bersejarah",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda.",
-  "deskripsi": "Puro Pakualaman adalah istana Kadipaten Pakualaman. Istana ini lebih kecil dari Keraton Yogyakarta dan menghadap ke selatan. Di depannya ada lapangan kecil bernama Alun-Alun Sewandanan. Di bagian timur kompleks ada museum dengan tiga ruang berisi singgasana, keris, senjata, pakaian kebesaran, dan kereta kuda.",
-  "kelebihan": [
-   "Ada museum kecil di dalam kompleks",
-   "Bisa melihat istana Jawa selain Keraton",
-   "Letaknya di luar pusat keramaian Malioboro"
-  ],
-  "kekurangan": [
-   "Jam buka dan tiket terbaru tidak ditemukan",
-   "Museum tutup siang menurut jadwal lama",
-   "Parkir mobil belum jelas"
-  ],
-  "aktivitas": [
-   "Melihat koleksi museum",
-   "Melihat bangunan istana sesuai izin penjaga",
-   "Berjalan di Alun-Alun Sewandanan"
-  ],
-  "fasilitas": [
-   "Museum"
-  ],
-  "tiket": "Belum pasti. Harga tiket atau aturan donasi tidak ditemukan.",
-  "parkir": "Tidak ditemukan sumber tentang tempat parkir mobil, daya tampung, atau tarifnya. Tempat ini tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, Desember 2026).",
-  "jam": "Museum: Senin-Kamis 08.00-13.00, Jumat 08.00-11.00, Sabtu-Minggu 08.00-13.00 (Visiting Jogja, 2020). Jadwal ini sudah lama, dan jadwal 2026 tidak ditemukan.",
-  "akses": null,
-  "kabar": "Tidak ditemukan kabar terbaru soal jam buka, renovasi, atau libur akhir tahun 2026. Pastikan dulu sebelum berangkat. Visiting Jogja (2020) menulis ada upacara ganti penjaga setiap 35 hari, pada Sabtu Kliwon.",
-  "keamanan": "Ini kompleks istana, jadi ikuti arahan penjaga dan jangan masuk ke bagian yang tertutup.",
-  "tips": [
-   "Hubungi pengelola dulu untuk memastikan museum buka.",
-   "Datang pagi karena museum tutup siang.",
-   "Pakai baju sopan."
-  ],
-  "mobil": {
-   "level": "belum",
-   "status": "Belum pasti",
-   "jalan": "Berada di tepi Jalan Sultan Agung, jalan kota beraspal.",
-   "parkiran": "Belum ditemukan sumber soal parkir mobil di istana atau di Alun-Alun Sewandanan.",
-   "jalanKaki": "Belum pasti. Dari parkir resmi Senopati sekitar 1,2 km (hitungan rute OpenStreetMap).",
-   "singkat": "Parkir belum pasti",
-   "saran": "Tanyakan tempat parkir ke penjaga saat tiba. Cadangannya parkir Senopati, lalu naik becak atau ojek."
-  },
-  "foto": [
-   {
-    "file": "kota-puro-pakualaman-1",
-    "judul": "Bangsal Sewatama, a typical Javanese hall used to hold important events for the Pakualaman royal family",
-    "pembuat": "Sam Hidayat",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Bangsal_Sewatama,_a_typical_Javanese_hall_used_to_hold_important_events_for_the_Pakualaman_royal_family.jpg",
-    "lebar": 1280,
-    "tinggi": 720
-   },
-   {
-    "file": "kota-puro-pakualaman-2",
-    "judul": "Bangsal Sewatama Pura Pakualaman",
-    "pembuat": "Fhikri Latifi",
-    "lisensi": "CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Bangsal_Sewatama_Pura_Pakualaman.jpg",
-    "lebar": 1280,
-    "tinggi": 590
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Pura Pakualaman (Wikipedia bahasa Indonesia)",
-    "url": "https://id.wikipedia.org/wiki/Pura_Pakualaman",
-    "tahun": null
-   },
-   {
-    "judul": "Puro Pakualaman Museum, Exploring The Historical Trace (Visiting Jogja)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=17806",
-    "tahun": 2020
-   },
-   {
-    "judul": "Pakualaman Tourism Village (Visiting Jogja)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=16549",
-    "tahun": 2020
-   },
-   {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta dan rute jalan kaki OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 6,
+  "urutan": 2,
   "slug": "pasar-beringharjo",
   "pendek": "Beringharjo",
   "nama": "Pasar Beringharjo",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jl. Margo Mulyo No. 16, Ngupasan, Gondomanan, Kota Yogyakarta",
-  "km": 10,
-  "menit": 10,
+  "km": 3.6,
+  "menit": 5,
   "retribusi": "Gratis",
   "lat": -7.79886,
   "lon": 110.36542,
   "x": 115.4,
   "y": 43.9,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 112.0,46.3 111.3,38.5 115.7,39.0 115.4,44.1",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Pasar+Beringharjo%2C+Kota+Yogyakarta",
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.9,37.8 115.7,39.0 115.4,44.1",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Tentara Rakyat Mataram, Jalan Letnan Jenderal Suprapto, Jalan Kemetiran Kidul, Jalan Dagen.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Pasar+Beringharjo%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Pasar%20Beringharjo%20Kota%20Yogyakarta",
   "jenis": "Pasar",
   "tutup": null,
@@ -712,92 +248,214 @@
   ]
  },
  {
-  "urutan": 7,
-  "slug": "tugu-jogja",
-  "pendek": "Tugu Jogja",
-  "nama": "Tugu Yogyakarta (Tugu Pal Putih)",
+  "urutan": 3,
+  "slug": "puro-pakualaman",
+  "pendek": "Pakualaman",
+  "nama": "Puro Pakualaman",
   "wilayah": "Kota Yogyakarta",
-  "alamat": "Perempatan Jl. Jenderal Sudirman dan Jl. Margo Utomo, Kota Yogyakarta",
-  "km": 10.1,
-  "menit": 10,
-  "retribusi": "Gratis",
-  "lat": -7.78291,
-  "lon": 110.36707,
-  "x": 117.1,
-  "y": 27.9,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.6,46.0 103.9,35.1 107.5,34.4 107.5,33.2 109.6,32.2 110.8,27.8 117.0,27.8",
-  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Haji Oemar Said Cokroaminoto.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Tugu%20Yogyakarta%20(Tugu%20Pal%20Putih)%20Kota%20Yogyakarta",
-  "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
-  "jenis": "Kawasan dan landmark",
+  "alamat": "Jl. Sultan Agung, Purwokinanti, Pakualaman, Kota Yogyakarta",
+  "km": 3.7,
+  "menit": 5,
+  "retribusi": "Belum pasti",
+  "lat": -7.80103,
+  "lon": 110.37619,
+  "x": 126.2,
+  "y": 46,
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.3,32.6 122.9,35.1 124.1,35.6 122.6,42.5 123.1,46.6 126.2,46.7 126.2,46.0",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Suroto, Jalan Hayam Wuruk, Jalan Gajah Mada.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Puro+Pakualaman%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Puro%20Pakualaman%20Kota%20Yogyakarta",
+  "jenis": "Bangunan dan situs bersejarah",
   "tutup": null,
-  "ramah": "Belum ditemukan sumber soal kursi roda. Tugu berada di tengah perempatan, jadi balita harus digandeng.",
-  "deskripsi": "Tugu Jogja adalah lambang Kota Yogyakarta. Letaknya di tengah perempatan, di garis lurus antara Keraton dan Gunung Merapi. Tugu pertama dibangun tahun 1755 dan bernama Tugu Golong Gilig. Tugu itu roboh karena gempa 10 Juni 1867, lalu diganti dengan bentuk yang sekarang.",
+  "peringatan": null,
+  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda.",
+  "deskripsi": "Puro Pakualaman adalah istana Kadipaten Pakualaman. Istana ini lebih kecil dari Keraton Yogyakarta dan menghadap ke selatan. Di depannya ada lapangan kecil bernama Alun-Alun Sewandanan. Di bagian timur kompleks ada museum dengan tiga ruang berisi singgasana, keris, senjata, pakaian kebesaran, dan kereta kuda.",
   "kelebihan": [
-   "Gratis",
-   "Bisa dilihat siang dan malam",
-   "Tidak butuh waktu lama"
+   "Ada museum kecil di dalam kompleks",
+   "Bisa melihat istana Jawa selain Keraton",
+   "Letaknya di luar pusat keramaian Malioboro"
   ],
   "kekurangan": [
-   "Berada di tengah perempatan yang ramai",
-   "Tidak ada tempat parkir khusus pengunjung yang jelas",
-   "Menjadi titik kumpul saat malam Tahun Baru"
+   "Jam buka dan tiket terbaru tidak ditemukan",
+   "Museum tutup siang menurut jadwal lama",
+   "Parkir mobil belum jelas"
   ],
   "aktivitas": [
-   "Berfoto dari trotoar",
-   "Jalan kaki malam di sekitar tugu"
+   "Melihat koleksi museum",
+   "Melihat bangunan istana sesuai izin penjaga",
+   "Berjalan di Alun-Alun Sewandanan"
   ],
-  "fasilitas": [],
-  "tiket": "Tugu berada di ruang jalan umum, tidak ditemukan sumber yang menyebut tiket masuk.",
-  "parkir": "Dalam daftar parkir resmi ada Jalan Margo Utomo dekat Grand Zuri (50 mobil), eks Trio PLN di Jalan Margo Utomo (300 mobil), dan Parkiran Komando di Jalan Sudirman (60 mobil). OpenStreetMap juga mencatat satu parkir berbayar sekitar 160 meter di timur tugu. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Berada di jalan umum, bisa dilihat kapan saja.",
+  "fasilitas": [
+   "Museum"
+  ],
+  "tiket": "Belum pasti. Harga tiket atau aturan donasi tidak ditemukan.",
+  "parkir": "Tidak ditemukan sumber tentang tempat parkir mobil, daya tampung, atau tarifnya. Tempat ini tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, Desember 2026).",
+  "jam": "Museum: Senin-Kamis 08.00-13.00, Jumat 08.00-11.00, Sabtu-Minggu 08.00-13.00 (Visiting Jogja, 2020). Jadwal ini sudah lama, dan jadwal 2026 tidak ditemukan.",
   "akses": null,
-  "kabar": "Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Di kawasan Tugu, penutupan bisa dimulai dari Gondolayu.",
-  "keamanan": "Lalu lintas ramai dari empat arah. Berfoto dari trotoar, jangan berdiri di badan jalan.",
+  "kabar": "Tidak ditemukan kabar terbaru soal jam buka, renovasi, atau libur akhir tahun 2026. Pastikan dulu sebelum berangkat. Visiting Jogja (2020) menulis ada upacara ganti penjaga setiap 35 hari, pada Sabtu Kliwon.",
+  "keamanan": "Ini kompleks istana, jadi ikuti arahan penjaga dan jangan masuk ke bagian yang tertutup.",
   "tips": [
-   "Datang pagi buta atau larut malam supaya jalan lebih sepi.",
-   "Jangan berhenti di perempatan untuk menurunkan penumpang.",
-   "Bisa dilanjutkan ke Malioboro, tetapi jaraknya cukup jauh untuk jalan kaki dengan anak kecil."
+   "Hubungi pengelola dulu untuk memastikan museum buka.",
+   "Datang pagi karena museum tutup siang.",
+   "Pakai baju sopan."
   ],
   "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir agak jauh",
-   "jalan": "Jalan kota beraspal dan ramai. Bisa ditutup pada malam Tahun Baru.",
-   "parkiran": "Tidak ada parkir di tugu. Pakai parkir resmi di Jalan Margo Utomo atau Jalan Sudirman.",
-   "jalanKaki": "Parkir berbayar terdekat di OpenStreetMap sekitar 160 meter garis lurus. Jarak dari parkir resmi belum ditemukan.",
-   "singkat": "Parkir di jalan sekitar tugu",
-   "saran": "Parkir dulu di Margo Utomo atau Sudirman, lalu jalan kaki ke tugu."
+   "level": "belum",
+   "status": "Belum pasti",
+   "jalan": "Berada di tepi Jalan Sultan Agung, jalan kota beraspal.",
+   "parkiran": "Belum ditemukan sumber soal parkir mobil di istana atau di Alun-Alun Sewandanan.",
+   "jalanKaki": "Belum pasti. Dari parkir resmi Senopati sekitar 1,2 km (hitungan rute OpenStreetMap).",
+   "singkat": "Parkir belum pasti",
+   "saran": "Tanyakan tempat parkir ke penjaga saat tiba. Cadangannya parkir Senopati, lalu naik becak atau ojek."
   },
   "foto": [
    {
-    "file": "kota-tugu-jogja-1",
-    "judul": "Jogja - Tugu Monument (2025) - img 06",
-    "pembuat": "Chainwit.",
-    "lisensi": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Jogja_-_Tugu_Monument_(2025)_-_img_06.jpg",
+    "file": "kota-puro-pakualaman-1",
+    "judul": "Bangsal Sewatama, a typical Javanese hall used to hold important events for the Pakualaman royal family",
+    "pembuat": "Sam Hidayat",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bangsal_Sewatama,_a_typical_Javanese_hall_used_to_hold_important_events_for_the_Pakualaman_royal_family.jpg",
     "lebar": 1280,
-    "tinggi": 960
+    "tinggi": 720
    },
    {
-    "file": "kota-tugu-jogja-2",
-    "judul": "Yogyakarta Indonesia Tugu-Yogyakarta-02",
-    "pembuat": "CEphoto, Uwe Aranas",
-    "lisensi": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg",
+    "file": "kota-puro-pakualaman-2",
+    "judul": "Bangsal Sewatama Pura Pakualaman",
+    "pembuat": "Fhikri Latifi",
+    "lisensi": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bangsal_Sewatama_Pura_Pakualaman.jpg",
     "lebar": 1280,
-    "tinggi": 761
+    "tinggi": 590
    }
   ],
   "sumber": [
    {
-    "judul": "Tugu Yogyakarta (Wikipedia bahasa Indonesia)",
-    "url": "https://id.wikipedia.org/wiki/Tugu_Yogyakarta",
+    "judul": "Pura Pakualaman (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Pura_Pakualaman",
+    "tahun": null
+   },
+   {
+    "judul": "Puro Pakualaman Museum, Exploring The Historical Trace (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=17806",
+    "tahun": 2020
+   },
+   {
+    "judul": "Pakualaman Tourism Village (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=16549",
+    "tahun": 2020
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Peta dan rute jalan kaki OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "slug": "titik-nol",
+  "pendek": "Titik Nol",
+  "nama": "Titik Nol Kilometer Yogyakarta",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Simpang Jl. Pangurakan, Jl. Ahmad Dahlan, dan Jl. Panembahan Senopati, Gondomanan, Kota Yogyakarta",
+  "km": 3.8,
+  "menit": 5,
+  "retribusi": "Gratis",
+  "lat": -7.80137,
+  "lon": 110.36475,
+  "x": 114.8,
+  "y": 46.4,
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.9,37.5 115.7,39.0 114.8,46.4",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kemetiran Kidul, Jalan Dagen, Jalan Margo Mulyo.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Titik+Nol+Kilometer+Yogyakarta%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Titik%20Nol%20Kilometer%20Yogyakarta%20Kota%20Yogyakarta",
+  "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
+  "jenis": "Kawasan dan landmark",
+  "tutup": null,
+  "ramah": "Belum ditemukan sumber khusus soal stroller dan kursi roda. Kawasannya sangat ramai saat libur.",
+  "deskripsi": "Titik Nol adalah persimpangan di ujung selatan kawasan Malioboro. Di sekelilingnya ada bangunan lama seperti Kantor Pos, Bank Indonesia, dan gedung BNI 1946. Dari sini dekat ke Benteng Vredeburg, Museum Sonobudoyo, Pasar Beringharjo, dan Alun-Alun Utara.",
+  "kelebihan": [
+   "Gratis",
+   "Dekat banyak tempat wisata lain",
+   "Dekat parkir Senopati"
+  ],
+  "kekurangan": [
+   "Sangat ramai saat libur dan malam hari",
+   "Lalu lintasnya padat",
+   "Menjadi pusat keramaian malam Tahun Baru"
+  ],
+  "aktivitas": [
+   "Melihat bangunan peninggalan Belanda",
+   "Berfoto",
+   "Jalan kaki ke Malioboro atau Alun-Alun Utara"
+  ],
+  "fasilitas": [
+   "Parkir resmi Senopati di dekatnya"
+  ],
+  "tiket": "Ruang terbuka di persimpangan jalan, tidak ditemukan sumber yang menyebut tiket masuk.",
+  "parkir": "Parkir resmi terdekat ada di Jalan Panembahan Senopati, muat 200 mobil. Sejak 14 Maret 2026 bus pariwisata tidak boleh masuk Senopati, tetapi mobil pribadi tetap boleh (Times Indonesia). Cadangannya Ngabean, 80 mobil. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Ruang terbuka, bisa didatangi kapan saja.",
+  "akses": null,
+  "kabar": "Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Polisi menyebut Titik Nol dan Tugu sebagai pusat keramaian. Selama libur, arus ke Malioboro juga bisa dialihkan mulai pukul 17.00 (detik, 20 Desember 2026).",
+  "keamanan": "Menyeberang lewat tempat penyeberangan dan gandeng anak. Saat ramai, jaga barang bawaan.",
+  "tips": [
+   "Parkir di Senopati, lalu kunjungi Vredeburg dan Beringharjo sekalian.",
+   "Datang pagi supaya lebih sepi.",
+   "Pada malam Tahun Baru, tinggalkan mobil di penginapan."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa, macet saat libur",
+   "jalan": "Jalan kota beraspal. Padat saat libur dan bisa ditutup pada malam Tahun Baru.",
+   "parkiran": "Parkir resmi Senopati, 200 mobil. Cadangannya Ngabean, 80 mobil.",
+   "jalanKaki": "Dari parkir Senopati sekitar 300 meter. Dari Ngabean sekitar 1,1 km (hitungan rute OpenStreetMap).",
+   "singkat": "Parkir di Senopati, macet saat libur",
+   "saran": "Langsung menuju parkir Senopati dan datang pagi."
+  },
+  "foto": [
+   {
+    "file": "kota-titik-nol-1",
+    "judul": "BNI KM 0 Yogyakarta",
+    "pembuat": "Aqilla Rahmi",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BNI_KM_0_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   },
+   {
+    "file": "kota-titik-nol-2",
+    "judul": "Gedung Bank BNI 1946 Yogyakarta",
+    "pembuat": "Fandy Aprianto Rohman",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gedung_Bank_BNI_1946_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Titik Nol Kilometer Yogyakarta (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Titik_Nol_Kilometer_Yogyakarta",
     "tahun": null
    },
    {
     "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
     "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Mulai 14 Maret 2026, Bus Pariwisata Dilarang Masuk TKP Senopati Yogyakarta (Times Indonesia)",
+    "url": "https://timesindonesia.co.id/peristiwa-daerah/582440/mulai-14-maret-2026-bus-pariwisata-dilarang-masuk-tkp-senopati-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "Lalu Lintas Arah Malioboro Macet Sore Ini (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-8806363/lalu-lintas-arah-malioboro-macet-sore-ini",
     "tahun": 2026
    },
    {
@@ -811,29 +469,138 @@
     "tahun": 2026
    },
    {
-    "judul": "Peta sekitar Tugu (OpenStreetMap)",
-    "url": "https://www.openstreetmap.org/#map=18/-7.7829/110.3671",
+    "judul": "Peta dan rute jalan kaki OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
     "tahun": 2026
    }
   ]
  },
  {
-  "urutan": 8,
+  "urutan": 5,
+  "slug": "masjid-gedhe-kauman",
+  "pendek": "Masjid Gedhe",
+  "nama": "Masjid Gedhe Kauman",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Sebelah barat Alun-Alun Utara, Kauman, Ngupasan, Gondomanan, Kota Yogyakarta",
+  "km": 4,
+  "menit": 5,
+  "retribusi": "Belum pasti",
+  "lat": -7.80382,
+  "lon": 110.36239,
+  "x": 112.4,
+  "y": 48.8,
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.2,46.1 111.0,46.2 110.5,49.5 112.3,49.6",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Masjid+Gedhe+Kauman%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Masjid%20Gedhe%20Kauman%20Kota%20Yogyakarta",
+  "jenis": "Makam dan masjid",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Halaman depannya luas.",
+  "deskripsi": "Masjid Gedhe Kauman adalah masjid utama Kesultanan Yogyakarta. Masjid ini dibangun pada 29 Mei 1773 oleh Sultan Hamengku Buwono I bersama Kyai Faqih Ibrahim Diponingrat, dengan arsitek Kyai Wiryokusumo. Atapnya bersusun tiga khas Jawa dan tidak punya menara. Di halamannya ada dua pagongan, tempat gamelan saat Sekaten.",
+  "kelebihan": [
+   "Bangunan Jawa kuno yang masih dipakai",
+   "Dekat Keraton dan Alun-Alun Utara",
+   "Bisa sekalian salat"
+  ],
+  "kekurangan": [
+   "Aturan kunjungan wisatawan belum ditemukan",
+   "Parkir mobil di masjid belum jelas"
+  ],
+  "aktivitas": [
+   "Salat",
+   "Melihat arsitektur masjid dan serambi",
+   "Berfoto dari halaman"
+  ],
+  "fasilitas": [
+   "Serambi",
+   "Tempat wudu"
+  ],
+  "tiket": "Tidak ditemukan sumber yang menyebut tiket masuk. Belum pasti apakah wisatawan diminta mengisi donasi.",
+  "parkir": "Parkir mobil di masjid tidak ditemukan sumbernya. OpenStreetMap mencatat Parkir Wisata Kraton di selatan masjid. Parkir resmi di sekitarnya antara lain Sor Pelem di Jalan Ahmad Dahlan (50 mobil), Senopati (200 mobil), dan Ngabean (80 mobil). Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Belum pasti. Jam kunjungan wisatawan tidak ditemukan. Hindari berkunjung saat salat berjamaah dan salat Jumat.",
+  "akses": null,
+  "kabar": "Tidak ditemukan kabar penutupan atau renovasi terbaru, tetapi itu bukan jaminan. Kawasan Titik Nol di dekatnya macet saat libur dan bisa ditutup sewaktu-waktu pada malam Tahun Baru (Joglosemar, Desember 2026).",
+  "keamanan": "Ini tempat ibadah, jadi jaga suara dan jangan memotret orang yang sedang salat.",
+  "tips": [
+   "Pakai baju sopan dan lepas alas kaki sebelum masuk serambi.",
+   "Minta izin pengurus sebelum masuk ke ruang salat untuk melihat-lihat.",
+   "Gabungkan dengan Keraton atau Museum Sonobudoyo."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Jalan kota beraspal. Sekitar Titik Nol dan Alun-Alun Utara padat saat libur.",
+   "parkiran": "Parkir di masjid belum jelas. Pakai Parkir Wisata Kraton atau Senopati.",
+   "jalanKaki": "Dari Parkir Wisata Kraton sekitar 400 meter, dari Senopati sekitar 850 meter, dan dari Ngabean sekitar 1 km (hitungan rute OpenStreetMap).",
+   "singkat": "Parkir di dekat Keraton",
+   "saran": "Parkir sekali di dekat Keraton, lalu jalan kaki ke masjid dan tempat lain di sekitarnya."
+  },
+  "foto": [
+   {
+    "file": "kota-masjid-gedhe-kauman-1",
+    "judul": "Jogja - Mesjid Gedhe Kauman Karaton Ngayogyakarta Hadiningrat (2025) - img 13",
+    "pembuat": "Chainwit.",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jogja_-_Mesjid_Gedhe_Kauman_Karaton_Ngayogyakarta_Hadiningrat_(2025)_-_img_13.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-masjid-gedhe-kauman-2",
+    "judul": "Masjid Gedhe Kauman 2022 - serambi area",
+    "pembuat": "Aisha Tanduk",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Masjid_Gedhe_Kauman_2022_-_serambi_area.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Masjid Gedhe Kauman (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Masjid_Gedhe_Kauman",
+    "tahun": null
+   },
+   {
+    "judul": "Kauman Great Mosque (Wikipedia bahasa Inggris)",
+    "url": "https://en.wikipedia.org/wiki/Kauman_Great_Mosque",
+    "tahun": null
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Malioboro Tanpa Car Free Night, Penutupan Jalan Malam Tahun Baru Bersifat Situasional (Joglosemar)",
+    "url": "https://joglosemar.co/malioboro-tanpa-car-free-night-penutupan-situasional/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Peta dan rute jalan kaki OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 6,
   "slug": "malioboro",
   "pendek": "Malioboro",
   "nama": "Jalan Malioboro",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jl. Malioboro, Kota Yogyakarta",
-  "km": 10.6,
-  "menit": 15,
+  "km": 4,
+  "menit": 5,
   "retribusi": "Gratis",
   "lat": -7.79336,
   "lon": 110.36571,
   "x": 115.7,
   "y": 38.4,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 119.3,46.5 119.3,42.1 118.9,39.8 117.7,38.7 117.6,35.4 116.2,35.1 115.8,38.4",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Jalan+Malioboro%2C+Kota+Yogyakarta",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.3,32.6 123.0,35.0 124.1,35.6 123.1,38.5 120.7,38.5 118.9,39.8 117.7,38.7 117.6,35.4 116.7,35.1 115.8,38.4",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Suroto, Jalan Mas Suharto, Jalan Mataram.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Jalan+Malioboro%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Jalan%20Malioboro%20Kota%20Yogyakarta",
   "peringatan": "Selama Nataru, mobil bisa dilarang masuk pukul 17.00-22.00. Buka tutupnya mengikuti kepadatan (detik, 20 Desember 2026).",
   "jenis": "Kawasan dan landmark",
@@ -971,22 +738,255 @@
   ]
  },
  {
+  "urutan": 7,
+  "slug": "tamansari",
+  "pendek": "Tamansari",
+  "nama": "Taman Sari Yogyakarta",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Taman, Patehan, Kraton, Kota Yogyakarta",
+  "km": 4.1,
+  "menit": 5,
+  "retribusi": "± Rp15.000",
+  "lat": -7.81003,
+  "lon": 110.35915,
+  "x": 109.1,
+  "y": 55,
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.0,53.6 108.0,53.7 107.9,54.8",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan K. Haji Wakhid Hasyim.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Taman+Sari+Yogyakarta%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Taman%20Sari%20Yogyakarta%20Kota%20Yogyakarta",
+  "jenis": "Bangunan dan situs bersejarah",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Di dalam kompleks ada tangga dan lorong bawah tanah, jadi siapkan gendongan untuk balita.",
+  "deskripsi": "Taman Sari adalah bekas taman istana Keraton Yogyakarta. Taman ini dibangun pada masa Sultan Hamengku Buwono I, tahun 1758-1765. Bagian yang terkenal adalah kolam pemandian Umbul Pasiraman dan Sumur Gumuling, masjid bawah tanah yang bentuknya melingkar. Dulu luasnya lebih dari 12 hektare, tetapi yang masih bisa dilihat sekarang hanya sebagian.",
+  "kelebihan": [
+   "Bangunannya unik, ada kolam dan masjid bawah tanah",
+   "Tiketnya murah",
+   "Dekat dengan Keraton dan Alun-Alun Kidul"
+  ],
+  "kekurangan": [
+   "Tutup sore, sekitar pukul 15.00",
+   "Parkir mobil dan tarifnya belum jelas",
+   "Kantong parkir resmi terdekat yang tercatat cukup jauh untuk jalan kaki"
+  ],
+  "aktivitas": [
+   "Melihat kolam pemandian Umbul Pasiraman",
+   "Masuk ke Sumur Gumuling",
+   "Melihat ukiran di gapura",
+   "Berfoto di bangunan tua"
+  ],
+  "fasilitas": [
+   "Loket tiket",
+   "Paket foto berbayar"
+  ],
+  "tiket": "Dewasa Rp15.000, anak 2-12 tahun Rp10.000. Wisatawan asing dewasa Rp25.000, anak Rp20.000 (detik, Desember 2023, mengutip Instagram Taman Sari). Harga resmi Desember 2026 tidak ditemukan.",
+  "parkir": "Lokasi dan daya tampung parkir mobil di dekat gerbang tidak ditemukan sumber resminya. Cadangannya parkir resmi Ngabean di Jalan Wahid Hasyim, muat 80 mobil. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Setiap hari 09.00-15.00 (detik, 2023). Jam khusus Nataru 2026/2027 tidak ditemukan.",
+  "akses": null,
+  "kabar": "Tidak ditemukan kabar penutupan atau renovasi, tetapi itu bukan jaminan buka. Tidak ditemukan pengumuman untuk 1 Januari 2027.",
+  "keamanan": "Awasi anak di dekat kolam dan tangga. Jangan memanjat bangunan tua.",
+  "tips": [
+   "Datang saat baru buka supaya tidak terlalu ramai.",
+   "Siapkan uang tunai pas.",
+   "Cek akun Instagram Taman Sari untuk jam dan harga terbaru.",
+   "Bisa digabung dengan Alun-Alun Kidul, sekitar 700 meter jalan kaki."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Jalan kota beraspal. Lebar jalan di sekitar gerbang belum ditemukan sumbernya.",
+   "parkiran": "Parkir dekat gerbang belum jelas. Cadangannya Ngabean, 80 mobil.",
+   "jalanKaki": "Dari parkir Ngabean sekitar 1,6 km ke gerbang (hitungan rute OpenStreetMap).",
+   "singkat": "Bisa, parkir belum pasti",
+   "saran": "Datang sebelum pukul 09.00. Kalau penuh, parkir di Ngabean lalu naik becak atau ojek."
+  },
+  "foto": [
+   {
+    "file": "kota-tamansari-1",
+    "judul": "Taman Sari Water Castle, Yogyakarta, 20220818 1045 8990",
+    "pembuat": "Jakub Hałun",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Taman_Sari_Water_Castle,_Yogyakarta,_20220818_1045_8990.jpg",
+    "lebar": 1280,
+    "tinggi": 854
+   },
+   {
+    "file": "kota-tamansari-2",
+    "judul": "Eastern face of west gate, Taman Sari, Yogyakarta, 2014-04-24 (from 19 images)",
+    "pembuat": "Crisco 1492",
+    "lisensi": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eastern_face_of_west_gate,_Taman_Sari,_Yogyakarta,_2014-04-24_(from_19_images).jpg",
+    "lebar": 1280,
+    "tinggi": 985
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Harga Tiket Masuk Taman Sari Yogyakarta dan Daya Tariknya (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7091026/harga-tiket-masuk-taman-sari-yogyakarta-dan-daya-tariknya",
+    "tahun": 2023
+   },
+   {
+    "judul": "Taman Sari Yogyakarta (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Taman_Sari_Yogyakarta",
+    "tahun": null
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Peta dan rute jalan kaki OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 8,
+  "slug": "alun-alun-kidul",
+  "pendek": "Alun-Alun Kidul",
+  "nama": "Alun-Alun Kidul Yogyakarta (Alkid)",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Patehan, Kraton, Kota Yogyakarta",
+  "km": 5,
+  "menit": 10,
+  "retribusi": "Gratis",
+  "lat": -7.81184,
+  "lon": 110.3632,
+  "x": 113.2,
+  "y": 56.8,
+  "jalur": "117.1,27.9 110.9,27.8 109.7,32.6 107.6,33.4 106.2,46.1 111.0,46.2 110.1,53.0 111.0,53.3 110.5,56.9 112.6,56.7",
+  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Letnan Jenderal Suprapto, Jalan Kyai Haji Ahmad Dahlan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Alun-Alun+Kidul+Yogyakarta+(Alkid)%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Alun-Alun%20Kidul%20Yogyakarta%20(Alkid)%20Kota%20Yogyakarta",
+  "jenis": "Kawasan dan landmark",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Lapangannya luas untuk anak bermain. Odong-odong bisa dinaiki bersama sampai enam orang. Soal kursi roda belum ditemukan sumbernya.",
+  "deskripsi": "Alun-Alun Kidul adalah lapangan di belakang Keraton Yogyakarta. Di tengahnya ada dua pohon beringin besar. Pengunjung biasa bermain masangin, yaitu berjalan melewati celah kedua beringin dengan mata tertutup. Malam hari lebih ramai karena ada odong-odong dan sepeda dengan lampu warna-warni.",
+  "kelebihan": [
+   "Gratis",
+   "Cocok untuk keluarga pada sore dan malam",
+   "Banyak jajanan"
+  ],
+  "kekurangan": [
+   "Siang hari tidak banyak kegiatan",
+   "Tarif parkir dan odong-odong tidak pasti",
+   "Ramai pada malam hari"
+  ],
+  "aktivitas": [
+   "Bermain masangin",
+   "Naik odong-odong atau sepeda tandem",
+   "Makan jagung bakar dan wedang ronde",
+   "Duduk santai di lapangan"
+  ],
+  "fasilitas": [
+   "Sewa odong-odong dan sepeda tandem",
+   "Pedagang makanan"
+  ],
+  "tiket": "Gratis, cukup membayar parkir kalau membawa kendaraan (CNN Indonesia, Maret 2026). Tarif odong-odong 2026 tidak ditemukan. Pada 2017 pernah ada keluhan tarif Rp150.000, dan saat itu belum ada tarif baku (Liputan6).",
+  "parkir": "Ada parkir berbayar, tetapi lokasi, daya tampung, dan tarif resminya tidak ditemukan. Alun-Alun Kidul juga tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, 23 Desember 2026). Patokannya, tarif resmi mobil di tepi jalan kota mulai Rp5.000 untuk 2 jam pertama di kawasan I; kawasan lain bisa lebih murah (detik, 22 Desember 2026).",
+  "jam": "Lapangan terbuka, bisa didatangi kapan saja. Paling ramai sore sampai malam.",
+  "akses": null,
+  "kabar": "Pada September 2026 pemilik food truck mengeluhkan pungutan parkir Rp1 juta per hari dari juru parkir di sini. Keraton menyatakan itu bukan pungutan resmi, dan Gubernur DIY meminta kasusnya diselesaikan (Antara dan Mojok). Kabar khusus Nataru 2026/2027 tidak ditemukan.",
+  "keamanan": "Saat bermain masangin, minta satu orang menemani supaya tidak menabrak. Awasi anak karena banyak odong-odong lewat pada malam hari.",
+  "tips": [
+   "Datang sore supaya sempat bermain masangin sebelum ramai.",
+   "Tanya harga odong-odong dan parkir sebelum setuju.",
+   "Bisa digabung dengan Tamansari, sekitar 700 meter jalan kaki."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, tarif parkir belum pasti",
+   "jalan": "Jalan kota beraspal. Malam hari ramai odong-odong yang mengitari alun-alun.",
+   "parkiran": "Ada parkir berbayar, tetapi titik dan tarif resminya belum jelas.",
+   "jalanKaki": "Jarak dari tempat parkir belum ditemukan sumbernya.",
+   "singkat": "Bisa, tanya tarif parkir dulu",
+   "saran": "Datang sore, dan pastikan tarif parkir sebelum meninggalkan mobil."
+  },
+  "foto": [
+   {
+    "file": "kota-alun-alun-kidul-1",
+    "judul": "Alun-Alun Kidul Yogyakarta",
+    "pembuat": "Aqilla Rahmi",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Kidul_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   },
+   {
+    "file": "kota-alun-alun-kidul-2",
+    "judul": "Alun Alun Kidul in Yogyakarta",
+    "pembuat": "Christophe95",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alun_Alun_Kidul_in_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Deretan Tempat Wisata di Yogyakarta, Bikin Libur Lebaran Lebih Seru (CNN Indonesia)",
+    "url": "https://www.cnnindonesia.com/gaya-hidup/20260317132840-269-1338999/deretan-tempat-wisata-di-yogyakarta-bikin-libur-lebaran-lebih-seru",
+    "tahun": 2026
+   },
+   {
+    "judul": "South Square, a Charming Backyard of the Yogyakarta Palace (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=18014",
+    "tahun": 2022
+   },
+   {
+    "judul": "Keraton Yogyakarta pastikan food truck di Alkid kantongi izin resmi (Antara)",
+    "url": "https://jogja.antaranews.com/berita/854864/keraton-yogyakarta-pastikan-food-truck-di-alkid-kantongi-izin-resmi",
+    "tahun": 2026
+   },
+   {
+    "judul": "Sri Sultan Geram dengan Jukir Pungli di Alkid: Terlalu! (Mojok)",
+    "url": "https://mojok.co/kilas/pemda-diy-minta-jukir-pungli-di-alkid-segera-ditindak/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tarif Odong-Odong Rp 150 Ribu, Wisatawan di Jogja Kecewa (Liputan6)",
+    "url": "https://www.liputan6.com/lifestyle/read/2732886/tarif-odong-odong-rp-150-ribu-wisatawan-di-jogja-kecewa",
+    "tahun": 2017
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Daftar Tarif Parkir Jogja 2026 Resmi untuk Motor, Mobil, dan Bus, Berapa? (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8807258/daftar-tarif-parkir-jogja-2026-resmi-untuk-motor-mobil-dan-bus-berapa",
+    "tahun": 2026
+   },
+   {
+    "judul": "Peta dan rute jalan kaki OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
   "urutan": 9,
   "slug": "panggung-krapyak",
   "pendek": "Panggung Krapyak",
   "nama": "Panggung Krapyak (Kandang Menjangan)",
   "wilayah": "Bantul",
   "alamat": "Jl. KH Ali Maksum, Krapyak, Panggungharjo, Sewon, Bantul",
-  "km": 10.8,
-  "menit": 15,
+  "km": 7.5,
+  "menit": 10,
   "retribusi": "Gratis",
   "lat": -7.82764,
   "lon": 110.36058,
   "x": 110.6,
   "y": 72.6,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 85.1,70.6 110.5,72.8",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Panggung+Krapyak+(Kandang+Menjangan)%2C+Bantul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.3,32.6 122.9,35.1 124.1,35.6 122.7,39.9 123.1,46.6 119.3,46.6 117.9,67.1 111.8,65.8 110.5,72.8",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Brigadir Jenderal Katamso, Jalan Parangtritis.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Panggung+Krapyak+(Kandang+Menjangan)%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Panggung%20Krapyak%20(Kandang%20Menjangan)%20Bantul",
   "jenis": "Bangunan dan situs bersejarah",
   "tutup": null,
@@ -1085,224 +1085,21 @@
  },
  {
   "urutan": 10,
-  "slug": "kasongan",
-  "pendek": "Kasongan",
-  "nama": "Desa Wisata Gerabah Kasongan",
-  "wilayah": "Bantul",
-  "alamat": "Jl. Kasongan, Kajen, Bangunjiwo, Kasihan, Bantul",
-  "km": 13.5,
-  "menit": 15,
-  "retribusi": "Gratis",
-  "lat": -7.84492,
-  "lon": 110.33496,
-  "x": 85,
-  "y": 89.9,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 104.2,72.7 103.1,79.7 100.8,83.6 96.9,86.7 94.3,91.8 85.0,89.9",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Bantul.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Desa+Wisata+Gerabah+Kasongan%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Gerabah%20Kasongan%20Bantul",
-  "jenis": "Kampung kerajinan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Cocok untuk anak karena bisa mencoba membuat gerabah. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Kasongan adalah pusat kerajinan gerabah di Bantul. Galeri berjajar di sepanjang jalan utama desa. Barangnya antara lain guci, pot, patung, hiasan dinding, dan suvenir. Sekitar 1971, seniman Sapto Hudoyo membina perajin sehingga desainnya makin beragam. Pengunjung bisa melihat proses pembuatan, penjemuran, pembakaran, dan pengecatan.",
-  "kelebihan": [
-   "Tidak ada tiket masuk",
-   "Banyak galeri di satu jalan",
-   "Bisa mencoba membuat gerabah dan membawa pulang hasilnya",
-   "Ada jasa kirim untuk barang besar"
-  ],
-  "kekurangan": [
-   "Harga kelas membuat gerabah tidak ditemukan",
-   "Tarif parkir belum jelas",
-   "Gerabah mudah pecah di perjalanan"
-  ],
-  "aktivitas": [
-   "Belanja pot, guci, dan hiasan rumah",
-   "Belajar membuat asbak atau vas kecil",
-   "Melihat perajin bekerja",
-   "Mengunjungi MuseumKu Gerabah Timbul Raharjo"
-  ],
-  "fasilitas": [
-   "Area parkir",
-   "Musala",
-   "Toilet",
-   "Tempat makan",
-   "Penginapan dan homestay"
-  ],
-  "tiket": "Tidak ada tiket masuk, hanya biaya parkir (indonesia.travel, tanpa tahun). Harga kelas gerabah tidak ditemukan. Kendi kecil mulai sekitar Rp40.000 dan bisa ditawar (indonesia.travel, tanpa tahun).",
-  "parkir": "Tersedia tempat parkir (indonesia.travel, tanpa tahun). Tarif mobil tidak ditemukan.",
-  "jam": "Setiap hari 09.00-21.00 menurut indonesia.travel (tanpa tahun). Jam tiap galeri bisa berbeda, jadi datang pagi sampai sore lebih aman.",
-  "akses": "Dari simpang Dongkelan di ring road selatan, ambil Jalan Bantul lalu ikuti petunjuk ke Kasongan. Ada gapura di jalan masuk.",
-  "kabar": "Tulisan Februari 2026 (Good News From Indonesia) masih menyebut wisata belajar gerabah berjalan. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka.",
-  "keamanan": "Jalan desa juga dipakai kendaraan umum, jadi hati-hati saat menyeberang antar galeri. Awasi anak di dekat barang pecah belah dan tungku.",
-  "tips": [
-   "Tanyakan harga kelas sebelum mulai.",
-   "Bandingkan harga di beberapa galeri dan jangan ragu menawar.",
-   "Minta barang dibungkus rapat untuk dibawa di mobil.",
-   "Bawa baju ganti untuk anak yang ikut membuat gerabah."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan Kasongan adalah jalan umum yang bisa dilewati mobil.",
-   "parkiran": "Ada tempat parkir, tetapi tarif dan daya tampungnya belum jelas.",
-   "jalanKaki": "Galeri berada di sepanjang jalan utama, jadi jalan kakinya pendek.",
-   "singkat": "Bisa",
-   "saran": "Parkir di galeri yang dituju. Sisakan ruang bagasi kalau mau membeli barang besar."
-  },
-  "foto": [
-   {
-    "file": "kota-kasongan-1",
-    "judul": "Kerajinan gerabah di Kasongan",
-    "pembuat": "Asri Nurhayati",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Kerajinan_Gerabah.jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   },
-   {
-    "file": "kota-kasongan-2",
-    "judul": "Bengkel patung di Kasongan",
-    "pembuat": "Beny AS",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:BENGKEL_PATUNG.jpg",
-    "lebar": 1280,
-    "tinggi": 906
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Desa Wisata Kasongan, Pusat Kerajinan Gerabah Legendaris di Selatan Yogyakarta (Good News From Indonesia)",
-    "url": "https://www.goodnewsfromindonesia.id/2026/02/03/desa-wisata-kasongan-pusat-kerajinan-gerabah-legendaris-di-selatan-yogyakarta",
-    "tahun": 2026
-   },
-   {
-    "judul": "Kerajinan Lokal dengan Harga Murah? Kasongan Tempatnya (indonesia.travel)",
-    "url": "https://www.indonesia.travel/id-id/travel-ideas/culture/kerajinan-lokal-dengan-harga-murah-kasongan-tempatnya/",
-    "tahun": null
-   },
-   {
-    "judul": "Kasongan's Pottery Heritage at the MuseumKu Gerabah in Yogyakarta (RRI)",
-    "url": "https://rri.co.id/en/art-and-culture/1317532/kasongan-s-pottery-heritage-at-the-museumku-gerabah-in-yogyakarta",
-    "tahun": 2025
-   }
-  ]
- },
- {
-  "urutan": 11,
-  "slug": "krebet",
-  "pendek": "Krebet",
-  "nama": "Desa Wisata Krebet, Batik Kayu",
-  "wilayah": "Bantul",
-  "alamat": "Krebet RT 04, Sendangsari, Pajangan, Bantul",
-  "km": 13.9,
-  "menit": 15,
-  "retribusi": "Paket mulai Rp20.000",
-  "lat": -7.85885,
-  "lon": 110.29975,
-  "x": 49.8,
-  "y": 103.9,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.1,70.4 64.2,77.2 62.1,82.7 64.7,90.0 64.5,94.5 63.3,98.2 61.1,98.9 57.4,107.6 54.6,104.6 49.9,104.0",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Bibis, Jalan Guwosari.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Desa+Wisata+Krebet%2C+Batik+Kayu%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Krebet%2C%20Batik%20Kayu%20Bantul",
-  "jenis": "Kampung kerajinan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Cocok untuk anak karena ada kelas membatik kayu dan permainan tradisional. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Krebet terkenal dengan batik yang dibuat di atas kayu, bukan kain. Hasilnya antara lain topeng, wayang, gantungan kunci, dan hiasan rumah. Kerajinan kayu di sini berkembang sejak 1970-an. Pada 2024 desa ini masuk 50 besar Anugerah Desa Wisata Indonesia dan juara pertama untuk kategori kelembagaan dan SDM.",
-  "kelebihan": [
-   "Bisa membatik topeng kayu dan membawa pulang hasilnya",
-   "Tempat parkirnya luas",
-   "Ada homestay dan makanan khas gudeg manggar"
-  ],
-  "kekurangan": [
-   "Lebih baik memesan dulu",
-   "Rincian harga paket terbaru tidak tertulis di situs",
-   "Perajin libur pada hari libur dan acara tertentu"
-  ],
-  "aktivitas": [
-   "Membatik topeng, wayang, atau gantungan kunci kayu",
-   "Melihat perajin di bengkel",
-   "Belanja kerajinan kayu",
-   "Main permainan tradisional",
-   "Naik jip ke Curug Pulosari"
-  ],
-  "fasilitas": [
-   "Tempat parkir luas",
-   "Galeri dan toko kerajinan",
-   "Bengkel dan ruang belajar batik kayu",
-   "Homestay",
-   "Warung makan"
-  ],
-  "tiket": "Tiket masuk kawasan tidak ditemukan. Paket wisata Rp20.000 sampai Rp1,5 juta, dan kerajinan mulai Rp3.500 (RRI, Oktober 2025). Kelas membatik Rp30.000-Rp85.000 menurut ukuran kayu, sudah termasuk alat dan camilan (Merdeka, Agustus 2024).",
-  "parkir": "Ada tempat parkir luas (Visiting Jogja, Desember 2025). Tarifnya tidak ditemukan.",
-  "jam": "Perajin bekerja 08.00-17.00, dan libur pada hari libur serta acara khusus (RRI, Oktober 2025). Jam kunjungan resmi tidak ditemukan.",
-  "akses": "Bisa dicapai dengan mobil pribadi, dan jalannya cukup baik (Visiting Jogja, Desember 2025).",
-  "kabar": "Situs desa menunjukkan masih menerima rombongan pada akhir 2026. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Perajin bisa libur saat Tahun Baru, jadi pastikan dulu.",
-  "keamanan": "Malam atau lilin batik panas. Dampingi anak saat memakai canting dan kompor.",
-  "tips": [
-   "Pesan paket lewat krebet.com atau media sosial Desa Wisata Krebet.",
-   "Tanyakan jumlah peserta minimal kalau datang sekeluarga.",
-   "Pakai baju yang boleh kena lilin dan pewarna.",
-   "Bisa digabung dengan Curug Pulosari."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan menuju desa cukup baik (Visiting Jogja, 2025).",
-   "parkiran": "Tempat parkir luas (Visiting Jogja, 2025).",
-   "jalanKaki": "Jarak dari parkir ke bengkel tidak ditemukan.",
-   "singkat": "Bisa, parkir luas",
-   "saran": "Arahkan ke sekretariat desa wisata, lalu tanyakan bengkel yang buka."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Krebet Tourism Village, Bantul (Visiting Jogja, Dinas Pariwisata DIY)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/18595/krebet-tourism-village-bantul/",
-    "tahun": 2025
-   },
-   {
-    "judul": "Bantul's Krebet Tourism Village, Thriving Hub for Wood Batik Crafts (RRI)",
-    "url": "https://rri.co.id/en/tourism/1877339/bantul-s-krebet-tourism-village-thriving-hub-for-wood-batik-crafts",
-    "tahun": 2025
-   },
-   {
-    "judul": "Jadi Desa Wisata Terbaik di DIY Tahun 2024, Ini Fakta Unik Desa Wisata Krebet (Merdeka)",
-    "url": "https://www.merdeka.com/jateng/read/7900290/jadi-desa-wisata-terbaik-di-diy-tahun-2024-ini-fakta-unik-desa-wisata-krebet",
-    "tahun": 2024
-   },
-   {
-    "judul": "Situs resmi Desa Wisata Krebet",
-    "url": "https://krebet.com/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Desa Krebet dari Yogyakarta Menawarkan Pengalaman Wisata Tak Terlupakan (Good News From Indonesia)",
-    "url": "https://ceritakawan.goodnewsfromindonesia.id/inspirasi/desa-krebet-dari-yogyakarta-menawarkan-pengalaman-wisata-tak-terlupakan",
-    "tahun": 2025
-   }
-  ]
- },
- {
-  "urutan": 12,
   "slug": "kotagede",
   "pendek": "Kotagede",
   "nama": "Kampung Perak dan Lorong Lama Kotagede",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Sekitar Pasar Legi, Jl. Mondorakan dan Jl. Kemasan, Kotagede, Kota Yogyakarta",
-  "km": 14.9,
-  "menit": 15,
+  "km": 8.4,
+  "menit": 10,
   "retribusi": "Gratis",
   "lat": -7.82835,
   "lon": 110.39978,
   "x": 149.8,
   "y": 73.4,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 138.7,62.5 151.0,65.5 150.4,72.6 149.6,73.4",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Kampung+Perak+dan+Lorong+Lama+Kotagede%2C+Kota+Yogyakarta",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 130.2,43.3 130.0,46.8 133.9,61.8 151.0,65.5 150.4,72.6 149.6,73.4",
+  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Dokter Sutomo, Jalan Batikan, Jalan Ngeksigondo.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Kampung+Perak+dan+Lorong+Lama+Kotagede%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kampung%20Perak%20dan%20Lorong%20Lama%20Kotagede%20Kota%20Yogyakarta",
   "jenis": "Kampung kerajinan",
   "tutup": null,
@@ -1402,22 +1199,22 @@
   ]
  },
  {
-  "urutan": 13,
+  "urutan": 11,
   "slug": "makam-kotagede",
   "pendek": "Makam Kotagede",
   "nama": "Masjid Gedhe Mataram dan Makam Raja-Raja Mataram Kotagede",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jl. Masjid Besar, Kotagede (batas Kota Yogyakarta dan Bantul)",
-  "km": 15,
-  "menit": 15,
+  "km": 8.5,
+  "menit": 10,
   "retribusi": "Belum pasti",
   "lat": -7.82937,
   "lon": 110.39821,
   "x": 148.2,
   "y": 74.4,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 138.7,62.5 151.0,65.5 150.4,72.6 148.6,74.5",
-  "rute": "Jalan utama yang dilalui: Jalan Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Masjid+Gedhe+Mataram+dan+Makam+Raja-Raja+Mataram+Kotagede%2C+Kota+Yogyakarta",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 130.2,43.3 130.0,46.8 133.9,61.8 151.0,65.5 150.4,72.6 148.6,74.5",
+  "rute": "Jalan utama yang dilalui: Jalan Dokter Sutomo, Jalan Batikan, Jalan Ngeksigondo.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Masjid+Gedhe+Mataram+dan+Makam+Raja-Raja+Mataram+Kotagede%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Masjid%20Gedhe%20Mataram%20dan%20Makam%20Raja-Raja%20Mataram%20Kotagede%20Kota%20Yogyakarta",
   "jenis": "Makam dan masjid",
   "tutup": null,
@@ -1526,22 +1323,225 @@
   ]
  },
  {
+  "urutan": 12,
+  "slug": "kasongan",
+  "pendek": "Kasongan",
+  "nama": "Desa Wisata Gerabah Kasongan",
+  "wilayah": "Bantul",
+  "alamat": "Jl. Kasongan, Kajen, Bangunjiwo, Kasihan, Bantul",
+  "km": 10.4,
+  "menit": 10,
+  "retribusi": "Gratis",
+  "lat": -7.84492,
+  "lon": 110.33496,
+  "x": 85,
+  "y": 89.9,
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 99.5,56.9 106.1,58.1 103.1,79.7 100.8,83.6 96.9,86.7 94.3,91.8 85.0,89.9",
+  "rute": "Jalan utama yang dilalui: Jalan Haji Oemar Said Cokroaminoto, Jalan Bantul, Jalan Kasongan.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Desa+Wisata+Gerabah+Kasongan%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Gerabah%20Kasongan%20Bantul",
+  "jenis": "Kampung kerajinan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Cocok untuk anak karena bisa mencoba membuat gerabah. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
+  "deskripsi": "Kasongan adalah pusat kerajinan gerabah di Bantul. Galeri berjajar di sepanjang jalan utama desa. Barangnya antara lain guci, pot, patung, hiasan dinding, dan suvenir. Sekitar 1971, seniman Sapto Hudoyo membina perajin sehingga desainnya makin beragam. Pengunjung bisa melihat proses pembuatan, penjemuran, pembakaran, dan pengecatan.",
+  "kelebihan": [
+   "Tidak ada tiket masuk",
+   "Banyak galeri di satu jalan",
+   "Bisa mencoba membuat gerabah dan membawa pulang hasilnya",
+   "Ada jasa kirim untuk barang besar"
+  ],
+  "kekurangan": [
+   "Harga kelas membuat gerabah tidak ditemukan",
+   "Tarif parkir belum jelas",
+   "Gerabah mudah pecah di perjalanan"
+  ],
+  "aktivitas": [
+   "Belanja pot, guci, dan hiasan rumah",
+   "Belajar membuat asbak atau vas kecil",
+   "Melihat perajin bekerja",
+   "Mengunjungi MuseumKu Gerabah Timbul Raharjo"
+  ],
+  "fasilitas": [
+   "Area parkir",
+   "Musala",
+   "Toilet",
+   "Tempat makan",
+   "Penginapan dan homestay"
+  ],
+  "tiket": "Tidak ada tiket masuk, hanya biaya parkir (indonesia.travel, tanpa tahun). Harga kelas gerabah tidak ditemukan. Kendi kecil mulai sekitar Rp40.000 dan bisa ditawar (indonesia.travel, tanpa tahun).",
+  "parkir": "Tersedia tempat parkir (indonesia.travel, tanpa tahun). Tarif mobil tidak ditemukan.",
+  "jam": "Setiap hari 09.00-21.00 menurut indonesia.travel (tanpa tahun). Jam tiap galeri bisa berbeda, jadi datang pagi sampai sore lebih aman.",
+  "akses": "Dari simpang Dongkelan di ring road selatan, ambil Jalan Bantul lalu ikuti petunjuk ke Kasongan. Ada gapura di jalan masuk.",
+  "kabar": "Tulisan Februari 2026 (Good News From Indonesia) masih menyebut wisata belajar gerabah berjalan. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka.",
+  "keamanan": "Jalan desa juga dipakai kendaraan umum, jadi hati-hati saat menyeberang antar galeri. Awasi anak di dekat barang pecah belah dan tungku.",
+  "tips": [
+   "Tanyakan harga kelas sebelum mulai.",
+   "Bandingkan harga di beberapa galeri dan jangan ragu menawar.",
+   "Minta barang dibungkus rapat untuk dibawa di mobil.",
+   "Bawa baju ganti untuk anak yang ikut membuat gerabah."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan Kasongan adalah jalan umum yang bisa dilewati mobil.",
+   "parkiran": "Ada tempat parkir, tetapi tarif dan daya tampungnya belum jelas.",
+   "jalanKaki": "Galeri berada di sepanjang jalan utama, jadi jalan kakinya pendek.",
+   "singkat": "Bisa",
+   "saran": "Parkir di galeri yang dituju. Sisakan ruang bagasi kalau mau membeli barang besar."
+  },
+  "foto": [
+   {
+    "file": "kota-kasongan-1",
+    "judul": "Kerajinan gerabah di Kasongan",
+    "pembuat": "Asri Nurhayati",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kerajinan_Gerabah.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-kasongan-2",
+    "judul": "Bengkel patung di Kasongan",
+    "pembuat": "Beny AS",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BENGKEL_PATUNG.jpg",
+    "lebar": 1280,
+    "tinggi": 906
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Desa Wisata Kasongan, Pusat Kerajinan Gerabah Legendaris di Selatan Yogyakarta (Good News From Indonesia)",
+    "url": "https://www.goodnewsfromindonesia.id/2026/02/03/desa-wisata-kasongan-pusat-kerajinan-gerabah-legendaris-di-selatan-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kerajinan Lokal dengan Harga Murah? Kasongan Tempatnya (indonesia.travel)",
+    "url": "https://www.indonesia.travel/id-id/travel-ideas/culture/kerajinan-lokal-dengan-harga-murah-kasongan-tempatnya/",
+    "tahun": null
+   },
+   {
+    "judul": "Kasongan's Pottery Heritage at the MuseumKu Gerabah in Yogyakarta (RRI)",
+    "url": "https://rri.co.id/en/art-and-culture/1317532/kasongan-s-pottery-heritage-at-the-museumku-gerabah-in-yogyakarta",
+    "tahun": 2025
+   }
+  ]
+ },
+ {
+  "urutan": 13,
+  "slug": "krebet",
+  "pendek": "Krebet",
+  "nama": "Desa Wisata Krebet, Batik Kayu",
+  "wilayah": "Bantul",
+  "alamat": "Krebet RT 04, Sendangsari, Pajangan, Bantul",
+  "km": 15.2,
+  "menit": 20,
+  "retribusi": "Paket mulai Rp20.000",
+  "lat": -7.85885,
+  "lon": 110.29975,
+  "x": 49.8,
+  "y": 103.9,
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 101.8,46.1 79.9,44.9 78.6,46.1 77.8,49.7 78.1,70.4 64.2,77.2 62.1,82.7 64.7,90.0 64.5,94.5 63.3,98.2 61.1,98.9 57.4,107.6 54.6,104.6 49.9,104.0",
+  "rute": "Jalan utama yang dilalui: Jalan Haji Oemar Said Cokroaminoto, Jalan Wates, Jalan Sunan Kudus, Jalan Bibis, Jalan Guwosari.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Desa+Wisata+Krebet%2C+Batik+Kayu%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Krebet%2C%20Batik%20Kayu%20Bantul",
+  "jenis": "Kampung kerajinan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Cocok untuk anak karena ada kelas membatik kayu dan permainan tradisional. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
+  "deskripsi": "Krebet terkenal dengan batik yang dibuat di atas kayu, bukan kain. Hasilnya antara lain topeng, wayang, gantungan kunci, dan hiasan rumah. Kerajinan kayu di sini berkembang sejak 1970-an. Pada 2024 desa ini masuk 50 besar Anugerah Desa Wisata Indonesia dan juara pertama untuk kategori kelembagaan dan SDM.",
+  "kelebihan": [
+   "Bisa membatik topeng kayu dan membawa pulang hasilnya",
+   "Tempat parkirnya luas",
+   "Ada homestay dan makanan khas gudeg manggar"
+  ],
+  "kekurangan": [
+   "Lebih baik memesan dulu",
+   "Rincian harga paket terbaru tidak tertulis di situs",
+   "Perajin libur pada hari libur dan acara tertentu"
+  ],
+  "aktivitas": [
+   "Membatik topeng, wayang, atau gantungan kunci kayu",
+   "Melihat perajin di bengkel",
+   "Belanja kerajinan kayu",
+   "Main permainan tradisional",
+   "Naik jip ke Curug Pulosari"
+  ],
+  "fasilitas": [
+   "Tempat parkir luas",
+   "Galeri dan toko kerajinan",
+   "Bengkel dan ruang belajar batik kayu",
+   "Homestay",
+   "Warung makan"
+  ],
+  "tiket": "Tiket masuk kawasan tidak ditemukan. Paket wisata Rp20.000 sampai Rp1,5 juta, dan kerajinan mulai Rp3.500 (RRI, Oktober 2025). Kelas membatik Rp30.000-Rp85.000 menurut ukuran kayu, sudah termasuk alat dan camilan (Merdeka, Agustus 2024).",
+  "parkir": "Ada tempat parkir luas (Visiting Jogja, Desember 2025). Tarifnya tidak ditemukan.",
+  "jam": "Perajin bekerja 08.00-17.00, dan libur pada hari libur serta acara khusus (RRI, Oktober 2025). Jam kunjungan resmi tidak ditemukan.",
+  "akses": "Bisa dicapai dengan mobil pribadi, dan jalannya cukup baik (Visiting Jogja, Desember 2025).",
+  "kabar": "Situs desa menunjukkan masih menerima rombongan pada akhir 2026. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Perajin bisa libur saat Tahun Baru, jadi pastikan dulu.",
+  "keamanan": "Malam atau lilin batik panas. Dampingi anak saat memakai canting dan kompor.",
+  "tips": [
+   "Pesan paket lewat krebet.com atau media sosial Desa Wisata Krebet.",
+   "Tanyakan jumlah peserta minimal kalau datang sekeluarga.",
+   "Pakai baju yang boleh kena lilin dan pewarna.",
+   "Bisa digabung dengan Curug Pulosari."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan menuju desa cukup baik (Visiting Jogja, 2025).",
+   "parkiran": "Tempat parkir luas (Visiting Jogja, 2025).",
+   "jalanKaki": "Jarak dari parkir ke bengkel tidak ditemukan.",
+   "singkat": "Bisa, parkir luas",
+   "saran": "Arahkan ke sekretariat desa wisata, lalu tanyakan bengkel yang buka."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Krebet Tourism Village, Bantul (Visiting Jogja, Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/18595/krebet-tourism-village-bantul/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Bantul's Krebet Tourism Village, Thriving Hub for Wood Batik Crafts (RRI)",
+    "url": "https://rri.co.id/en/tourism/1877339/bantul-s-krebet-tourism-village-thriving-hub-for-wood-batik-crafts",
+    "tahun": 2025
+   },
+   {
+    "judul": "Jadi Desa Wisata Terbaik di DIY Tahun 2024, Ini Fakta Unik Desa Wisata Krebet (Merdeka)",
+    "url": "https://www.merdeka.com/jateng/read/7900290/jadi-desa-wisata-terbaik-di-diy-tahun-2024-ini-fakta-unik-desa-wisata-krebet",
+    "tahun": 2024
+   },
+   {
+    "judul": "Situs resmi Desa Wisata Krebet",
+    "url": "https://krebet.com/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Desa Krebet dari Yogyakarta Menawarkan Pengalaman Wisata Tak Terlupakan (Good News From Indonesia)",
+    "url": "https://ceritakawan.goodnewsfromindonesia.id/inspirasi/desa-krebet-dari-yogyakarta-menawarkan-pengalaman-wisata-tak-terlupakan",
+    "tahun": 2025
+   }
+  ]
+ },
+ {
   "urutan": 14,
   "slug": "manding",
   "pendek": "Manding",
   "nama": "Sentra Kerajinan Kulit Manding",
   "wilayah": "Bantul",
   "alamat": "Jl. Dr. Wahidin Sudirohusodo, Manding, Sabdodadi, Bantul",
-  "km": 19.6,
+  "km": 16.5,
   "menit": 20,
   "retribusi": "Gratis",
   "lat": -7.89491,
   "lon": 110.35002,
   "x": 100,
   "y": 139.9,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 104.2,72.7 103.1,79.7 100.8,83.6 96.8,86.8 93.0,94.5 90.3,106.3 83.7,124.6 97.1,128.0 96.3,132.6 97.5,134.4 96.7,139.8 100.1,139.9",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Bantul, Jalan Tentara Pelajar.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Sentra+Kerajinan+Kulit+Manding%2C+Bantul",
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 99.5,56.9 106.1,58.1 103.3,79.3 100.8,83.6 96.8,86.8 93.1,94.3 90.3,106.3 83.7,124.6 97.1,128.0 96.3,132.6 97.5,134.4 96.7,139.8 100.1,139.9",
+  "rute": "Jalan utama yang dilalui: Jalan Tentara Pelajar, Jalan Haji Oemar Said Cokroaminoto, Jalan Bantul.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Sentra+Kerajinan+Kulit+Manding%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Sentra%20Kerajinan%20Kulit%20Manding%20Bantul",
   "jenis": "Kampung kerajinan",
   "tutup": null,
@@ -1624,137 +1624,21 @@
  },
  {
   "urutan": 15,
-  "slug": "gereja-ganjuran",
-  "pendek": "Gereja Ganjuran",
-  "nama": "Gereja dan Candi Hati Kudus Tuhan Yesus Ganjuran",
-  "wilayah": "Bantul",
-  "alamat": "Ganjuran, Sumbermulyo, Bambanglipuro, Bantul",
-  "km": 23.1,
-  "menit": 25,
-  "retribusi": "Belum pasti",
-  "lat": -7.92625,
-  "lon": 110.3193,
-  "x": 69.3,
-  "y": 171.2,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 104.2,72.7 103.1,79.7 100.8,83.6 96.8,86.8 93.0,94.5 90.3,106.3 84.5,123.5 80.8,130.9 76.2,135.1 71.9,145.1 71.6,149.0 61.2,170.1 69.5,172.1 69.3,171.1",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Bantul, Jalan Jendral Sudirman, Jalan K.H. Wahid Hasyim, Jalan Samas.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Gereja+dan+Candi+Hati+Kudus+Tuhan+Yesus+Ganjuran%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gereja%20dan%20Candi%20Hati%20Kudus%20Tuhan%20Yesus%20Ganjuran%20Bantul",
-  "jenis": "Bangunan dan situs bersejarah",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Suasananya teduh dan tenang. Kemudahan untuk kursi roda dan stroller belum ditemukan sumbernya.",
-  "deskripsi": "Gereja Katolik ini berdiri sejak 1924 dan didirikan keluarga Schmutzer, pemilik pabrik gula. Di halamannya ada candi bergaya Hindu-Buddha-Jawa yang mulai dibangun pada 1927. Di dalam candi ada patung Yesus berbusana raja Jawa. Gereja lama hancur akibat gempa 2006, lalu dibangun lagi dengan gaya joglo. Ibadah di sini juga memakai bahasa Jawa dan gamelan.",
-  "kelebihan": [
-   "Perpaduan budaya Jawa dan Katolik yang jarang ada",
-   "Halamannya teduh dan tenang",
-   "Ada tempat parkir, toilet, dan toko suvenir"
-  ],
-  "kekurangan": [
-   "Jam kunjungan wisata dan jadwal misa rutin tidak ditemukan",
-   "Tempat ibadah aktif, jadi kunjungan harus menyesuaikan misa",
-   "Parkir bisa penuh saat prosesi bulanan"
-  ],
-  "aktivitas": [
-   "Melihat candi dan patung Yesus berbusana Jawa",
-   "Melihat gereja bergaya joglo",
-   "Berdoa atau berziarah",
-   "Melihat mata air Tirta Perwitasari"
-  ],
-  "fasilitas": [
-   "Tempat parkir",
-   "Toilet",
-   "Pendopo untuk istirahat",
-   "Kapel Adorasi",
-   "Toko suvenir",
-   "Sekretariat gereja"
-  ],
-  "tiket": "Harga tiket tidak ditemukan. Sumber yang dibuka tidak menyebut adanya biaya masuk.",
-  "parkir": "Ada lahan parkir (detik, 2023). DPAD DIY menyebut parkir bus cukup pada hari biasa, tetapi bisa terbatas saat prosesi bulanan (tanpa tahun). Tarifnya tidak ditemukan.",
-  "jam": "Area ziarah disebut terbuka 24 jam (DPAD DIY, tanpa tahun). Jam gedung gereja dan jadwal misa rutin tidak ditemukan. Cek media sosial gereja sebelum datang.",
-  "akses": "Sekitar 20 km di selatan pusat Kota Yogyakarta (detik, 2023).",
-  "kabar": "Suara.com meliput candi dan peziarah di sini pada 25 Desember 2026. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Masa Natal dan Tahun Baru biasanya ada misa, jadi tanyakan jadwalnya.",
-  "keamanan": "Jaga ketenangan dan jangan memotret orang yang sedang berdoa. Saat misa Natal 2022, umat dilarang membawa tas punggung (detik), dan aturan seperti ini bisa berlaku lagi pada hari besar.",
-  "tips": [
-   "Pakai baju sopan.",
-   "Hindari jam misa kalau hanya ingin melihat-lihat.",
-   "Minta izin ke petugas sebelum memotret di dalam gereja.",
-   "Ikuti arahan petugas parkir saat ada acara besar."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Bisa dicapai dengan kendaraan sampai kompleks gereja. Kondisi jalan terbaru tidak ditemukan.",
-   "parkiran": "Ada lahan parkir, dan bus juga bisa parkir pada hari biasa.",
-   "jalanKaki": "Parkir berada di lingkungan gereja. Jarak pastinya tidak ditemukan.",
-   "singkat": "Bisa",
-   "saran": "Hindari jam misa dan hari prosesi supaya mudah mendapat parkir."
-  },
-  "foto": [
-   {
-    "file": "kota-gereja-ganjuran-1",
-    "judul": "Candi Hati Kudus Tuhan Yesus Ganjuran",
-    "pembuat": "Inkravtania",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Candi_Gereja_Hati_Kudus_Tuhan_Yesus_Ganjuran_(2).jpg",
-    "lebar": 1280,
-    "tinggi": 960
-   },
-   {
-    "file": "kota-gereja-ganjuran-2",
-    "judul": "Gereja Ganjuran tampak luar",
-    "pembuat": "Crisco 1492",
-    "lisensi": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Ganjuran_Church,_exterior_01.jpg",
-    "lebar": 1280,
-    "tinggi": 853
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Mengenal Candi Ganjuran, Wisata Religi Bernuansa Jawa Peninggalan Belanda (detikJogja)",
-    "url": "https://www.detik.com/jogja/plesir/d-7041799/mengenal-candi-ganjuran-wisata-religi-bernuansa-jawa-peninggalan-belanda",
-    "tahun": 2023
-   },
-   {
-    "judul": "Menyelami Makna Candi Ganjuran dan Tradisi Jawa dalam Iman Katolik (Suara.com)",
-    "url": "https://www.suara.com/video/2026/12/25/100000/bukan-sekadar-tempat-ibadah-menyelami-makna-candi-ganjuran-dan-tradisi-jawa-dalam-iman-katolik",
-    "tahun": 2026
-   },
-   {
-    "judul": "Mengenal Candi Ganjuran sebagai Tempat Ziarah (DPAD DIY)",
-    "url": "https://dpad.jogjaprov.go.id/article/news/download/mengenal-candi-ganjuran-daerah-istimewa-yogyakarta-sebagai-tempa-180",
-    "tahun": null
-   },
-   {
-    "judul": "Ganjuran Church (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ganjuran_Church",
-    "tahun": null
-   },
-   {
-    "judul": "Misa Natal 2022 di Gereja Ganjuran, Umat Dilarang Bawa Tas Punggung (detikJogja)",
-    "url": "https://www.detik.com/jateng/jogja/d-6475146/misa-natal-2022-di-gereja-ganjuran-umat-dilarang-bawa-tas-punggung",
-    "tahun": 2022
-   }
-  ]
- },
- {
-  "urutan": 16,
   "slug": "makam-imogiri",
   "pendek": "Makam Imogiri",
   "nama": "Makam Raja-Raja Mataram Imogiri (Pajimatan)",
   "wilayah": "Bantul",
   "alamat": "Pajimatan, Girirejo, Imogiri, Bantul",
-  "km": 24,
+  "km": 19.1,
   "menit": 25,
   "retribusi": "Belum pasti",
   "lat": -7.92262,
   "lon": 110.3933,
   "x": 143.3,
   "y": 167.6,
-  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 132.0,165.9 132.3,167.4 135.9,168.5 143.3,167.6",
-  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Barongan - Imogiri.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Makam+Raja-Raja+Mataram+Imogiri+(Pajimatan)%2C+Bantul",
+  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 130.2,43.3 130.0,46.8 133.9,61.8 136.7,62.2 140.3,68.6 140.1,77.6 142.0,81.9 139.2,108.1 142.1,119.2 135.4,138.5 131.6,165.5 132.3,167.4 135.7,168.4 143.3,167.6",
+  "rute": "Jalan utama yang dilalui: Jalan Batikan, Jalan Imogiri Timur.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Makam+Raja-Raja+Mataram+Imogiri+(Pajimatan)%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Makam%20Raja-Raja%20Mataram%20Imogiri%20(Pajimatan)%20Bantul",
   "jenis": "Makam dan masjid",
   "tutup": null,
@@ -1867,6 +1751,122 @@
     "judul": "Titik parkir Pajimatan (OpenStreetMap)",
     "url": "https://www.openstreetmap.org/node/3395437763",
     "tahun": null
+   }
+  ]
+ },
+ {
+  "urutan": 16,
+  "slug": "gereja-ganjuran",
+  "pendek": "Gereja Ganjuran",
+  "nama": "Gereja dan Candi Hati Kudus Tuhan Yesus Ganjuran",
+  "wilayah": "Bantul",
+  "alamat": "Ganjuran, Sumbermulyo, Bambanglipuro, Bantul",
+  "km": 19.9,
+  "menit": 25,
+  "retribusi": "Belum pasti",
+  "lat": -7.92625,
+  "lon": 110.3193,
+  "x": 69.3,
+  "y": 171.2,
+  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 99.5,56.9 106.1,58.1 103.3,79.3 100.8,83.6 96.8,86.8 93.2,94.2 90.3,106.3 84.6,123.3 80.8,130.9 76.2,135.1 71.9,145.1 71.6,149.0 61.2,170.1 69.5,172.1 69.3,171.1",
+  "rute": "Jalan utama yang dilalui: Jalan Haji Oemar Said Cokroaminoto, Jalan Bantul, Jalan Jendral Sudirman, Jalan K.H. Wahid Hasyim, Jalan Samas.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Gereja+dan+Candi+Hati+Kudus+Tuhan+Yesus+Ganjuran%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gereja%20dan%20Candi%20Hati%20Kudus%20Tuhan%20Yesus%20Ganjuran%20Bantul",
+  "jenis": "Bangunan dan situs bersejarah",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Suasananya teduh dan tenang. Kemudahan untuk kursi roda dan stroller belum ditemukan sumbernya.",
+  "deskripsi": "Gereja Katolik ini berdiri sejak 1924 dan didirikan keluarga Schmutzer, pemilik pabrik gula. Di halamannya ada candi bergaya Hindu-Buddha-Jawa yang mulai dibangun pada 1927. Di dalam candi ada patung Yesus berbusana raja Jawa. Gereja lama hancur akibat gempa 2006, lalu dibangun lagi dengan gaya joglo. Ibadah di sini juga memakai bahasa Jawa dan gamelan.",
+  "kelebihan": [
+   "Perpaduan budaya Jawa dan Katolik yang jarang ada",
+   "Halamannya teduh dan tenang",
+   "Ada tempat parkir, toilet, dan toko suvenir"
+  ],
+  "kekurangan": [
+   "Jam kunjungan wisata dan jadwal misa rutin tidak ditemukan",
+   "Tempat ibadah aktif, jadi kunjungan harus menyesuaikan misa",
+   "Parkir bisa penuh saat prosesi bulanan"
+  ],
+  "aktivitas": [
+   "Melihat candi dan patung Yesus berbusana Jawa",
+   "Melihat gereja bergaya joglo",
+   "Berdoa atau berziarah",
+   "Melihat mata air Tirta Perwitasari"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Pendopo untuk istirahat",
+   "Kapel Adorasi",
+   "Toko suvenir",
+   "Sekretariat gereja"
+  ],
+  "tiket": "Harga tiket tidak ditemukan. Sumber yang dibuka tidak menyebut adanya biaya masuk.",
+  "parkir": "Ada lahan parkir (detik, 2023). DPAD DIY menyebut parkir bus cukup pada hari biasa, tetapi bisa terbatas saat prosesi bulanan (tanpa tahun). Tarifnya tidak ditemukan.",
+  "jam": "Area ziarah disebut terbuka 24 jam (DPAD DIY, tanpa tahun). Jam gedung gereja dan jadwal misa rutin tidak ditemukan. Cek media sosial gereja sebelum datang.",
+  "akses": "Sekitar 20 km di selatan pusat Kota Yogyakarta (detik, 2023).",
+  "kabar": "Suara.com meliput candi dan peziarah di sini pada 25 Desember 2026. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Masa Natal dan Tahun Baru biasanya ada misa, jadi tanyakan jadwalnya.",
+  "keamanan": "Jaga ketenangan dan jangan memotret orang yang sedang berdoa. Saat misa Natal 2022, umat dilarang membawa tas punggung (detik), dan aturan seperti ini bisa berlaku lagi pada hari besar.",
+  "tips": [
+   "Pakai baju sopan.",
+   "Hindari jam misa kalau hanya ingin melihat-lihat.",
+   "Minta izin ke petugas sebelum memotret di dalam gereja.",
+   "Ikuti arahan petugas parkir saat ada acara besar."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Bisa dicapai dengan kendaraan sampai kompleks gereja. Kondisi jalan terbaru tidak ditemukan.",
+   "parkiran": "Ada lahan parkir, dan bus juga bisa parkir pada hari biasa.",
+   "jalanKaki": "Parkir berada di lingkungan gereja. Jarak pastinya tidak ditemukan.",
+   "singkat": "Bisa",
+   "saran": "Hindari jam misa dan hari prosesi supaya mudah mendapat parkir."
+  },
+  "foto": [
+   {
+    "file": "kota-gereja-ganjuran-1",
+    "judul": "Candi Hati Kudus Tuhan Yesus Ganjuran",
+    "pembuat": "Inkravtania",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Candi_Gereja_Hati_Kudus_Tuhan_Yesus_Ganjuran_(2).jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-gereja-ganjuran-2",
+    "judul": "Gereja Ganjuran tampak luar",
+    "pembuat": "Crisco 1492",
+    "lisensi": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ganjuran_Church,_exterior_01.jpg",
+    "lebar": 1280,
+    "tinggi": 853
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Mengenal Candi Ganjuran, Wisata Religi Bernuansa Jawa Peninggalan Belanda (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7041799/mengenal-candi-ganjuran-wisata-religi-bernuansa-jawa-peninggalan-belanda",
+    "tahun": 2023
+   },
+   {
+    "judul": "Menyelami Makna Candi Ganjuran dan Tradisi Jawa dalam Iman Katolik (Suara.com)",
+    "url": "https://www.suara.com/video/2026/12/25/100000/bukan-sekadar-tempat-ibadah-menyelami-makna-candi-ganjuran-dan-tradisi-jawa-dalam-iman-katolik",
+    "tahun": 2026
+   },
+   {
+    "judul": "Mengenal Candi Ganjuran sebagai Tempat Ziarah (DPAD DIY)",
+    "url": "https://dpad.jogjaprov.go.id/article/news/download/mengenal-candi-ganjuran-daerah-istimewa-yogyakarta-sebagai-tempa-180",
+    "tahun": null
+   },
+   {
+    "judul": "Ganjuran Church (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ganjuran_Church",
+    "tahun": null
+   },
+   {
+    "judul": "Misa Natal 2022 di Gereja Ganjuran, Umat Dilarang Bawa Tas Punggung (detikJogja)",
+    "url": "https://www.detik.com/jateng/jogja/d-6475146/misa-natal-2022-di-gereja-ganjuran-umat-dilarang-bawa-tas-punggung",
+    "tahun": 2022
    }
   ]
  }

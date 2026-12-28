@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Web statis pribadi berisi daftar wisata di sekitar Jogja, diurutkan dari yang terdekat dari Rewulu Kulon, Godean. Dipakai untuk merencanakan perjalanan dengan mobil. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
+Web statis untuk umum berisi daftar wisata di sekitar Jogja, diurutkan dari yang terdekat dari Tugu Jogja. Dipakai untuk merencanakan perjalanan dengan mobil. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
 
 ## Perintah
 
@@ -17,8 +17,8 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 
 - `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
 - `src/data/{pantai,candi,alam,museum,kota,rekreasi}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
-- `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Data di JSON tetap dari Rewulu Kulon.
-- `src/komponen/PetaJalan.tsx` (halaman detail) dan `PetaDaftar.tsx` (halaman daftar, lewat tombol "Lihat di peta" atau `?tampilan=peta`): peta Leaflet dengan tile OpenStreetMap dari `petaDasar.ts`. Atribusinya wajib tampil. `Peta.tsx` (SVG) hanya cadangan saat peta dimuat atau tile gagal. Di `PetaDaftar`, titik bawaan disembunyikan di atas perbesaran 13. Di `PetaJalan`, perbesaran untuk titik bawaan dibatasi sampai 13 karena jalurnya disederhanakan dan titik awalnya disamarkan.
+- `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Data di JSON dihitung dari `titikBawaan` di `osrm.ts` (Tugu Jogja).
+- `src/komponen/PetaJalan.tsx` (halaman detail) dan `PetaDaftar.tsx` (halaman daftar, lewat tombol "Lihat di peta" atau `?tampilan=peta`): peta Leaflet dengan tile OpenStreetMap dari `petaDasar.ts`. Atribusinya wajib tampil. `Peta.tsx` (SVG) hanya cadangan saat peta dimuat atau tile gagal. Di `PetaJalan`, perbesaran untuk titik bawaan dibatasi sampai 13 karena jalurnya disederhanakan.
 - `src/data/rencana.ts`, `src/data/firebase.ts`, dan `src/komponen/Rencana.tsx`: rencana perjalanan. Tersimpan di `localStorage`, dan ikut ke Firestore (`pengguna/{uid}/rencana/utama`) kalau pengguna masuk dengan Google. Yang disimpan hanya kunci tempat seperti `pantai/drini` per hari, tanggal, jam berangkat, lama singgah, dan pilihan biaya, jadi mengganti `slug` akan menghilangkan tempat itu dari rencana lama. Titik berangkat jangan pernah ikut dikirim ke Firestore atau tautan. Impor `firebase.ts` hanya secara dinamis, karena ukurannya besar.
 - `src/data/kunjungan.ts`, `src/komponen/useSimpanKunjungan.ts`, dan `KunjunganSaya.tsx`: tanda sudah dikunjungi dan catatan pribadi, disimpan terpisah dari rencana (`pengguna/{uid}/kunjungan/utama`) dan digabung per tempat menurut `diubah`.
 - `src/data/cuaca.ts`, `useCuaca.ts`, dan `PrakiraanCuaca.tsx`: prakiraan dari Open-Meteo (gratis untuk pemakaian nonkomersial, atribusinya wajib tampil). Yang dikirim hanya koordinat tempat wisata, jangan titik berangkat.
@@ -34,7 +34,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - Tiap JSON harus urut menurut `km`, dan `urutan` bernomor 1 sampai habis. Kalau menyisipkan tempat, nomori ulang.
 - `pantai.json` memakai `kabupaten` (`Kulon Progo`, `Bantul`, atau `Gunungkidul`) dan `candi.json` memakai `corak`. Keduanya diubah menjadi `wilayah` dan `jenis` di `index.ts`. Pantai juga punya `kapanewon` untuk saringan kedua.
 - `x`, `y`, dan `jalur` adalah koordinat peta SVG: `x = (lon - 110.25) * 1000`, `y = (-7.755 - lat) * 1000`.
-- Repo ini publik. Jangan menulis koordinat persis titik berangkat atau data pribadi lain di kode, data, maupun dokumen. Tautan `maps` memakai nama "Rewulu Kulon, Godean, Sleman", dan titik awal di peta (50, 30 di `Peta.tsx` dan awal tiap `jalur`) sengaja disamarkan.
+- Repo ini publik. Jangan menulis alamat rumah pemilik, titik berangkat pribadi, atau data pribadi lain di kode, data, maupun dokumen. Titik bawaannya tempat umum, yaitu Tugu Jogja.
 - `km`, `menit`, dan `rute` berasal dari OSRM, tanpa memperhitungkan macet. Kalau titik berangkat dipindah, hitung ulang semuanya beserta urutannya.
 - `mobil.level`: `bisa`, `hati`, `tidak`, atau `belum` (belum jelas).
 - `tutup` untuk tempat yang sedang ditutup, `peringatan` untuk bahaya yang perlu dicek sebelum berangkat. Keduanya tampil merah di kartu dan halaman detail.
