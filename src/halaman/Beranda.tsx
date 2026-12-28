@@ -23,9 +23,6 @@ const pilihan: Record<Kategori, string[]> = {
   museum: ['sonobudoyo', 'vredeburg', 'dirgantara', 'ullen-sentalu'],
 }
 
-/** Tinggi foto di deretan pilihan, berulang supaya barisnya bergelombang. */
-const rasio = ['aspect-4/5', 'aspect-square', 'aspect-5/6']
-
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
   { ikon: 'pin', judul: 'Jarak dari titikmu', ket: 'Jarak, waktu tanpa macet, dan jalurnya di peta. Titik berangkatnya bisa diganti.' },
   { ikon: 'mobil', judul: 'Akses mobil', ket: 'Kondisi jalan terakhir, parkiran, dan seberapa jauh jalan kakinya.' },
@@ -149,9 +146,9 @@ export default function Beranda() {
             </>
           }
         >
-          {terpilih.map((d, i) => (
+          {terpilih.map((d) => (
             <li key={d.kategori + d.slug} className="w-[74%] shrink-0 snap-start sm:w-72 lg:w-[calc((min(100%,72rem)-3rem-2.5rem)/3.3)]">
-              <Kartu data={d} rasio={rasio[i % rasio.length]} tampilKategori={!saring} />
+              <Kartu data={d} rasio="aspect-square" tampilKategori={!saring} />
             </li>
           ))}
         </Deret>

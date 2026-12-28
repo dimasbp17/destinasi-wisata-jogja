@@ -7,7 +7,7 @@ import TanpaFoto from './TanpaFoto'
 type Props = {
   data: Destinasi
   tampilKategori?: boolean
-  /** Bentuk foto. Deretan di Beranda memakai tinggi yang berbeda-beda. */
+  /** Bentuk foto. Deretan di Beranda memakai foto persegi. */
   rasio?: string
 }
 
