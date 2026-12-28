@@ -10,8 +10,9 @@ import PetaDetail from '../komponen/PetaDetail'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { TombolRencana } from '../komponen/Rencana'
 import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
-import StatusMobil from '../komponen/StatusMobil'
+import StatusAkses from '../komponen/StatusAkses'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
+import { aksesMotor, angkutanUmum } from '../data/akses'
 import { namaBawaan } from '../data/osrm'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
@@ -29,6 +30,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
   const kuliner = kategori === 'kuliner'
   const asal = daftarTerakhir()
   const kembali = asal && ['/jelajah', `/${kategori}`].includes(asal.pathname) ? asal : { pathname: `/${kategori}`, search: '' }
+  const umum = angkutanUmum(d)
   const barisRute: [string, string][] = titik
     ? [
         ['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan],
@@ -75,8 +77,13 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
             <Ringkas label={pantai ? 'Retribusi' : kuliner ? 'Makan per orang' : 'Tiket'}>{d.retribusi}</Ringkas>
             {d.jenis && <Ringkas label={kategori === 'candi' ? 'Corak' : 'Jenis'}>{d.jenis}</Ringkas>}
             <Ringkas label="Akses" lebar>
-              <StatusMobil level={d.mobil.level} />
+              <StatusAkses data={d} />
             </Ringkas>
+            {umum.ringkas && (
+              <Ringkas label="Angkutan umum" lebar>
+                {umum.ringkas}
+              </Ringkas>
+            )}
             {d.mobil.singkat && (
               <Ringkas label={pantai ? 'Dari parkiran' : 'Catatan akses'} lebar>
                 {d.mobil.singkat}
@@ -124,10 +131,12 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
           <KunjunganSaya data={d} />
 
           <section className="mt-10">
-            <h2 className="text-2xl">Akses dengan mobil</h2>
+            <h2 className="text-2xl">Cara ke sana</h2>
             <Keterangan
               isi={[
-                ['Status', d.mobil.status],
+                ['Mobil', d.mobil.status],
+                ['Motor', aksesMotor(d)],
+                ['Angkutan umum', umum.teks],
                 ...(d.mobil.saran ? ([['Saran', d.mobil.saran]] as [string, string][]) : []),
                 ...barisRute,
                 ['Jalan terakhir', d.mobil.jalan],
@@ -137,6 +146,20 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
                 ['Koordinat', `${d.lat.toFixed(5)}, ${d.lon.toFixed(5)}`],
               ]}
             />
+            {umum.sumber.length > 0 && (
+              <p className="mt-3 max-w-prose text-base text-redup">
+                Letak halte dan stasiun dari OpenStreetMap, jaraknya garis lurus. Jadwal bisa berubah saat libur. Sumber angkutan:{' '}
+                {umum.sumber.map((s, i) => (
+                  <span key={s.url}>
+                    {i > 0 && ', '}
+                    <a className="tautan" href={s.url} target="_blank" rel="noreferrer">
+                      {s.judul}
+                    </a>
+                  </span>
+                ))}
+                .
+              </p>
+            )}
           </section>
 
           <section className="mt-10">

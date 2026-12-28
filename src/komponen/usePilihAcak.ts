@@ -2,7 +2,7 @@ import { useNavigate } from 'react-router-dom'
 import { tautan, type Destinasi } from '../data'
 import { useBerangkat } from './Berangkat'
 
-/** Membuka satu tempat acak yang bisa dicapai mobil dan tidak sedang punya peringatan. */
+/** Membuka satu tempat acak yang jalannya mudah dan tidak sedang punya peringatan. */
 export function usePilihAcak() {
   const navigate = useNavigate()
   const { semua } = useBerangkat()

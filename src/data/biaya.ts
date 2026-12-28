@@ -1,4 +1,6 @@
-export type Biaya = { orang: number; bbm: string; irit: number; parkir: number }
+import type { Kendaraan } from './akses'
+
+export type Biaya = { kendaraan: Kendaraan; orang: number; bbm: string; irit: number; parkir: number }
 
 /** Harga per liter di DIY per 26 Desember 2026. */
 export const bbm = [
@@ -10,16 +12,19 @@ export const sumberBbm = {
   judul: 'Harian Jogja, 26 Desember 2026',
   url: 'https://ekbis.harianjogja.com/r-1283879/update-harga-bbm-hari-ini-pertamax-tetap-rp15950-per-liter',
 }
-/** Konsumsi BBM dan parkir hanya anggapan awal. Parkir memakai tarif resmi mobil di kawasan wisata Bantul. */
-export const biayaBawaan: Biaya = { orang: 2, bbm: 'pertalite', irit: 12, parkir: 10000 }
+/** Konsumsi BBM dan parkir hanya anggapan awal. Parkir memakai tarif resmi di kawasan wisata Bantul. */
+export const bawaanKendaraan = { mobil: { irit: 12, parkir: 10000 }, motor: { irit: 45, parkir: 5000 } }
+export const biayaBawaan: Biaya = { kendaraan: 'mobil', orang: 2, bbm: 'pertalite', irit: 12, parkir: 10000 }
 
 export function rapikanBiaya(b: any): Biaya {
   const angka = (n: unknown, min: number, maks: number, bawaan: number) => (Number.isInteger(n) && (n as number) >= min && (n as number) <= maks ? (n as number) : bawaan)
+  const kendaraan = b?.kendaraan === 'motor' ? 'motor' : 'mobil'
   return {
+    kendaraan,
     orang: angka(b?.orang, 1, 60, biayaBawaan.orang),
     bbm: bbm.some((x) => x.id === b?.bbm) ? b.bbm : biayaBawaan.bbm,
-    irit: angka(b?.irit, 1, 50, biayaBawaan.irit),
-    parkir: angka(b?.parkir, 0, 200000, biayaBawaan.parkir),
+    irit: angka(b?.irit, 1, 100, bawaanKendaraan[kendaraan].irit),
+    parkir: angka(b?.parkir, 0, 200000, bawaanKendaraan[kendaraan].parkir),
   }
 }
 
@@ -58,11 +63,14 @@ export function tiketSehari(tempat: { kunci: string; retribusi: string }[]): Tik
   })
 }
 
+/** Satu motor paling banyak dua orang. Untuk mobil dianggap satu mobil. */
+export const jumlahKendaraan = (b: Biaya) => (b.kendaraan === 'motor' ? Math.ceil(b.orang / 2) : 1)
+
 /** Total untuk semua orang. Tempat tanpa harga tidak ikut dijumlahkan. */
 export function hitungBiaya(tiket: Tiket[], km: number, b: Biaya) {
   const jumlah = (f: (h: Harga) => number) => tiket.reduce((a, t) => a + (t.harga ? f(t.harga) : 0), 0) * b.orang
-  const bensin = Math.round(((km / b.irit) * bbm.find((x) => x.id === b.bbm)!.harga) / 1000) * 1000
-  const parkir = b.parkir * tiket.length
+  const bensin = Math.round((((km * jumlahKendaraan(b)) / b.irit) * bbm.find((x) => x.id === b.bbm)!.harga) / 1000) * 1000
+  const parkir = b.parkir * tiket.length * jumlahKendaraan(b)
   const [min, maks] = [jumlah((h) => h.min), jumlah((h) => h.maks)]
   return { tiket: [min, maks], bensin, parkir, total: [min + bensin + parkir, maks + bensin + parkir] }
 }

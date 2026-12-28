@@ -6,17 +6,17 @@ import Ikon, { type NamaIkon } from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
 import Pilihan from '../komponen/Pilihan'
 import Sampul from '../komponen/Sampul'
-import { labelMobil } from '../komponen/StatusMobil'
 import TabKategori from '../komponen/TabKategori'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
+import { opsiAkses } from '../data/akses'
 import { namaBawaan } from '../data/osrm'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner']
 
-// Dipilih karena terkenal, bisa dicapai mobil, dan datanya lengkap.
+// Dipilih karena terkenal, jalannya mudah, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
   pantai: ['drini', 'depok', 'glagah', 'indrayanti'],
   candi: ['prambanan', 'plaosan', 'sambisari', 'borobudur'],
@@ -29,7 +29,7 @@ const pilihan: Record<Kategori, string[]> = {
 
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
   { ikon: 'pin', judul: 'Jarak dari titikmu', ket: 'Jarak, waktu tanpa macet, dan jalurnya di peta. Titik berangkatnya bisa diganti.' },
-  { ikon: 'mobil', judul: 'Akses mobil', ket: 'Kondisi jalan terakhir, parkiran, dan seberapa jauh jalan kakinya.' },
+  { ikon: 'mobil', judul: 'Cara ke sana', ket: 'Naik mobil, motor, atau angkutan umum, lengkap dengan kondisi jalan dan parkirannya.' },
   { ikon: 'kabar', judul: 'Biaya dan kabar', ket: 'Tiket, parkir, jam buka, dan penutupan, lengkap dengan sumber dan tahunnya.' },
 ]
 
@@ -41,17 +41,12 @@ const ajakan: [Kategori, string, string][] = [
   ['candi', 'ratu-boko', 'h-40 lg:h-52'],
 ]
 
-const opsiMobil = [
-  { nilai: '', label: 'Semua akses' },
-  ...(['bisa', 'hati', 'tidak'] as const).map((l) => ({ nilai: l as string, label: labelMobil[l] })),
-]
-
 export default function Beranda() {
   const navigate = useNavigate()
   const pilihAcak = usePilihAcak()
   const { titik, asal, semua, perKategori, cari: cariTempat } = useBerangkat()
   const [cari, setCari] = useState('')
-  const [mobil, setMobil] = useState('')
+  const [akses, setAkses] = useState('')
   const [tab, setTab] = useState<Kategori>()
   const [saring, setSaring] = useState<Kategori>()
 
@@ -99,7 +94,7 @@ export default function Beranda() {
           className="kartu-cari -mt-40 lg:-mt-28"
           onSubmit={(e) => {
             e.preventDefault()
-            const param = new URLSearchParams(Object.entries({ cari: cari.trim(), mobil }).filter(([, n]) => n))
+            const param = new URLSearchParams(Object.entries({ cari: cari.trim(), akses }).filter(([, n]) => n))
             navigate(`/${tab ?? 'jelajah'}${param.size ? `?${param}` : ''}`)
           }}
         >
@@ -123,7 +118,7 @@ export default function Beranda() {
                 className="isian"
               />
             </label>
-            <Pilihan label="Akses mobil" opsi={opsiMobil} nilai={mobil} onGanti={setMobil} />
+            <Pilihan label="Akses" opsi={opsiAkses} nilai={akses} onGanti={setAkses} />
             <button type="submit" className="tombol w-full lg:w-auto">
               <Ikon nama="cari" />
               Cari
@@ -218,7 +213,7 @@ export default function Beranda() {
         <div className="wadah mt-24 text-center">
           <h2 className="mx-auto max-w-2xl text-3xl sm:text-5xl">Masih bingung mau ke mana?</h2>
           <p className="mx-auto mt-4 max-w-lg text-redup">
-            Biar dipilihkan satu tempat yang bisa dicapai mobil dan tidak sedang punya peringatan.
+            Biar dipilihkan satu tempat yang jalannya mudah dan tidak sedang punya peringatan.
           </p>
           <button type="button" onClick={() => pilihAcak()} className="tombol mt-6">
             Pilihkan satu tempat

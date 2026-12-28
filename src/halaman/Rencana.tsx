@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { tautan, urlFoto } from '../data'
+import { levelAkses } from '../data/akses'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
 import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
 import { alamatBawaan, hitungPerjalanan, kunci, titikBawaan, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
@@ -26,7 +27,7 @@ import Pilihan from '../komponen/Pilihan'
 import type Peta from '../komponen/PetaRencana'
 import { meter, TautanSumber } from '../komponen/PrakiraanCuaca'
 import { useRencana } from '../komponen/Rencana'
-import StatusMobil from '../komponen/StatusMobil'
+import StatusAkses from '../komponen/StatusAkses'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { useCuaca } from '../komponen/useCuaca'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
@@ -142,6 +143,7 @@ export default function Rencana() {
       titik ? `${titik.lat},${titik.lon}` : alamatBawaan,
       h.isi.map((k) => new URL(peta.get(k)!.maps).searchParams.get('destination')!),
       matchMedia('(pointer: coarse)').matches ? 3 : 9,
+      biaya.kendaraan,
     ).map((url, i, bagian) => ({
       url,
       label: [hari.length > 1 && `hari ${n + 1}`, bagian.length > 1 && `bagian ${i + 1} dari ${bagian.length}`].filter(Boolean).join(', '),
@@ -154,7 +156,7 @@ export default function Rencana() {
   const { cari: cariCuaca, gagal: cuacaGagal } = useCuaca(hari.filter(adaPrakiraan).flatMap((h) => h.isi.map((k) => peta.get(k)!)))
   const km = kaki?.flat().reduce((a, [k]) => a + k, 0)
   const tiket = hari.flatMap((h) => tiketSehari(h.isi.map((k) => ({ kunci: k, retribusi: peta.get(k)!.retribusi }))))
-  const sulit = tempat.filter((d) => d.tutup || d.peringatan || d.mobil.level === 'tidak')
+  const sulit = tempat.filter((d) => d.tutup || d.peringatan || levelAkses(d) === 'tidak' || (biaya.kendaraan === 'mobil' && levelAkses(d) === 'motor'))
 
   return (
     <div className="wadah py-8 lg:py-10">
@@ -320,7 +322,7 @@ export default function Rencana() {
                               </Link>
                               <p className="mt-0.5 text-base text-redup">{d.wilayah}</p>
                               <p className="text-base">
-                                {d.retribusi} <span className="text-redup">·</span> <StatusMobil level={d.mobil.level} />
+                                {d.retribusi} <span className="text-redup">·</span> <StatusAkses data={d} />
                               </p>
                               <p className="mt-1 line-clamp-2 text-base leading-snug text-redup">Jam buka: {d.jam ?? 'Belum pasti'}</p>
                               {(d.tutup || d.peringatan) && (

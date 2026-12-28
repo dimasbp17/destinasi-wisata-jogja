@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import type { Destinasi } from '../data'
-import { bbm, hitungBiaya, rentang, rupiah, sumberBbm, type Tiket } from '../data/biaya'
+import type { Kendaraan } from '../data/akses'
+import { bawaanKendaraan, bbm, jumlahKendaraan, hitungBiaya, rentang, rupiah, sumberBbm, type Tiket } from '../data/biaya'
 import Pilihan from './Pilihan'
 import { useRencana } from './Rencana'
 
@@ -14,6 +15,9 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
   const { biaya, aturBiaya } = useRencana()
   const hasil = hitungBiaya(tiket, km ?? 0, biaya)
   const belum = tiket.filter((t) => !t.harga)
+  const mobil = biaya.kendaraan === 'mobil'
+  const unit = jumlahKendaraan(biaya)
+  const kali = unit > 1 ? ` × ${unit} motor` : ''
   const jenis = bbm.find((b) => b.id === biaya.bbm)!
 
   return (
@@ -21,23 +25,33 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
       <h2 id="biaya" className="text-2xl">
         Perkiraan biaya
       </h2>
-      <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-5">
+        <Pilihan
+          label="Kendaraan"
+          opsi={[
+            { nilai: 'mobil', label: 'Mobil' },
+            { nilai: 'motor', label: 'Motor' },
+          ]}
+          nilai={biaya.kendaraan}
+          // Motor tidak memakai solar, dan konsumsi serta parkirnya berbeda.
+          onGanti={(k) => k !== biaya.kendaraan && aturBiaya({ kendaraan: k as Kendaraan, ...bawaanKendaraan[k as Kendaraan], ...(biaya.bbm === 'biosolar' && { bbm: 'pertalite' }) })}
+        />
         <Pilihan
           label="Jumlah orang"
           opsi={opsi([1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 15], biaya.orang, (n) => `${n} orang`)}
           nilai={String(biaya.orang)}
           onGanti={(n) => aturBiaya({ orang: Number(n) })}
         />
-        <Pilihan label="Bensin" opsi={bbm.map((b) => ({ nilai: b.id, label: b.nama }))} nilai={biaya.bbm} onGanti={(id) => aturBiaya({ bbm: id })} />
+        <Pilihan label="Bensin" opsi={bbm.filter((b) => mobil || b.id !== 'biosolar').map((b) => ({ nilai: b.id, label: b.nama }))} nilai={biaya.bbm} onGanti={(id) => aturBiaya({ bbm: id })} />
         <Pilihan
           label="Konsumsi"
-          opsi={opsi([6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 25], biaya.irit, (n) => `${n} km/liter`)}
+          opsi={opsi(mobil ? [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 25] : [30, 35, 40, 45, 50, 55, 60], biaya.irit, (n) => `${n} km/liter`)}
           nilai={String(biaya.irit)}
           onGanti={(n) => aturBiaya({ irit: Number(n) })}
         />
         <Pilihan
           label="Parkir per tempat"
-          opsi={opsi([0, 5000, 10000, 15000, 20000, 30000], biaya.parkir, rupiah)}
+          opsi={opsi(mobil ? [0, 5000, 10000, 15000, 20000, 30000] : [0, 2000, 3000, 5000, 10000], biaya.parkir, rupiah)}
           nilai={String(biaya.parkir)}
           onGanti={(n) => aturBiaya({ parkir: Number(n) })}
         />
@@ -57,10 +71,10 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
             </Baris>
           )
         })}
-        <Baris label="Parkir" ket={`${rupiah(biaya.parkir)} × ${tiket.length} tempat`}>
+        <Baris label="Parkir" ket={`${rupiah(biaya.parkir)} × ${tiket.length} tempat${kali}`}>
           {rupiah(hasil.parkir)}
         </Baris>
-        <Baris label="Bensin" ket={km === undefined ? 'Menunggu jaraknya dihitung' : `± ${Math.round(km)} km, ${jenis.nama} ${rupiah(jenis.harga)} per liter`}>
+        <Baris label="Bensin" ket={km === undefined ? 'Menunggu jaraknya dihitung' : `± ${Math.round(km)} km${kali}, ${jenis.nama} ${rupiah(jenis.harga)} per liter`}>
           {km === undefined ? '…' : `± ${rupiah(hasil.bensin)}`}
         </Baris>
         <Baris label="Total" tebal ket={belum.length ? `Belum termasuk ${belum.map((t) => tempat(t.kunci).pendek).join(', ')}` : undefined}>
@@ -69,7 +83,7 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
       </dl>
       <p className="mt-3 max-w-prose text-base text-redup">
         Tiket memakai harga dewasa domestik yang tertulis di web ini, jadi harga anak dan harga libur bisa berbeda. Makan hanya dihitung untuk tempat makan yang ada di rencana. Wahana dan sewa alat belum termasuk.
-        Konsumsi bensin dan parkir masih anggapan awal, jadi sesuaikan dengan mobilmu. Harga bensin menurut{' '}
+        Konsumsi bensin dan parkir masih anggapan awal, jadi sesuaikan dengan kendaraanmu. Satu motor dihitung untuk dua orang. Harga bensin menurut{' '}
         <a className="tautan" href={sumberBbm.url} target="_blank" rel="noreferrer">
           {sumberBbm.judul}
         </a>

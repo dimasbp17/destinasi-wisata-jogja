@@ -7,7 +7,7 @@ import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 import { buatPeta } from './petaDasar'
 import { TombolRencana } from './Rencana'
-import StatusMobil from './StatusMobil'
+import StatusAkses from './StatusAkses'
 import TanpaFoto from './TanpaFoto'
 
 export type PropsPetaDaftar = {
@@ -168,7 +168,7 @@ export default function PetaDaftar({ tampil, tampilKategori, onGagal }: PropsPet
                   <span className="mt-1 line-clamp-2 text-sm font-semibold text-awas">{dipilih.tutup ?? dipilih.peringatan}</span>
                 ) : (
                   <span className="mt-1 block">
-                    <StatusMobil level={dipilih.mobil.level} />
+                    <StatusAkses data={dipilih} />
                   </span>
                 )}
               </span>

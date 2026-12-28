@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Web statis untuk umum berisi daftar wisata di sekitar Jogja, diurutkan dari yang terdekat dari Tugu Jogja. Dipakai untuk merencanakan perjalanan dengan mobil. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
+Web statis untuk umum berisi daftar wisata di sekitar Jogja, diurutkan dari yang terdekat dari Tugu Jogja. Dipakai untuk merencanakan perjalanan dengan mobil, motor, atau angkutan umum. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
 
 ## Perintah
 
@@ -23,6 +23,7 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 - `src/data/kunjungan.ts`, `src/komponen/useSimpanKunjungan.ts`, dan `KunjunganSaya.tsx`: tanda sudah dikunjungi dan catatan pribadi, disimpan terpisah dari rencana (`pengguna/{uid}/kunjungan/utama`) dan digabung per tempat menurut `diubah`.
 - `src/data/cuaca.ts`, `useCuaca.ts`, dan `PrakiraanCuaca.tsx`: prakiraan dari Open-Meteo (gratis untuk pemakaian nonkomersial, atribusinya wajib tampil). Yang dikirim hanya koordinat tempat wisata, jangan titik berangkat.
 - `src/data/biaya.ts`: perkiraan biaya. Harga tiket dibaca dari teks `retribusi`, jadi tulis dengan pola yang sudah ada (`Rp15.000`, `Rp5–10 ribu`, `± Rp5.000`, `Mulai Rp15.000`, `Gratis`, `Belum pasti`; harga yang bukan per orang diberi satuan seperti `Rp20 ribu/bungkus` dan tidak ikut dihitung). Harga BBM dan daftar `sekawasan` (satu tiket untuk beberapa tempat) juga di sana, dan perlu dicek ulang saat data diperbarui.
+- `src/data/akses.ts` dan `halte.json`: akses motor, angkutan umum, dan saringan "Akses". Akses motor dianggap sama dengan `mobil`, kecuali yang tercatat di `khususMotor`. `halte.json` berisi halte Trans Jogja (paling jauh 1 km) dan stasiun KRL (paling jauh 2 km) dari OpenStreetMap, hanya untuk jalur yang masih aktif. Jadwal bus KSPN dan tarif perlu dicek ulang saat data diperbarui.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
 - `src/komponen`: bagian yang dipakai ulang.
 - `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.
