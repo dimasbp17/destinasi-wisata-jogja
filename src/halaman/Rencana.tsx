@@ -363,7 +363,7 @@ export default function Rencana() {
             })}
           </section>
 
-          <aside aria-label="Ringkasan perjalanan" className="lg:sticky lg:top-24">
+          <aside aria-label="Ringkasan perjalanan" className="lengket">
             <div className="rounded-3xl bg-kabut p-5 sm:p-6">
               {jalan?.data && km !== undefined ? (
                 <dl className="grid grid-cols-2 gap-4">

@@ -81,6 +81,14 @@
   .daftar {
     @apply list-disc space-y-1 pl-5 marker:text-aksen;
   }
+  /* Kartu samping yang menempel di bawah menu, dan naik ke tepi atas saat menunya bersembunyi. */
+  .lengket {
+    @apply transition-[top] duration-200 motion-reduce:transition-none lg:sticky;
+    top: calc(var(--tinggi-kepala) + 1.25rem);
+  }
+  [data-kepala-sembunyi] .lengket {
+    top: 1.25rem;
+  }
   /* Kartu pencarian yang menimpa foto pembuka. */
   .kartu-cari {
     @apply relative z-10 rounded-3xl bg-white p-4 shadow-[0_24px_60px_-24px_rgb(22_26_43/0.35)] sm:p-6;

@@ -18,7 +18,7 @@ export default function PetaDetail({ data, rute }: Props) {
   const [gagal, setGagal] = useState(false)
   const onGagal = useCallback(() => setGagal(true), [])
   const skema = (
-    <div className="[&>svg]:bg-white">
+    <div className="h-56 overflow-hidden [&>svg]:size-full [&>svg]:bg-kabut">
       <Peta kategori={data.kategori} terpilih={data} rute={rute} />
     </div>
   )

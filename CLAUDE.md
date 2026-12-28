@@ -65,7 +65,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - Menu bawah (`Kaki.tsx`) dibuka dengan `Pemandangan.tsx`: siluet dari Merapi sampai Parangtritis yang bisa diklik. Tanahnya di `y = 170`, menyambung dengan latar `tinta` di bawahnya.
 - Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
 - Menu atas (`Kepala.tsx`): di bawah `lg` semuanya ada di balik tombol ikon, di desktop berjajar. Kalau isinya lebih dari `maksBerjajar`, sisanya otomatis masuk dropdown "Lainnya". Baris atasnya harus tetap muat di layar 360px. Halaman Panduan disebut "Tips pantai" karena isinya khusus pantai.
-- Menu bersembunyi saat digulir turun dan muncul saat digulir naik (`Kepala.tsx`). Tingginya diatur `--tinggi-kepala` di `index.css`.
+- Menu bersembunyi saat digulir turun dan muncul saat digulir naik (`Kepala.tsx`). Tingginya diatur `--tinggi-kepala` di `index.css`. Kartu samping yang menempel memakai kelas `lengket` supaya ikut naik saat menunya bersembunyi.
 - Tautan kembali ke daftar memakai `daftarTerakhir()` dan `state: { pulihkan: true }`, supaya saringan dan posisi gulirnya tidak hilang.
 - Jendela titik berangkat menambah satu entri riwayat supaya tombol kembali menutupnya. Buka lewat `bukaTitikBerangkat()`, jangan `showModal()` langsung.
 

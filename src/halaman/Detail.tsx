@@ -3,7 +3,7 @@ import { useBerangkat, useRute } from '../komponen/Berangkat'
 import { daftarTerakhir } from '../komponen/daftarTerakhir'
 import CaraKeSana from '../komponen/CaraKeSana'
 import DaftarSumber from '../komponen/DaftarSumber'
-import Ikon from '../komponen/Ikon'
+import Ikon, { type NamaIkon } from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
 import Keterangan from '../komponen/Keterangan'
 import KunjunganSaya from '../komponen/KunjunganSaya'
@@ -35,6 +35,8 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
   const asal = daftarTerakhir()
   const kembali = asal && ['/jelajah', `/${kategori}`].includes(asal.pathname) ? asal : { pathname: `/${kategori}`, search: '' }
   const umum = angkutanUmum(d)
+  // "Rp25–30 ribu/kotak" ditulis terpisah supaya harganya tidak patah.
+  const [, harga, satuan] = /^(.*?)(?:\/([a-z]+))?$/.exec(d.retribusi)!
   const barisRute: [string, string][] = []
   if (titik) barisRute.push(['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan])
   if (d.catatanRute) barisRute.push(['Catatan rute', d.catatanRute])
@@ -71,42 +73,41 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
       <Galeri data={d} />
 
       <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1fr_22rem]">
-        <aside className="rounded-3xl bg-kabut p-5 sm:p-6 lg:sticky lg:top-24 lg:order-2" aria-label="Info singkat">
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
-            {d.km !== undefined && (
-              <>
-                <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
-                <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>
-              </>
-            )}
-            <Ringkas label={pantai ? 'Retribusi' : kuliner ? 'Makan per orang' : olehOleh ? 'Harga' : 'Tiket'}>{d.retribusi}</Ringkas>
-            {d.jenis && <Ringkas label={kategori === 'candi' ? 'Corak' : 'Jenis'}>{d.jenis}</Ringkas>}
-            <Ringkas label="Akses" lebar>
-              <StatusAkses data={d} />
-            </Ringkas>
-            {umum.ringkas && (
-              <Ringkas label="Angkutan umum" lebar>
-                {umum.ringkas}
-              </Ringkas>
-            )}
-            {d.mobil.singkat && (
-              <Ringkas label={pantai ? 'Dari parkiran' : 'Catatan akses'} lebar>
-                {d.mobil.singkat}
-              </Ringkas>
-            )}
-          </dl>
-          <a href={d.maps} target="_blank" rel="noreferrer" className="tombol mt-5 w-full">
-            Buka rute di Google Maps
-          </a>
-          <TombolRencana data={d} lebar className="mt-2 w-full" />
-          {!titik && (
-            <button type="button" className="tautan mt-2 min-h-11 w-full cursor-pointer" onClick={bukaTitikBerangkat}>
-              Cek jarak dari tempatmu
-            </button>
-          )}
-          <div className="mt-4">
-            <PetaDetail key={d.slug} data={d} rute={rute} />
+        <aside className="overflow-hidden rounded-3xl border border-garis bg-white shadow-[0_24px_60px_-32px_rgb(22_26_43/0.35)] lengket lg:order-2" aria-label="Info singkat">
+          <div className="p-5 sm:p-6">
+            <p className="text-base text-redup">{pantai ? 'Retribusi' : kuliner ? 'Makan per orang' : olehOleh ? 'Harga' : 'Tiket'}</p>
+            <p className="flex flex-wrap items-baseline gap-x-2">
+              <span className="font-judul text-3xl leading-tight font-extrabold tracking-tight">{harga}</span>
+              {satuan && <span className="text-redup">per {satuan}</span>}
+            </p>
+            <ul className="mt-4 divide-y divide-garis border-y border-garis">
+              {d.jenis && (
+                <Info ikon={kategori} ket={kategori === 'candi' ? 'Corak' : undefined}>
+                  {d.jenis}
+                </Info>
+              )}
+              <Info ikon="mobil" ket={d.mobil.singkat && (pantai ? `Dari parkiran: ${d.mobil.singkat}` : d.mobil.singkat)}>
+                <StatusAkses data={d} />
+              </Info>
+              {umum.ringkas && <Info ikon="bus">{umum.ringkas}</Info>}
+              <Info ikon="pin" ket={d.km !== undefined && `± ${d.menit} menit tanpa macet`}>
+                {d.km !== undefined ? (
+                  <span className="text-aksen">{formatKm(d.km)} dari titikmu</span>
+                ) : titik ? (
+                  'Menghitung jarak…'
+                ) : (
+                  <button type="button" className="tautan -my-2.5 min-h-11 cursor-pointer" onClick={bukaTitikBerangkat}>
+                    Cek jarak dari tempatmu
+                  </button>
+                )}
+              </Info>
+            </ul>
+            <a href={d.maps} target="_blank" rel="noreferrer" className="tombol mt-5 w-full">
+              Buka rute di Google Maps
+            </a>
+            <TombolRencana data={d} lebar className="mt-2 w-full" />
           </div>
+          <PetaDetail key={d.slug} data={d} rute={rute} />
         </aside>
 
         <div className="min-w-0">
@@ -259,12 +260,16 @@ function Galeri({ data: d }: { data: Destinasi }) {
   )
 }
 
-function Ringkas({ label, lebar = false, children }: { label: string; lebar?: boolean; children: React.ReactNode }) {
+/** Satu baris berikon di kartu info singkat. */
+function Info({ ikon, ket, children }: { ikon: NamaIkon; ket?: React.ReactNode; children: React.ReactNode }) {
   return (
-    <div className={lebar ? 'col-span-2' : ''}>
-      <dt className="text-base text-redup">{label}</dt>
-      <dd className="font-judul text-xl leading-snug font-bold">{children}</dd>
-    </div>
+    <li className="flex gap-3 py-3">
+      <Ikon nama={ikon} className="mt-0.5 size-6 text-redup" />
+      <div className="min-w-0 leading-snug">
+        <p className="font-semibold">{children}</p>
+        {ket && <p className="mt-0.5 text-base text-redup first-letter:uppercase">{ket}</p>}
+      </div>
+    </li>
   )
 }
 

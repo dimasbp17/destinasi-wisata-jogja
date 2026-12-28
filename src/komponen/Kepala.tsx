@@ -125,6 +125,11 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
   const { isi: rencana } = useRencana()
   const hp = useBukaMenu()
   const sisa = useBukaMenu()
+  const sembunyi = posisi === 'sembunyi' && !hp.buka && !sisa.buka
+  // Dibaca `.lengket` di index.css, supaya kartu yang menempel ikut naik mengisi tempat menu.
+  useEffect(() => {
+    document.documentElement.toggleAttribute('data-kepala-sembunyi', sembunyi)
+  }, [sembunyi])
   const bening = diFoto && posisi === 'atas' && !hp.buka
   const garis = (aktif: boolean) =>
     aktif ? (bening ? 'border-white font-bold' : 'border-aksen font-bold text-aksen') : 'border-transparent hover:border-current'

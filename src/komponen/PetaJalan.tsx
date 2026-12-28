@@ -65,9 +65,9 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
         ref={wadah}
         role="region"
         aria-label={`Peta ${titik ? 'rute ke ' : ''}${namaJarak(d)}`}
-        className="h-80 w-full rounded-3xl"
+        className="h-56 w-full"
       />
-      {terkunci && <p className="mt-2 text-base text-redup">Ketuk peta untuk menggesernya.</p>}
+      {terkunci && <p className="pointer-events-none absolute top-2.5 right-2.5 z-1000 rounded-full bg-white/90 px-3 py-1 text-sm">Ketuk untuk menggeser</p>}
     </div>
   )
 }
