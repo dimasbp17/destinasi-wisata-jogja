@@ -17,9 +17,16 @@ export default function App() {
   return (
     <div className="relative flex min-h-dvh flex-col">
       <PosisiGulir />
+      <button
+        type="button"
+        className="tombol fixed top-2 left-2 z-40 not-focus:sr-only"
+        onClick={() => (document.getElementById('hasil') ?? document.getElementById('isi'))?.focus()}
+      >
+        Lewati ke isi
+      </button>
       <Kepala diFoto={berfoto.includes(pathname)} />
       <TitikBerangkat />
-      <main className={`flex-1 ${pathname === '/' ? '' : 'pb-20'}`}>
+      <main id="isi" tabIndex={-1} className={`flex-1 outline-none ${pathname === '/' ? '' : 'pb-20'}`}>
         <Routes>
           <Route path="/" element={<Beranda />} />
           <Route path="/jelajah" element={<Daftar key="semua" />} />

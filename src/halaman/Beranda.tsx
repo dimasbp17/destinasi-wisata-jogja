@@ -10,6 +10,7 @@ import { labelMobil } from '../komponen/StatusMobil'
 import TabKategori from '../komponen/TabKategori'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
+import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum']
@@ -46,6 +47,7 @@ const opsiMobil = [
 
 export default function Beranda() {
   const navigate = useNavigate()
+  const pilihAcak = usePilihAcak()
   const { titik, asal, semua, perKategori, cari: cariTempat } = useBerangkat()
   const [cari, setCari] = useState('')
   const [mobil, setMobil] = useState('')
@@ -56,11 +58,6 @@ export default function Beranda() {
     ? pilihan[saring].map((s) => cariTempat(saring, s)!)
     : [0, 1].flatMap((i) => kategori.map((k) => cariTempat(k, pilihan[k][i])!))
   const perluCek = semua.filter((d) => d.tutup || d.peringatan)
-
-  const pilihAcak = () => {
-    const layak = semua.filter((d) => d.mobil.level === 'bisa' && !d.tutup && !d.peringatan)
-    navigate(tautan(layak[Math.floor(Math.random() * layak.length)]))
-  }
 
   return (
     <>
@@ -222,7 +219,7 @@ export default function Beranda() {
           <p className="mx-auto mt-4 max-w-lg text-redup">
             Biar dipilihkan satu tempat yang bisa dicapai mobil dan tidak sedang punya peringatan.
           </p>
-          <button type="button" onClick={pilihAcak} className="tombol mt-6">
+          <button type="button" onClick={() => pilihAcak()} className="tombol mt-6">
             Pilihkan satu tempat
           </button>
           <ul className="mt-10 grid grid-cols-2 items-end gap-3 sm:grid-cols-3 lg:mt-20 lg:grid-cols-5 lg:gap-5">

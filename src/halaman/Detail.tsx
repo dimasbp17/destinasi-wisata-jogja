@@ -1,5 +1,6 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useLocation, useParams } from 'react-router-dom'
 import { useBerangkat, useRute } from '../komponen/Berangkat'
+import { daftarTerakhir } from '../komponen/daftarTerakhir'
 import DaftarSumber from '../komponen/DaftarSumber'
 import Ikon from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
@@ -7,16 +8,21 @@ import Keterangan from '../komponen/Keterangan'
 import PetaDetail from '../komponen/PetaDetail'
 import StatusMobil from '../komponen/StatusMobil'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
+import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
 
 export default function Detail({ kategori }: { kategori: Kategori }) {
   const { titik, semua, perKategori, cari } = useBerangkat()
   const d = cari(kategori, useParams().slug)
   const rute = useRute(d)
+  const { state } = useLocation()
+  const pilihAcak = usePilihAcak()
   if (!d) return <TidakAda />
   const sebelum = perKategori[kategori][d.urutan - 2]
   const sesudah = perKategori[kategori][d.urutan]
   const pantai = kategori === 'pantai'
+  const asal = daftarTerakhir()
+  const kembali = asal && ['/jelajah', `/${kategori}`].includes(asal.pathname) ? asal : { pathname: `/${kategori}`, search: '' }
   const barisRute: [string, string][] = titik
     ? [
         ['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan],
@@ -27,10 +33,17 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
   return (
     <article className="wadah py-8">
       <title>{`${d.nama} | Wisata Jogja`}</title>
-      <Link className="tombol-garis pl-4" to={`/${kategori}`}>
-        <Ikon nama="kiri" />
-        Semua {sebutan[kategori]}
-      </Link>
+      <div className="flex flex-wrap gap-2">
+        <Link className="tombol-garis pl-4" to={kembali} state={{ pulihkan: true }}>
+          <Ikon nama="kiri" />
+          {kembali.search ? 'Kembali ke hasil saringan' : kembali.pathname === '/jelajah' ? 'Semua tempat' : `Semua ${sebutan[kategori]}`}
+        </Link>
+        {state?.acak && (
+          <button type="button" className="tombol" onClick={() => pilihAcak(d)}>
+            Pilihkan lagi
+          </button>
+        )}
+      </div>
       <h1 className="mt-6 max-w-4xl text-4xl sm:text-6xl">{d.nama}</h1>
       <p className="mt-3 flex items-start gap-2 text-redup">
         <Ikon nama="pin" className="mt-1 size-5" />
@@ -49,7 +62,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
       <Galeri data={d} />
 
       <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1fr_22rem]">
-        <aside className="rounded-3xl bg-kabut p-5 sm:p-6 lg:sticky lg:top-6 lg:order-2" aria-label="Info singkat">
+        <aside className="rounded-3xl bg-kabut p-5 sm:p-6 lg:sticky lg:top-24 lg:order-2" aria-label="Info singkat">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
             <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
             <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>

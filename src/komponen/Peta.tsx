@@ -1,6 +1,8 @@
-import { useNavigate } from 'react-router-dom'
+import { useId, useState, type KeyboardEvent, type MouseEvent } from 'react'
+import { Link } from 'react-router-dom'
 import { keSvg, type Rute } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
+import Ikon from './Ikon'
 import { formatKm, sebutan, tautan, type Destinasi, type Kategori } from '../data'
 
 const kota = [
@@ -72,7 +74,8 @@ function renggangkan(s: number, terisi: Posisi[]) {
 
 /** Peta skematis: titik berangkat, rute, dan titik tiap destinasi. Garis untuk titik pilihan hanya ada di halaman detail. */
 export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute }: Props) {
-  const navigate = useNavigate()
+  const id = useId()
+  const [aktif, setAktif] = useState<string>()
   const { titik, asal } = useBerangkat()
   const mulai = titik ? keSvg(titik) : { x: 50, y: 30 }
   const dasar = bidang[kategori ?? 'semua']
@@ -94,17 +97,44 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
     : tujuan.map((d) => ({ id: d.kategori + d.slug, titik: d.jalur }))
   // Label di kiri titik, kecuali kalau terlalu dekat dengan tepi kiri.
   const kanan = titik ? mulai.x < kiri + lebar * 0.4 : kategori === 'pantai'
+  const kunciDari = (d: Destinasi) => `${d.kategori}-${d.slug}`
+  const dipilih = tampil.find((d) => kunciDari(d) === aktif)
+
+  // Titiknya kecil dan rapat, jadi yang dipilih adalah titik terdekat dari ketukan.
+  const saatKlik = (e: MouseEvent<SVGSVGElement>) => {
+    const matriks = e.currentTarget.getScreenCTM()
+    if (!matriks || !tampil.length) return
+    const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(matriks.inverse())
+    const jarak = (d: Destinasi) => Math.hypot(d.x - p.x, d.y - p.y)
+    const dekat = tampil.reduce((a, b) => (jarak(b) < jarak(a) ? b : a))
+    setAktif(jarak(dekat) * matriks.a < 32 ? kunciDari(dekat) : undefined)
+  }
+
+  const saatTombol = (e: KeyboardEvent) => {
+    const langkah = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]
+    if (!langkah || !tampil.length) return
+    e.preventDefault()
+    const i = dipilih ? tampil.indexOf(dipilih) + langkah : 0
+    setAktif(kunciDari(tampil[Math.max(0, Math.min(i, tampil.length - 1))]))
+  }
+
+  const bisaDipilih = !terpilih && tampil.length > 0
+
   return (
     <>
       <svg
         viewBox={kotak.join(' ')}
-        role="img"
+        role={bisaDipilih ? 'listbox' : 'img'}
+        tabIndex={bisaDipilih ? 0 : undefined}
+        aria-activedescendant={dipilih && `${id}-${aktif}`}
+        onClick={bisaDipilih ? saatKlik : undefined}
+        onKeyDown={bisaDipilih ? saatTombol : undefined}
         aria-label={
           terpilih
             ? `Peta rute dari ${asal} ke ${terpilih.nama}, ${formatKm(terpilih.km)}`
             : `Peta ${titik ? 'letak' : 'rute dari'} ${asal}${titik ? ' dan' : ' ke'} ${tampil.length} ${kategori ? sebutan[kategori] : 'destinasi'}`
         }
-        className="w-full rounded-3xl bg-kabut"
+        className={`w-full rounded-3xl bg-kabut ${bisaDipilih ? 'cursor-pointer outline-aksen focus:outline-none focus-visible:outline-3 focus-visible:outline-solid' : ''}`}
       >
         {jalur.map((j) => (
           <polyline
@@ -129,15 +159,19 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
         {tampil.map((d) => (
           <circle
             key={d.kategori + d.slug}
+            id={`${id}-${kunciDari(d)}`}
+            role="option"
+            aria-selected={d === dipilih}
+            aria-label={`${d.nama}, ${formatKm(d.km)}`}
             cx={d.x}
             cy={d.y}
             r={5.5 * s}
-            onClick={() => navigate(tautan(d))}
-            className="cursor-pointer fill-aksen stroke-white hover:fill-tinta"
+            className="fill-aksen stroke-white"
           >
             <title>{`${d.nama}, ${formatKm(d.km)}`}</title>
           </circle>
         ))}
+        {dipilih && <circle cx={dipilih.x} cy={dipilih.y} r={11 * s} strokeWidth={4 * s} className="fill-aksen stroke-tinta" />}
         <circle cx={mulai.x} cy={mulai.y} r={8 * s} className="fill-tinta" />
         <text
           x={mulai.x + (kanan ? 13 : -14) * s}
@@ -165,6 +199,18 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
           </g>
         )}
       </svg>
+      {bisaDipilih && (
+        <p className="mt-2 text-base" aria-live="polite">
+          {dipilih ? (
+            <Link to={tautan(dipilih)} className="tautan inline-flex min-h-11 items-center gap-1.5 font-semibold">
+              <Ikon nama="pin" />
+              Buka {dipilih.nama}, {formatKm(dipilih.km)}
+            </Link>
+          ) : (
+            <span className="text-redup">Pilih titik untuk melihat nama tempatnya.</span>
+          )}
+        </p>
+      )}
       {!muat && !terpilih && <p className="mt-2 text-base text-redup">Titik berangkatmu di luar peta ini.</p>}
     </>
   )

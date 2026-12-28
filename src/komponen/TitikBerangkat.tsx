@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { bacaKoordinat, bulatkan, type Titik } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
@@ -10,7 +10,12 @@ const pesanLokasi: Record<number, string> = {
 }
 
 const id = 'pilih-titik-berangkat'
-export const bukaTitikBerangkat = () => (document.getElementById(id) as HTMLDialogElement | null)?.showModal()
+
+export function bukaTitikBerangkat() {
+  // Entri riwayat tambahan, supaya tombol kembali menutup jendela dan tidak meninggalkan halaman.
+  history.pushState({ ...history.state, jendela: true }, '')
+  ;(document.getElementById(id) as HTMLDialogElement).showModal()
+}
 
 /** Jendela untuk melihat dan mengganti titik berangkat. Dibuka lewat `bukaTitikBerangkat()`. */
 export default function TitikBerangkat() {
@@ -19,6 +24,17 @@ export default function TitikBerangkat() {
   const [teks, setTeks] = useState('')
   const [proses, setProses] = useState('')
   const [galat, setGalat] = useState('')
+
+  useEffect(() => {
+    const saatKembali = () => jendela.current?.close()
+    window.addEventListener('popstate', saatKembali)
+    return () => window.removeEventListener('popstate', saatKembali)
+  }, [])
+
+  const saatTutup = () => {
+    setGalat('')
+    if (history.state?.jendela) history.back()
+  }
 
   const hitung = async (baru: Titik) => {
     setGalat('')
@@ -59,7 +75,7 @@ export default function TitikBerangkat() {
       ref={jendela}
       id={id}
       aria-labelledby="judul-titik"
-      onClose={() => setGalat('')}
+      onClose={saatTutup}
       onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
       className="m-auto w-[calc(100%-2rem)] max-w-xl rounded-3xl bg-white text-tinta backdrop:bg-tinta/60"
     >
