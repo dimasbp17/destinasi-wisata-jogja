@@ -12,6 +12,7 @@ const bentuk = {
   candi: 'M12 2.5V6 M9 10c0-2 1.5-4 3-4s3 2 3 4 M7 10h10v4H7Z M4.500 14h15v6.500h-15Z M10 20.500V17h4v3.500',
   alam: 'M2.500 19.500 9.500 7l4 7 2-3 6 8.500Z',
   museum: 'M3 9l9-5.500L21 9Z M5.500 9v8 M10 9v8 M14 9v8 M18.500 9v8 M3 20h18 M4 17h16',
+  kota: 'M12 2.500v3 M10 11l2-5.500L14 11Z M10 11h4v5.500h-4Z M7.500 16.500h9v4h-9Z M4 20.500h16',
 }
 
 export type NamaIkon = keyof typeof bentuk

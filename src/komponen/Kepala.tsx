@@ -4,13 +4,14 @@ import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 import { bukaTitikBerangkat } from './TitikBerangkat'
 
-const menu = [
+const menu: { ke: string; label: string; lanjutan?: string }[] = [
   { ke: '/jelajah', label: 'Semua' },
   { ke: '/pantai', label: 'Pantai' },
   { ke: '/candi', label: 'Candi' },
   { ke: '/alam', label: 'Alam' },
   { ke: '/museum', label: 'Museum' },
-  { ke: '/panduan', label: 'Tips pantai' },
+  { ke: '/kota', label: 'Kota' },
+  { ke: '/panduan', label: 'Tips', lanjutan: ' pantai' },
 ]
 
 type Posisi = 'atas' | 'sembunyi' | 'menempel'
@@ -72,6 +73,8 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
               }
             >
               {m.label}
+              {/* Di HP tidak muat, jadi hanya dibaca pembaca layar. */}
+              {m.lanjutan && <span className="whitespace-pre max-sm:sr-only">{m.lanjutan}</span>}
             </NavLink>
           ))}
         </nav>

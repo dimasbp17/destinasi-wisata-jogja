@@ -18,6 +18,7 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
   candi: { foto: 'candi-ratu-boko-1', dari: ['candi', 'ratu-boko'] },
   alam: { foto: 'sampul-alam', dari: ['alam', 'puncak-suroloyo'] },
   museum: { foto: 'museum-vredeburg-1', dari: ['museum', 'vredeburg'] },
+  kota: { foto: 'kota-tamansari-1', dari: ['kota', 'tamansari'] },
 }
 
 // {asal} di `ket` diganti dengan nama titik berangkat.
@@ -25,7 +26,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Drini, senja, camping',
-    ket: 'Pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Pantai, candi, wisata alam, museum, serta wisata kota dan budaya, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
     judul: 'Pantai di Jogja',
@@ -79,6 +80,19 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ],
     catatan:
       'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. Tidak adanya kabar penutupan bukan jaminan museumnya buka.',
+  },
+  kota: {
+    judul: 'Kota dan budaya',
+    contoh: 'batik, gerabah, malam',
+    ket: 'Landmark, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    penting: [
+      'Selama Nataru, mobil bisa dilarang masuk Malioboro pukul 17.00–22.00. Pada malam Tahun Baru, jalan di sekitar Tugu dan Titik Nol bisa ditutup sewaktu-waktu.',
+      'Di sekitar Malioboro, langsung menuju kantong parkir resmi seperti Senopati, Pabringan, atau Ketandan. Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai.',
+      'Makam Imogiri hanya buka Senin, Jumat, dan Minggu, sekitar tiga jam sehari (detik, November 2025). Jadwal Makam Kotagede berbeda antar sumber, jadi tanyakan dulu.',
+      'Masuk ke bagian dalam makam raja wajib memakai busana Jawa.',
+    ],
+    catatan:
+      'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. "Gratis" berarti tidak ada tiket kawasan, sedangkan parkir, kelas, dan paket tetap berbayar. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
   },
 }
 
@@ -170,6 +184,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const asalFoto = cariTempat(...foto.dari)!
   const daftar = useRef<HTMLElement>(null)
   const pantai = kategori === 'pantai'
+  const berkota = kategori === 'museum' || kategori === 'kota'
   const berjenis = kategori && !pantai
   // Kapanewon milik kabupaten lain tidak ditawarkan, dan pilihannya dilepas kalau kabupatennya diganti.
   const pilihanKapanewon = unik(data.filter((d) => !wilayah || d.wilayah === wilayah).map((d) => d.kapanewon)).sort()
@@ -217,8 +232,8 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             </label>
             {kategori && (
               <Pilihan
-                label={kategori === 'museum' ? 'Kabupaten/kota' : 'Kabupaten'}
-                opsi={opsi(kategori === 'museum' ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
+                label={berkota ? 'Kabupaten/kota' : 'Kabupaten'}
+                opsi={opsi(berkota ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
                 nilai={wilayah}
                 onGanti={gantiWilayah}
               />

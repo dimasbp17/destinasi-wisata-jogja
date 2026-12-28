@@ -1,5 +1,6 @@
 import alamJson from './alam.json'
 import candiJson from './candi.json'
+import kotaJson from './kota.json'
 import museumJson from './museum.json'
 import pantaiJson from './pantai.json'
 import umumJson from './umum.json'
@@ -18,7 +19,7 @@ export type Foto = {
 
 export type LevelMobil = 'bisa' | 'hati' | 'tidak' | 'belum'
 
-export type Kategori = 'pantai' | 'candi' | 'alam' | 'museum'
+export type Kategori = 'pantai' | 'candi' | 'alam' | 'museum' | 'kota'
 
 export type Destinasi = {
   kategori: Kategori
@@ -64,7 +65,7 @@ export type Destinasi = {
     singkat: string | null
     saran: string | null
   }
-  /** Corak agama untuk candi, jenis tempat untuk alam dan museum. */
+  /** Corak agama untuk candi, jenis tempat untuk alam, museum, dan kota. */
   jenis?: string | null
   abad?: string | null
   ramah?: string | null
@@ -95,7 +96,8 @@ export const daftarPantai = pantaiJson.map(({ kabupaten, ...p }) => ({
 export const daftarCandi = candiJson.map(({ corak, ...c }) => ({ ...c, jenis: corak, kategori: 'candi' })) as Destinasi[]
 export const daftarAlam = alamJson.map((a) => ({ ...a, kategori: 'alam' })) as Destinasi[]
 export const daftarMuseum = museumJson.map((m) => ({ ...m, kategori: 'museum' })) as Destinasi[]
-export const semuaDestinasi = [...daftarPantai, ...daftarCandi, ...daftarAlam, ...daftarMuseum].sort((a, b) => a.km - b.km)
+export const daftarKota = kotaJson.map((k) => ({ ...k, kategori: 'kota' })) as Destinasi[]
+export const semuaDestinasi = [...daftarPantai, ...daftarCandi, ...daftarAlam, ...daftarMuseum, ...daftarKota].sort((a, b) => a.km - b.km)
 export const umum = umumJson as Umum
 
 /** Data bawaan dari Rewulu Kulon. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
@@ -104,14 +106,16 @@ export const perKategori: Record<Kategori, Destinasi[]> = {
   candi: daftarCandi,
   alam: daftarAlam,
   museum: daftarMuseum,
+  kota: daftarKota,
 }
-export const namaKategori: Record<Kategori, string> = { pantai: 'Pantai', candi: 'Candi', alam: 'Alam', museum: 'Museum' }
+export const namaKategori: Record<Kategori, string> = { pantai: 'Pantai', candi: 'Candi', alam: 'Alam', museum: 'Museum', kota: 'Kota' }
 /** Dipakai di tengah kalimat. */
 export const sebutan: Record<Kategori, string> = {
   pantai: 'pantai',
   candi: 'candi',
   alam: 'wisata alam',
   museum: 'museum',
+  kota: 'wisata kota dan budaya',
 }
 
 export const tautan = (d: Destinasi) => `/${d.kategori}/${d.slug}`

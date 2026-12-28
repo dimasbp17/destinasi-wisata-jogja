@@ -13,7 +13,7 @@ import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
 
-const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum']
+const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota']
 
 // Dipilih karena terkenal, bisa dicapai mobil, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
@@ -21,6 +21,7 @@ const pilihan: Record<Kategori, string[]> = {
   candi: ['prambanan', 'plaosan', 'sambisari', 'borobudur'],
   alam: ['tebing-breksi', 'kaliurang', 'pinus-pengger', 'nglanggeran'],
   museum: ['sonobudoyo', 'vredeburg', 'dirgantara', 'ullen-sentalu'],
+  kota: ['tamansari', 'malioboro', 'kotagede', 'tugu-jogja'],
 }
 
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
@@ -79,7 +80,7 @@ export default function Beranda() {
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
-          {semua.length} pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari {asal}.
+          {semua.length} pantai, candi, wisata alam, museum, dan wisata kota, diurutkan dari yang terdekat dari {asal}.
         </p>
         <Link
           to="/jelajah"

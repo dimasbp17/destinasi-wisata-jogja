@@ -10,7 +10,7 @@ import PosisiGulir from './komponen/PosisiGulir'
 import TitikBerangkat from './komponen/TitikBerangkat'
 
 /** Halaman yang dibuka dengan foto selebar layar, jadi menunya menumpang di atas foto. */
-const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum']
+const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum', '/kota']
 
 export default function App() {
   const { pathname } = useLocation()
@@ -34,10 +34,12 @@ export default function App() {
           <Route path="/candi" element={<Daftar key="candi" kategori="candi" />} />
           <Route path="/alam" element={<Daftar key="alam" kategori="alam" />} />
           <Route path="/museum" element={<Daftar key="museum" kategori="museum" />} />
+          <Route path="/kota" element={<Daftar key="kota" kategori="kota" />} />
           <Route path="/pantai/:slug" element={<Detail kategori="pantai" />} />
           <Route path="/candi/:slug" element={<Detail kategori="candi" />} />
           <Route path="/alam/:slug" element={<Detail kategori="alam" />} />
           <Route path="/museum/:slug" element={<Detail kategori="museum" />} />
+          <Route path="/kota/:slug" element={<Detail kategori="kota" />} />
           <Route path="/panduan" element={<Panduan />} />
           <Route path="*" element={<TidakAda />} />
         </Routes>

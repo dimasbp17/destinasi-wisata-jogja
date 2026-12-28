@@ -121,7 +121,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
                 ...barisRute,
                 ['Jalan terakhir', d.mobil.jalan],
                 ['Parkiran mobil', d.mobil.parkiran],
-                [`Parkiran ke ${kategori === 'alam' ? 'lokasi' : kategori}`, d.mobil.jalanKaki],
+                [`Parkiran ke ${kategori === 'alam' || kategori === 'kota' ? 'lokasi' : kategori}`, d.mobil.jalanKaki],
                 ...(pantai ? ([['Keterangan lain', d.akses]] as [string, string | null][]) : []),
                 ['Koordinat', `${d.lat.toFixed(5)}, ${d.lon.toFixed(5)}`],
               ]}

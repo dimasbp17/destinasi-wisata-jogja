@@ -9,6 +9,7 @@ const tab: { id?: Kategori; label: string }[] = [
   { id: 'candi', label: 'Candi' },
   { id: 'alam', label: 'Alam' },
   { id: 'museum', label: 'Museum' },
+  { id: 'kota', label: 'Kota' },
 ]
 
 type Props = {
@@ -22,7 +23,7 @@ type Props = {
 /** Tab kategori di bagian atas kartu pencarian. */
 export default function TabKategori({ aktif, alamat, onPilih }: Props) {
   const gaya = (id?: Kategori) =>
-    `-mb-px flex min-h-12 cursor-pointer flex-col items-center gap-1 border-b-2 px-1 pb-2.5 text-[0.95rem] font-semibold sm:flex-row sm:gap-2 sm:px-0 sm:text-base ${
+    `-mb-px flex min-h-12 cursor-pointer flex-col items-center gap-1 border-b-2 px-0.5 pb-2.5 text-sm font-semibold sm:flex-row sm:gap-2 sm:px-0 sm:text-base ${
       id === aktif ? 'border-aksen text-aksen' : 'border-transparent text-redup hover:text-tinta'
     }`
   const isi = (id: Kategori | undefined, label: string): ReactNode => (

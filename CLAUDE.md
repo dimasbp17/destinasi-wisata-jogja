@@ -16,7 +16,7 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 ## Susunan
 
 - `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
-- `src/data/{pantai,candi,alam,museum}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
+- `src/data/{pantai,candi,alam,museum,kota}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
 - `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Data di JSON tetap dari Rewulu Kulon.
 - `src/komponen/PetaJalan.tsx`: peta di halaman detail, memakai Leaflet dan tile OpenStreetMap. Atribusinya wajib tampil. `Peta.tsx` (SVG) dipakai di halaman daftar dan sebagai cadangan kalau tile gagal. Untuk titik bawaan, perbesaran dibatasi sampai 13 karena jalurnya disederhanakan dan titik awalnya disamarkan.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
@@ -56,7 +56,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - Beranda dan halaman daftar dibuka dengan `Sampul.tsx`, dan menunya menumpang di atas foto. Kalau menambah halaman seperti ini, daftarkan rutenya di `berfoto` dalam `App.tsx`.
 - Jangan menambah rating, ulasan, atau angka yang tidak ada sumbernya.
 - Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
-- Menu atas harus tetap muat di layar 360px dan 390px. Halaman Panduan disebut "Tips pantai" di menu karena isinya khusus pantai.
+- Menu atas harus tetap muat di layar 360px dan 390px. Halaman Panduan disebut "Tips pantai" di menu karena isinya khusus pantai. Di HP cukup "Tips" supaya ketujuh menunya muat.
 - Menu bersembunyi saat digulir turun dan muncul saat digulir naik (`Kepala.tsx`). Tingginya diatur `--tinggi-kepala` di `index.css`.
 - Tautan kembali ke daftar memakai `daftarTerakhir()` dan `state: { pulihkan: true }`, supaya saringan dan posisi gulirnya tidak hilang.
 - Jendela titik berangkat menambah satu entri riwayat supaya tombol kembali menutupnya. Buka lewat `bukaTitikBerangkat()`, jangan `showModal()` langsung.

@@ -17,6 +17,10 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
     belakang: 'M20 300V190h360v110Z',
     depan: 'M90 300V286h16V196H90v-16l110-62 110 62v16h-16v90h16v14Z M134 196v90h22v-90Z M189 196v90h22v-90Z M244 196v90h22v-90Z',
   },
+  kota: {
+    belakang: 'M0 300V226l50-34 50 34v-20l60-40 60 40v20l50-34 50 34v-14l40-26 40 26v88Z',
+    depan: 'M130 300v-22h22v-24h20V160h-8v-12h14l22-92 22 92h14v12h-8v94h20v24h22v22Z',
+  },
 }
 
 /** Pengganti foto pada kartu bila belum ada foto berlisensi bebas. */
