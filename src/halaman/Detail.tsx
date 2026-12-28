@@ -11,9 +11,9 @@ import TanpaFoto from '../komponen/TanpaFoto'
 import { TombolRencana } from '../komponen/Rencana'
 import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
 import StatusAkses from '../komponen/StatusAkses'
+import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
 import { aksesMotor, angkutanUmum } from '../data/akses'
-import { namaBawaan } from '../data/osrm'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
 
@@ -24,19 +24,17 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
   const { state } = useLocation()
   const pilihAcak = usePilihAcak()
   if (!d) return <TidakAda />
-  const sebelum = perKategori[kategori][d.urutan - 2]
-  const sesudah = perKategori[kategori][d.urutan]
+  const nomor = perKategori[kategori].indexOf(d)
+  const sebelum = perKategori[kategori][nomor - 1]
+  const sesudah = perKategori[kategori][nomor + 1]
   const pantai = kategori === 'pantai'
   const kuliner = kategori === 'kuliner'
   const asal = daftarTerakhir()
   const kembali = asal && ['/jelajah', `/${kategori}`].includes(asal.pathname) ? asal : { pathname: `/${kategori}`, search: '' }
   const umum = angkutanUmum(d)
-  const barisRute: [string, string][] = titik
-    ? [
-        ['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan],
-        [`Rute dari ${namaBawaan}`, d.rute],
-      ]
-    : [['Rute', d.rute]]
+  const barisRute: [string, string][] = []
+  if (titik) barisRute.push(['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan])
+  if (d.catatanRute) barisRute.push(['Catatan rute', d.catatanRute])
 
   return (
     <article className="wadah py-8">
@@ -72,8 +70,12 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
       <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1fr_22rem]">
         <aside className="rounded-3xl bg-kabut p-5 sm:p-6 lg:sticky lg:top-24 lg:order-2" aria-label="Info singkat">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
-            <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
-            <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>
+            {d.km !== undefined && (
+              <>
+                <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
+                <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>
+              </>
+            )}
             <Ringkas label={pantai ? 'Retribusi' : kuliner ? 'Makan per orang' : 'Tiket'}>{d.retribusi}</Ringkas>
             {d.jenis && <Ringkas label={kategori === 'candi' ? 'Corak' : 'Jenis'}>{d.jenis}</Ringkas>}
             <Ringkas label="Akses" lebar>
@@ -94,6 +96,11 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
             Buka rute di Google Maps
           </a>
           <TombolRencana data={d} lebar className="mt-2 w-full" />
+          {!titik && (
+            <button type="button" className="tautan mt-2 min-h-11 w-full cursor-pointer" onClick={bukaTitikBerangkat}>
+              Cek jarak dari tempatmu
+            </button>
+          )}
           <div className="mt-4">
             <PetaDetail key={d.slug} data={d} rute={rute} />
           </div>
@@ -198,14 +205,14 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
       <nav aria-label={`Urutan ${sebutan[kategori]}`} className="mt-12 flex flex-wrap justify-between gap-3">
         {sebelum ? (
           <Link className="tombol-garis" to={tautan(sebelum)}>
-            Lebih dekat: {sebelum.nama}
+            {titik ? 'Lebih dekat' : 'Sebelumnya'}: {sebelum.nama}
           </Link>
         ) : (
           <span />
         )}
         {sesudah && (
           <Link className="tombol-garis" to={tautan(sesudah)}>
-            Lebih jauh: {sesudah.nama}
+            {titik ? 'Lebih jauh' : 'Berikutnya'}: {sesudah.nama}
           </Link>
         )}
       </nav>

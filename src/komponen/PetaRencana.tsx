@@ -1,21 +1,20 @@
 import L from 'leaflet'
 import { useEffect, useRef } from 'react'
 import type { Destinasi } from '../data'
-import { namaBawaan, type Titik } from '../data/osrm'
+import type { Titik } from '../data/osrm'
 import { buatPeta } from './petaDasar'
 
 type Props = {
-  mulai: Titik
-  /** `true` kalau titik berangkatnya bawaan. */
-  bawaan: boolean
+  mulai: Titik | null
   tempat: Destinasi[]
-  garis: Titik[]
+  /** Satu garis per hari. */
+  garis: Titik[][]
 }
 
 const ikon = (html: string, ukuran: number) => L.divIcon({ html, className: 'rounded-full', iconSize: [ukuran, ukuran] })
 
 /** Peta OpenStreetMap berisi urutan tempat dalam rencana dan jalurnya. */
-export default function PetaRencana({ mulai, bawaan, tempat, garis }: Props) {
+export default function PetaRencana({ mulai, tempat, garis }: Props) {
   const wadah = useRef<HTMLDivElement>(null)
   const peta = useRef<L.Map>(null)
   const grup = useRef<L.LayerGroup>(null)
@@ -42,14 +41,15 @@ export default function PetaRencana({ mulai, bawaan, tempat, garis }: Props) {
     const p = peta.current!
     const g = grup.current!.clearLayers()
     const di = (t: Titik): L.LatLngTuple => [t.lat, t.lon]
-    L.polyline(garis.map(di), { className: 'stroke-aksen', weight: 4, opacity: 0.8, interactive: false }).addTo(g)
-    L.marker(di(mulai), {
-      icon: ikon('<span class="block size-full rounded-full border-3 border-white bg-tinta"></span>', 20),
-      interactive: false,
-      keyboard: false,
-    })
-      .bindTooltip(bawaan ? namaBawaan : 'Titik berangkat', { permanent: true, direction: 'top', offset: [0, -8], className: 'font-sans font-bold' })
-      .addTo(g)
+    L.polyline(garis.map((g) => g.map(di)), { className: 'stroke-aksen', weight: 4, opacity: 0.8, interactive: false }).addTo(g)
+    if (mulai)
+      L.marker(di(mulai), {
+        icon: ikon('<span class="block size-full rounded-full border-3 border-white bg-tinta"></span>', 20),
+        interactive: false,
+        keyboard: false,
+      })
+        .bindTooltip('Titik berangkat', { permanent: true, direction: 'top', offset: [0, -8], className: 'font-sans font-bold' })
+        .addTo(g)
     tempat.forEach((d, i) =>
       L.marker(di(d), {
         icon: ikon(
@@ -61,8 +61,8 @@ export default function PetaRencana({ mulai, bawaan, tempat, garis }: Props) {
         .bindTooltip(d.pendek, { direction: 'top', offset: [0, -14], className: 'font-sans font-bold' })
         .addTo(g),
     )
-    p.fitBounds(L.latLngBounds([mulai, ...tempat].map(di)), { padding: [36, 44], animate: false })
-  }, [mulai.lat, mulai.lon, bawaan, tempat, garis])
+    p.fitBounds(L.latLngBounds([...(mulai ? [mulai] : []), ...tempat].map(di)), { padding: [36, 44], maxZoom: 15, animate: false })
+  }, [mulai, tempat, garis])
 
   return <div ref={wadah} role="region" aria-label={`Peta rencana, ${tempat.length} tempat`} className="isolate h-80 w-full rounded-3xl lg:h-112" />
 }

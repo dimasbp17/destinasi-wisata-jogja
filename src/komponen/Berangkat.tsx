@@ -1,14 +1,12 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { perKategori, semuaDestinasi, type Destinasi, type Kategori } from '../data'
-import { ambilRute, hitungTabel, kunci, namaBawaan, type Rute, type Tabel, type Titik } from '../data/osrm'
+import { ambilRute, hitungTabel, kunci, type Rute, type Tabel, type Titik } from '../data/osrm'
 
 type Tersimpan = { titik: Titik; tabel: Tabel }
 
 type Nilai = {
-  /** `null` berarti memakai `titikBawaan`. */
+  /** `null` selama pengguna belum mengisinya. Jarak hanya ada kalau ini terisi. */
   titik: Titik | null
-  /** Nama titik berangkat untuk dipakai di tengah kalimat. */
-  asal: string
   semua: Destinasi[]
   perKategori: Record<Kategori, Destinasi[]>
   cari: (kategori: Kategori, slug: string | undefined) => Destinasi | undefined
@@ -39,15 +37,16 @@ function muat(): Tersimpan | null {
 
 const lengkap = (t: Tabel) => semuaDestinasi.every((d) => Array.isArray(t[kunci(d)]))
 
+const terdekat = (a: Destinasi, b: Destinasi) => a.km! - b.km! || a.menit! - b.menit!
+
 function sesuaikan(daftar: Destinasi[], { titik, tabel }: Tersimpan): Destinasi[] {
   const asal = encodeURIComponent(`${titik.lat},${titik.lon}`)
   return daftar
     .map((d) => {
       const [km, menit] = tabel[kunci(d)]
-      return { ...d, km, menit, maps: d.maps.replace(/origin=[^&]*/, `origin=${asal}`) }
+      return { ...d, km, menit, maps: `${d.maps}&origin=${asal}` }
     })
-    .sort((a, b) => a.km - b.km || a.menit - b.menit)
-    .map((d, i) => ({ ...d, urutan: i + 1 }))
+    .sort(terdekat)
 }
 
 export function PenyediaBerangkat({ children }: { children: ReactNode }) {
@@ -71,8 +70,7 @@ export function PenyediaBerangkat({ children }: { children: ReactNode }) {
       : perKategori
     return {
       titik: aktif?.titik ?? null,
-      asal: aktif ? 'titik berangkatmu' : namaBawaan,
-      semua: aktif ? Object.values(per).flat().sort((a, b) => a.km - b.km) : semuaDestinasi,
+      semua: aktif ? Object.values(per).flat().sort(terdekat) : semuaDestinasi,
       perKategori: per,
       cari: (kategori, slug) => per[kategori].find((d) => d.slug === slug),
       ganti,
@@ -94,7 +92,7 @@ export function useBerangkat() {
 
 const ruteTersimpan = new Map<string, Rute>()
 
-/** Garis dan nama jalan dari titik pilihan pengguna. Tidak meminta apa pun untuk titik bawaan. */
+/** Garis dan nama jalan dari titik berangkat. Tidak meminta apa pun kalau titiknya belum diisi. */
 export function useRute(d: Destinasi | undefined): Rute | 'memuat' | 'gagal' | null {
   const { titik } = useBerangkat()
   const id = titik && d ? `${titik.lat},${titik.lon}>${kunci(d)}` : null

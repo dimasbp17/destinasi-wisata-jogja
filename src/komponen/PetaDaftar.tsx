@@ -1,8 +1,8 @@
 import L from 'leaflet'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { formatKm, namaKategori, tautan, urlFoto, type Destinasi } from '../data'
-import { kunci, namaBawaan, titikBawaan } from '../data/osrm'
+import { formatKm, namaJarak, namaKategori, tautan, urlFoto, type Destinasi } from '../data'
+import { kunci } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 import { buatPeta } from './petaDasar'
@@ -96,15 +96,10 @@ export default function PetaDaftar({ tampil, tampilKategori, onGagal }: PropsPet
     const berfokus = document.activeElement?.classList.contains('leaflet-marker-icon')
     g.clearLayers()
 
-    const mulai = titik ?? titikBawaan
-    L.marker([mulai.lat, mulai.lon], { icon: ikon(titikMulai, 20), interactive: false, keyboard: false, zIndexOffset: 500 })
-      .bindTooltip(titik ? 'Titik berangkat' : namaBawaan, {
-        permanent: true,
-        direction: 'top',
-        offset: [0, -8],
-        className: 'font-sans font-bold',
-      })
-      .addTo(g)
+    if (titik)
+      L.marker([titik.lat, titik.lon], { icon: ikon(titikMulai, 20), interactive: false, keyboard: false, zIndexOffset: 500 })
+        .bindTooltip('Titik berangkat', { permanent: true, direction: 'top', offset: [0, -8], className: 'font-sans font-bold' })
+        .addTo(g)
 
     const tambah = (di: L.LatLngExpression, i: L.DivIcon, nama: string, saatKlik: () => void, depan = 0) => {
       const m = L.marker(di, { icon: i, zIndexOffset: depan }).on('click', saatKlik).addTo(g)
@@ -115,7 +110,7 @@ export default function PetaDaftar({ tampil, tampilKategori, onGagal }: PropsPet
     for (const anggota of kelompokkan(p, tampil.filter((d) => d !== dipilih))) {
       const [d] = anggota
       if (anggota.length === 1) {
-        tambah([d.lat, d.lon], ikon(titikBiasa, 32), `${d.nama}, ${formatKm(d.km)}`, () => setAktif(kunci(d))).bindTooltip(
+        tambah([d.lat, d.lon], ikon(titikBiasa, 32), namaJarak(d), () => setAktif(kunci(d))).bindTooltip(
           d.pendek,
           { direction: 'top', offset: [0, -8], className: 'font-sans font-bold' },
         )
@@ -155,10 +150,12 @@ export default function PetaDaftar({ tampil, tampilKategori, onGagal }: PropsPet
                 )}
               </span>
               <span className="min-w-0 flex-1 text-base leading-snug">
-                <span className="block pr-9 text-redup tabular-nums">
-                  <span className="font-bold text-aksen">{formatKm(dipilih.km)}</span> ± {dipilih.menit} menit
-                </span>
-                <span className="mt-1 line-clamp-2 font-judul text-lg leading-tight font-bold underline-offset-4 group-hover:underline">
+                {dipilih.km !== undefined && (
+                  <span className="mb-1 block pr-9 text-redup tabular-nums">
+                    <span className="font-bold text-aksen">{formatKm(dipilih.km)}</span> ± {dipilih.menit} menit
+                  </span>
+                )}
+                <span className={`line-clamp-2 ${dipilih.km === undefined ? 'pr-9' : ''} font-judul text-lg leading-tight font-bold underline-offset-4 group-hover:underline`}>
                   {dipilih.nama}
                 </span>
                 <span className="mt-1 block truncate text-redup">

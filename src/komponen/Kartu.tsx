@@ -38,10 +38,12 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
       <span className="mt-4 block">
         <span className="flex items-start justify-between gap-3">
           <span className="min-w-0">
-            <span className="flex items-baseline gap-2 text-base tabular-nums">
-              <span className="font-bold text-aksen">{formatKm(d.km)}</span>
-              <span className="text-redup">± {d.menit} menit</span>
-            </span>
+            {d.km !== undefined && (
+              <span className="flex items-baseline gap-2 text-base tabular-nums">
+                <span className="font-bold text-aksen">{formatKm(d.km)}</span>
+                <span className="text-redup">± {d.menit} menit</span>
+              </span>
+            )}
             {/* Tautannya dilebarkan ke seluruh kartu, supaya tombol rencana tidak berada di dalam tautan. */}
             <Link
               to={tautan(d)}

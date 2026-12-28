@@ -1,9 +1,9 @@
 import { useId, useState, type KeyboardEvent, type MouseEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { keSvg, namaBawaan, titikBawaan, type Rute } from '../data/osrm'
+import { keSvg, type Rute } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
-import { formatKm, sebutan, tautan, type Destinasi, type Kategori } from '../data'
+import { namaJarak, sebutan, tautan, type Destinasi, type Kategori } from '../data'
 
 const kota = [
   { nama: 'Yogyakarta', x: 114.5, y: 46 },
@@ -34,7 +34,7 @@ type Props = {
   kategori?: Kategori
   terpilih?: Destinasi
   tampil?: Destinasi[]
-  /** Hasil `useRute` untuk `terpilih`, dipakai kalau titik berangkat diganti. */
+  /** Hasil `useRute` untuk `terpilih`, kosong kalau titik berangkat belum diisi. */
   rute?: Rute | 'memuat' | 'gagal' | null
 }
 
@@ -75,31 +75,25 @@ function renggangkan(s: number, terisi: Posisi[]) {
   return tampil
 }
 
-/** Peta skematis: titik berangkat, rute, dan titik tiap destinasi. Garis untuk titik pilihan hanya ada di halaman detail. */
+/** Peta skematis: titik tiap destinasi, ditambah titik berangkat kalau sudah diisi. Garis rutenya hanya ada di halaman detail. */
 export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute }: Props) {
   const id = useId()
   const [aktif, setAktif] = useState<string>()
-  const { titik, asal } = useBerangkat()
-  const mulai = keSvg(titik ?? titikBawaan)
+  const { titik } = useBerangkat()
+  const mulai = titik && keSvg(titik)
   const dasar = bidang[kategori ?? 'semua']
   const garis = titik && terpilih && typeof hasilRute === 'object' ? hasilRute?.jalur : undefined
   const titikJalur = (garis?.split(' ') ?? []).map((t) => {
     const [x, y] = t.split(',').map(Number)
     return { x, y }
   })
-  const isi = terpilih ? [mulai, terpilih, ...titikJalur] : [mulai]
+  const isi = [...(mulai ? [mulai] : []), ...(terpilih ? [terpilih] : []), ...titikJalur]
   const muat = titik ? lebarkan(dasar, isi) : dasar
   const { kotak, skala: s } = muat ?? (terpilih ? paskan(dasar, isi) : dasar)
-  const kotaTampil = !muat && terpilih ? renggangkan(s, [mulai, terpilih]) : kota
+  const kotaTampil = !muat && terpilih ? renggangkan(s, isi) : kota
   const [kiri, atas, lebar, tinggi] = kotak
-  const tujuan = terpilih ? [terpilih] : tampil
-  const jalur = titik
-    ? garis
-      ? [{ id: 'pilihan', titik: garis }]
-      : []
-    : tujuan.map((d) => ({ id: d.kategori + d.slug, titik: d.jalur }))
   // Label di kiri titik, kecuali kalau terlalu dekat dengan tepi kiri.
-  const kanan = titik ? mulai.x < kiri + lebar * 0.4 : kategori === 'pantai'
+  const kanan = !!mulai && mulai.x < kiri + lebar * 0.4
   const kunciDari = (d: Destinasi) => `${d.kategori}-${d.slug}`
   const dipilih = tampil.find((d) => kunciDari(d) === aktif)
 
@@ -134,21 +128,12 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
         onKeyDown={bisaDipilih ? saatTombol : undefined}
         aria-label={
           terpilih
-            ? `Peta rute dari ${asal} ke ${terpilih.nama}, ${formatKm(terpilih.km)}`
-            : `Peta ${titik ? 'letak' : 'rute dari'} ${asal}${titik ? ' dan' : ' ke'} ${tampil.length} ${kategori ? sebutan[kategori] : 'destinasi'}`
+            ? `Peta ${titik ? 'rute ke ' : ''}${namaJarak(terpilih)}`
+            : `Peta letak ${tampil.length} ${kategori ? sebutan[kategori] : 'destinasi'}`
         }
         className={`w-full rounded-3xl bg-kabut ${bisaDipilih ? 'cursor-pointer outline-aksen focus:outline-none focus-visible:outline-3 focus-visible:outline-solid' : ''}`}
       >
-        {jalur.map((j) => (
-          <polyline
-            key={j.id}
-            points={j.titik}
-            fill="none"
-            strokeWidth={4 * s}
-            strokeLinejoin="round"
-            className="stroke-aksen/80"
-          />
-        ))}
+        {garis && <polyline points={garis} fill="none" strokeWidth={4 * s} strokeLinejoin="round" className="stroke-aksen/80" />}
         {kotaTampil
           .filter((k) => k.x > kiri && k.x < kiri + lebar && k.y > atas && k.y < atas + tinggi - 20)
           .map((k) => (
@@ -165,18 +150,18 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
             id={`${id}-${kunciDari(d)}`}
             role="option"
             aria-selected={d === dipilih}
-            aria-label={`${d.nama}, ${formatKm(d.km)}`}
+            aria-label={namaJarak(d)}
             cx={d.x}
             cy={d.y}
             r={5.5 * s}
             className="fill-aksen stroke-white"
           >
-            <title>{`${d.nama}, ${formatKm(d.km)}`}</title>
+            <title>{namaJarak(d)}</title>
           </circle>
         ))}
         {dipilih && <circle cx={dipilih.x} cy={dipilih.y} r={11 * s} strokeWidth={4 * s} className="fill-aksen stroke-tinta" />}
-        <circle cx={mulai.x} cy={mulai.y} r={8 * s} className="fill-tinta" />
-        <text
+        {mulai && <circle cx={mulai.x} cy={mulai.y} r={8 * s} className="fill-tinta" />}
+        {mulai && <text
           x={mulai.x + (kanan ? 13 : -14) * s}
           y={mulai.y + (kanan ? -3 : 6) * s}
           fontSize={18 * s}
@@ -185,8 +170,8 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
           paintOrder="stroke"
           className={`fill-tinta font-bold ${terpilih ? 'stroke-white' : 'stroke-kabut'}`}
         >
-          {titik ? 'Titik berangkat' : namaBawaan}
-        </text>
+          Titik berangkat
+        </text>}
         {terpilih && (
           <g className="fill-aksen">
             <circle cx={terpilih.x} cy={terpilih.y} r={10 * s} strokeWidth={3} className="stroke-white" />
@@ -207,7 +192,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
           {dipilih ? (
             <Link to={tautan(dipilih)} className="tautan inline-flex min-h-11 items-center gap-1.5 font-semibold">
               <Ikon nama="pin" />
-              Buka {dipilih.nama}, {formatKm(dipilih.km)}
+              Buka {namaJarak(dipilih)}
             </Link>
           ) : (
             <span className="text-redup">Pilih titik untuk melihat nama tempatnya.</span>

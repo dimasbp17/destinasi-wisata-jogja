@@ -1,7 +1,7 @@
 import L from 'leaflet'
 import { useEffect, useRef, useState } from 'react'
-import { formatKm, type Destinasi } from '../data'
-import { dariJalur, namaBawaan, titikBawaan, type Rute } from '../data/osrm'
+import { namaJarak, type Destinasi } from '../data'
+import type { Rute } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import { buatPeta } from './petaDasar'
 
@@ -14,7 +14,7 @@ export type PropsPetaJalan = {
 
 /** Peta OpenStreetMap berisi jalur ke satu tempat. Dimuat terpisah karena Leaflet cukup besar. */
 export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
-  const { titik, asal } = useBerangkat()
+  const { titik } = useBerangkat()
   const wadah = useRef<HTMLDivElement>(null)
   const peta = useRef<L.Map>(null)
   const isi = useRef<L.LayerGroup>(null)
@@ -44,21 +44,19 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
   useEffect(() => {
     const p = peta.current!
     const grup = isi.current!
-    const mulai = titik ?? titikBawaan
-    const garis = titik ? (rute && typeof rute === 'object' ? rute.garis : []) : dariJalur(d.jalur)
+    const garis = titik && rute && typeof rute === 'object' ? rute.garis : []
     const pasangan = (t: { lat: number; lon: number }): L.LatLngTuple => [t.lat, t.lon]
-    // Jalur bawaan disederhanakan, jadi perbesarannya dibatasi.
-    p.setMaxZoom(titik ? 18 : 13)
     grup.clearLayers()
     L.polyline(garis.map(pasangan), { className: 'stroke-aksen', weight: 5, opacity: 0.85, interactive: false }).addTo(grup)
     const tanda = (t: { lat: number; lon: number }, nama: string, warna: string, diAtas: boolean) =>
       L.circleMarker(pasangan(t), { radius: 8, weight: 3, fillOpacity: 1, className: `stroke-white ${warna}`, interactive: false })
         .bindTooltip(nama, { permanent: true, direction: diAtas ? 'top' : 'bottom', offset: [0, diAtas ? -8 : 8], className: 'font-sans font-bold' })
         .addTo(grup)
-    const mulaiDiUtara = mulai.lat > d.lat
-    tanda(mulai, titik ? 'Titik berangkat' : namaBawaan, 'fill-tinta', mulaiDiUtara)
+    const mulaiDiUtara = !!titik && titik.lat > d.lat
+    if (titik) tanda(titik, 'Titik berangkat', 'fill-tinta', mulaiDiUtara)
     tanda(d, d.pendek, 'fill-aksen', !mulaiDiUtara)
-    p.fitBounds(L.latLngBounds([mulai, d, ...garis].map(pasangan)), { paddingTopLeft: [45, 45], paddingBottomRight: [45, 65], animate: false })
+    if (!titik) p.setView(pasangan(d), 13, { animate: false })
+    else p.fitBounds(L.latLngBounds([titik, d, ...garis].map(pasangan)), { paddingTopLeft: [45, 45], paddingBottomRight: [45, 65], animate: false })
   }, [d, titik, rute])
 
   return (
@@ -66,7 +64,7 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
       <div
         ref={wadah}
         role="region"
-        aria-label={`Peta rute dari ${asal} ke ${d.nama}, ${formatKm(d.km)}`}
+        aria-label={`Peta ${titik ? 'rute ke ' : ''}${namaJarak(d)}`}
         className="h-80 w-full rounded-3xl"
       />
       {terkunci && <p className="mt-2 text-base text-redup">Ketuk peta untuk menggesernya.</p>}

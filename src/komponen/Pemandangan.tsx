@@ -73,9 +73,9 @@ const tempat: { kategori: Kategori; slug: string; nama: string; gambar: ReactNod
 
 /** Pemandangan Jogja di atas menu bawah. Tiap gambar membuka halaman tempatnya. */
 export default function Pemandangan() {
-  const { asal, cari } = useBerangkat()
+  const { cari } = useBerangkat()
   return (
-    <nav aria-label={`Dari Merapi sampai laut selatan, jarak dari ${asal}`} className="relative isolate overflow-hidden bg-kabut">
+    <nav aria-label="Dari Merapi sampai laut selatan" className="relative isolate overflow-hidden bg-kabut">
       {/* Tanah gelap selebar layar di belakang nama tempat. */}
       <div className="absolute inset-x-0 bottom-0 -z-10 h-20 bg-tinta" />
       <ul className="deret lg:grid lg:grid-cols-5 lg:overflow-visible">
@@ -91,7 +91,7 @@ export default function Pemandangan() {
                 </span>
                 <span className="relative block h-20 pt-4">
                   <span className="block font-judul text-lg leading-tight font-bold underline-offset-4 group-hover:underline">{nama}</span>
-                  <span className="block text-base text-langit tabular-nums">{formatKm(d.km)}</span>
+                  <span className="block text-base text-langit tabular-nums">{d.km === undefined ? d.wilayah : formatKm(d.km)}</span>
                 </span>
               </Link>
             </li>

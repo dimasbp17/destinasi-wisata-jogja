@@ -135,13 +135,17 @@ export function gabung(lokal: Simpanan, awan: Awan | null, uid: string): Simpana
   }
 }
 
-/** Membagi perjalanan pulang-pergi menjadi beberapa tautan, karena Google Maps membatasi jumlah titik singgah. */
-export function tautanMaps(asal: string, tujuan: string[], maksSinggah: number, kendaraan: Kendaraan): string[] {
-  const titik = [asal, ...tujuan, asal]
+/**
+ * Membagi perjalanan menjadi beberapa tautan, karena Google Maps membatasi jumlah titik singgah.
+ * Tanpa `asal`, Google Maps memakai lokasi perangkat dan rutenya tidak kembali ke awal.
+ */
+export function tautanMaps(asal: string | null, tujuan: string[], maksSinggah: number, kendaraan: Kendaraan): string[] {
+  const titik = asal ? [asal, ...tujuan, asal] : ['', ...tujuan]
   const hasil: string[] = []
   for (let i = 0; i < titik.length - 1; i += maksSinggah + 1) {
     const bagian = titik.slice(i, i + maksSinggah + 2)
-    const p = new URLSearchParams({ api: '1', travelmode: kendaraan === 'motor' ? 'two-wheeler' : 'driving', origin: bagian[0], destination: bagian.at(-1)! })
+    const p = new URLSearchParams({ api: '1', travelmode: kendaraan === 'motor' ? 'two-wheeler' : 'driving', destination: bagian.at(-1)! })
+    if (bagian[0]) p.set('origin', bagian[0])
     if (bagian.length > 2) p.set('waypoints', bagian.slice(1, -1).join('|'))
     hasil.push(`https://www.google.com/maps/dir/?${p}`)
   }

@@ -6,12 +6,6 @@ export type Tabel = Record<string, [km: number, menit: number]>
 /** `garis` untuk peta OpenStreetMap, `jalur` versi ringkasnya untuk peta SVG. */
 export type Rute = { garis: Titik[]; jalur: string; jalan: string }
 
-/** Titik berangkat sebelum pengguna memilih sendiri. Jarak, waktu, dan rute di JSON dihitung dari sini. */
-export const titikBawaan: Titik = { lat: -7.78291, lon: 110.36707 }
-export const namaBawaan = 'Tugu Jogja'
-/** Nama titik bawaan yang dikenali Google Maps, sama dengan `origin` di tautan `maps`. */
-export const alamatBawaan = 'Tugu Yogyakarta (Tugu Pal Putih), Kota Yogyakarta'
-
 const server = 'https://router.project-osrm.org'
 /** Server demo OSRM menerima paling banyak 100 koordinat, termasuk titik berangkat. */
 const maksimal = 99
@@ -20,15 +14,6 @@ export const kunci = (d: Destinasi) => `${d.kategori}/${d.slug}`
 
 /** Mengubah koordinat menjadi posisi di peta SVG. */
 export const keSvg = ({ lat, lon }: Titik) => ({ x: (lon - 110.25) * 1000, y: (-7.755 - lat) * 1000 })
-
-export const dariSvg = ({ x, y }: { x: number; y: number }): Titik => ({ lat: -7.755 - y / 1000, lon: 110.25 + x / 1000 })
-
-/** Mengubah `jalur` dari JSON menjadi koordinat. */
-export const dariJalur = (jalur: string) =>
-  jalur.split(' ').map((t) => {
-    const [x, y] = t.split(',').map(Number)
-    return dariSvg({ x, y })
-  })
 
 /** Membaca teks seperti "-7.7829, 110.3671". Hasilnya `null` kalau bukan sepasang koordinat. */
 export function bacaKoordinat(teks: string): Titik | null {
@@ -67,7 +52,7 @@ export async function hitungTabel(dari: Titik, tujuan: Destinasi[]): Promise<Tab
       return daftar.map((d, i): [string, [number, number]] => {
         const [meter, detik] = [isi.distances[0][i + 1], isi.durations[0][i + 1]]
         if (meter === null || detik === null) throw new Error('Tidak ada rute mobil dari titik itu ke semua tempat.')
-        // Waktu dibulatkan ke 5 menit, sama dengan data bawaan.
+        // Waktu dibulatkan ke 5 menit.
         return [kunci(d), [Math.round(meter / 100) / 10, Math.max(5, Math.round(detik / 300) * 5)]]
       })
     }),
@@ -75,19 +60,30 @@ export async function hitungTabel(dari: Titik, tujuan: Destinasi[]): Promise<Tab
   return Object.fromEntries(hasil.flat())
 }
 
-/** `kaki` berisi jarak (km) dan waktu (menit) tiap ruas untuk tiap hari, dari berangkat sampai pulang. */
-export type Perjalanan = { kaki: [km: number, menit: number][][]; garis: Titik[] }
+/**
+ * `kaki` berisi jarak (km) dan waktu (menit) tiap ruas untuk tiap hari, dari berangkat sampai pulang.
+ * Tanpa titik berangkat, ruas pertama dan terakhirnya nol. `garis` dipisah per hari.
+ */
+export type Perjalanan = { kaki: [km: number, menit: number][][]; garis: Titik[][] }
 
-/** Rute semua hari sekaligus. Tiap hari berangkat dari `mulai` dan pulang ke sana lagi. */
-export async function hitungPerjalanan(mulai: Titik, hari: Titik[][]): Promise<Perjalanan> {
-  const titik = [mulai, ...hari.flatMap((h) => [...h, mulai])].map((t) => `${t.lon},${t.lat}`).join(';')
-  const isi = await minta(`/route/v1/driving/${titik}?overview=full&geometries=geojson`)
-  const rute = isi.routes[0]
-  const kaki: [number, number][] = rute.legs.map((l: { distance: number; duration: number }) => [l.distance / 1000, l.duration / 60])
-  return {
-    kaki: hari.map((h) => kaki.splice(0, h.length + 1)),
-    garis: rute.geometry.coordinates.map(([lon, lat]: [number, number]) => ({ lat, lon })),
+/** Rute satu hari. Kalau `mulai` kosong, yang dihitung hanya dari tempat pertama sampai terakhir. */
+async function hitungHari(mulai: Titik | null, tempat: Titik[]): Promise<{ kaki: [number, number][]; garis: Titik[] }> {
+  const titik = mulai ? [mulai, ...tempat, mulai] : tempat
+  let kaki: [number, number][] = []
+  let garis: Titik[] = []
+  if (titik.length > 1) {
+    const isi = await minta(`/route/v1/driving/${titik.map((t) => `${t.lon},${t.lat}`).join(';')}?overview=full&geometries=geojson`)
+    kaki = isi.routes[0].legs.map((l: { distance: number; duration: number }) => [l.distance / 1000, l.duration / 60])
+    garis = isi.routes[0].geometry.coordinates.map(([lon, lat]: [number, number]) => ({ lat, lon }))
   }
+  return { kaki: mulai ? kaki : [[0, 0], ...kaki, [0, 0]], garis }
+}
+
+export async function hitungPerjalanan(mulai: Titik | null, hari: Titik[][]): Promise<Perjalanan> {
+  const hasil = []
+  // Satu per satu, supaya server gratisnya tidak terbebani.
+  for (const h of hari) hasil.push(await hitungHari(mulai, h))
+  return { kaki: hasil.map((h) => h.kaki), garis: hasil.map((h) => h.garis) }
 }
 
 /** Urutan kunjungan yang paling cepat, berupa indeks dari `tempat`. */

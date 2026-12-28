@@ -12,7 +12,6 @@ import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
 import { opsiAkses } from '../data/akses'
-import { namaBawaan } from '../data/osrm'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner']
 
@@ -28,7 +27,7 @@ const pilihan: Record<Kategori, string[]> = {
 }
 
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
-  { ikon: 'pin', judul: 'Jarak dari titikmu', ket: 'Jarak, waktu tanpa macet, dan jalurnya di peta. Titik berangkatnya bisa diganti.' },
+  { ikon: 'pin', judul: 'Jarak dari tempatmu', ket: 'Isi titik berangkat untuk melihat jarak, waktu tanpa macet, dan jalurnya di peta.' },
   { ikon: 'mobil', judul: 'Cara ke sana', ket: 'Naik mobil, motor, atau angkutan umum, lengkap dengan kondisi jalan dan parkirannya.' },
   { ikon: 'kabar', judul: 'Biaya dan kabar', ket: 'Tiket, parkir, jam buka, dan penutupan, lengkap dengan sumber dan tahunnya.' },
 ]
@@ -44,7 +43,7 @@ const ajakan: [Kategori, string, string][] = [
 export default function Beranda() {
   const navigate = useNavigate()
   const pilihAcak = usePilihAcak()
-  const { titik, asal, semua, perKategori, cari: cariTempat } = useBerangkat()
+  const { titik, semua, perKategori, cari: cariTempat } = useBerangkat()
   const [cari, setCari] = useState('')
   const [akses, setAkses] = useState('')
   const [tab, setTab] = useState<Kategori>()
@@ -78,7 +77,7 @@ export default function Beranda() {
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
-          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, dan tempat makan, diurutkan dari yang terdekat dari {asal}.
+          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, dan tempat makan di Jogja dan sekitarnya.
         </p>
         <Link
           to="/jelajah"
@@ -104,8 +103,7 @@ export default function Beranda() {
               <span className="label">Berangkat dari</span>
               <button type="button" onClick={bukaTitikBerangkat} className="isian flex cursor-pointer items-center gap-2 text-left">
                 <Ikon nama="pin" className="size-5 text-aksen" />
-                <span className="sr-only">Ganti titik berangkat: </span>
-                <span className="truncate">{titik ? `${titik.lat}, ${titik.lon}` : namaBawaan}</span>
+                <span className={`truncate ${titik ? '' : 'text-redup'}`}>{titik ? `${titik.lat}, ${titik.lon}` : 'Isi untuk cek jarak'}</span>
               </button>
             </div>
             <label>

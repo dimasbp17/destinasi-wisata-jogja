@@ -12,7 +12,7 @@ const bagian = [
   {
     id: 'jarak',
     judul: 'Cara membaca jarak dan waktu',
-    teks: 'Jarak dihitung dengan OSRM di atas data OpenStreetMap, dan titik berangkat bawaannya Tugu Jogja. Ketelitiannya sekitar 100 m. Kalau titiknya diganti, semuanya dihitung ulang dengan cara yang sama. Selisih di bawah 1 km antarpantai jangan dianggap pasti. Waktu tempuh adalah hitungan untuk mobil tanpa macet; sumber wisata umumnya menyebut 1,5–2,5 jam dari Yogyakarta, dan lebih lama saat libur.',
+    teks: 'Jarak dihitung dengan OSRM di atas data OpenStreetMap, dari titik berangkat yang kamu isi. Selama titiknya belum diisi, daftarnya urut abjad dan jaraknya tidak ditampilkan. Selisih di bawah 1 km antarpantai jangan dianggap pasti. Waktu tempuh adalah hitungan untuk mobil tanpa macet; sumber wisata umumnya menyebut 1,5–2,5 jam dari Yogyakarta, dan lebih lama saat libur.',
   },
   {
     id: 'akses',

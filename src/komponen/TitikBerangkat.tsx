@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
-import { bacaKoordinat, bulatkan, namaBawaan, type Titik } from '../data/osrm'
+import { bacaKoordinat, bulatkan, type Titik } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 
@@ -89,8 +89,13 @@ export default function TitikBerangkat() {
           </button>
         </div>
         <p className="mt-2 text-redup">
-          Sekarang dari <strong className="text-tinta">{titik ? `${titik.lat}, ${titik.lon}` : namaBawaan}</strong>. Jarak,
-          waktu, dan urutan semua tempat mengikuti titik ini.
+          {titik ? (
+            <>
+              Sekarang dari <strong className="text-tinta">{`${titik.lat}, ${titik.lon}`}</strong>. Jarak, waktu, dan urutan semua tempat mengikuti titik ini.
+            </>
+          ) : (
+            'Isi titik berangkatmu untuk melihat jarak dan waktu ke semua tempat. Daftarnya juga diurutkan dari yang terdekat.'
+          )}
         </p>
         <label className="mt-6 block">
           <span className="label">Koordinat titik berangkat</span>
@@ -125,7 +130,7 @@ export default function TitikBerangkat() {
               }}
               className="tombol-garis"
             >
-              Kembali ke {namaBawaan}
+              Hapus titik ini
             </button>
           )}
         </div>

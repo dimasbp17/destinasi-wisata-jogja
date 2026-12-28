@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Saat ini berisi 79 pantai di Kulon Progo, Bantul, dan Gunungkidul, 24 candi, 41 wisata alam, 18 museum, 16 wisata kota dan budaya, 13 tempat rekreasi, dan 17 tempat makan di sekitar Jogja, diurutkan dari yang terdekat dari Tugu Jogja.
+Saat ini berisi 79 pantai di Kulon Progo, Bantul, dan Gunungkidul, 24 candi, 41 wisata alam, 18 museum, 16 wisata kota dan budaya, 13 tempat rekreasi, dan 17 tempat makan di sekitar Jogja. Kalau titik berangkat diisi, daftarnya diurutkan dari yang terdekat.
 Dibuat dengan React, TypeScript, Tailwind CSS, dan Vite.
 
 ## Menjalankan
@@ -23,7 +23,7 @@ Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun.
 
 ## Titik berangkat
 
-Bawaannya Tugu Jogja. Tekan "Ganti" di bawah menu untuk memakai koordinat lain atau lokasi saat ini. Jarak, waktu, dan urutannya dihitung ulang lewat server demo OSRM, jadi perlu internet. Titiknya disimpan di browser.
+Awalnya kosong, jadi daftarnya urut abjad tanpa jarak. Tekan "Cek jarak" di menu untuk mengisi koordinat atau memakai lokasi saat ini. Jarak, waktu, dan urutannya dihitung lewat server demo OSRM, jadi perlu internet. Titiknya disimpan di browser.
 
 Peta di halaman detail dan di halaman daftar (tombol "Lihat di peta") memakai tile OpenStreetMap. Kalau tidak bisa dimuat, yang tampil peta sederhana.
 

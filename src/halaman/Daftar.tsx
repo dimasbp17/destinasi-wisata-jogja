@@ -11,6 +11,7 @@ import Sampul from '../komponen/Sampul'
 import { catatDaftar } from '../komponen/daftarTerakhir'
 import { cocokAkses, levelAkses, opsiAkses } from '../data/akses'
 import TabKategori from '../komponen/TabKategori'
+import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { sebutan, tautan, type Destinasi, type Kategori } from '../data'
 
 /** Foto pembuka tiap halaman, diambil dari foto tempat yang disebut. */
@@ -25,17 +26,16 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
   rekreasi: { foto: 'rekreasi-heha-sky-view-1', dari: ['rekreasi', 'heha-sky-view'] },
 }
 
-// {asal} di `ket` diganti dengan nama titik berangkat.
 const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Drini, senja, camping',
-    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, tempat rekreasi, serta tempat makan, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, tempat rekreasi, serta tempat makan.',
   },
   pantai: {
     judul: 'Pantai di Jogja',
     contoh: 'Drini, snorkeling, gazebo',
-    ket: 'Pantai di Kulon Progo, Bantul, dan Gunungkidul, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Pantai di Kulon Progo, Bantul, dan Gunungkidul.',
     penting: [
       'Di Gunungkidul, bawa QRIS atau e-money. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
       'Kelok 23 (dulu Kelok 18) ditutup selama Nataru.',
@@ -50,7 +50,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   candi: {
     judul: 'Candi di sekitar Jogja',
     contoh: 'Plaosan, relief, senja',
-    ket: 'Candi di Sleman, Klaten, dan Magelang, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Candi di Sleman, Klaten, dan Magelang.',
     penting: [
       'Candi Mendut tutup sampai Agustus 2027 karena pemugaran.',
       'Borobudur buka sampai 21.00 pada 25 Desember–3 Januari. Tiket naik ke struktur candi berkuota, jadi pesan dulu.',
@@ -62,7 +62,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   alam: {
     judul: 'Wisata alam di sekitar Jogja',
     contoh: 'air terjun, sunrise, jip',
-    ket: 'Gunung, gua, air terjun, dan hutan di DIY, Magelang, dan Klaten, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Gunung, gua, air terjun, dan hutan di DIY, Magelang, dan Klaten.',
     penting: [
       'Longsor di Samigaluh pada 18 Desember 2026 menewaskan 2 wisatawan. Jalurnya sudah dibuka lagi, tetapi tunda ke Kebun Teh Nglinggo dan Puncak Suroloyo kalau hujan deras.',
       'Merapi berstatus Siaga per 26 Desember 2026. Bunker Kaliadem, Bukit Klangon, dan Kali Talang hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG dulu. Kali Talang dibatasi sampai Pos III.',
@@ -75,7 +75,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   museum: {
     judul: 'Museum di sekitar Jogja',
     contoh: 'wayang, pesawat, batik',
-    ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten.',
     penting: [
       'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum, terutama untuk 1 Januari 2027.',
       'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Pengumuman resminya tidak ditemukan.',
@@ -88,7 +88,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   kota: {
     judul: 'Kota dan budaya',
     contoh: 'batik, gerabah, malam',
-    ket: 'Landmark, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Landmark, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul.',
     penting: [
       'Selama Nataru, mobil bisa dilarang masuk Malioboro pukul 17.00–22.00. Pada malam Tahun Baru, jalan di sekitar Tugu dan Titik Nol bisa ditutup sewaktu-waktu.',
       'Di sekitar Malioboro, langsung menuju kantong parkir resmi seperti Senopati, Pabringan, atau Ketandan. Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai.',
@@ -101,7 +101,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   kuliner: {
     judul: 'Kuliner',
     contoh: 'gudeg, sate, lesehan',
-    ket: 'Warung dan tempat makan khas di Jogja, Kulon Progo, Gunungkidul, dan Borobudur, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Warung dan tempat makan khas di Jogja, Kulon Progo, Gunungkidul, dan Borobudur.',
     penting: [
       'Jam khusus libur Natal dan Tahun Baru umumnya tidak ditemukan. Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
       'Banyak warung tutup saat dagangannya habis, kadang jauh sebelum jam tutup.',
@@ -114,7 +114,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   rekreasi: {
     judul: 'Tempat rekreasi',
     contoh: 'satwa, kolam, senja',
-    ket: 'Kebun binatang, taman bermain, dan tempat melihat pemandangan di Kota Yogyakarta, Sleman, Bantul, dan Gunungkidul, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung tanpa macet.',
+    ket: 'Kebun binatang, taman bermain, dan tempat melihat pemandangan di Kota Yogyakarta, Sleman, Bantul, dan Gunungkidul.',
     penting: [
       'Harga dan jam buka sering berubah saat libur sekolah dan Tahun Baru. Cek akun resmi tempatnya sebelum berangkat.',
       'Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026. Jalur ini dipakai ke Bukit Bintang dan HeHa Sky View.',
@@ -139,7 +139,7 @@ const cocokKata = (d: Destinasi, kata: string) =>
     .includes(kata)
 
 export default function Daftar({ kategori }: { kategori?: Kategori }) {
-  const { asal, semua, perKategori, cari: cariTempat } = useBerangkat()
+  const { titik, semua, perKategori, cari: cariTempat } = useBerangkat()
   const data = kategori ? perKategori[kategori] : semua
   const teks = isi[kategori ?? 'semua']
   const { kunjungan: catatan } = useRencana()
@@ -246,7 +246,9 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         }
       >
         <h1 className="mt-36 text-[2.6rem] text-white sm:mt-40 sm:text-6xl">{teks.judul}</h1>
-        <p className="mt-4 max-w-2xl text-lg">{teks.ket.replace('{asal}', asal)}</p>
+        <p className="mt-4 max-w-2xl text-lg">
+          {teks.ket} {titik ? 'Diurutkan dari yang terdekat dari titik berangkatmu, dengan waktu tempuh tanpa macet.' : 'Diurutkan menurut abjad.'}
+        </p>
       </Sampul>
 
       <div className="wadah">
@@ -324,10 +326,18 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
               {hasil.length} {satuan} ditemukan
             </p>
             {hasil.length > 0 && (
-              <button type="button" className="tombol-garis" onClick={gantiTampilan}>
-                <Ikon nama={diPeta ? 'semua' : 'pin'} />
-                {diPeta ? 'Lihat daftar' : 'Lihat di peta'}
-              </button>
+              <div className="flex flex-wrap gap-2">
+                {!titik && (
+                  <button type="button" className="tombol-garis" onClick={bukaTitikBerangkat}>
+                    <Ikon nama="rencana" />
+                    Cek jarak
+                  </button>
+                )}
+                <button type="button" className="tombol-garis" onClick={gantiTampilan}>
+                  <Ikon nama={diPeta ? 'semua' : 'pin'} />
+                  {diPeta ? 'Lihat daftar' : 'Lihat di peta'}
+                </button>
+              </div>
             )}
           </div>
           {(jumlahSudah > 0 || kunjungan) && (

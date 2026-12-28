@@ -27,7 +27,6 @@ export type Kategori = 'pantai' | 'candi' | 'alam' | 'museum' | 'kota' | 'rekrea
 
 export type Destinasi = {
   kategori: Kategori
-  urutan: number
   slug: string
   pendek: string
   nama: string
@@ -36,17 +35,18 @@ export type Destinasi = {
   /** Hanya terisi untuk pantai. */
   kapanewon?: string
   alamat: string
-  km: number
-  menit: number
+  /** Jarak dan waktu dari titik berangkat. Kosong selama pengguna belum mengisinya. */
+  km?: number
+  menit?: number
   /** Tiket per orang. Untuk kuliner, perkiraan harga makan per orang. */
   retribusi: string
   lat: number
   lon: number
-  /** Posisi di peta SVG, sama dengan satuan pada `jalur`. */
+  /** Posisi di peta SVG. */
   x: number
   y: number
-  jalur: string
-  rute: string
+  /** Hal tentang jalannya yang berlaku dari mana pun berangkatnya. */
+  catatanRute: string | null
   maps: string
   fotoMaps: string
   deskripsi: string
@@ -112,10 +112,10 @@ export const semuaDestinasi = [
   ...daftarKota,
   ...daftarRekreasi,
   ...daftarKuliner,
-].sort((a, b) => a.km - b.km)
+].sort((a, b) => a.pendek.localeCompare(b.pendek, 'id'))
 export const umum = umumJson as Umum
 
-/** Jaraknya dihitung dari `titikBawaan`. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
+/** Urut abjad dan tanpa jarak. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
 export const perKategori: Record<Kategori, Destinasi[]> = {
   pantai: daftarPantai,
   candi: daftarCandi,
@@ -157,6 +157,9 @@ export function terdekatDari(d: Destinasi, semua: Destinasi[], jumlah: number) {
 }
 
 export const formatKm = (km: number) => `${km.toLocaleString('id-ID', { minimumFractionDigits: 1 })} km`
+
+/** Nama tempat, ditambah jaraknya kalau titik berangkat sudah diisi. */
+export const namaJarak = (d: Destinasi) => (d.km === undefined ? d.nama : `${d.nama}, ${formatKm(d.km)}`)
 
 /** Citra satelit untuk tempat yang belum punya foto. */
 export const urlSatelit = (d: Destinasi) => `./satelit/${d.kategori}-${d.slug}.webp`

@@ -1,100 +1,98 @@
 [
  {
-  "urutan": 1,
-  "slug": "kopi-joss-lik-man",
-  "pendek": "Kopi Joss Lik Man",
-  "nama": "Angkringan Kopi Joss Lik Man",
+  "slug": "bakmi-kadin",
+  "pendek": "Bakmi Kadin",
+  "nama": "Bakmi Kadin",
   "wilayah": "Kota Yogyakarta",
-  "alamat": "Pasar Kranggan, Jalan Poncowinatan No. 7, Gowongan, Jetis, Kota Yogyakarta",
-  "km": 0.3,
-  "menit": 5,
-  "retribusi": "± Rp20.000",
-  "lat": -7.78227,
-  "lon": 110.36533,
-  "x": 115.3,
-  "y": 27.3,
-  "jalur": "117.1,27.9 115.3,27.1",
-  "rute": "Jalan utama yang dilalui: Jalan Pangeran Mangkubumi, Jalan Poncowinatan.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Angkringan+Lik+Man%2C+Pasar+Kranggan%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Angkringan%20Lik%20Man%20Pasar%20Kranggan%20Yogyakarta",
-  "jenis": "Kopi dan jajanan",
+  "alamat": "Jalan Bintaran Kulon No. 3, Wirogunan, Mergangsan, Kota Yogyakarta",
+  "retribusi": "± Rp24–51 ribu",
+  "lat": -7.8024,
+  "lon": 110.37272,
+  "x": 122.7,
+  "y": 47.4,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Bakmi+Kadin%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Kadin%20Kota%20Yogyakarta",
+  "jenis": "Bakmi dan soto",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Di Pasar Kranggan duduknya lesehan. Di Selasar Malioboro memakai meja dan kursi (Telkomsel, 2024).",
-  "deskripsi": "Angkringan yang dikenal sebagai pelopor kopi joss, yaitu kopi hitam yang dicelup arang membara. Dulu berjualan di Jalan Wongsodirjan, utara Stasiun Tugu. Setelah penataan stasiun, angkringan ini pindah ke Selasar Malioboro dan Pasar Kranggan.",
+  "ramah": null,
+  "deskripsi": "Warung bakmi Jawa yang ada sejak 1947. Namanya sering dihubungkan dengan kantor Kadin di dekatnya, tetapi Tempo menulis bahwa Kadin adalah singkatan nama pendirinya, Karto Kasidin. Bakminya dimasak di atas tungku arang, satu per satu.",
   "kelebihan": [
-   "Harga per potong murah",
-   "Buka sampai malam",
-   "Lesehan di Pasar Kranggan"
+   "Tempatnya cukup luas",
+   "Ada musik keroncong",
+   "Dimasak di tungku arang"
   ],
   "kekurangan": [
-   "Sudah tidak di lokasi lama utara stasiun",
-   "Makanan bisa tinggal sedikit menjelang tutup"
+   "Bisa menunggu lama karena dimasak per porsi",
+   "Jam buka berbeda antar sumber",
+   "Ada dua warung bernama Kadin yang berdekatan"
   ],
   "aktivitas": [
-   "Kopi joss",
-   "Nasi kucing",
-   "Aneka sate angkringan",
-   "Jadah bakar"
+   "Bakmi godog",
+   "Bakmi goreng",
+   "Bakmi nyemek (sedikit kuah)",
+   "Bajigur hangat"
   ],
   "fasilitas": [
-   "Lesehan"
+   "Musik keroncong"
   ],
-  "tiket": "Hitungan satu orang: kopi joss Rp8.000, dua nasi kucing Rp6.000, dan dua sate Rp6.000, jadi sekitar Rp20.000 (daftar harga Telkomsel, Desember 2024; sekarang bisa lebih mahal). Kompas (Februari 2026) menulis kopi Rp5.000–10.000 per gelas.",
-  "parkir": "Tidak ditemukan sumber soal parkir mobil di Pasar Kranggan malam hari. OpenStreetMap mencatat parkir tepi jalan di sekitar pasar. Parkir resmi di sekitar Tugu antara lain di Jalan Margo Utomo (Grand Zuri, 50 mobil) dan Jalan Sudirman (60 mobil). Tarif resmi mobil di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Pasar Kranggan: sekitar pukul 16.00–23.00 (Kompas, Februari 2026) atau 16.00–01.00 setiap hari (Telkomsel, 2024). Selasar Malioboro: 15.00–01.00 setiap hari (Telkomsel, 2024). Jadwal libur Nataru tidak ditemukan.",
-  "akses": "Jangan ke Jalan Wongsodirjan, itu lokasi lama. Angkringannya di sisi utara Pasar Kranggan, di Jalan Poncowinatan, sebelah barat laut Tugu. Cabang Selasar Malioboro ada di Jalan Pasar Kembang, di sisi Stasiun Tugu, sekitar 1,2 km dari sini.",
-  "kabar": "Kompas dan Liputan6 (Februari 2026) menyebut lokasinya di Pasar Kranggan. Cabang Selasar Malioboro belum bisa dipastikan masih buka pada 2026. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
-  "keamanan": "Biarkan arangnya padam dan kopinya agak dingin sebelum diminum. Makanan diambil satuan, jadi hitung jumlahnya dan tanyakan harga dulu.",
+  "tiket": "Seporsi Rp24.000–51.000, tergantung menu dan tambahan (Kompas, Maret 2026). Harga minuman terbaru tidak ditemukan.",
+  "parkir": "Tidak ditemukan sumber soal tempat parkir mobil dan tarifnya.",
+  "jam": "Paling aman datang malam: pukul 17.00–24.00 (Kompas, Maret 2026) atau 17.00–23.00 (Telkomsel, 2025). Ada juga sumber yang menulis buka sejak siang, 11.00–24.00 (Wanderlog). Hari libur dan jadwal Nataru tidak ditemukan.",
+  "akses": "OpenStreetMap mencatat Bakmi Kadin dan Bakmi Kadin 2, berjarak sekitar 60 meter di Jalan Bintaran Kulon. Alamatnya juga kadang ditulis Jalan Bintaran Kidul No. 6. Halaman ini memakai alamat Bintaran Kulon No. 3; harga dan jam dari media tidak selalu jelas untuk warung yang mana.",
+  "kabar": "Masih masuk daftar Kompas pada Maret 2026. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
+  "keamanan": "Siapkan waktu menunggu karena bakmi dimasak satu per satu dan warungnya sering ramai. Tanyakan lama antrean dan harga sebelum memesan.",
   "tips": [
-   "Datang sebelum larut supaya jadah dan satenya masih lengkap.",
-   "Di Pasar Kranggan ada beberapa angkringan lain, jadi cocokkan nama Lik Man."
+   "Datang sekitar pukul 17.00, sebelum jam makan malam.",
+   "Kalau mau datang siang, pastikan dulu warungnya buka."
   ],
   "mobil": {
    "level": "hati",
-   "status": "Bisa, parkir di sekitar pasar",
-   "jalan": "Jalan kota. Sekitar Tugu dan Margo Utomo padat saat libur.",
-   "parkiran": "Belum ada sumber khusus. Cari parkir tepi jalan di sekitar pasar.",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Jalan Bintaran Kulon beraspal, di kawasan permukiman kota (OpenStreetMap).",
+   "parkiran": "Belum ada sumber soal parkir mobil.",
    "jalanKaki": "Belum pasti, tergantung dapat parkir di mana.",
-   "singkat": "Parkir di sekitar pasar",
-   "saran": "Pilih Pasar Kranggan daripada Selasar Malioboro kalau ingin menghindari padatnya Jalan Pasar Kembang."
+   "singkat": "Parkir belum pasti",
+   "saran": "Datang lebih awal, sebelum jam makan malam."
   },
   "foto": [
    {
-    "file": "kuliner-kopi-joss-lik-man-1",
-    "judul": "Kopi Joss",
-    "pembuat": "Ivan Lanin from Jakarta, Indonesia",
-    "lisensi": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Kopi_Joss.jpg",
-    "lebar": 960,
-    "tinggi": 1280
+    "file": "kuliner-bakmi-kadin-1",
+    "judul": "Bakmi Jawa Harjo Geno Yogyakarta",
+    "pembuat": "Midori",
+    "lisensi": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakmi_Jawa_Harjo_Geno_Yogyakarta.JPG",
+    "lebar": 1280,
+    "tinggi": 960,
+    "contoh": true
    }
   ],
   "sumber": [
    {
-    "judul": "5 Angkringan Kopi Jos Legendaris Favorit di Yogyakarta (Kompas)",
-    "url": "https://www.kompas.com/food/read/2026/02/10/172900375/5-angkringan-kopi-jos-legendaris-favorit-di-yogyakarta",
+    "judul": "5 Bakmi Jawa Legendaris di Jogja (Kompas)",
+    "url": "https://www.kompas.com/food/read/2026/03/14/164044775/5-bakmi-jawa-legendaris-di-jogja-ada-yang-sejak-awal-indonesia-merdeka?page=all",
     "tahun": 2026
    },
    {
-    "judul": "Angkringan Kopi Jos Lik Man, Bucketlist Kuliner Wajib di Jogja (Telkomsel)",
-    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/angkringan-kopi-jos-lik-man-bucketlist-kuliner-wajib-di-jogja",
-    "tahun": 2024
+    "judul": "10 Tempat Makan Bakmi Jogja (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/10-tempat-makan-bakmi-jogja-ada-yang-berusia-70-tahun",
+    "tahun": 2025
    },
    {
-    "judul": "Angkringan Lik Man Jogja, Pelopor Kopi Joss (Mojok)",
-    "url": "https://mojok.co/liputan/kuliner/kopi-joss-angkringan-lik-man/",
-    "tahun": 2024
+    "judul": "Bakmi Kadin of Yogyakarta (Tempo)",
+    "url": "https://en.tempo.co/read/597272/bakmi-kadin-of-yogyakarta",
+    "tahun": null
    },
    {
-    "judul": "6 Rekomendasi Kopi Jos di Jogja (Liputan6)",
-    "url": "https://www.liputan6.com/lifestyle/read/6275128/6-rekomendasi-kopi-jos-di-jogja-legendaris-dan-ramai-diburu-wisatawan",
-    "tahun": 2026
+    "judul": "Bakmi & Bajigur Kadin Mbah Hj. Karto Pak Rochadi (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/80369",
+    "tahun": null
    },
    {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
+    "judul": "6 Bakmi Jawa di Jogja yang Otentik dan Favorit (Hipwee)",
+    "url": "https://www.hipwee.com/travel/bakmi-jawa-jogja/",
+    "tahun": 2023
    },
    {
     "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
@@ -103,28 +101,318 @@
    },
    {
     "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=18/-7.78227/110.36533",
+    "url": "https://www.openstreetmap.org/#map=18/-7.8024/110.37272",
     "tahun": 2026
    }
   ]
  },
  {
-  "urutan": 2,
+  "slug": "bakmi-mbah-mo",
+  "pendek": "Bakmi Mbah Mo",
+  "nama": "Bakmi Jawa Mbah Mo",
+  "wilayah": "Bantul",
+  "alamat": "Dusun Code, Trirenggo, Bantul (dari Jalan Parangtritis Km 11)",
+  "retribusi": "± Rp20–27 ribu",
+  "lat": -7.88757,
+  "lon": 110.34836,
+  "x": 98.4,
+  "y": 132.6,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Bakmi+Jawa+Mbah+Mo%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Jawa%20Mbah%20Mo%20Bantul",
+  "jenis": "Bakmi dan soto",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Tempat duduknya antara lain lincak, yaitu bangku bambu.",
+  "deskripsi": "Bakmi Mbah Mo berdiri pada 1986 di Dusun Code. Setelah Mbah Mo meninggal pada 2000, usahanya diteruskan anak dan menantunya. Bakmi dimasak satu per satu di atas arang, dengan telur bebek dan ayam kampung. Warungnya sederhana, berdinding anyaman bambu, dan berada di dalam kampung.",
+  "kelebihan": [
+   "Cocok untuk makan malam",
+   "Masih dimasak dengan arang",
+   "Suasana kampung"
+  ],
+  "kekurangan": [
+   "Bisa menunggu lama karena dimasak satu per satu",
+   "Tidak buka siang hari",
+   "Letaknya di dalam kampung"
+  ],
+  "aktivitas": [
+   "Bakmi godog",
+   "Bakmi goreng",
+   "Bakmi nyemek",
+   "Bakmi istimewa",
+   "Teh dengan gula batu"
+  ],
+  "fasilitas": [
+   "Tempat duduk lincak"
+  ],
+  "tiket": "Seporsi bakmi Rp20.000–27.000 (Telkomsel, tanpa tahun). Popmama menulis Rp20.000 (September 2025). Satu ulasan pengunjung menulis sekitar Rp24.000 (tanpa tahun). Harga minum tidak ditemukan.",
+  "parkir": "Keterangan parkir mobil dan tarifnya tidak ditemukan.",
+  "jam": "Pukul 17.00–23.00 (portal wisata DIY, Desember 2025; Hipwee, 2023). Hari libur rutin tidak ditemukan. Jadwal khusus libur Natal dan Tahun Baru 2026/2027 tidak ditemukan.",
+  "akses": "Bisa lewat Jalan Parangtritis atau Jalan Bantul, lalu masuk ke Dusun Code.",
+  "kabar": "Masih masuk daftar bakmi Jawa di JawaPos pada Mei 2026. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan warungnya buka.",
+  "keamanan": "Siapkan waktu. Saat ramai, menunggu bisa sampai dua jam menurut tulisan Mojok tahun 2016. Bakminya memakai telur bebek.",
+  "tips": [
+   "Datang sekitar pukul 17.00 supaya antrean lebih pendek.",
+   "Jangan datang saat sudah sangat lapar karena bakmi dimasak satu per satu.",
+   "Ikuti peta sampai ke dalam Dusun Code karena warungnya tidak di pinggir jalan besar."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, jalan kampung sempit",
+   "jalan": "Jalan kampung di dekat warung dicor beton, lebarnya sekitar 3 meter (OpenStreetMap). Berpapasan dengan mobil lain bisa sulit.",
+   "parkiran": "Belum ditemukan sumber soal parkir mobil.",
+   "jalanKaki": "Belum pasti, tergantung tempat parkirnya.",
+   "singkat": "Jalan kampung sempit",
+   "saran": "Jalan pelan di dalam kampung, apalagi setelah gelap."
+  },
+  "foto": [
+   {
+    "file": "kuliner-bakmi-mbah-mo-1",
+    "judul": "Bakmi Rebus Nongko Doyong Kulonprogo Yogyakarta",
+    "pembuat": "SATELITBM",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakmi_Rebus_Nongko_Doyong_Kulonprogo_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 720,
+    "contoh": true
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Legendary Javanese Bakmi Stalls in Jogja (portal wisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/18577/legendary-javanese-bakmi-stalls-in-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Bakmi Jawa Mbah Mo (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/bakmi-mbah-mo-wajib-coba-kalau-liburan-ke-jogja",
+    "tahun": null
+   },
+   {
+    "judul": "7 Tempat Wisata Kuliner Malam Jogja (Popmama)",
+    "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-malam-jogja-terdekat-00-wjk9l-dw259h",
+    "tahun": 2025
+   },
+   {
+    "judul": "6 Bakmi Jawa di Jogja (Hipwee)",
+    "url": "https://www.hipwee.com/travel/bakmi-jawa-jogja/",
+    "tahun": 2023
+   },
+   {
+    "judul": "11 Tempat Makan Bakmi Jawa di Yogyakarta (JawaPos)",
+    "url": "https://jawapos.com/kuliner/2605110280/11-tempat-makan-bakmi-jawa-legendaris-di-yogyakarta-dibuat-dengan-arang-yang-memicu-aroma-khas-dan-bikin-ketagihan",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bantul Kota Mie (Mojok)",
+    "url": "https://mojok.co/ulasan/smokol/bantul-kota-mie/",
+    "tahun": 2016
+   },
+   {
+    "judul": "Bakmi Jawa Mbah Mo, ulasan pengunjung (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/2010009/bakmi-jawa-mbah-mo",
+    "tahun": null
+   },
+   {
+    "judul": "Peta OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/347405076",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "belut-godean",
+  "pendek": "Belut Godean",
+  "nama": "Belut Goreng Pasar Godean",
+  "wilayah": "Sleman",
+  "alamat": "Pasar Godean, Jalan Godean, Sidoagung, Godean, Sleman",
+  "retribusi": "Mulai Rp20 ribu/bungkus",
+  "lat": -7.76609,
+  "lon": 110.29071,
+  "x": 40.7,
+  "y": 11.1,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Belut+Goreng+Pasar+Godean%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Belut%20Goreng%20Pasar%20Godean%20Sleman",
+  "jenis": "Kopi dan jajanan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Godean dikenal sebagai sentra keripik belut sejak 1980-an. Belutnya digoreng kering dengan tepung. Ini tempat membeli oleh-oleh, bukan warung makan. Pedagang Pasar Godean pindah ke gedung baru pada Oktober 2025.",
+  "kelebihan": [
+   "Oleh-oleh khas Godean yang tahan lama",
+   "Ada pilihan rasa, seperti balado dan pedas manis",
+   "Gedung pasarnya baru"
+  ],
+  "kekurangan": [
+   "Letak pasti lapak belut sekarang belum terkonfirmasi",
+   "Jam buka belum ditemukan",
+   "Bukan tempat makan di tempat"
+  ],
+  "aktivitas": [
+   "Keripik belut gurih",
+   "Keripik belut balado atau pedas manis"
+  ],
+  "fasilitas": [
+   "Gedung pasar baru bertingkat"
+  ],
+  "tiket": "Keripik belut mulai Rp20.000-an per 250 gram (detikJogja, November 2025). Tulisan lain di detikJogja menyebut mulai Rp30.000 per 250 gram (September 2025). Angka di kartu adalah harga satu bungkus 250 gram, bukan harga makan per orang.",
+  "parkir": "Belum pasti. Tarif dan letak parkir mobil di gedung baru tidak ditemukan.",
+  "jam": "Belum pasti. Jam buka lapak belut dan hari liburnya tidak ditemukan. Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Ada dua tempat berdekatan. Dalam kesepakatan Agustus 2025, pedagang kuliner belut digabung dengan kelompok makanan kering di Pasar Godean. Makanan kering ada di lantai dua (detik, Oktober 2025). Pusat Kuliner Belut Godean yang lama ada sekitar 400 meter di sebelah timurnya, di Jalan Godean.",
+  "kabar": "Pedagang pindah ke gedung baru pada 29 Oktober 2025. Pada Agustus 2026 pasar sudah aktif, tetapi belum ramai merata (ANTARA). Di Pusat Kuliner Belut yang lama, hanya 8 dari sekitar 30 lapak yang buka pada 2021 (Mojok). Keadaannya sekarang tidak diketahui.",
+  "keamanan": "Harga berbeda menurut kualitas dan ketebalan tepung. Tanyakan harga per bungkus atau per kilogram sebelum ditimbang.",
+  "tips": [
+   "Tanya petugas pasar letak lapak belut sebelum berkeliling.",
+   "Kalau mau makan nasi belut, Sego Welut Mbak Surani ada sekitar 300 meter di selatan simpang empat Pasar Godean. Bukanya pukul 17.00–21.00, seporsi Rp16.000 (detik, 2024)."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Pasarnya di tepi Jalan Godean.",
+   "parkiran": "Belum pasti.",
+   "jalanKaki": "Belum pasti. Lapaknya kemungkinan di lantai dua.",
+   "singkat": "Parkir belum pasti",
+   "saran": "Tanyakan letak parkir mobil ke petugas pasar."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Pemkab Sleman dan 11 Kelompok Pedagang Sepakati Penataan Pasar Godean (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/read/2025/08/29/512/1226140/pemkab-sleman-dan-11-kelompok-pedagang-sepakati-penataan-pasar-godean",
+    "tahun": 2025
+   },
+   {
+    "judul": "Dimeriahkan Kirab 9 Gunungan, Pedagang Boyongan ke Pasar Godean (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8183844/dimeriahkan-kirab-9-gunungan-pedagang-boyongan-ke-pasar-godean",
+    "tahun": 2025
+   },
+   {
+    "judul": "Pedagang di Pasar Godean Sleman berupaya menghidupkan pasar rakyat (ANTARA)",
+    "url": "https://jogja.antaranews.com/berita/847912/pedagang-di-pasar-godean-sleman-berupaya-menghidupkan-pasar-rakyat",
+    "tahun": 2026
+   },
+   {
+    "judul": "6 Oleh-oleh Khas Sleman yang Wajib Dicoba (detikJogja)",
+    "url": "https://www.detik.com/jogja/kuliner/d-8234567/6-oleh-oleh-khas-sleman-yang-wajib-dicoba-ada-buah-hidangan-lezat",
+    "tahun": 2025
+   },
+   {
+    "judul": "9 Oleh-oleh Khas Jogja yang Tahan Lama dan Kisaran Harganya (detikJogja)",
+    "url": "https://www.detik.com/jogja/kuliner/d-8114407/9-oleh-oleh-khas-jogja-yang-tahan-lama-dan-kisaran-harganya",
+    "tahun": 2025
+   },
+   {
+    "judul": "Pasar Belut Godean, Dirundung Sepi Menunggu Pembeli (Mojok)",
+    "url": "https://mojok.co/liputan/pasar-belut-godean-dirundung-sepi-menunggu-pembeli/amp/",
+    "tahun": 2021
+   },
+   {
+    "judul": "Kisah Warung Sego Welut Godean (detikJogja)",
+    "url": "https://www.detik.com/jogja/kuliner/d-7589086/kisah-warung-sego-welut-godean-sultan-hb-ix-hingga-paku-alam-x-pernah-jajan",
+    "tahun": 2024
+   }
+  ]
+ },
+ {
+  "slug": "geblek-pari",
+  "pendek": "Geblek Pari",
+  "nama": "Geblek Pari Nanggulan",
+  "wilayah": "Kulon Progo",
+  "alamat": "Pronosutan, Kembang, Nanggulan, Kulon Progo",
+  "retribusi": "± Rp15–30 ribu",
+  "lat": -7.74581,
+  "lon": 110.20585,
+  "x": -44.2,
+  "y": -9.2,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Geblek+Pari+Nanggulan%2C+Kulon+Progo",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Geblek%20Pari%20Nanggulan%20Kulon%20Progo",
+  "jenis": "Masakan rumahan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Tempatnya luas, bisa menampung sampai 700 orang (detik, 2023). Akses kursi roda belum ditemukan sumbernya.",
+  "deskripsi": "Rumah makan joglo di tepi sawah dengan pemandangan Perbukitan Menoreh. Nasi, sayur, dan lauk diambil sendiri di dapur. Geblek adalah jajanan khas Kulon Progo dari tepung singkong dan bawang putih, teksturnya kenyal.",
+  "kelebihan": [
+   "Pemandangan sawah dan Menoreh",
+   "Tempat luas",
+   "Harga per menu murah"
+  ],
+  "kekurangan": [
+   "Jalan desa menuju ke sini sempit",
+   "Ramai di akhir pekan"
+  ],
+  "aktivitas": [
+   "Geblek",
+   "Brongkos",
+   "Sayur lodeh",
+   "Oseng klompong",
+   "Tempe sengek",
+   "Sewa skuter, sepeda listrik, atau ATV keliling sawah"
+  ],
+  "fasilitas": [
+   "Joglo",
+   "Parkir",
+   "Sewa skuter dan ATV",
+   "Belajar membatik",
+   "Homestay"
+  ],
+  "tiket": "Masuk gratis. Geblek, lodeh, dan brongkos mulai Rp3.000 per porsi (IDN Times, November 2025). Tahun 2023 nasi, sayur, dan lauk Rp3.000–14.000 per menu, kopi Rp12.000–16.000 (Kompas). Hitungan di kartu: sayur Rp3.000 dan lauk sampai Rp14.000, atau sekitar Rp29.000 kalau ditambah kopi. Sewa skuter Rp30.000–40.000 dan ATV Rp100.000 per jam (detik, 2023).",
+  "parkir": "Sekitar Rp3.000–5.000 (IDN Times, November 2025). Tarif khusus mobil tidak disebut.",
+  "jam": "Setiap hari pukul 08.00–20.00 (IDN Times, November 2025). Pada 2023 pengelola menyebut Senin–Jumat 08.00–20.00 dan Sabtu–Minggu 07.00–20.00 (detik). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Masuk lewat jalan desa di Pronosutan, Kembang.",
+  "kabar": "Masih ditulis buka pada November 2025. Kabar tahun 2026 dan kabar penutupan tidak ditemukan.",
+  "keamanan": "Tanyakan harga lauk sebelum mengambil, karena dihitung per menu. Hati-hati dengan anak di tepi sawah dan jalur skuter.",
+  "tips": [
+   "Datang pagi atau sore saat cerah supaya Menoreh terlihat.",
+   "Hindari jam makan siang di akhir pekan."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, jalan desa sempit",
+   "jalan": "Harus melewati jalan desa yang sempit (detik, 2023).",
+   "parkiran": "Ada parkir. Daya tampung mobil belum ditemukan.",
+   "jalanKaki": "Belum ditemukan sumber jaraknya dari parkiran.",
+   "singkat": "Jalan desa sempit",
+   "saran": "Jalan pelan dan siap bergantian saat berpapasan."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Wisata Tepi Sawah di Geblek Pari Nanggulan (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-7112780/yang-hijau-hijau-di-jogja-wisata-tepi-sawah-di-geblek-pari-nanggulan",
+    "tahun": 2023
+   },
+   {
+    "judul": "Rekomendasi 5 Tempat Nongkrong Estetik di Jogja untuk Solo Traveler (IDN Times)",
+    "url": "https://www.idntimes.com/travel/destination/rekomendasi-5-tempat-nongkrong-estetik-di-jogja-untuk-solo-traveler-01-mnhzv-z5btvj",
+    "tahun": 2025
+   },
+   {
+    "judul": "5 Tempat Makan di Kulon Progo Yogyakarta (Kompas)",
+    "url": "https://www.kompas.com/food/read/2023/06/11/121700875/5-tempat-makan-di-kulon-progo-yogyakarta-wisata-kuliner-populer-",
+    "tahun": 2023
+   },
+   {
+    "judul": "Geblek Pari Nanggulan, Addicting Village Culinary (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/17527/geblek-pari-nanggulan-addicting-village-culinary/",
+    "tahun": 2020
+   }
+  ]
+ },
+ {
   "slug": "gudeg-mercon-bu-tinah",
   "pendek": "Gudeg Mercon",
   "nama": "Gudeg Mercon Bu Tinah",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jalan Asem Gede No. 8, Cokrodiningratan, Jetis, Kota Yogyakarta",
-  "km": 0.7,
-  "menit": 5,
   "retribusi": "± Rp30–47 ribu",
   "lat": -7.78144,
   "lon": 110.36263,
   "x": 112.6,
   "y": 26.4,
-  "jalur": "117.1,27.9 112.5,27.9 112.6,26.5",
-  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Asem Gede.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Gudeg+Mercon+Bu+Tinah%2C+Kota+Yogyakarta",
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Gudeg+Mercon+Bu+Tinah%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Mercon%20Bu%20Tinah%20Kota%20Yogyakarta",
   "jenis": "Gudeg",
   "tutup": null,
@@ -235,366 +523,18 @@
   ]
  },
  {
-  "urutan": 3,
-  "slug": "bakmi-kadin",
-  "pendek": "Bakmi Kadin",
-  "nama": "Bakmi Kadin",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jalan Bintaran Kulon No. 3, Wirogunan, Mergangsan, Kota Yogyakarta",
-  "km": 3.4,
-  "menit": 5,
-  "retribusi": "± Rp24–51 ribu",
-  "lat": -7.8024,
-  "lon": 110.37272,
-  "x": 122.7,
-  "y": 47.4,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.2,32.7 122.9,35.2 124.1,35.6 122.7,39.9 122.7,47.4",
-  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Suroto, Jalan Yos Sudarso, Jalan Hayam Wuruk, Jalan Gajah Mada.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Bakmi+Kadin%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Kadin%20Kota%20Yogyakarta",
-  "jenis": "Bakmi dan soto",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": null,
-  "deskripsi": "Warung bakmi Jawa yang ada sejak 1947. Namanya sering dihubungkan dengan kantor Kadin di dekatnya, tetapi Tempo menulis bahwa Kadin adalah singkatan nama pendirinya, Karto Kasidin. Bakminya dimasak di atas tungku arang, satu per satu.",
-  "kelebihan": [
-   "Tempatnya cukup luas",
-   "Ada musik keroncong",
-   "Dimasak di tungku arang"
-  ],
-  "kekurangan": [
-   "Bisa menunggu lama karena dimasak per porsi",
-   "Jam buka berbeda antar sumber",
-   "Ada dua warung bernama Kadin yang berdekatan"
-  ],
-  "aktivitas": [
-   "Bakmi godog",
-   "Bakmi goreng",
-   "Bakmi nyemek (sedikit kuah)",
-   "Bajigur hangat"
-  ],
-  "fasilitas": [
-   "Musik keroncong"
-  ],
-  "tiket": "Seporsi Rp24.000–51.000, tergantung menu dan tambahan (Kompas, Maret 2026). Harga minuman terbaru tidak ditemukan.",
-  "parkir": "Tidak ditemukan sumber soal tempat parkir mobil dan tarifnya.",
-  "jam": "Paling aman datang malam: pukul 17.00–24.00 (Kompas, Maret 2026) atau 17.00–23.00 (Telkomsel, 2025). Ada juga sumber yang menulis buka sejak siang, 11.00–24.00 (Wanderlog). Hari libur dan jadwal Nataru tidak ditemukan.",
-  "akses": "OpenStreetMap mencatat Bakmi Kadin dan Bakmi Kadin 2, berjarak sekitar 60 meter di Jalan Bintaran Kulon. Alamatnya juga kadang ditulis Jalan Bintaran Kidul No. 6. Halaman ini memakai alamat Bintaran Kulon No. 3; harga dan jam dari media tidak selalu jelas untuk warung yang mana.",
-  "kabar": "Masih masuk daftar Kompas pada Maret 2026. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
-  "keamanan": "Siapkan waktu menunggu karena bakmi dimasak satu per satu dan warungnya sering ramai. Tanyakan lama antrean dan harga sebelum memesan.",
-  "tips": [
-   "Datang sekitar pukul 17.00, sebelum jam makan malam.",
-   "Kalau mau datang siang, pastikan dulu warungnya buka."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir belum pasti",
-   "jalan": "Jalan Bintaran Kulon beraspal, di kawasan permukiman kota (OpenStreetMap).",
-   "parkiran": "Belum ada sumber soal parkir mobil.",
-   "jalanKaki": "Belum pasti, tergantung dapat parkir di mana.",
-   "singkat": "Parkir belum pasti",
-   "saran": "Datang lebih awal, sebelum jam makan malam."
-  },
-  "foto": [
-   {
-    "file": "kuliner-bakmi-kadin-1",
-    "judul": "Bakmi Jawa Harjo Geno Yogyakarta",
-    "pembuat": "Midori",
-    "lisensi": "CC BY 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Bakmi_Jawa_Harjo_Geno_Yogyakarta.JPG",
-    "lebar": 1280,
-    "tinggi": 960,
-    "contoh": true
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "5 Bakmi Jawa Legendaris di Jogja (Kompas)",
-    "url": "https://www.kompas.com/food/read/2026/03/14/164044775/5-bakmi-jawa-legendaris-di-jogja-ada-yang-sejak-awal-indonesia-merdeka?page=all",
-    "tahun": 2026
-   },
-   {
-    "judul": "10 Tempat Makan Bakmi Jogja (Telkomsel)",
-    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/10-tempat-makan-bakmi-jogja-ada-yang-berusia-70-tahun",
-    "tahun": 2025
-   },
-   {
-    "judul": "Bakmi Kadin of Yogyakarta (Tempo)",
-    "url": "https://en.tempo.co/read/597272/bakmi-kadin-of-yogyakarta",
-    "tahun": null
-   },
-   {
-    "judul": "Bakmi & Bajigur Kadin Mbah Hj. Karto Pak Rochadi (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/80369",
-    "tahun": null
-   },
-   {
-    "judul": "6 Bakmi Jawa di Jogja yang Otentik dan Favorit (Hipwee)",
-    "url": "https://www.hipwee.com/travel/bakmi-jawa-jogja/",
-    "tahun": 2023
-   },
-   {
-    "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
-    "url": "https://mojok.co/pojokan/panduan-wisata-jogja-akhir-tahun-2026/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=18/-7.8024/110.37272",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 4,
-  "slug": "soto-kadipiro",
-  "pendek": "Soto Kadipiro",
-  "nama": "Soto Kadipiro",
-  "wilayah": "Bantul",
-  "alamat": "Jalan Wates No. 33, Kadipiro, Ngestiharjo, Kasihan, Bantul",
-  "km": 3.9,
-  "menit": 5,
-  "retribusi": "± Rp20–45 ribu",
-  "lat": -7.80067,
-  "lon": 110.34621,
-  "x": 96.2,
-  "y": 45.7,
-  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 101.8,46.1 96.2,45.9",
-  "rute": "Jalan utama yang dilalui: Jalan Diponegoro, Jalan Tentara Pelajar, Jalan Pembela Tanah Air, Jalan Haji Oemar Said Cokroaminoto, Jalan R.E. Martadinata.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Soto+Kadipiro%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Soto%20Kadipiro%20Bantul",
-  "jenis": "Bakmi dan soto",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": null,
-  "deskripsi": "Warung soto ayam di tepi Jalan Wates yang dirintis Tahir Karto Wijoyo dan disebut berdiri sejak 1928. Sekarang dikelola generasi ketiga. Kuahnya bening kekuningan dan gurih, dengan suwiran ayam, kubis, tauge, seledri, dan perkedel. Bangunannya masih bergaya lama.",
-  "kelebihan": [
-   "Di tepi jalan besar dengan papan nama besar",
-   "Cocok untuk sarapan",
-   "Banyak pilihan lauk"
-  ],
-  "kekurangan": [
-   "Sering habis sebelum sore",
-   "Hanya menerima uang tunai",
-   "Banyak warung lain memakai nama Kadipiro"
-  ],
-  "aktivitas": [
-   "Soto ayam campur (nasi di dalam kuah)",
-   "Soto ayam pisah (nasi terpisah)",
-   "Lauk tambahan seperti tahu dan tempe bacem",
-   "Limun sarsaparila"
-  ],
-  "fasilitas": [
-   "Dua ruang makan",
-   "Juru parkir",
-   "Bayar tunai saja"
-  ],
-  "tiket": "Sekitar Rp20.000–45.000 per orang (JawaPos, Mei 2026). Pada November 2023 soto campur Rp20.000, soto pisah Rp24.000, dan lauk tambahan Rp3.000–20.000 (detik); sekarang bisa lebih mahal.",
-  "parkir": "Ada juru parkir di warung (ulasan di Wanderlog). Daya tampung mobil dan tarifnya tidak ditemukan.",
-  "jam": "Setiap hari mulai pukul 07.30 sampai habis (detik, 2023). Sering habis sebelum atau sekitar tengah hari; sumber lain menulis tutup pukul 14.00. Jadwal libur Nataru tidak ditemukan.",
-  "akses": "Yang asli bernomor 33, di utara Jalan Wates, sebelah timur SPBU Kadipiro, dan tidak membuka cabang. Soto Kadipiro Baru di nomor 46 dan warung lain di sekitarnya dikelola kerabat, tetapi bukan warung ini.",
-  "kabar": "Masih masuk daftar rekomendasi JawaPos pada Mei 2026. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
-  "keamanan": "Bawa uang tunai karena warung ini tidak menerima pembayaran nontunai. Lauk dihitung terpisah, jadi tanyakan harganya supaya total tidak mengagetkan.",
-  "tips": [
-   "Datang pagi, sebelum jam makan siang.",
-   "Cocokkan nomor 33 di papan nama.",
-   "Bisa jadi tempat sarapan sebelum masuk Kota Jogja."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa, di tepi jalan besar",
-   "jalan": "Jalan Wates adalah jalan besar beraspal.",
-   "parkiran": "Ada juru parkir. Daya tampung mobilnya belum pasti.",
-   "jalanKaki": "Belum pasti, tetapi warungnya tepat di tepi jalan.",
-   "singkat": "Di tepi Jalan Wates",
-   "saran": "Datang pagi supaya lebih mudah dapat parkir dan sotonya belum habis."
-  },
-  "foto": [
-   {
-    "file": "kuliner-soto-kadipiro-1",
-    "judul": "Soto Ayam",
-    "pembuat": "Saesherra",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Soto_Ayam.jpg",
-    "lebar": 1280,
-    "tinggi": 719,
-    "contoh": true
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "Gurihnya Soto Kadipiro, Kuliner Khas Jogja Langganan Artis-Wapres (detikJogja)",
-    "url": "https://www.detik.com/jogja/kuliner/d-7017956/gurihnya-soto-kadipiro-kuliner-khas-jogja-langganan-artis-wapres",
-    "tahun": 2023
-   },
-   {
-    "judul": "14 Rekomendasi Soto Daging Khas Jogja (JawaPos)",
-    "url": "https://www.jawapos.com/kuliner/2605180295/cocok-untuk-sarapan-ini-14-rekomendasi-soto-daging-khas-jogja-dengan-isian-melimpah-dan-harga-bersahabat-untuk-semua-kalangan",
-    "tahun": 2026
-   },
-   {
-    "judul": "Satu Kata yang Jadi Penanda Warung Soto Enak di Yogya (Mojok)",
-    "url": "https://mojok.co/liputan/satu-kata-yang-jadi-penanda-warung-soto-enak-di-yogya/",
-    "tahun": 2021
-   },
-   {
-    "judul": "Soto Kadipiro Jogja: Kuliner Enak Jogja dengan Resep Legendaris (Djawanews)",
-    "url": "https://www.djawanews.com/travel/soto-kadipiro-jogja/13639",
-    "tahun": 2020
-   },
-   {
-    "judul": "Soto Kadipiro Baru 'Tahir Putra' (Grab)",
-    "url": "https://www.grab.com/id/food-blog/soto-kadipiro-baru-tahir-putra-kuliner-legendaris-yang-kini-hadir-di-grabfood/",
-    "tahun": null
-   },
-   {
-    "judul": "Warung Soto Kadipiro Asli (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/416972/warung-soto-kadipiro-asli",
-    "tahun": null
-   },
-   {
-    "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
-    "url": "https://mojok.co/pojokan/panduan-wisata-jogja-akhir-tahun-2026/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=18/-7.80067/110.34621",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 5,
-  "slug": "gudeg-yu-djum-wijilan",
-  "pendek": "Yu Djum Wijilan",
-  "nama": "Gudeg Yu Djum Wijilan 167",
-  "wilayah": "Kota Yogyakarta",
-  "alamat": "Jalan Wijilan No. 167, Panembahan, Kraton, Kota Yogyakarta",
-  "km": 4.4,
-  "menit": 5,
-  "retribusi": "± Rp22–33 ribu",
-  "lat": -7.80452,
-  "lon": 110.3668,
-  "x": 116.8,
-  "y": 49.5,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.3,32.5 122.9,35.1 124.1,35.6 122.7,39.9 123.1,46.6 119.3,46.5 119.3,48.7 116.7,48.4 116.7,49.5",
-  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Hayam Wuruk, Jalan Gajah Mada.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Gudeg+Yu+Djum+Wijilan+167%2C+Kota+Yogyakarta",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Yu%20Djum%20Wijilan%20167%20Kota%20Yogyakarta",
-  "jenis": "Gudeg",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": null,
-  "deskripsi": "Warung gudeg kering di Jalan Wijilan, kampung gudeg di timur Alun-Alun Utara. Yu Djum memulai usahanya di rumahnya di Karangasem, Jalan Kaliurang. Sekarang gerainya ada di beberapa tempat, dan yang di Wijilan ini salah satunya.",
-  "kelebihan": [
-   "Buka dari pagi sampai malam",
-   "Dekat Keraton dan Alun-Alun Utara",
-   "Bisa sekalian beli gudeg untuk oleh-oleh"
-  ],
-  "kekurangan": [
-   "Tempat parkir mobil belum jelas",
-   "Ada beberapa warung bernama Yu Djum, jadi mudah tertukar"
-  ],
-  "aktivitas": [
-   "Gudeg kering komplet dengan krecek, telur pindang, dan ayam kampung",
-   "Gudeg kemasan untuk oleh-oleh"
-  ],
-  "fasilitas": [
-   "Kemasan oleh-oleh"
-  ],
-  "tiket": "Kisaran harga Rp22.000–33.000 (Medcom, Desember 2025). Sumber lain berbeda: mulai Rp16.000 (Popmama, 2025) dan Rp20.000–40.000 per orang (Grab, 2026). Harga tergantung lauk.",
-  "parkir": "Belum ditemukan sumber yang jelas soal parkir mobil di warungnya. Pilihan lain adalah parkir di Jalan Panembahan Senopati (200 mobil), lalu jalan kaki. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Setiap hari pukul 06.00–22.00 (Popmama, 2025; Grab, 2026). Sumber lain menulis 06.30–21.00 dan menyebut Sabtu libur (Hai Jogja, 2025), tetapi tidak jelas untuk cabang yang mana. Jam libur Nataru tidak ditemukan.",
-  "akses": "Pusat Yu Djum ada di Karangasem, Jalan Kaliurang, dekat UGM; itu tempat yang berbeda. Di Jalan Wijilan sendiri tercatat dua nomor untuk nama Yu Djum, yaitu 167 dan 31. Data di halaman ini untuk nomor 167.",
-  "kabar": "Masih masuk daftar rekomendasi tahun 2026. Tidak ditemukan kabar tutup, tetapi itu bukan jaminan. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
-  "keamanan": "Gudegnya cenderung manis, sedangkan kreceknya pedas. Tanyakan harga lauk dan stok dulu sebelum memesan.",
-  "tips": [
-   "Cocokkan nomor 167 di papan nama.",
-   "Datang di luar jam makan supaya tidak terlalu ramai.",
-   "Gabungkan dengan Keraton atau Alun-Alun Utara."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir belum pasti",
-   "jalan": "Jalan Wijilan beraspal, lebarnya sekitar 4 meter, dan satu arah untuk mobil (OpenStreetMap). Kawasan Keraton padat saat libur.",
-   "parkiran": "Parkir di warung belum jelas. Cadangannya parkir Senopati.",
-   "jalanKaki": "Dari Jalan Panembahan Senopati sekitar 750 meter (hitungan rute OpenStreetMap).",
-   "singkat": "Parkir belum pasti",
-   "saran": "Kalau tidak dapat tempat di Wijilan, parkir di Senopati lalu jalan kaki."
-  },
-  "foto": [
-   {
-    "file": "kuliner-gudeg-yu-djum-wijilan-1",
-    "judul": "Gudeg telur krecek Wijilan",
-    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
-    "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Gudeg_telur_krecek_Wijilan.jpg",
-    "lebar": 960,
-    "tinggi": 1280,
-    "contoh": true
-   }
-  ],
-  "sumber": [
-   {
-    "judul": "5 Gudeg di Jogja yang Enak, Kamu Wajib Coba Nih! (Medcom)",
-    "url": "https://www.medcom.id/gaya/kuliner/lKY3z6Jb-5-gudeg-di-jogja-yang-enak-kamu-wajib-coba-nih",
-    "tahun": 2025
-   },
-   {
-    "judul": "10 Rekomendasi Gudeg yang Terkenal dan Enak di Yogyakarta (Popmama)",
-    "url": "https://www.popmama.com/life/health/rekomendasi-gudeg-yang-terkenal-dan-enak-di-yogyakarta-00-6wpcw-nwj32k/amp",
-    "tahun": 2025
-   },
-   {
-    "judul": "Panduan rekomendasi restoran Jogja yang ramah kantong (Grab)",
-    "url": "https://www.grab.com/id/food-blog/panduan-cara-mendapatkan-rekomendasi-restoran-jogja-yang-ramah-kantong-lokasi-harga-tips-pesan-lewat-grab/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Gudeg Yu Djum (Dinas Pariwisata DIY)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/16104/gudeg-yu-djum-2/",
-    "tahun": null
-   },
-   {
-    "judul": "9 Gudeg di Jogja Terfavorit dan Legendaris (Hai Jogja)",
-    "url": "https://haijogja.com/9-gudeg-di-jogja-terfavorit-dan-legendaris-bikin-nafsu-makan-meningkat/",
-    "tahun": 2025
-   },
-   {
-    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
-    "tahun": 2026
-   },
-   {
-    "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
-    "url": "https://mojok.co/pojokan/panduan-wisata-jogja-akhir-tahun-2026/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/#map=18/-7.80452/110.3668",
-    "tahun": 2026
-   }
-  ]
- },
- {
-  "urutan": 6,
   "slug": "gudeg-pawon",
   "pendek": "Gudeg Pawon",
   "nama": "Gudeg Pawon",
   "wilayah": "Kota Yogyakarta",
   "alamat": "Jalan Janturan UH/IV No. 36, Warungboto, Umbulharjo, Kota Yogyakarta",
-  "km": 5.4,
-  "menit": 10,
   "retribusi": "± Rp13–30 ribu",
   "lat": -7.80572,
   "lon": 110.3903,
   "x": 140.3,
   "y": 50.7,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 135.0,42.7 134.2,46.9 139.1,47.0 138.8,49.5 140.4,49.8 140.3,50.7",
-  "rute": "Jalan utama yang dilalui: Jalan Jenderal Sudirman, Jalan Dokter Sutomo.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Gudeg+Pawon%2C+Kota+Yogyakarta",
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Gudeg+Pawon%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Pawon%20Kota%20Yogyakarta",
   "jenis": "Gudeg",
   "tutup": null,
@@ -699,206 +639,420 @@
   ]
  },
  {
-  "urutan": 7,
-  "slug": "belut-godean",
-  "pendek": "Belut Godean",
-  "nama": "Belut Goreng Pasar Godean",
+  "slug": "jadah-tempe-mbah-carik",
+  "pendek": "Jadah Mbah Carik",
+  "nama": "Jadah Tempe Mbah Carik Kaliurang",
   "wilayah": "Sleman",
-  "alamat": "Pasar Godean, Jalan Godean, Sidoagung, Godean, Sleman",
-  "km": 8.7,
-  "menit": 15,
-  "retribusi": "Mulai Rp20 ribu/bungkus",
-  "lat": -7.76609,
-  "lon": 110.29071,
-  "x": 40.7,
-  "y": 11.1,
-  "jalur": "117.1,27.9 107.4,27.8 79.4,22.0 45.7,13.2 41.5,11.8 41.0,10.8",
-  "rute": "Jalan utama yang dilalui: Jalan Kyai Mojo, Jalan Godean.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Belut+Goreng+Pasar+Godean%2C+Sleman",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Belut%20Goreng%20Pasar%20Godean%20Sleman",
+  "alamat": "Jalan Astomulyo No. 50, Kaliurang, Hargobinangun, Pakem, Sleman",
+  "retribusi": "± Rp20 ribu/paket",
+  "lat": -7.60323,
+  "lon": 110.42716,
+  "x": 177.2,
+  "y": -151.8,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Jadah+Tempe+Mbah+Carik+Kaliurang%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Jadah%20Tempe%20Mbah%20Carik%20Kaliurang%20Sleman",
   "jenis": "Kopi dan jajanan",
   "tutup": null,
   "peringatan": null,
   "ramah": null,
-  "deskripsi": "Godean dikenal sebagai sentra keripik belut sejak 1980-an. Belutnya digoreng kering dengan tepung. Ini tempat membeli oleh-oleh, bukan warung makan. Pedagang Pasar Godean pindah ke gedung baru pada Oktober 2025.",
+  "deskripsi": "Penjual jadah tempe, yaitu ketan kelapa yang ditumbuk dan dimakan bersama tempe bacem manis. Usahanya dirintis Sastro Dinomo pada 1950-an. Namanya pemberian istri Sri Sultan Hamengku Buwono IX. Sekarang dikelola generasi keempat.",
   "kelebihan": [
-   "Oleh-oleh khas Godean yang tahan lama",
-   "Ada pilihan rasa, seperti balado dan pedas manis",
-   "Gedung pasarnya baru"
+   "Jajanan khas Kaliurang",
+   "Bisa dibawa pulang",
+   "Dekat tempat wisata Kaliurang"
   ],
   "kekurangan": [
-   "Letak pasti lapak belut sekarang belum terkonfirmasi",
-   "Jam buka belum ditemukan",
-   "Bukan tempat makan di tempat"
+   "Harga dan jam terbaru gerai ini belum ditemukan",
+   "Banyak gerai dan nama mirip, mudah tertukar"
   ],
   "aktivitas": [
-   "Keripik belut gurih",
-   "Keripik belut balado atau pedas manis"
+   "Jadah dengan tempe bacem",
+   "Jadah dengan tahu bacem",
+   "Wajik",
+   "Kerupuk tempe"
   ],
-  "fasilitas": [
-   "Gedung pasar baru bertingkat"
-  ],
-  "tiket": "Keripik belut mulai Rp20.000-an per 250 gram (detikJogja, November 2025). Tulisan lain di detikJogja menyebut mulai Rp30.000 per 250 gram (September 2025). Angka di kartu adalah harga satu bungkus 250 gram, bukan harga makan per orang.",
-  "parkir": "Belum pasti. Tarif dan letak parkir mobil di gedung baru tidak ditemukan.",
-  "jam": "Belum pasti. Jam buka lapak belut dan hari liburnya tidak ditemukan. Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
-  "akses": "Ada dua tempat berdekatan. Dalam kesepakatan Agustus 2025, pedagang kuliner belut digabung dengan kelompok makanan kering di Pasar Godean. Makanan kering ada di lantai dua (detik, Oktober 2025). Pusat Kuliner Belut Godean yang lama ada sekitar 400 meter di sebelah timurnya, di Jalan Godean.",
-  "kabar": "Pedagang pindah ke gedung baru pada 29 Oktober 2025. Pada Agustus 2026 pasar sudah aktif, tetapi belum ramai merata (ANTARA). Di Pusat Kuliner Belut yang lama, hanya 8 dari sekitar 30 lapak yang buka pada 2021 (Mojok). Keadaannya sekarang tidak diketahui.",
-  "keamanan": "Harga berbeda menurut kualitas dan ketebalan tepung. Tanyakan harga per bungkus atau per kilogram sebelum ditimbang.",
+  "fasilitas": [],
+  "tiket": "Satu paket isi 10 jadah, 5 tempe, dan 5 tahu bacem Rp20.500 (Harian Jogja, 2023). Paket ini bisa dimakan berdua atau lebih. Perkiraan di kartu memakai harga satu paket itu. Harganya dari 2023, jadi sekarang bisa lebih mahal.",
+  "parkir": "Belum pasti. Tidak ditemukan sumber soal parkir mobil di gerai ini.",
+  "jam": "Gerai Jalan Astomulyo: pukul 06.00–18.00 atau sampai habis (Hipwee, 2022). Gerai lain di Jalan Kaliurang, Umbulmartani: 07.30–18.00 (Radar Jogja, 2024) atau 08.00–18.00 setiap hari (Wanderlog). Hari libur gerai Kaliurang belum pasti. Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Gerai pertama ada di Jalan Astomulyo, dekat Simpang Lima Wara, di kawasan Kaliurang. Jangan tertukar dengan gerai di Jalan Kaliurang bagian bawah (Umbulmartani, Ngemplak) atau yang di Kota Yogyakarta.",
+  "kabar": "Usahanya masih berjalan menurut RRI, Juli 2026. Kabar terbaru khusus gerai Jalan Astomulyo tidak ditemukan. Kalau tutup, gerai Umbulmartani dilewati saat naik ke Kaliurang.",
+  "keamanan": "Tanyakan isi dan harga paket dulu. Jadah dibuat dari ketan dan kelapa, jadi tanyakan juga berapa lama tahannya kalau mau dibawa pulang.",
   "tips": [
-   "Tanya petugas pasar letak lapak belut sebelum berkeliling.",
-   "Kalau mau makan nasi belut, Sego Welut Mbak Surani ada sekitar 300 meter di selatan simpang empat Pasar Godean. Bukanya pukul 17.00–21.00, seporsi Rp16.000 (detik, 2024)."
+   "Datang pagi supaya tidak kehabisan.",
+   "Makan jadah dan tempenya sekaligus. Biasanya ditemani cabai rawit.",
+   "Gabungkan dengan kunjungan ke Kaliurang."
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, parkir belum pasti",
-   "jalan": "Pasarnya di tepi Jalan Godean.",
+   "jalan": "Jalan Astomulyo adalah jalan utama di Kaliurang menurut OpenStreetMap. Kondisi terbarunya tidak ditemukan.",
    "parkiran": "Belum pasti.",
-   "jalanKaki": "Belum pasti. Lapaknya kemungkinan di lantai dua.",
+   "jalanKaki": "Belum pasti.",
    "singkat": "Parkir belum pasti",
-   "saran": "Tanyakan letak parkir mobil ke petugas pasar."
+   "saran": "Tanyakan tempat parkir ke gerai. Jangan berhenti di dekat simpang."
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "kuliner-jadah-tempe-mbah-carik-1",
+    "judul": "Jadah tempe",
+    "pembuat": "Okkisafire",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jadah_tempe.jpg",
+    "lebar": 1280,
+    "tinggi": 1046,
+    "contoh": true
+   }
+  ],
   "sumber": [
    {
-    "judul": "Pemkab Sleman dan 11 Kelompok Pedagang Sepakati Penataan Pasar Godean (Harian Jogja)",
-    "url": "https://jogjapolitan.harianjogja.com/read/2025/08/29/512/1226140/pemkab-sleman-dan-11-kelompok-pedagang-sepakati-penataan-pasar-godean",
-    "tahun": 2025
+    "judul": "Wisata ke Utara Yogyakarta, Ini 7 Rekomendasi Kuliner Sekitar Kaliurang (Hipwee)",
+    "url": "https://www.hipwee.com/list/wisata-ke-utara-yogyakarta-ini-7-rekomendasi-kuliner-sekitar-kaliurang/",
+    "tahun": 2022
    },
    {
-    "judul": "Dimeriahkan Kirab 9 Gunungan, Pedagang Boyongan ke Pasar Godean (detikJogja)",
-    "url": "https://www.detik.com/jogja/bisnis/d-8183844/dimeriahkan-kirab-9-gunungan-pedagang-boyongan-ke-pasar-godean",
-    "tahun": 2025
+    "judul": "Kenali 4 Oleh-Oleh Tradisional Khas Jogja selain Bakpia dan Gudeg (Harian Jogja)",
+    "url": "https://wisata.harianjogja.com/read/2023/06/03/504/1137345/kenali-4-oleh-oleh-tradisional-khas-jogja-selain-bakpia-dan-gudeg",
+    "tahun": 2023
    },
    {
-    "judul": "Pedagang di Pasar Godean Sleman berupaya menghidupkan pasar rakyat (ANTARA)",
-    "url": "https://jogja.antaranews.com/berita/847912/pedagang-di-pasar-godean-sleman-berupaya-menghidupkan-pasar-rakyat",
+    "judul": "Rekomendasi 7 Kuliner Legendaris di Jogja (Mojok)",
+    "url": "https://mojok.co/kilas/hiburan/rekomendasi-7-kuliner-legendaris-di-jogja-ada-yang-favorit-pak-sultan/",
+    "tahun": 2023
+   },
+   {
+    "judul": "Jadah Tempe, Sleman’s Merapi Culinary Heritage and Royal Ties (RRI)",
+    "url": "https://rri.co.id/en/culinary/2592245/jadah-tempe-slemans-merapi-culinary-heritage-and-royal-ties",
     "tahun": 2026
    },
    {
-    "judul": "6 Oleh-oleh Khas Sleman yang Wajib Dicoba (detikJogja)",
-    "url": "https://www.detik.com/jogja/kuliner/d-8234567/6-oleh-oleh-khas-sleman-yang-wajib-dicoba-ada-buah-hidangan-lezat",
-    "tahun": 2025
-   },
-   {
-    "judul": "9 Oleh-oleh Khas Jogja yang Tahan Lama dan Kisaran Harganya (detikJogja)",
-    "url": "https://www.detik.com/jogja/kuliner/d-8114407/9-oleh-oleh-khas-jogja-yang-tahan-lama-dan-kisaran-harganya",
-    "tahun": 2025
-   },
-   {
-    "judul": "Pasar Belut Godean, Dirundung Sepi Menunggu Pembeli (Mojok)",
-    "url": "https://mojok.co/liputan/pasar-belut-godean-dirundung-sepi-menunggu-pembeli/amp/",
-    "tahun": 2021
-   },
-   {
-    "judul": "Kisah Warung Sego Welut Godean (detikJogja)",
-    "url": "https://www.detik.com/jogja/kuliner/d-7589086/kisah-warung-sego-welut-godean-sultan-hb-ix-hingga-paku-alam-x-pernah-jajan",
+    "judul": "3 Rekomendasi Tempat Sarapan di Kaliurang (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/wisata/2406120068/buka-dari-pagi-ini-dia-3-rekomendasi-tempat-sarapan-di-kaliurang-yang-wajib-kamu-coba",
     "tahun": 2024
-   }
-  ]
- },
- {
-  "urutan": 8,
-  "slug": "ayam-goreng-mbah-cemplung",
-  "pendek": "Mbah Cemplung",
-  "nama": "Ayam Goreng Mbah Cemplung",
-  "wilayah": "Bantul",
-  "alamat": "Sembungan RT 05, Bangunjiwo, Kasihan, Bantul",
-  "km": 8.8,
-  "menit": 10,
-  "retribusi": "Mulai Rp40.000",
-  "lat": -7.83924,
-  "lon": 110.33415,
-  "x": 84.1,
-  "y": 84.2,
-  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 97.3,69.1 95.3,69.2 94.2,74.1 87.8,74.6 88.5,78.1 86.7,79.3 86.2,83.1 84.1,84.3",
-  "rute": "Jalan utama yang dilalui: Jalan Haji Oemar Said Cokroaminoto, Jalan Bugisan, Jalan Sembungan.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Ayam+Goreng+Mbah+Cemplung%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Mbah%20Cemplung%20Bantul",
-  "jenis": "Masakan rumahan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Rasa ayamnya gurih dan asin. Sambalnya disajikan sebagai pelengkap.",
-  "deskripsi": "Warung ini terkenal karena ayam kampung goreng yang gurih, bukan manis. Ayamnya direbus dua kali sebelum digoreng. Mbah Rejo, yang dipanggil Mbah Cemplung, awalnya berjualan untuk peziarah di Sendang Semanggi pada 1970-an. Sekarang ada warung sisi selatan dan sisi utara di Sembungan.",
-  "kelebihan": [
-   "Buka sejak pagi",
-   "Ada dua warung yang berdekatan",
-   "Bisa pesan per potong atau satu ekor"
-  ],
-  "kekurangan": [
-   "Lebih mahal dari ayam goreng biasa",
-   "Tutup sore atau awal malam",
-   "Jam tutup berbeda di tiap sumber"
-  ],
-  "aktivitas": [
-   "Ayam kampung goreng per potong",
-   "Ingkung atau ayam satu ekor",
-   "Tahu, tempe, dan sambal"
-  ],
-  "fasilitas": [
-   "Dua tempat makan, sisi selatan dan utara",
-   "Halaman warung"
-  ],
-  "tiket": "Satu potong paha atau dada mulai Rp30.000, nasi Rp5.000, dan minum Rp5.000, jadi sekitar Rp40.000 per orang (Mojok, Desember 2021). Satu ekor Rp100.000–180.000 (2021), atau Rp150.000–200.000 untuk ukuran sedang (Kontan, Oktober 2025). Harga per potong sekarang kemungkinan lebih mahal.",
-  "parkir": "Warungnya punya halaman (Mojok, 2021). Kapasitas dan tarif parkir mobil tidak ditemukan.",
-  "jam": "Senin–Selasa pukul 08.00–17.00, Rabu–Minggu pukul 08.00–17.30 (Kontan, Oktober 2025). Pada 2021 pengelolanya menyebut pukul 08.00–19.00, dan warung selatan tutup siang pada Senin–Selasa lalu dilanjutkan warung utara. Pada 2021 tidak ada hari libur. Jadwal khusus libur Natal dan Tahun Baru 2026/2027 tidak ditemukan.",
-  "akses": "Di Dusun Sembungan, dekat Gunung Sempu dan Kasongan. Keluarga yang sama juga membuka warung di Jalan Padokan Lor, Tirtonirmolo, sekitar 2,5 km dari sini. Ingkung Mbah Cempluk di Pajangan adalah usaha lain.",
-  "kabar": "Kontan masih mencantumkan jam bukanya pada Oktober 2025. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan warungnya buka.",
-  "keamanan": "Harga satu ekor tergantung ukuran ayam. Tanyakan ukuran dan harganya sebelum memesan.",
-  "tips": [
-   "Datang untuk makan siang, jangan terlalu sore.",
-   "Untuk rombongan, bandingkan harga satu ekor dengan harga per potong.",
-   "Kalau satu warung tutup, coba warung satunya di Sembungan."
-  ],
-  "mobil": {
-   "level": "bisa",
-   "status": "Bisa",
-   "jalan": "Jalan Goren di dekatnya beraspal, lebarnya sekitar 4 meter (OpenStreetMap). Pelan saat berpapasan.",
-   "parkiran": "Ada halaman warung, tetapi kapasitasnya belum pasti.",
-   "jalanKaki": "Dekat kalau parkir di halaman warung.",
-   "singkat": "Jalan aspal desa",
-   "saran": "Datang sebelum jam makan siang saat libur supaya parkir lebih mudah."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Ayam Goreng Mbah Cemplung, Warisan Keluarga (Mojok)",
-    "url": "https://mojok.co/liputan/ayam-goreng-mbah-cemplung-warisan-keluarga-yang-menolak-bondan-winarno/",
-    "tahun": 2021
    },
    {
-    "judul": "5 Daftar Resto Ayam Goreng di Jogja (Kontan Momsmoney)",
-    "url": "https://momsmoney.kontan.co.id/news/5-daftar-resto-ayam-goreng-terenak-dan-legend-di-jogja-nomor-1-wajib-coba",
-    "tahun": 2025
-   },
-   {
-    "judul": "Ayam Goreng Jawa Mbah Cemplung (portal wisata DIY)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=13919",
+    "judul": "Jadah Tempe Mbah Carik Buka Sampai Jam 5 Sore (detikFood)",
+    "url": "https://food.detik.com/berita-boga/d-5092772/jangan-kehabisan-jadah-tempe-mbah-carik-buka-sampai-jam-5-sore",
     "tahun": 2020
    },
    {
+    "judul": "Warung Jadah Tempe Mbah Carik, Umbulmartani (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/2675360/warung-jadah-tempe-mbah-carik",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "slug": "kopi-joss-lik-man",
+  "pendek": "Kopi Joss Lik Man",
+  "nama": "Angkringan Kopi Joss Lik Man",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Pasar Kranggan, Jalan Poncowinatan No. 7, Gowongan, Jetis, Kota Yogyakarta",
+  "retribusi": "± Rp20.000",
+  "lat": -7.78227,
+  "lon": 110.36533,
+  "x": 115.3,
+  "y": 27.3,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Angkringan+Lik+Man%2C+Pasar+Kranggan%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Angkringan%20Lik%20Man%20Pasar%20Kranggan%20Yogyakarta",
+  "jenis": "Kopi dan jajanan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Di Pasar Kranggan duduknya lesehan. Di Selasar Malioboro memakai meja dan kursi (Telkomsel, 2024).",
+  "deskripsi": "Angkringan yang dikenal sebagai pelopor kopi joss, yaitu kopi hitam yang dicelup arang membara. Dulu berjualan di Jalan Wongsodirjan, utara Stasiun Tugu. Setelah penataan stasiun, angkringan ini pindah ke Selasar Malioboro dan Pasar Kranggan.",
+  "kelebihan": [
+   "Harga per potong murah",
+   "Buka sampai malam",
+   "Lesehan di Pasar Kranggan"
+  ],
+  "kekurangan": [
+   "Sudah tidak di lokasi lama utara stasiun",
+   "Makanan bisa tinggal sedikit menjelang tutup"
+  ],
+  "aktivitas": [
+   "Kopi joss",
+   "Nasi kucing",
+   "Aneka sate angkringan",
+   "Jadah bakar"
+  ],
+  "fasilitas": [
+   "Lesehan"
+  ],
+  "tiket": "Hitungan satu orang: kopi joss Rp8.000, dua nasi kucing Rp6.000, dan dua sate Rp6.000, jadi sekitar Rp20.000 (daftar harga Telkomsel, Desember 2024; sekarang bisa lebih mahal). Kompas (Februari 2026) menulis kopi Rp5.000–10.000 per gelas.",
+  "parkir": "Tidak ditemukan sumber soal parkir mobil di Pasar Kranggan malam hari. OpenStreetMap mencatat parkir tepi jalan di sekitar pasar. Parkir resmi di sekitar Tugu antara lain di Jalan Margo Utomo (Grand Zuri, 50 mobil) dan Jalan Sudirman (60 mobil). Tarif resmi mobil di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Pasar Kranggan: sekitar pukul 16.00–23.00 (Kompas, Februari 2026) atau 16.00–01.00 setiap hari (Telkomsel, 2024). Selasar Malioboro: 15.00–01.00 setiap hari (Telkomsel, 2024). Jadwal libur Nataru tidak ditemukan.",
+  "akses": "Jangan ke Jalan Wongsodirjan, itu lokasi lama. Angkringannya di sisi utara Pasar Kranggan, di Jalan Poncowinatan, sebelah barat laut Tugu. Cabang Selasar Malioboro ada di Jalan Pasar Kembang, di sisi Stasiun Tugu, sekitar 1,2 km dari sini.",
+  "kabar": "Kompas dan Liputan6 (Februari 2026) menyebut lokasinya di Pasar Kranggan. Cabang Selasar Malioboro belum bisa dipastikan masih buka pada 2026. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
+  "keamanan": "Biarkan arangnya padam dan kopinya agak dingin sebelum diminum. Makanan diambil satuan, jadi hitung jumlahnya dan tanyakan harga dulu.",
+  "tips": [
+   "Datang sebelum larut supaya jadah dan satenya masih lengkap.",
+   "Di Pasar Kranggan ada beberapa angkringan lain, jadi cocokkan nama Lik Man."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir di sekitar pasar",
+   "jalan": "Jalan kota. Sekitar Tugu dan Margo Utomo padat saat libur.",
+   "parkiran": "Belum ada sumber khusus. Cari parkir tepi jalan di sekitar pasar.",
+   "jalanKaki": "Belum pasti, tergantung dapat parkir di mana.",
+   "singkat": "Parkir di sekitar pasar",
+   "saran": "Pilih Pasar Kranggan daripada Selasar Malioboro kalau ingin menghindari padatnya Jalan Pasar Kembang."
+  },
+  "foto": [
+   {
+    "file": "kuliner-kopi-joss-lik-man-1",
+    "judul": "Kopi Joss",
+    "pembuat": "Ivan Lanin from Jakarta, Indonesia",
+    "lisensi": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kopi_Joss.jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "5 Angkringan Kopi Jos Legendaris Favorit di Yogyakarta (Kompas)",
+    "url": "https://www.kompas.com/food/read/2026/02/10/172900375/5-angkringan-kopi-jos-legendaris-favorit-di-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "Angkringan Kopi Jos Lik Man, Bucketlist Kuliner Wajib di Jogja (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/angkringan-kopi-jos-lik-man-bucketlist-kuliner-wajib-di-jogja",
+    "tahun": 2024
+   },
+   {
+    "judul": "Angkringan Lik Man Jogja, Pelopor Kopi Joss (Mojok)",
+    "url": "https://mojok.co/liputan/kuliner/kopi-joss-angkringan-lik-man/",
+    "tahun": 2024
+   },
+   {
+    "judul": "6 Rekomendasi Kopi Jos di Jogja (Liputan6)",
+    "url": "https://www.liputan6.com/lifestyle/read/6275128/6-rekomendasi-kopi-jos-di-jogja-legendaris-dan-ramai-diburu-wisatawan",
+    "tahun": 2026
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
+    "url": "https://mojok.co/pojokan/panduan-wisata-jogja-akhir-tahun-2026/",
+    "tahun": 2026
+   },
+   {
     "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/node/3628557597",
+    "url": "https://www.openstreetmap.org/#map=18/-7.78227/110.36533",
     "tahun": 2026
    }
   ]
  },
  {
-  "urutan": 9,
+  "slug": "kopi-klotok",
+  "pendek": "Kopi Klotok",
+  "nama": "Warung Kopi Klotok",
+  "wilayah": "Sleman",
+  "alamat": "Jalan Kaliurang Km 16, Pakembinangun, Pakem, Sleman",
+  "retribusi": "Mulai Rp15.000",
+  "lat": -7.67038,
+  "lon": 110.4213,
+  "x": 171.3,
+  "y": -84.6,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Warung+Kopi+Klotok%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Warung%20Kopi%20Klotok%20Sleman",
+  "jenis": "Masakan rumahan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Ada tempat makan di dalam joglo, area beralas karpet, dan halaman dekat sawah. Saat ramai, meja sulit didapat. Akses kursi roda belum ditemukan sumbernya.",
+  "deskripsi": "Warung masakan rumahan Jawa di tepi sawah, buka sejak 2015. Bangunannya joglo. Nasi, sayur, dan lauk diambil sendiri. Namanya dari bunyi \"klotok-klotok\" saat kopi direbus di panci.",
+  "kelebihan": [
+   "Makan di joglo dengan pemandangan sawah",
+   "Buka sejak pagi, bisa untuk sarapan",
+   "Searah dengan Kaliurang"
+  ],
+  "kekurangan": [
+   "Antrean bisa sampai 1 jam saat ramai",
+   "Parkir dan tempat duduk sulit saat ramai"
+  ],
+  "aktivitas": [
+   "Sayur lodeh: tempe lombok ijo, kluwih, atau terong",
+   "Telur dadar krispi",
+   "Pisang goreng",
+   "Kopi klotok",
+   "Sego megono, tempe garit, dan tahu bacem"
+  ],
+  "fasilitas": [
+   "Joglo",
+   "Area lesehan berkarpet",
+   "Halaman dekat sawah",
+   "Parkir"
+  ],
+  "tiket": "Harga mulai Rp15.000-an (detik, Desember 2026). Nasi dan sayur ambil sendiri Rp13.000, lauk ditambah terpisah, pisang goreng isi dua Rp6.500 (IDN Times, November 2025). Harga lama tahun 2024: telur krispi Rp5.500, tempe garit Rp1.500, kopi klotok Rp5.000, es teh manis Rp4.000 (Telkomsel). Contoh hitungan dari harga itu: nasi sayur, telur, dan es teh sekitar Rp22.500. Sekarang bisa lebih mahal.",
+  "parkir": "Ada area parkir, tetapi sulit saat ramai menurut ulasan pengunjung di Wanderlog. Tarifnya belum pasti.",
+  "jam": "Setiap hari pukul 07.00–22.00 (IDN Times, Desember 2025, dan Wanderlog). Sumber lain yang lebih lama menulis sampai 21.30. Jam khusus libur Nataru 2026/2027 tidak ditemukan. Sebagian lauk bisa habis lebih dulu menurut ulasan pengunjung.",
+  "akses": "Masuk dari Jalan Kaliurang Km 16 lewat jalan kecil. Warung ini tidak punya cabang (Mojok, Januari 2026), jadi pilih yang di Pakembinangun. Jangan tertukar dengan Kopi Klotok Menoreh di Kulon Progo.",
+  "kabar": "Masih masuk daftar tempat makan untuk libur Nataru di detik, 26 Desember 2026. Tidak ditemukan kabar penutupan.",
+  "keamanan": "Siapkan waktu untuk antre. Tahun 2025 antrean mengambil makanan bisa sampai 1 jam, belum termasuk memesan pisang goreng dan minuman (Mojok).",
+  "tips": [
+   "Datang pagi, kalau bisa sebelum pukul 07.00 dan di hari kerja.",
+   "Bagi tugas: satu orang mencari tempat duduk, yang lain antre.",
+   "Pisang goreng sering dibatasi, biasanya dua porsi per orang, dan tidak boleh dibawa pulang (Radar Jogja, 2025)."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir sulit saat ramai",
+   "jalan": "Jalan Kaliurang jalan utama. Jalan masuk ke warung sempit dan juga dilewati bus wisata (ulasan pengunjung di Wanderlog).",
+   "parkiran": "Ada area parkir. Sulit saat ramai.",
+   "jalanKaki": "Belum ditemukan sumber jaraknya dari parkiran.",
+   "singkat": "Jalan masuk sempit",
+   "saran": "Datang sebelum jam buka supaya mudah parkir dan tidak berpapasan dengan bus."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Liburan Nataru ke Jogja? Mampir ke 7 Tempat Makan Keluarga yang Asri Ini (detikFood)",
+    "url": "https://food.detik.com/resto-dan-kafe/d-8813433/liburan-nataru-ke-jogja-mampir-ke-7-tempat-makan-keluarga-yang-asri-ini",
+    "tahun": 2026
+   },
+   {
+    "judul": "Itinerary Wisata Sehari di Kaliurang, ke Kopi Klotok sampai Naik Jip (IDN Times)",
+    "url": "https://jogja.idntimes.com/travel/destination/itinerary-wisata-sehari-di-kaliurang-ke-kopi-klotok-sampai-naik-jip-c1c2-01-5fz5v-xhyg19",
+    "tahun": 2025
+   },
+   {
+    "judul": "6 Tempat Makan Terbaik di Jogja 2025 Versi TasteAtlas (IDN Times)",
+    "url": "https://jogja.idntimes.com/food/dining-guide/tempat-makan-terbaik-di-jogja-2025-versi-tasteatlas-c1c2-01-5fz5v-vdl2y9",
+    "tahun": 2025
+   },
+   {
+    "judul": "Kopi Klotok Jogja Tidak Buka Cabang (Mojok)",
+    "url": "https://mojok.co/terminal/kopi-klotok-jogja-tidak-buka-cabang/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kopi Klotok Jogja Makin Gila, Ramainya Nggak Masuk Akal (Mojok)",
+    "url": "https://mojok.co/pojokan/kopi-klotok-jogja-makin-gila-ramainya-nggak-masuk-akal/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Kopi Klotok: Sensasi Kuliner Pedesaan (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/kuliner/2507190042/kopi-klotok-sensasi-kuliner-pedesaan-yang-menggema-di-jogja-jadi-magnet-wisata",
+    "tahun": 2025
+   },
+   {
+    "judul": "Serba-Serbi Kopi Klotok Jogja (Telkomsel)",
+    "url": "https://www.telkomsel.com/en/jelajah/jelajah-nusantara/jelajah-jogja/yuk-intip-serba-serbi-kopi-klotok-jogja-yang-selalu-ramai",
+    "tahun": 2024
+   },
+   {
+    "judul": "Waroeng Kopi Klotok: jam dan ulasan (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/492692/waroeng-kopi-klotok",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "slug": "mangut-beong-sehati",
+  "pendek": "Mangut Beong Sehati",
+  "nama": "Rumah Makan Sehati Selera Pedas",
+  "wilayah": "Magelang",
+  "alamat": "Dusun Bumen RT 01/RW 06, Kembanglimus, Borobudur, Magelang",
+  "retribusi": "± Rp35–80 ribu",
+  "lat": -7.59694,
+  "lon": 110.1829,
+  "x": -67.1,
+  "y": -158.1,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Rumah+Makan+Sehati+Selera+Pedas%2C+Magelang",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Rumah%20Makan%20Sehati%20Selera%20Pedas%20Magelang",
+  "jenis": "Masakan rumahan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Mangutnya sangat pedas. Versi yang tidak terlalu pedas bisa dipesan (Radar Jogja, 2024). Ada opor ayam sebagai pilihan lain.",
+  "deskripsi": "Rumah makan mangut beong, yaitu ikan sungai mirip lele besar dari Sungai Progo yang dimasak dengan kuah santan pedas. Letaknya di tengah kampung dekat Candi Borobudur. Dikenal juga sebagai Ndas Beong Selera Pedas. Tahun berdirinya ditulis berbeda-beda, antara lain 2002.",
+  "kelebihan": [
+   "Masakan khas Magelang",
+   "Dekat Candi Borobudur",
+   "Bisa pilih kepala, daging, ekor, atau ikan utuh"
+  ],
+  "kekurangan": [
+   "Sangat pedas",
+   "Penuh saat jam makan siang",
+   "Tutup sore"
+  ],
+  "aktivitas": [
+   "Mangut kepala beong",
+   "Mangut daging atau ekor beong",
+   "Sayur terancam",
+   "Wader, belut, atau opor ayam"
+  ],
+  "fasilitas": [
+   "Parkir mobil dan motor"
+  ],
+  "tiket": "Mangut beong sekitar Rp35.000–80.000 per porsi, tergantung bagian dan ukuran ikan (detikJateng, Januari 2026). Liputan6 menulis mulai Rp30.000-an (Mei 2026). Harga nasi dan minum tidak disebut.",
+  "parkir": "Ada parkir mobil dan motor, tetapi sering penuh saat makan siang (Radar Jogja, 2024). Tarifnya belum pasti.",
+  "jam": "Setiap hari pukul 08.00–16.00 (IDN Times, 2024). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Letaknya di kampung dan agak tersembunyi. Jangan tertukar dengan Mangut Beong Asli Borobudur 2 di Wringinputih, itu warung lain.",
+  "kabar": "Masih masuk daftar detik (Januari 2026) dan Liputan6 (Mei 2026). Tidak ditemukan kabar penutupan.",
+  "keamanan": "Kuahnya sangat pedas dan bersantan. Harga mengikuti bagian dan ukuran ikan, jadi tanyakan sebelum memesan.",
+  "tips": [
+   "Datang sebelum jam makan siang.",
+   "Minta yang tidak terlalu pedas kalau makan bersama anak.",
+   "Gabungkan dengan Candi Borobudur atau Punthuk Setumbu."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir sering penuh",
+   "jalan": "Berada di tengah kampung (Radar Jogja, 2024). Lebar jalannya tidak ditemukan sumbernya.",
+   "parkiran": "Ada, tetapi sering penuh saat makan siang.",
+   "jalanKaki": "Belum ditemukan sumber jaraknya dari parkiran.",
+   "singkat": "Parkir cepat penuh",
+   "saran": "Datang sebelum pukul 11.00 supaya lebih mudah parkir."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "5 Tempat Makan Mangut Beong Khas Magelang (detikJateng)",
+    "url": "https://www.detik.com/jateng/kuliner/d-8326327/5-tempat-makan-mangut-beong-khas-magelang-yang-terkenal-dan-legendaris",
+    "tahun": 2026
+   },
+   {
+    "judul": "7 Rekomendasi Tempat Makan Mangut Beong di Magelang 2026 (Liputan6)",
+    "url": "https://www.liputan6.com/lifestyle/read/7234855/7-rekomendasi-tempat-makan-mangut-beong-di-magelang-2026-kuliner-lokal-favorit",
+    "tahun": 2026
+   },
+   {
+    "judul": "Mangut Ndas Beong Khas Magelang (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/kuliner/655197473/mangut-ndas-beong-khas-magelang-sajian-pedas-menggigit-yang-wajib-dicoba-di-dekat-candi-borobudur",
+    "tahun": 2024
+   },
+   {
+    "judul": "5 Rekomendasi Kuliner Mangut Beong di Magelang (IDN Times)",
+    "url": "https://jogja.idntimes.com/food/dining-guide/5-rekomendasi-kuliner-mangut-beong-di-magelang-rasanya-autentik-00-fzpls-yg2mcl",
+    "tahun": 2024
+   },
+   {
+    "judul": "7 Kuliner Legendaris di Magelang (detikFood)",
+    "url": "https://food.detik.com/info-kuliner/d-7910654/7-kuliner-legendaris-di-magelang-ada-kupat-tahu-dan-sop-senerek",
+    "tahun": 2025
+   }
+  ]
+ },
+ {
   "slug": "mangut-lele-mbah-marto",
   "pendek": "Mangut Mbah Marto",
   "nama": "Mangut Lele Mbah Marto",
   "wilayah": "Bantul",
   "alamat": "Jalan Sewon Indah, Ngireng-ireng, Panggungharjo, Sewon, Bantul",
-  "km": 10.3,
-  "menit": 15,
   "retribusi": "± Rp25.000",
   "lat": -7.85428,
   "lon": 110.35408,
   "x": 104.1,
   "y": 99.3,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.2,32.7 122.9,35.2 124.1,35.6 122.7,39.9 123.1,46.6 119.3,46.6 117.1,77.6 106.3,100.4 104.1,99.3",
-  "rute": "Jalan utama yang dilalui: Jalan Brigadir Jenderal Katamso, Jalan Parangtritis.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Mangut+Lele+Mbah+Marto%2C+Bantul",
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Mangut+Lele+Mbah+Marto%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Mangut%20Lele%20Mbah%20Marto%20Bantul",
   "jenis": "Masakan rumahan",
   "tutup": null,
@@ -986,22 +1140,184 @@
   ]
  },
  {
-  "urutan": 10,
+  "slug": "ayam-goreng-mbah-cemplung",
+  "pendek": "Mbah Cemplung",
+  "nama": "Ayam Goreng Mbah Cemplung",
+  "wilayah": "Bantul",
+  "alamat": "Sembungan RT 05, Bangunjiwo, Kasihan, Bantul",
+  "retribusi": "Mulai Rp40.000",
+  "lat": -7.83924,
+  "lon": 110.33415,
+  "x": 84.1,
+  "y": 84.2,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Ayam+Goreng+Mbah+Cemplung%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Mbah%20Cemplung%20Bantul",
+  "jenis": "Masakan rumahan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Rasa ayamnya gurih dan asin. Sambalnya disajikan sebagai pelengkap.",
+  "deskripsi": "Warung ini terkenal karena ayam kampung goreng yang gurih, bukan manis. Ayamnya direbus dua kali sebelum digoreng. Mbah Rejo, yang dipanggil Mbah Cemplung, awalnya berjualan untuk peziarah di Sendang Semanggi pada 1970-an. Sekarang ada warung sisi selatan dan sisi utara di Sembungan.",
+  "kelebihan": [
+   "Buka sejak pagi",
+   "Ada dua warung yang berdekatan",
+   "Bisa pesan per potong atau satu ekor"
+  ],
+  "kekurangan": [
+   "Lebih mahal dari ayam goreng biasa",
+   "Tutup sore atau awal malam",
+   "Jam tutup berbeda di tiap sumber"
+  ],
+  "aktivitas": [
+   "Ayam kampung goreng per potong",
+   "Ingkung atau ayam satu ekor",
+   "Tahu, tempe, dan sambal"
+  ],
+  "fasilitas": [
+   "Dua tempat makan, sisi selatan dan utara",
+   "Halaman warung"
+  ],
+  "tiket": "Satu potong paha atau dada mulai Rp30.000, nasi Rp5.000, dan minum Rp5.000, jadi sekitar Rp40.000 per orang (Mojok, Desember 2021). Satu ekor Rp100.000–180.000 (2021), atau Rp150.000–200.000 untuk ukuran sedang (Kontan, Oktober 2025). Harga per potong sekarang kemungkinan lebih mahal.",
+  "parkir": "Warungnya punya halaman (Mojok, 2021). Kapasitas dan tarif parkir mobil tidak ditemukan.",
+  "jam": "Senin–Selasa pukul 08.00–17.00, Rabu–Minggu pukul 08.00–17.30 (Kontan, Oktober 2025). Pada 2021 pengelolanya menyebut pukul 08.00–19.00, dan warung selatan tutup siang pada Senin–Selasa lalu dilanjutkan warung utara. Pada 2021 tidak ada hari libur. Jadwal khusus libur Natal dan Tahun Baru 2026/2027 tidak ditemukan.",
+  "akses": "Di Dusun Sembungan, dekat Gunung Sempu dan Kasongan. Keluarga yang sama juga membuka warung di Jalan Padokan Lor, Tirtonirmolo, sekitar 2,5 km dari sini. Ingkung Mbah Cempluk di Pajangan adalah usaha lain.",
+  "kabar": "Kontan masih mencantumkan jam bukanya pada Oktober 2025. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan warungnya buka.",
+  "keamanan": "Harga satu ekor tergantung ukuran ayam. Tanyakan ukuran dan harganya sebelum memesan.",
+  "tips": [
+   "Datang untuk makan siang, jangan terlalu sore.",
+   "Untuk rombongan, bandingkan harga satu ekor dengan harga per potong.",
+   "Kalau satu warung tutup, coba warung satunya di Sembungan."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan Goren di dekatnya beraspal, lebarnya sekitar 4 meter (OpenStreetMap). Pelan saat berpapasan.",
+   "parkiran": "Ada halaman warung, tetapi kapasitasnya belum pasti.",
+   "jalanKaki": "Dekat kalau parkir di halaman warung.",
+   "singkat": "Jalan aspal desa",
+   "saran": "Datang sebelum jam makan siang saat libur supaya parkir lebih mudah."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Ayam Goreng Mbah Cemplung, Warisan Keluarga (Mojok)",
+    "url": "https://mojok.co/liputan/ayam-goreng-mbah-cemplung-warisan-keluarga-yang-menolak-bondan-winarno/",
+    "tahun": 2021
+   },
+   {
+    "judul": "5 Daftar Resto Ayam Goreng di Jogja (Kontan Momsmoney)",
+    "url": "https://momsmoney.kontan.co.id/news/5-daftar-resto-ayam-goreng-terenak-dan-legend-di-jogja-nomor-1-wajib-coba",
+    "tahun": 2025
+   },
+   {
+    "judul": "Ayam Goreng Jawa Mbah Cemplung (portal wisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=13919",
+    "tahun": 2020
+   },
+   {
+    "judul": "Peta OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3628557597",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "pari-gogo",
+  "pendek": "Pari Gogo",
+  "nama": "Lesehan Nasi Merah Pari Gogo",
+  "wilayah": "Gunungkidul",
+  "alamat": "Jalan Wonosari–Semanu, Munggi Pasar, Semanu, Gunungkidul",
+  "retribusi": "Mulai Rp10.000",
+  "lat": -7.99708,
+  "lon": 110.65018,
+  "x": 400.2,
+  "y": 242.1,
+  "catatanRute": "Kalau lewat Jalan Wonosari, jalannya menyempit di km 15,5 Piyungan karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Lesehan+Nasi+Merah+Pari+Gogo%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Lesehan%20Nasi%20Merah%20Pari%20Gogo%20Gunungkidul",
+  "jenis": "Masakan rumahan",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Tempat duduknya luas dan bisa untuk rombongan. Sayur lombok ijo memakai cabai hijau, jadi tanyakan tingkat pedasnya untuk anak.",
+  "deskripsi": "Warung nasi merah khas Gunungkidul di tepi jalan utama Semanu. Bangunannya limasan. Nasi merahnya dimakan dengan sayur lombok ijo dan lauk yang dipilih sendiri. Nama \"pari gogo\" berarti padi gogo, padi yang ditanam di lahan kering.",
+  "kelebihan": [
+   "Masakan khas Gunungkidul",
+   "Di tepi jalan utama",
+   "Luas, cocok untuk rombongan"
+  ],
+  "kekurangan": [
+   "Tutup sore",
+   "Harga dihitung per piring lauk, jadi bisa cepat banyak",
+   "Daftar harga terbaru belum ditemukan"
+  ],
+  "aktivitas": [
+   "Nasi merah dan sayur lombok ijo",
+   "Empal",
+   "Ayam kampung",
+   "Wader goreng",
+   "Oseng atau gudeg daun pepaya",
+   "Belalang dan kepompong goreng"
+  ],
+  "fasilitas": [
+   "Lesehan",
+   "Tempat duduk luas"
+  ],
+  "tiket": "Mulai Rp10.000 (IDN Times, Desember 2024). Tahun 2019 kisarannya Rp45.000–60.000, tanpa keterangan untuk berapa orang (Medcom). Lauk dihitung per piring, walau hanya diambil sedikit (Wanderlog). Sekarang bisa lebih mahal.",
+  "parkir": "Belum pasti. Warungnya di tepi jalan utama, tetapi sumber soal parkir mobil tidak ditemukan.",
+  "jam": "Setiap hari pukul 08.00–16.00 (detikJogja, November 2024, IDN Times, Desember 2024, dan Wanderlog). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Dikenal juga sebagai Pari Gogo Mbah Jirak, dekat Jembatan Jirak. Pada 2019 pengelola menyatakan tidak membuka cabang (Medcom). Jangan tertukar dengan warung sego abang lain di Wonosari dan Semanu.",
+  "kabar": "Sumber terbaru yang ditemukan dari Desember 2024. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan.",
+  "keamanan": "Lauk dihitung per piring, jadi tanyakan harganya dan ambil secukupnya. Yang alergi udang atau serangga sebaiknya tidak mencoba belalang dan kepompong.",
+  "tips": [
+   "Mampir sebelum pukul 16.00 kalau pulang dari pantai.",
+   "Pesan beberapa piring lauk untuk dimakan bersama."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Tepat di tepi jalan utama Semanu (Medcom, 2019).",
+   "parkiran": "Belum pasti.",
+   "jalanKaki": "Belum pasti.",
+   "singkat": "Di tepi jalan utama",
+   "saran": "Pelankan mobil setelah masuk Semanu, warungnya di tepi jalan."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "8 Rumah Makan di Gunungkidul yang Enak dan Murah (detikJogja)",
+    "url": "https://www.detik.com/jogja/kuliner/d-7624709/8-rumah-makan-di-gunungkidul-yang-enak-dan-murah-bisa-untuk-rombongan",
+    "tahun": 2024
+   },
+   {
+    "judul": "10 Tempat Makan di Jalan Wonosari (IDN Times)",
+    "url": "https://jogja.idntimes.com/food/dining-guide/10-tempat-makan-di-jalan-wonosari-pintu-gerbang-gunungkidul-00-fvjrv-fr1zpd",
+    "tahun": 2024
+   },
+   {
+    "judul": "Warung Nasi Merah Pari Gogo Langganan Pejabat (Medcom)",
+    "url": "https://www.medcom.id/rona/wisata-kuliner/lKYBjAVN-warung-nasi-merah-pari-gogo-langganan-pejabat",
+    "tahun": 2019
+   },
+   {
+    "judul": "Lesehan Nasi Merah Pari Gogo: jam dan ulasan (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/2677988",
+    "tahun": null
+   }
+  ]
+ },
+ {
   "slug": "sate-klathak-pak-bari",
   "pendek": "Sate Pak Bari",
   "nama": "Sate Klathak Pak Bari",
   "wilayah": "Bantul",
   "alamat": "Pasar Wonokromo, Jalan Imogiri Timur No. 5, Wonokromo, Pleret, Bantul",
-  "km": 12,
-  "menit": 15,
   "retribusi": "± Rp24–28 ribu",
   "lat": -7.8708,
   "lon": 110.39195,
   "x": 141.9,
   "y": 115.8,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 130.2,43.3 130.0,46.8 133.9,61.8 136.7,62.2 140.3,68.6 140.1,77.6 142.0,81.9 139.2,108.1 141.1,115.8 141.9,115.7",
-  "rute": "Jalan utama yang dilalui: Jalan Batikan, Jalan Imogiri Timur.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Sate+Klathak+Pak+Bari%2C+Bantul",
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Sate+Klathak+Pak+Bari%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Sate%20Klathak%20Pak%20Bari%20Bantul",
   "jenis": "Sate dan gulai",
   "tutup": null,
@@ -1108,22 +1424,18 @@
   ]
  },
  {
-  "urutan": 11,
   "slug": "sate-klathak-pak-pong",
   "pendek": "Sate Pak Pong",
   "nama": "Sate Klathak Pak Pong",
   "wilayah": "Bantul",
   "alamat": "Jalan Stadion Sultan Agung No. 18, Jejeran II, Wonokromo, Pleret, Bantul",
-  "km": 12.2,
-  "menit": 15,
   "retribusi": "± Rp30.000",
   "lat": -7.87144,
   "lon": 110.38748,
   "x": 137.5,
   "y": 116.4,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 125.1,33.3 128.5,33.0 127.6,42.3 130.2,43.3 130.0,46.8 133.9,61.8 136.7,62.2 140.3,68.6 140.1,77.6 142.0,81.9 139.2,108.0 141.0,115.0 137.5,116.4",
-  "rute": "Jalan utama yang dilalui: Jalan Batikan, Jalan Imogiri Timur.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Sate+Klathak+Pak+Pong%2C+Bantul",
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Sate+Klathak+Pak+Pong%2C+Bantul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Sate%20Klathak%20Pak%20Pong%20Bantul",
   "jenis": "Sate dan gulai",
   "tutup": null,
@@ -1226,607 +1538,227 @@
   ]
  },
  {
-  "urutan": 12,
-  "slug": "kopi-klotok",
-  "pendek": "Kopi Klotok",
-  "nama": "Warung Kopi Klotok",
-  "wilayah": "Sleman",
-  "alamat": "Jalan Kaliurang Km 16, Pakembinangun, Pakem, Sleman",
-  "km": 15.2,
-  "menit": 15,
-  "retribusi": "Mulai Rp15.000",
-  "lat": -7.67038,
-  "lon": 110.4213,
-  "x": 171.3,
-  "y": -84.6,
-  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.3 169.5,-72.3 167.4,-76.7 167.5,-84.4 171.4,-84.4",
-  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Warung+Kopi+Klotok%2C+Sleman",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Warung%20Kopi%20Klotok%20Sleman",
-  "jenis": "Masakan rumahan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Ada tempat makan di dalam joglo, area beralas karpet, dan halaman dekat sawah. Saat ramai, meja sulit didapat. Akses kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Warung masakan rumahan Jawa di tepi sawah, buka sejak 2015. Bangunannya joglo. Nasi, sayur, dan lauk diambil sendiri. Namanya dari bunyi \"klotok-klotok\" saat kopi direbus di panci.",
-  "kelebihan": [
-   "Makan di joglo dengan pemandangan sawah",
-   "Buka sejak pagi, bisa untuk sarapan",
-   "Searah dengan Kaliurang"
-  ],
-  "kekurangan": [
-   "Antrean bisa sampai 1 jam saat ramai",
-   "Parkir dan tempat duduk sulit saat ramai"
-  ],
-  "aktivitas": [
-   "Sayur lodeh: tempe lombok ijo, kluwih, atau terong",
-   "Telur dadar krispi",
-   "Pisang goreng",
-   "Kopi klotok",
-   "Sego megono, tempe garit, dan tahu bacem"
-  ],
-  "fasilitas": [
-   "Joglo",
-   "Area lesehan berkarpet",
-   "Halaman dekat sawah",
-   "Parkir"
-  ],
-  "tiket": "Harga mulai Rp15.000-an (detik, Desember 2026). Nasi dan sayur ambil sendiri Rp13.000, lauk ditambah terpisah, pisang goreng isi dua Rp6.500 (IDN Times, November 2025). Harga lama tahun 2024: telur krispi Rp5.500, tempe garit Rp1.500, kopi klotok Rp5.000, es teh manis Rp4.000 (Telkomsel). Contoh hitungan dari harga itu: nasi sayur, telur, dan es teh sekitar Rp22.500. Sekarang bisa lebih mahal.",
-  "parkir": "Ada area parkir, tetapi sulit saat ramai menurut ulasan pengunjung di Wanderlog. Tarifnya belum pasti.",
-  "jam": "Setiap hari pukul 07.00–22.00 (IDN Times, Desember 2025, dan Wanderlog). Sumber lain yang lebih lama menulis sampai 21.30. Jam khusus libur Nataru 2026/2027 tidak ditemukan. Sebagian lauk bisa habis lebih dulu menurut ulasan pengunjung.",
-  "akses": "Masuk dari Jalan Kaliurang Km 16 lewat jalan kecil. Warung ini tidak punya cabang (Mojok, Januari 2026), jadi pilih yang di Pakembinangun. Jangan tertukar dengan Kopi Klotok Menoreh di Kulon Progo.",
-  "kabar": "Masih masuk daftar tempat makan untuk libur Nataru di detik, 26 Desember 2026. Tidak ditemukan kabar penutupan.",
-  "keamanan": "Siapkan waktu untuk antre. Tahun 2025 antrean mengambil makanan bisa sampai 1 jam, belum termasuk memesan pisang goreng dan minuman (Mojok).",
-  "tips": [
-   "Datang pagi, kalau bisa sebelum pukul 07.00 dan di hari kerja.",
-   "Bagi tugas: satu orang mencari tempat duduk, yang lain antre.",
-   "Pisang goreng sering dibatasi, biasanya dua porsi per orang, dan tidak boleh dibawa pulang (Radar Jogja, 2025)."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir sulit saat ramai",
-   "jalan": "Jalan Kaliurang jalan utama. Jalan masuk ke warung sempit dan juga dilewati bus wisata (ulasan pengunjung di Wanderlog).",
-   "parkiran": "Ada area parkir. Sulit saat ramai.",
-   "jalanKaki": "Belum ditemukan sumber jaraknya dari parkiran.",
-   "singkat": "Jalan masuk sempit",
-   "saran": "Datang sebelum jam buka supaya mudah parkir dan tidak berpapasan dengan bus."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Liburan Nataru ke Jogja? Mampir ke 7 Tempat Makan Keluarga yang Asri Ini (detikFood)",
-    "url": "https://food.detik.com/resto-dan-kafe/d-8813433/liburan-nataru-ke-jogja-mampir-ke-7-tempat-makan-keluarga-yang-asri-ini",
-    "tahun": 2026
-   },
-   {
-    "judul": "Itinerary Wisata Sehari di Kaliurang, ke Kopi Klotok sampai Naik Jip (IDN Times)",
-    "url": "https://jogja.idntimes.com/travel/destination/itinerary-wisata-sehari-di-kaliurang-ke-kopi-klotok-sampai-naik-jip-c1c2-01-5fz5v-xhyg19",
-    "tahun": 2025
-   },
-   {
-    "judul": "6 Tempat Makan Terbaik di Jogja 2025 Versi TasteAtlas (IDN Times)",
-    "url": "https://jogja.idntimes.com/food/dining-guide/tempat-makan-terbaik-di-jogja-2025-versi-tasteatlas-c1c2-01-5fz5v-vdl2y9",
-    "tahun": 2025
-   },
-   {
-    "judul": "Kopi Klotok Jogja Tidak Buka Cabang (Mojok)",
-    "url": "https://mojok.co/terminal/kopi-klotok-jogja-tidak-buka-cabang/",
-    "tahun": 2026
-   },
-   {
-    "judul": "Kopi Klotok Jogja Makin Gila, Ramainya Nggak Masuk Akal (Mojok)",
-    "url": "https://mojok.co/pojokan/kopi-klotok-jogja-makin-gila-ramainya-nggak-masuk-akal/",
-    "tahun": 2025
-   },
-   {
-    "judul": "Kopi Klotok: Sensasi Kuliner Pedesaan (Radar Jogja)",
-    "url": "https://radarjogja.jawapos.com/kuliner/2507190042/kopi-klotok-sensasi-kuliner-pedesaan-yang-menggema-di-jogja-jadi-magnet-wisata",
-    "tahun": 2025
-   },
-   {
-    "judul": "Serba-Serbi Kopi Klotok Jogja (Telkomsel)",
-    "url": "https://www.telkomsel.com/en/jelajah/jelajah-nusantara/jelajah-jogja/yuk-intip-serba-serbi-kopi-klotok-jogja-yang-selalu-ramai",
-    "tahun": 2024
-   },
-   {
-    "judul": "Waroeng Kopi Klotok: jam dan ulasan (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/492692/waroeng-kopi-klotok",
-    "tahun": null
-   }
-  ]
- },
- {
-  "urutan": 13,
-  "slug": "bakmi-mbah-mo",
-  "pendek": "Bakmi Mbah Mo",
-  "nama": "Bakmi Jawa Mbah Mo",
+  "slug": "soto-kadipiro",
+  "pendek": "Soto Kadipiro",
+  "nama": "Soto Kadipiro",
   "wilayah": "Bantul",
-  "alamat": "Dusun Code, Trirenggo, Bantul (dari Jalan Parangtritis Km 11)",
-  "km": 15.6,
-  "menit": 20,
-  "retribusi": "± Rp20–27 ribu",
-  "lat": -7.88757,
-  "lon": 110.34836,
-  "x": 98.4,
-  "y": 132.6,
-  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 99.5,56.9 106.1,58.1 103.3,79.3 100.8,83.6 96.8,86.8 93.1,94.3 90.3,106.3 83.7,124.6 97.1,128.0 96.3,132.7 98.3,132.6",
-  "rute": "Jalan utama yang dilalui: Jalan Tentara Pelajar, Jalan Haji Oemar Said Cokroaminoto, Jalan Bantul.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Bakmi+Jawa+Mbah+Mo%2C+Bantul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Jawa%20Mbah%20Mo%20Bantul",
+  "alamat": "Jalan Wates No. 33, Kadipiro, Ngestiharjo, Kasihan, Bantul",
+  "retribusi": "± Rp20–45 ribu",
+  "lat": -7.80067,
+  "lon": 110.34621,
+  "x": 96.2,
+  "y": 45.7,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Soto+Kadipiro%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Soto%20Kadipiro%20Bantul",
   "jenis": "Bakmi dan soto",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Tempat duduknya antara lain lincak, yaitu bangku bambu.",
-  "deskripsi": "Bakmi Mbah Mo berdiri pada 1986 di Dusun Code. Setelah Mbah Mo meninggal pada 2000, usahanya diteruskan anak dan menantunya. Bakmi dimasak satu per satu di atas arang, dengan telur bebek dan ayam kampung. Warungnya sederhana, berdinding anyaman bambu, dan berada di dalam kampung.",
+  "ramah": null,
+  "deskripsi": "Warung soto ayam di tepi Jalan Wates yang dirintis Tahir Karto Wijoyo dan disebut berdiri sejak 1928. Sekarang dikelola generasi ketiga. Kuahnya bening kekuningan dan gurih, dengan suwiran ayam, kubis, tauge, seledri, dan perkedel. Bangunannya masih bergaya lama.",
   "kelebihan": [
-   "Cocok untuk makan malam",
-   "Masih dimasak dengan arang",
-   "Suasana kampung"
+   "Di tepi jalan besar dengan papan nama besar",
+   "Cocok untuk sarapan",
+   "Banyak pilihan lauk"
   ],
   "kekurangan": [
-   "Bisa menunggu lama karena dimasak satu per satu",
-   "Tidak buka siang hari",
-   "Letaknya di dalam kampung"
+   "Sering habis sebelum sore",
+   "Hanya menerima uang tunai",
+   "Banyak warung lain memakai nama Kadipiro"
   ],
   "aktivitas": [
-   "Bakmi godog",
-   "Bakmi goreng",
-   "Bakmi nyemek",
-   "Bakmi istimewa",
-   "Teh dengan gula batu"
+   "Soto ayam campur (nasi di dalam kuah)",
+   "Soto ayam pisah (nasi terpisah)",
+   "Lauk tambahan seperti tahu dan tempe bacem",
+   "Limun sarsaparila"
   ],
   "fasilitas": [
-   "Tempat duduk lincak"
+   "Dua ruang makan",
+   "Juru parkir",
+   "Bayar tunai saja"
   ],
-  "tiket": "Seporsi bakmi Rp20.000–27.000 (Telkomsel, tanpa tahun). Popmama menulis Rp20.000 (September 2025). Satu ulasan pengunjung menulis sekitar Rp24.000 (tanpa tahun). Harga minum tidak ditemukan.",
-  "parkir": "Keterangan parkir mobil dan tarifnya tidak ditemukan.",
-  "jam": "Pukul 17.00–23.00 (portal wisata DIY, Desember 2025; Hipwee, 2023). Hari libur rutin tidak ditemukan. Jadwal khusus libur Natal dan Tahun Baru 2026/2027 tidak ditemukan.",
-  "akses": "Bisa lewat Jalan Parangtritis atau Jalan Bantul, lalu masuk ke Dusun Code.",
-  "kabar": "Masih masuk daftar bakmi Jawa di JawaPos pada Mei 2026. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan warungnya buka.",
-  "keamanan": "Siapkan waktu. Saat ramai, menunggu bisa sampai dua jam menurut tulisan Mojok tahun 2016. Bakminya memakai telur bebek.",
+  "tiket": "Sekitar Rp20.000–45.000 per orang (JawaPos, Mei 2026). Pada November 2023 soto campur Rp20.000, soto pisah Rp24.000, dan lauk tambahan Rp3.000–20.000 (detik); sekarang bisa lebih mahal.",
+  "parkir": "Ada juru parkir di warung (ulasan di Wanderlog). Daya tampung mobil dan tarifnya tidak ditemukan.",
+  "jam": "Setiap hari mulai pukul 07.30 sampai habis (detik, 2023). Sering habis sebelum atau sekitar tengah hari; sumber lain menulis tutup pukul 14.00. Jadwal libur Nataru tidak ditemukan.",
+  "akses": "Yang asli bernomor 33, di utara Jalan Wates, sebelah timur SPBU Kadipiro, dan tidak membuka cabang. Soto Kadipiro Baru di nomor 46 dan warung lain di sekitarnya dikelola kerabat, tetapi bukan warung ini.",
+  "kabar": "Masih masuk daftar rekomendasi JawaPos pada Mei 2026. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
+  "keamanan": "Bawa uang tunai karena warung ini tidak menerima pembayaran nontunai. Lauk dihitung terpisah, jadi tanyakan harganya supaya total tidak mengagetkan.",
   "tips": [
-   "Datang sekitar pukul 17.00 supaya antrean lebih pendek.",
-   "Jangan datang saat sudah sangat lapar karena bakmi dimasak satu per satu.",
-   "Ikuti peta sampai ke dalam Dusun Code karena warungnya tidak di pinggir jalan besar."
+   "Datang pagi, sebelum jam makan siang.",
+   "Cocokkan nomor 33 di papan nama.",
+   "Bisa jadi tempat sarapan sebelum masuk Kota Jogja."
   ],
   "mobil": {
-   "level": "hati",
-   "status": "Bisa, jalan kampung sempit",
-   "jalan": "Jalan kampung di dekat warung dicor beton, lebarnya sekitar 3 meter (OpenStreetMap). Berpapasan dengan mobil lain bisa sulit.",
-   "parkiran": "Belum ditemukan sumber soal parkir mobil.",
-   "jalanKaki": "Belum pasti, tergantung tempat parkirnya.",
-   "singkat": "Jalan kampung sempit",
-   "saran": "Jalan pelan di dalam kampung, apalagi setelah gelap."
+   "level": "bisa",
+   "status": "Bisa, di tepi jalan besar",
+   "jalan": "Jalan Wates adalah jalan besar beraspal.",
+   "parkiran": "Ada juru parkir. Daya tampung mobilnya belum pasti.",
+   "jalanKaki": "Belum pasti, tetapi warungnya tepat di tepi jalan.",
+   "singkat": "Di tepi Jalan Wates",
+   "saran": "Datang pagi supaya lebih mudah dapat parkir dan sotonya belum habis."
   },
   "foto": [
    {
-    "file": "kuliner-bakmi-mbah-mo-1",
-    "judul": "Bakmi Rebus Nongko Doyong Kulonprogo Yogyakarta",
-    "pembuat": "SATELITBM",
+    "file": "kuliner-soto-kadipiro-1",
+    "judul": "Soto Ayam",
+    "pembuat": "Saesherra",
     "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Bakmi_Rebus_Nongko_Doyong_Kulonprogo_Yogyakarta.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Soto_Ayam.jpg",
     "lebar": 1280,
-    "tinggi": 720,
+    "tinggi": 719,
     "contoh": true
    }
   ],
   "sumber": [
    {
-    "judul": "Legendary Javanese Bakmi Stalls in Jogja (portal wisata DIY)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/18577/legendary-javanese-bakmi-stalls-in-jogja/",
-    "tahun": 2025
-   },
-   {
-    "judul": "Bakmi Jawa Mbah Mo (Telkomsel)",
-    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/bakmi-mbah-mo-wajib-coba-kalau-liburan-ke-jogja",
-    "tahun": null
-   },
-   {
-    "judul": "7 Tempat Wisata Kuliner Malam Jogja (Popmama)",
-    "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-malam-jogja-terdekat-00-wjk9l-dw259h",
-    "tahun": 2025
-   },
-   {
-    "judul": "6 Bakmi Jawa di Jogja (Hipwee)",
-    "url": "https://www.hipwee.com/travel/bakmi-jawa-jogja/",
+    "judul": "Gurihnya Soto Kadipiro, Kuliner Khas Jogja Langganan Artis-Wapres (detikJogja)",
+    "url": "https://www.detik.com/jogja/kuliner/d-7017956/gurihnya-soto-kadipiro-kuliner-khas-jogja-langganan-artis-wapres",
     "tahun": 2023
    },
    {
-    "judul": "11 Tempat Makan Bakmi Jawa di Yogyakarta (JawaPos)",
-    "url": "https://jawapos.com/kuliner/2605110280/11-tempat-makan-bakmi-jawa-legendaris-di-yogyakarta-dibuat-dengan-arang-yang-memicu-aroma-khas-dan-bikin-ketagihan",
+    "judul": "14 Rekomendasi Soto Daging Khas Jogja (JawaPos)",
+    "url": "https://www.jawapos.com/kuliner/2605180295/cocok-untuk-sarapan-ini-14-rekomendasi-soto-daging-khas-jogja-dengan-isian-melimpah-dan-harga-bersahabat-untuk-semua-kalangan",
     "tahun": 2026
    },
    {
-    "judul": "Bantul Kota Mie (Mojok)",
-    "url": "https://mojok.co/ulasan/smokol/bantul-kota-mie/",
-    "tahun": 2016
+    "judul": "Satu Kata yang Jadi Penanda Warung Soto Enak di Yogya (Mojok)",
+    "url": "https://mojok.co/liputan/satu-kata-yang-jadi-penanda-warung-soto-enak-di-yogya/",
+    "tahun": 2021
    },
    {
-    "judul": "Bakmi Jawa Mbah Mo, ulasan pengunjung (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/2010009/bakmi-jawa-mbah-mo",
+    "judul": "Soto Kadipiro Jogja: Kuliner Enak Jogja dengan Resep Legendaris (Djawanews)",
+    "url": "https://www.djawanews.com/travel/soto-kadipiro-jogja/13639",
+    "tahun": 2020
+   },
+   {
+    "judul": "Soto Kadipiro Baru 'Tahir Putra' (Grab)",
+    "url": "https://www.grab.com/id/food-blog/soto-kadipiro-baru-tahir-putra-kuliner-legendaris-yang-kini-hadir-di-grabfood/",
     "tahun": null
+   },
+   {
+    "judul": "Warung Soto Kadipiro Asli (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/416972/warung-soto-kadipiro-asli",
+    "tahun": null
+   },
+   {
+    "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
+    "url": "https://mojok.co/pojokan/panduan-wisata-jogja-akhir-tahun-2026/",
+    "tahun": 2026
    },
    {
     "judul": "Peta OpenStreetMap",
-    "url": "https://www.openstreetmap.org/way/347405076",
+    "url": "https://www.openstreetmap.org/#map=18/-7.80067/110.34621",
     "tahun": 2026
    }
   ]
  },
  {
-  "urutan": 14,
-  "slug": "jadah-tempe-mbah-carik",
-  "pendek": "Jadah Mbah Carik",
-  "nama": "Jadah Tempe Mbah Carik Kaliurang",
-  "wilayah": "Sleman",
-  "alamat": "Jalan Astomulyo No. 50, Kaliurang, Hargobinangun, Pakem, Sleman",
-  "km": 22.9,
-  "menit": 25,
-  "retribusi": "± Rp20 ribu/paket",
-  "lat": -7.60323,
-  "lon": 110.42716,
-  "x": 177.2,
-  "y": -151.8,
-  "jalur": "117.1,27.9 124.9,27.8 126.0,21.2 124.4,20.9 133.0,0.4 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-127.8 175.6,-133.5 174.9,-134.8 175.9,-136.2 176.8,-143.9 176.2,-145.3 177.5,-146.3 177.3,-149.1 178.4,-150.1 177.2,-151.8",
-  "rute": "Jalan utama yang dilalui: Jalan Persatuan, Jalan Kaliurang.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Jadah+Tempe+Mbah+Carik+Kaliurang%2C+Sleman",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Jadah%20Tempe%20Mbah%20Carik%20Kaliurang%20Sleman",
-  "jenis": "Kopi dan jajanan",
+  "slug": "gudeg-yu-djum-wijilan",
+  "pendek": "Yu Djum Wijilan",
+  "nama": "Gudeg Yu Djum Wijilan 167",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jalan Wijilan No. 167, Panembahan, Kraton, Kota Yogyakarta",
+  "retribusi": "± Rp22–33 ribu",
+  "lat": -7.80452,
+  "lon": 110.3668,
+  "x": 116.8,
+  "y": 49.5,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Gudeg+Yu+Djum+Wijilan+167%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Yu%20Djum%20Wijilan%20167%20Kota%20Yogyakarta",
+  "jenis": "Gudeg",
   "tutup": null,
   "peringatan": null,
   "ramah": null,
-  "deskripsi": "Penjual jadah tempe, yaitu ketan kelapa yang ditumbuk dan dimakan bersama tempe bacem manis. Usahanya dirintis Sastro Dinomo pada 1950-an. Namanya pemberian istri Sri Sultan Hamengku Buwono IX. Sekarang dikelola generasi keempat.",
+  "deskripsi": "Warung gudeg kering di Jalan Wijilan, kampung gudeg di timur Alun-Alun Utara. Yu Djum memulai usahanya di rumahnya di Karangasem, Jalan Kaliurang. Sekarang gerainya ada di beberapa tempat, dan yang di Wijilan ini salah satunya.",
   "kelebihan": [
-   "Jajanan khas Kaliurang",
-   "Bisa dibawa pulang",
-   "Dekat tempat wisata Kaliurang"
+   "Buka dari pagi sampai malam",
+   "Dekat Keraton dan Alun-Alun Utara",
+   "Bisa sekalian beli gudeg untuk oleh-oleh"
   ],
   "kekurangan": [
-   "Harga dan jam terbaru gerai ini belum ditemukan",
-   "Banyak gerai dan nama mirip, mudah tertukar"
+   "Tempat parkir mobil belum jelas",
+   "Ada beberapa warung bernama Yu Djum, jadi mudah tertukar"
   ],
   "aktivitas": [
-   "Jadah dengan tempe bacem",
-   "Jadah dengan tahu bacem",
-   "Wajik",
-   "Kerupuk tempe"
+   "Gudeg kering komplet dengan krecek, telur pindang, dan ayam kampung",
+   "Gudeg kemasan untuk oleh-oleh"
   ],
-  "fasilitas": [],
-  "tiket": "Satu paket isi 10 jadah, 5 tempe, dan 5 tahu bacem Rp20.500 (Harian Jogja, 2023). Paket ini bisa dimakan berdua atau lebih. Perkiraan di kartu memakai harga satu paket itu. Harganya dari 2023, jadi sekarang bisa lebih mahal.",
-  "parkir": "Belum pasti. Tidak ditemukan sumber soal parkir mobil di gerai ini.",
-  "jam": "Gerai Jalan Astomulyo: pukul 06.00–18.00 atau sampai habis (Hipwee, 2022). Gerai lain di Jalan Kaliurang, Umbulmartani: 07.30–18.00 (Radar Jogja, 2024) atau 08.00–18.00 setiap hari (Wanderlog). Hari libur gerai Kaliurang belum pasti. Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
-  "akses": "Gerai pertama ada di Jalan Astomulyo, dekat Simpang Lima Wara, di kawasan Kaliurang. Jangan tertukar dengan gerai di Jalan Kaliurang bagian bawah (Umbulmartani, Ngemplak) atau yang di Kota Yogyakarta.",
-  "kabar": "Usahanya masih berjalan menurut RRI, Juli 2026. Kabar terbaru khusus gerai Jalan Astomulyo tidak ditemukan. Kalau tutup, gerai Umbulmartani dilewati saat naik ke Kaliurang.",
-  "keamanan": "Tanyakan isi dan harga paket dulu. Jadah dibuat dari ketan dan kelapa, jadi tanyakan juga berapa lama tahannya kalau mau dibawa pulang.",
+  "fasilitas": [
+   "Kemasan oleh-oleh"
+  ],
+  "tiket": "Kisaran harga Rp22.000–33.000 (Medcom, Desember 2025). Sumber lain berbeda: mulai Rp16.000 (Popmama, 2025) dan Rp20.000–40.000 per orang (Grab, 2026). Harga tergantung lauk.",
+  "parkir": "Belum ditemukan sumber yang jelas soal parkir mobil di warungnya. Pilihan lain adalah parkir di Jalan Panembahan Senopati (200 mobil), lalu jalan kaki. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Setiap hari pukul 06.00–22.00 (Popmama, 2025; Grab, 2026). Sumber lain menulis 06.30–21.00 dan menyebut Sabtu libur (Hai Jogja, 2025), tetapi tidak jelas untuk cabang yang mana. Jam libur Nataru tidak ditemukan.",
+  "akses": "Pusat Yu Djum ada di Karangasem, Jalan Kaliurang, dekat UGM; itu tempat yang berbeda. Di Jalan Wijilan sendiri tercatat dua nomor untuk nama Yu Djum, yaitu 167 dan 31. Data di halaman ini untuk nomor 167.",
+  "kabar": "Masih masuk daftar rekomendasi tahun 2026. Tidak ditemukan kabar tutup, tetapi itu bukan jaminan. Puncak ramai libur akhir tahun diperkirakan 24–27 Desember 2026 dan 31 Desember 2026–3 Januari 2027 (Mojok, 2026).",
+  "keamanan": "Gudegnya cenderung manis, sedangkan kreceknya pedas. Tanyakan harga lauk dan stok dulu sebelum memesan.",
   "tips": [
-   "Datang pagi supaya tidak kehabisan.",
-   "Makan jadah dan tempenya sekaligus. Biasanya ditemani cabai rawit.",
-   "Gabungkan dengan kunjungan ke Kaliurang."
+   "Cocokkan nomor 167 di papan nama.",
+   "Datang di luar jam makan supaya tidak terlalu ramai.",
+   "Gabungkan dengan Keraton atau Alun-Alun Utara."
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, parkir belum pasti",
-   "jalan": "Jalan Astomulyo adalah jalan utama di Kaliurang menurut OpenStreetMap. Kondisi terbarunya tidak ditemukan.",
-   "parkiran": "Belum pasti.",
-   "jalanKaki": "Belum pasti.",
+   "jalan": "Jalan Wijilan beraspal, lebarnya sekitar 4 meter, dan satu arah untuk mobil (OpenStreetMap). Kawasan Keraton padat saat libur.",
+   "parkiran": "Parkir di warung belum jelas. Cadangannya parkir Senopati.",
+   "jalanKaki": "Dari Jalan Panembahan Senopati sekitar 750 meter (hitungan rute OpenStreetMap).",
    "singkat": "Parkir belum pasti",
-   "saran": "Tanyakan tempat parkir ke gerai. Jangan berhenti di dekat simpang."
+   "saran": "Kalau tidak dapat tempat di Wijilan, parkir di Senopati lalu jalan kaki."
   },
   "foto": [
    {
-    "file": "kuliner-jadah-tempe-mbah-carik-1",
-    "judul": "Jadah tempe",
-    "pembuat": "Okkisafire",
+    "file": "kuliner-gudeg-yu-djum-wijilan-1",
+    "judul": "Gudeg telur krecek Wijilan",
+    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
     "lisensi": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Jadah_tempe.jpg",
-    "lebar": 1280,
-    "tinggi": 1046,
+    "url": "https://commons.wikimedia.org/wiki/File:Gudeg_telur_krecek_Wijilan.jpg",
+    "lebar": 960,
+    "tinggi": 1280,
     "contoh": true
    }
   ],
   "sumber": [
    {
-    "judul": "Wisata ke Utara Yogyakarta, Ini 7 Rekomendasi Kuliner Sekitar Kaliurang (Hipwee)",
-    "url": "https://www.hipwee.com/list/wisata-ke-utara-yogyakarta-ini-7-rekomendasi-kuliner-sekitar-kaliurang/",
-    "tahun": 2022
-   },
-   {
-    "judul": "Kenali 4 Oleh-Oleh Tradisional Khas Jogja selain Bakpia dan Gudeg (Harian Jogja)",
-    "url": "https://wisata.harianjogja.com/read/2023/06/03/504/1137345/kenali-4-oleh-oleh-tradisional-khas-jogja-selain-bakpia-dan-gudeg",
-    "tahun": 2023
-   },
-   {
-    "judul": "Rekomendasi 7 Kuliner Legendaris di Jogja (Mojok)",
-    "url": "https://mojok.co/kilas/hiburan/rekomendasi-7-kuliner-legendaris-di-jogja-ada-yang-favorit-pak-sultan/",
-    "tahun": 2023
-   },
-   {
-    "judul": "Jadah Tempe, Sleman’s Merapi Culinary Heritage and Royal Ties (RRI)",
-    "url": "https://rri.co.id/en/culinary/2592245/jadah-tempe-slemans-merapi-culinary-heritage-and-royal-ties",
-    "tahun": 2026
-   },
-   {
-    "judul": "3 Rekomendasi Tempat Sarapan di Kaliurang (Radar Jogja)",
-    "url": "https://radarjogja.jawapos.com/wisata/2406120068/buka-dari-pagi-ini-dia-3-rekomendasi-tempat-sarapan-di-kaliurang-yang-wajib-kamu-coba",
-    "tahun": 2024
-   },
-   {
-    "judul": "Jadah Tempe Mbah Carik Buka Sampai Jam 5 Sore (detikFood)",
-    "url": "https://food.detik.com/berita-boga/d-5092772/jangan-kehabisan-jadah-tempe-mbah-carik-buka-sampai-jam-5-sore",
-    "tahun": 2020
-   },
-   {
-    "judul": "Warung Jadah Tempe Mbah Carik, Umbulmartani (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/2675360/warung-jadah-tempe-mbah-carik",
-    "tahun": null
-   }
-  ]
- },
- {
-  "urutan": 15,
-  "slug": "geblek-pari",
-  "pendek": "Geblek Pari",
-  "nama": "Geblek Pari Nanggulan",
-  "wilayah": "Kulon Progo",
-  "alamat": "Pronosutan, Kembang, Nanggulan, Kulon Progo",
-  "km": 29,
-  "menit": 25,
-  "retribusi": "± Rp15–30 ribu",
-  "lat": -7.74581,
-  "lon": 110.20585,
-  "x": -44.2,
-  "y": -9.2,
-  "jalur": "117.1,27.9 110.9,27.8 109.6,32.6 105.9,35.1 103.9,35.1 101.8,46.1 79.9,44.9 78.3,46.2 75.6,45.4 51.3,49.7 28.3,56.2 2.4,60.2 -25.6,71.8 -23.0,52.6 -26.3,48.3 -24.3,46.7 -21.8,47.1 -22.8,44.6 -21.8,38.6 -40.4,19.1 -39.6,13.7 -40.7,12.6 -37.5,-6.8 -44.2,-9.0",
-  "rute": "Jalan utama yang dilalui: Jalan Haji Oemar Said Cokroaminoto, Jalan Wates, Jalan Raya Wates.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Geblek+Pari+Nanggulan%2C+Kulon+Progo",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Geblek%20Pari%20Nanggulan%20Kulon%20Progo",
-  "jenis": "Masakan rumahan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Tempatnya luas, bisa menampung sampai 700 orang (detik, 2023). Akses kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Rumah makan joglo di tepi sawah dengan pemandangan Perbukitan Menoreh. Nasi, sayur, dan lauk diambil sendiri di dapur. Geblek adalah jajanan khas Kulon Progo dari tepung singkong dan bawang putih, teksturnya kenyal.",
-  "kelebihan": [
-   "Pemandangan sawah dan Menoreh",
-   "Tempat luas",
-   "Harga per menu murah"
-  ],
-  "kekurangan": [
-   "Jalan desa menuju ke sini sempit",
-   "Ramai di akhir pekan"
-  ],
-  "aktivitas": [
-   "Geblek",
-   "Brongkos",
-   "Sayur lodeh",
-   "Oseng klompong",
-   "Tempe sengek",
-   "Sewa skuter, sepeda listrik, atau ATV keliling sawah"
-  ],
-  "fasilitas": [
-   "Joglo",
-   "Parkir",
-   "Sewa skuter dan ATV",
-   "Belajar membatik",
-   "Homestay"
-  ],
-  "tiket": "Masuk gratis. Geblek, lodeh, dan brongkos mulai Rp3.000 per porsi (IDN Times, November 2025). Tahun 2023 nasi, sayur, dan lauk Rp3.000–14.000 per menu, kopi Rp12.000–16.000 (Kompas). Hitungan di kartu: sayur Rp3.000 dan lauk sampai Rp14.000, atau sekitar Rp29.000 kalau ditambah kopi. Sewa skuter Rp30.000–40.000 dan ATV Rp100.000 per jam (detik, 2023).",
-  "parkir": "Sekitar Rp3.000–5.000 (IDN Times, November 2025). Tarif khusus mobil tidak disebut.",
-  "jam": "Setiap hari pukul 08.00–20.00 (IDN Times, November 2025). Pada 2023 pengelola menyebut Senin–Jumat 08.00–20.00 dan Sabtu–Minggu 07.00–20.00 (detik). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
-  "akses": "Masuk lewat jalan desa di Pronosutan, Kembang.",
-  "kabar": "Masih ditulis buka pada November 2025. Kabar tahun 2026 dan kabar penutupan tidak ditemukan.",
-  "keamanan": "Tanyakan harga lauk sebelum mengambil, karena dihitung per menu. Hati-hati dengan anak di tepi sawah dan jalur skuter.",
-  "tips": [
-   "Datang pagi atau sore saat cerah supaya Menoreh terlihat.",
-   "Hindari jam makan siang di akhir pekan."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, jalan desa sempit",
-   "jalan": "Harus melewati jalan desa yang sempit (detik, 2023).",
-   "parkiran": "Ada parkir. Daya tampung mobil belum ditemukan.",
-   "jalanKaki": "Belum ditemukan sumber jaraknya dari parkiran.",
-   "singkat": "Jalan desa sempit",
-   "saran": "Jalan pelan dan siap bergantian saat berpapasan."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "Wisata Tepi Sawah di Geblek Pari Nanggulan (detikTravel)",
-    "url": "https://travel.detik.com/domestic-destination/d-7112780/yang-hijau-hijau-di-jogja-wisata-tepi-sawah-di-geblek-pari-nanggulan",
-    "tahun": 2023
-   },
-   {
-    "judul": "Rekomendasi 5 Tempat Nongkrong Estetik di Jogja untuk Solo Traveler (IDN Times)",
-    "url": "https://www.idntimes.com/travel/destination/rekomendasi-5-tempat-nongkrong-estetik-di-jogja-untuk-solo-traveler-01-mnhzv-z5btvj",
+    "judul": "5 Gudeg di Jogja yang Enak, Kamu Wajib Coba Nih! (Medcom)",
+    "url": "https://www.medcom.id/gaya/kuliner/lKY3z6Jb-5-gudeg-di-jogja-yang-enak-kamu-wajib-coba-nih",
     "tahun": 2025
    },
    {
-    "judul": "5 Tempat Makan di Kulon Progo Yogyakarta (Kompas)",
-    "url": "https://www.kompas.com/food/read/2023/06/11/121700875/5-tempat-makan-di-kulon-progo-yogyakarta-wisata-kuliner-populer-",
-    "tahun": 2023
-   },
-   {
-    "judul": "Geblek Pari Nanggulan, Addicting Village Culinary (Visiting Jogja)",
-    "url": "https://visitingjogja.jogjaprov.go.id/en/17527/geblek-pari-nanggulan-addicting-village-culinary/",
-    "tahun": 2020
-   }
-  ]
- },
- {
-  "urutan": 16,
-  "slug": "mangut-beong-sehati",
-  "pendek": "Mangut Beong Sehati",
-  "nama": "Rumah Makan Sehati Selera Pedas",
-  "wilayah": "Magelang",
-  "alamat": "Dusun Bumen RT 01/RW 06, Kembanglimus, Borobudur, Magelang",
-  "km": 41,
-  "menit": 35,
-  "retribusi": "± Rp35–80 ribu",
-  "lat": -7.59694,
-  "lon": 110.1829,
-  "x": -67.1,
-  "y": -158.1,
-  "jalur": "117.1,27.9 110.8,27.8 113.5,-25.5 109.1,-41.7 100.7,-50.3 91.3,-68.4 85.6,-82.1 76.2,-97.5 73.0,-113.3 69.2,-121.1 71.4,-126.8 64.8,-129.4 34.2,-174.8 17.9,-179.0 14.5,-177.8 8.5,-187.1 -12.7,-162.2 -19.8,-149.6 -21.6,-148.2 -23.2,-149.1 -26.2,-154.3 -29.8,-150.9 -32.3,-150.8 -48.7,-158.2 -50.4,-157.9 -53.8,-154.7 -67.0,-158.0",
-  "rute": "Jalan utama yang dilalui: Jalan Magelang, Jalan Pemuda, Jalan Mayor Kusen, Jalan Salaman - Mungkid.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Rumah+Makan+Sehati+Selera+Pedas%2C+Magelang",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Rumah%20Makan%20Sehati%20Selera%20Pedas%20Magelang",
-  "jenis": "Masakan rumahan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Mangutnya sangat pedas. Versi yang tidak terlalu pedas bisa dipesan (Radar Jogja, 2024). Ada opor ayam sebagai pilihan lain.",
-  "deskripsi": "Rumah makan mangut beong, yaitu ikan sungai mirip lele besar dari Sungai Progo yang dimasak dengan kuah santan pedas. Letaknya di tengah kampung dekat Candi Borobudur. Dikenal juga sebagai Ndas Beong Selera Pedas. Tahun berdirinya ditulis berbeda-beda, antara lain 2002.",
-  "kelebihan": [
-   "Masakan khas Magelang",
-   "Dekat Candi Borobudur",
-   "Bisa pilih kepala, daging, ekor, atau ikan utuh"
-  ],
-  "kekurangan": [
-   "Sangat pedas",
-   "Penuh saat jam makan siang",
-   "Tutup sore"
-  ],
-  "aktivitas": [
-   "Mangut kepala beong",
-   "Mangut daging atau ekor beong",
-   "Sayur terancam",
-   "Wader, belut, atau opor ayam"
-  ],
-  "fasilitas": [
-   "Parkir mobil dan motor"
-  ],
-  "tiket": "Mangut beong sekitar Rp35.000–80.000 per porsi, tergantung bagian dan ukuran ikan (detikJateng, Januari 2026). Liputan6 menulis mulai Rp30.000-an (Mei 2026). Harga nasi dan minum tidak disebut.",
-  "parkir": "Ada parkir mobil dan motor, tetapi sering penuh saat makan siang (Radar Jogja, 2024). Tarifnya belum pasti.",
-  "jam": "Setiap hari pukul 08.00–16.00 (IDN Times, 2024). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
-  "akses": "Letaknya di kampung dan agak tersembunyi. Jangan tertukar dengan Mangut Beong Asli Borobudur 2 di Wringinputih, itu warung lain.",
-  "kabar": "Masih masuk daftar detik (Januari 2026) dan Liputan6 (Mei 2026). Tidak ditemukan kabar penutupan.",
-  "keamanan": "Kuahnya sangat pedas dan bersantan. Harga mengikuti bagian dan ukuran ikan, jadi tanyakan sebelum memesan.",
-  "tips": [
-   "Datang sebelum jam makan siang.",
-   "Minta yang tidak terlalu pedas kalau makan bersama anak.",
-   "Gabungkan dengan Candi Borobudur atau Punthuk Setumbu."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir sering penuh",
-   "jalan": "Berada di tengah kampung (Radar Jogja, 2024). Lebar jalannya tidak ditemukan sumbernya.",
-   "parkiran": "Ada, tetapi sering penuh saat makan siang.",
-   "jalanKaki": "Belum ditemukan sumber jaraknya dari parkiran.",
-   "singkat": "Parkir cepat penuh",
-   "saran": "Datang sebelum pukul 11.00 supaya lebih mudah parkir."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "5 Tempat Makan Mangut Beong Khas Magelang (detikJateng)",
-    "url": "https://www.detik.com/jateng/kuliner/d-8326327/5-tempat-makan-mangut-beong-khas-magelang-yang-terkenal-dan-legendaris",
-    "tahun": 2026
-   },
-   {
-    "judul": "7 Rekomendasi Tempat Makan Mangut Beong di Magelang 2026 (Liputan6)",
-    "url": "https://www.liputan6.com/lifestyle/read/7234855/7-rekomendasi-tempat-makan-mangut-beong-di-magelang-2026-kuliner-lokal-favorit",
-    "tahun": 2026
-   },
-   {
-    "judul": "Mangut Ndas Beong Khas Magelang (Radar Jogja)",
-    "url": "https://radarjogja.jawapos.com/kuliner/655197473/mangut-ndas-beong-khas-magelang-sajian-pedas-menggigit-yang-wajib-dicoba-di-dekat-candi-borobudur",
-    "tahun": 2024
-   },
-   {
-    "judul": "5 Rekomendasi Kuliner Mangut Beong di Magelang (IDN Times)",
-    "url": "https://jogja.idntimes.com/food/dining-guide/5-rekomendasi-kuliner-mangut-beong-di-magelang-rasanya-autentik-00-fzpls-yg2mcl",
-    "tahun": 2024
-   },
-   {
-    "judul": "7 Kuliner Legendaris di Magelang (detikFood)",
-    "url": "https://food.detik.com/info-kuliner/d-7910654/7-kuliner-legendaris-di-magelang-ada-kupat-tahu-dan-sop-senerek",
+    "judul": "10 Rekomendasi Gudeg yang Terkenal dan Enak di Yogyakarta (Popmama)",
+    "url": "https://www.popmama.com/life/health/rekomendasi-gudeg-yang-terkenal-dan-enak-di-yogyakarta-00-6wpcw-nwj32k/amp",
     "tahun": 2025
-   }
-  ]
- },
- {
-  "urutan": 17,
-  "slug": "pari-gogo",
-  "pendek": "Pari Gogo",
-  "nama": "Lesehan Nasi Merah Pari Gogo",
-  "wilayah": "Gunungkidul",
-  "alamat": "Jalan Wonosari–Semanu, Munggi Pasar, Semanu, Gunungkidul",
-  "km": 48.2,
-  "menit": 40,
-  "retribusi": "Mulai Rp10.000",
-  "lat": -7.99708,
-  "lon": 110.65018,
-  "x": 400.2,
-  "y": 242.1,
-  "jalur": "117.1,27.9 125.0,28.0 124.4,31.8 126.1,32.6 126.5,32.0 130.4,32.6 132.4,31.1 136.9,31.2 138.1,30.0 138.0,28.0 160.5,28.3 158.7,54.7 159.2,57.0 165.3,62.5 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.3,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.5,89.7 229.4,93.9 231.2,92.7 236.1,95.9 246.2,100.4 249.9,101.0 257.8,107.0 259.0,110.1 260.9,111.2 261.6,109.3 264.8,109.2 269.2,114.4 271.0,113.8 273.1,114.3 273.5,115.6 275.1,115.9 282.4,122.3 284.1,121.1 291.0,122.3 297.4,135.5 299.7,145.6 300.7,147.0 304.9,148.9 303.1,152.8 307.1,162.9 344.3,204.2 368.4,227.8 400.3,241.9",
-  "rute": "Jalan utama yang dilalui: Jalan Laksda Adisucipto, Jalan Majapahit, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta, Jalan KH. Agus Salim, Jalan Nasional. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
-  "maps": "https://www.google.com/maps/dir/?api=1&origin=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta&destination=Lesehan+Nasi+Merah+Pari+Gogo%2C+Gunungkidul",
-  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Lesehan%20Nasi%20Merah%20Pari%20Gogo%20Gunungkidul",
-  "jenis": "Masakan rumahan",
-  "tutup": null,
-  "peringatan": null,
-  "ramah": "Tempat duduknya luas dan bisa untuk rombongan. Sayur lombok ijo memakai cabai hijau, jadi tanyakan tingkat pedasnya untuk anak.",
-  "deskripsi": "Warung nasi merah khas Gunungkidul di tepi jalan utama Semanu. Bangunannya limasan. Nasi merahnya dimakan dengan sayur lombok ijo dan lauk yang dipilih sendiri. Nama \"pari gogo\" berarti padi gogo, padi yang ditanam di lahan kering.",
-  "kelebihan": [
-   "Masakan khas Gunungkidul",
-   "Di tepi jalan utama",
-   "Luas, cocok untuk rombongan"
-  ],
-  "kekurangan": [
-   "Tutup sore",
-   "Harga dihitung per piring lauk, jadi bisa cepat banyak",
-   "Daftar harga terbaru belum ditemukan"
-  ],
-  "aktivitas": [
-   "Nasi merah dan sayur lombok ijo",
-   "Empal",
-   "Ayam kampung",
-   "Wader goreng",
-   "Oseng atau gudeg daun pepaya",
-   "Belalang dan kepompong goreng"
-  ],
-  "fasilitas": [
-   "Lesehan",
-   "Tempat duduk luas"
-  ],
-  "tiket": "Mulai Rp10.000 (IDN Times, Desember 2024). Tahun 2019 kisarannya Rp45.000–60.000, tanpa keterangan untuk berapa orang (Medcom). Lauk dihitung per piring, walau hanya diambil sedikit (Wanderlog). Sekarang bisa lebih mahal.",
-  "parkir": "Belum pasti. Warungnya di tepi jalan utama, tetapi sumber soal parkir mobil tidak ditemukan.",
-  "jam": "Setiap hari pukul 08.00–16.00 (detikJogja, November 2024, IDN Times, Desember 2024, dan Wanderlog). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
-  "akses": "Dikenal juga sebagai Pari Gogo Mbah Jirak, dekat Jembatan Jirak. Pada 2019 pengelola menyatakan tidak membuka cabang (Medcom). Jangan tertukar dengan warung sego abang lain di Wonosari dan Semanu.",
-  "kabar": "Sumber terbaru yang ditemukan dari Desember 2024. Tidak ditemukan kabar penutupan, tetapi itu bukan jaminan.",
-  "keamanan": "Lauk dihitung per piring, jadi tanyakan harganya dan ambil secukupnya. Yang alergi udang atau serangga sebaiknya tidak mencoba belalang dan kepompong.",
-  "tips": [
-   "Mampir sebelum pukul 16.00 kalau pulang dari pantai.",
-   "Pesan beberapa piring lauk untuk dimakan bersama."
-  ],
-  "mobil": {
-   "level": "hati",
-   "status": "Bisa, parkir belum pasti",
-   "jalan": "Tepat di tepi jalan utama Semanu (Medcom, 2019).",
-   "parkiran": "Belum pasti.",
-   "jalanKaki": "Belum pasti.",
-   "singkat": "Di tepi jalan utama",
-   "saran": "Pelankan mobil setelah masuk Semanu, warungnya di tepi jalan."
-  },
-  "foto": [],
-  "sumber": [
-   {
-    "judul": "8 Rumah Makan di Gunungkidul yang Enak dan Murah (detikJogja)",
-    "url": "https://www.detik.com/jogja/kuliner/d-7624709/8-rumah-makan-di-gunungkidul-yang-enak-dan-murah-bisa-untuk-rombongan",
-    "tahun": 2024
    },
    {
-    "judul": "10 Tempat Makan di Jalan Wonosari (IDN Times)",
-    "url": "https://jogja.idntimes.com/food/dining-guide/10-tempat-makan-di-jalan-wonosari-pintu-gerbang-gunungkidul-00-fvjrv-fr1zpd",
-    "tahun": 2024
+    "judul": "Panduan rekomendasi restoran Jogja yang ramah kantong (Grab)",
+    "url": "https://www.grab.com/id/food-blog/panduan-cara-mendapatkan-rekomendasi-restoran-jogja-yang-ramah-kantong-lokasi-harga-tips-pesan-lewat-grab/",
+    "tahun": 2026
    },
    {
-    "judul": "Warung Nasi Merah Pari Gogo Langganan Pejabat (Medcom)",
-    "url": "https://www.medcom.id/rona/wisata-kuliner/lKYBjAVN-warung-nasi-merah-pari-gogo-langganan-pejabat",
-    "tahun": 2019
-   },
-   {
-    "judul": "Lesehan Nasi Merah Pari Gogo: jam dan ulasan (Wanderlog)",
-    "url": "https://wanderlog.com/place/details/2677988",
+    "judul": "Gudeg Yu Djum (Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/16104/gudeg-yu-djum-2/",
     "tahun": null
+   },
+   {
+    "judul": "9 Gudeg di Jogja Terfavorit dan Legendaris (Hai Jogja)",
+    "url": "https://haijogja.com/9-gudeg-di-jogja-terfavorit-dan-legendaris-bikin-nafsu-makan-meningkat/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Panduan wisata Jogja akhir tahun 2026 (Mojok)",
+    "url": "https://mojok.co/pojokan/panduan-wisata-jogja-akhir-tahun-2026/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Peta OpenStreetMap",
+    "url": "https://www.openstreetmap.org/#map=18/-7.80452/110.3668",
+    "tahun": 2026
    }
   ]
  }
