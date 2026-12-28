@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { formatKm, namaKategori, tautan, urlFoto, type Destinasi } from '../data'
 import Ikon from './Ikon'
+import { TombolRencana } from './Rencana'
 import StatusMobil from './StatusMobil'
 import TanpaFoto from './TanpaFoto'
 
@@ -14,7 +15,7 @@ type Props = {
 /** Kartu foto untuk daftar dan rekomendasi. */
 export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect-4/3' }: Props) {
   return (
-    <Link to={tautan(d)} className="group block rounded-2xl">
+    <div className="group relative">
       <span className={`relative block overflow-hidden rounded-2xl bg-kabut ${rasio}`}>
         {d.foto[0] ? (
           <img src={urlFoto(d.foto[0].file, true)} alt="" width={640} height={480} loading="lazy" className="size-full object-cover" />
@@ -30,11 +31,22 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
         )}
       </span>
       <span className="mt-4 block">
-        <span className="flex items-baseline gap-2 text-base tabular-nums">
-          <span className="font-bold text-aksen">{formatKm(d.km)}</span>
-          <span className="text-redup">± {d.menit} menit</span>
+        <span className="flex items-start justify-between gap-3">
+          <span className="min-w-0">
+            <span className="flex items-baseline gap-2 text-base tabular-nums">
+              <span className="font-bold text-aksen">{formatKm(d.km)}</span>
+              <span className="text-redup">± {d.menit} menit</span>
+            </span>
+            {/* Tautannya dilebarkan ke seluruh kartu, supaya tombol rencana tidak berada di dalam tautan. */}
+            <Link
+              to={tautan(d)}
+              className="mt-1 block rounded-sm font-judul text-xl leading-snug font-bold underline-offset-4 group-hover:underline after:absolute after:inset-0"
+            >
+              {d.nama}
+            </Link>
+          </span>
+          <TombolRencana data={d} className="relative z-1 shrink-0" />
         </span>
-        <span className="mt-1 block font-judul text-xl leading-snug font-bold underline-offset-4 group-hover:underline">{d.nama}</span>
         <span className="mt-1 flex items-start gap-1.5 text-base text-redup">
           <Ikon nama="pin" className="mt-0.5 size-5" />
           {[d.kapanewon, d.wilayah, d.jenis].filter(Boolean).join(', ')}
@@ -46,6 +58,6 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
           </span>
         </span>
       </span>
-    </Link>
+    </div>
   )
 }

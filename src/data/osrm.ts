@@ -69,6 +69,29 @@ export async function hitungTabel(dari: Titik, tujuan: Destinasi[]): Promise<Tab
   return Object.fromEntries(hasil.flat())
 }
 
+/** `kaki` berisi jarak (km) dan waktu (menit) tiap ruas, dari berangkat sampai pulang. */
+export type Perjalanan = { kaki: [km: number, menit: number][]; garis: Titik[] }
+
+const pulangPergi = (mulai: Titik, tempat: Titik[]) => [mulai, ...tempat, mulai].map((t) => `${t.lon},${t.lat}`).join(';')
+
+/** Rute dari titik berangkat ke semua tempat sesuai urutannya, lalu pulang. */
+export async function hitungPerjalanan(mulai: Titik, tempat: Titik[]): Promise<Perjalanan> {
+  const isi = await minta(`/route/v1/driving/${pulangPergi(mulai, tempat)}?overview=full&geometries=geojson`)
+  const rute = isi.routes[0]
+  return {
+    kaki: rute.legs.map((l: { distance: number; duration: number }) => [l.distance / 1000, l.duration / 60]),
+    garis: rute.geometry.coordinates.map(([lon, lat]: [number, number]) => ({ lat, lon })),
+  }
+}
+
+/** Urutan kunjungan yang paling cepat, berupa indeks dari `tempat`. */
+export async function urutkanPerjalanan(mulai: Titik, tempat: Titik[]): Promise<number[]> {
+  const titik = [mulai, ...tempat].map((t) => `${t.lon},${t.lat}`).join(';')
+  const isi = await minta(`/trip/v1/driving/${titik}?source=first&roundtrip=true&overview=false`)
+  const posisi: number[] = isi.waypoints.slice(1).map((w: { waypoint_index: number }) => w.waypoint_index)
+  return tempat.map((_, i) => i).sort((a, b) => posisi[a] - posisi[b])
+}
+
 export async function ambilRute(dari: Titik, ke: Titik): Promise<Rute> {
   const isi = await minta(
     `/route/v1/driving/${dari.lon},${dari.lat};${ke.lon},${ke.lat}?overview=full&geometries=geojson&steps=true`,

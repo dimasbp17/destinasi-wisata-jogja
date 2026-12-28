@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useBerangkat } from './Berangkat'
 import Ikon, { type NamaIkon } from './Ikon'
+import { useRencana } from './Rencana'
 import { bukaTitikBerangkat } from './TitikBerangkat'
 
 const menu: { ke: string; label: string; ikon: NamaIkon }[] = [
@@ -19,6 +20,7 @@ const menu: { ke: string; label: string; ikon: NamaIkon }[] = [
 const maksBerjajar = 8
 const berjajar = menu.length > maksBerjajar ? menu.slice(0, maksBerjajar - 1) : menu
 const lainnya = menu.slice(berjajar.length)
+const menuHp: typeof menu = [{ ke: '/rencana', label: 'Rencana perjalanan', ikon: 'rencana' }, ...menu]
 
 type Posisi = 'atas' | 'sembunyi' | 'menempel'
 
@@ -73,8 +75,19 @@ function useBukaMenu() {
   return { buka, wadah, tombol, ganti: () => setBuka(!buka), tutup: () => setBuka(false) }
 }
 
+/** Jumlah tempat di rencana. */
+function Jumlah({ nilai, className = '' }: { nilai: number; className?: string }) {
+  if (!nilai) return null
+  return (
+    <span className={`grid h-5 min-w-5 place-items-center rounded-full bg-aksen px-1 text-xs font-bold text-white ${className}`}>
+      {nilai}
+      <span className="sr-only"> tempat</span>
+    </span>
+  )
+}
+
 /** Daftar tautan berikon, untuk menu HP dan dropdown "Lainnya". */
-function DaftarMenu({ isi, onPilih }: { isi: typeof menu; onPilih: () => void }) {
+function DaftarMenu({ isi, onPilih, jumlah = 0 }: { isi: typeof menu; onPilih: () => void; jumlah?: number }) {
   const { pathname } = useLocation()
   return (
     <ul>
@@ -94,6 +107,7 @@ function DaftarMenu({ isi, onPilih }: { isi: typeof menu; onPilih: () => void })
           >
             <Ikon nama={m.ikon} />
             {m.label}
+            {m.ke === '/rencana' && <Jumlah nilai={jumlah} />}
           </NavLink>
         </li>
       ))}
@@ -106,6 +120,7 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
   const { titik } = useBerangkat()
   const { pathname } = useLocation()
   const posisi = usePosisi()
+  const { isi: rencana } = useRencana()
   const hp = useBukaMenu()
   const sisa = useBukaMenu()
   const bening = diFoto && posisi === 'atas' && !hp.buka
@@ -117,11 +132,11 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
         hp.buka || sisa.buka ? '' : geser[posisi]
       } ${diFoto ? '-mb-(--tinggi-kepala)' : ''} ${bening ? 'text-white' : 'border-b border-garis bg-white'}`}
     >
-      <div className="wadah flex h-full items-center gap-2 lg:justify-between lg:gap-6">
-        <Link to="/" className="mr-auto flex h-14 items-center font-judul text-xl leading-none font-extrabold tracking-tight whitespace-nowrap lg:mr-0">
+      <div className="wadah flex h-full items-center gap-2 lg:gap-3">
+        <Link to="/" className="mr-auto flex h-14 items-center font-judul text-xl leading-none font-extrabold tracking-tight whitespace-nowrap">
           Wisata Jogja
         </Link>
-        <nav aria-label="Menu utama" className="hidden text-base lg:flex lg:gap-2">
+        <nav aria-label="Menu utama" className="mr-auto hidden text-base lg:flex xl:gap-2">
           {berjajar.map((m) => (
             <NavLink
               key={m.ke}
@@ -152,6 +167,19 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
             </div>
           )}
         </nav>
+        <NavLink
+          to="/rencana"
+          className={({ isActive }) =>
+            `relative hidden size-11 shrink-0 place-items-center rounded-full border lg:grid ${
+              bening ? 'border-white/80 hover:bg-white hover:text-tinta' : isActive ? 'border-aksen text-aksen' : 'border-garis hover:border-aksen hover:text-aksen-tua'
+            }`
+          }
+          title="Rencana perjalanan"
+        >
+          <Ikon nama="rencana" />
+          <span className="sr-only">Rencana perjalanan</span>
+          <Jumlah nilai={rencana.length} className="absolute -top-1.5 -right-1.5" />
+        </NavLink>
         <button
           type="button"
           onClick={bukaTitikBerangkat}
@@ -170,16 +198,17 @@ export default function Kepala({ diFoto }: { diFoto: boolean }) {
             aria-label={hp.buka ? 'Tutup menu' : 'Buka menu'}
             aria-expanded={hp.buka}
             onClick={hp.ganti}
-            className="-mr-2.5 grid size-11 cursor-pointer place-items-center rounded-full"
+            className="relative -mr-2.5 grid size-11 cursor-pointer place-items-center rounded-full"
           >
             <Ikon nama={hp.buka ? 'tutup' : 'menu'} className="size-6" />
+            {!hp.buka && <Jumlah nilai={rencana.length} className="absolute top-0 right-0" />}
           </button>
           {hp.buka && (
             <nav
               aria-label="Menu utama"
               className="absolute inset-x-0 top-full max-h-[calc(100dvh-var(--tinggi-kepala))] overflow-y-auto border-b border-garis bg-white px-1 py-2 shadow-[0_24px_40px_-24px_rgb(22_26_43/0.4)] sm:px-3"
             >
-              <DaftarMenu isi={menu} onPilih={hp.tutup} />
+              <DaftarMenu isi={menuHp} onPilih={hp.tutup} jumlah={rencana.length} />
             </nav>
           )}
         </div>

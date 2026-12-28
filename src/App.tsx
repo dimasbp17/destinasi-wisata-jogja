@@ -3,6 +3,7 @@ import Beranda from './halaman/Beranda'
 import Daftar from './halaman/Daftar'
 import Detail from './halaman/Detail'
 import Panduan from './halaman/Panduan'
+import Rencana from './halaman/Rencana'
 import TidakAda from './halaman/TidakAda'
 import Kaki from './komponen/Kaki'
 import Kepala from './komponen/Kepala'
@@ -43,6 +44,7 @@ export default function App() {
           <Route path="/kota/:slug" element={<Detail kategori="kota" />} />
           <Route path="/rekreasi/:slug" element={<Detail kategori="rekreasi" />} />
           <Route path="/panduan" element={<Panduan />} />
+          <Route path="/rencana" element={<Rencana />} />
           <Route path="*" element={<TidakAda />} />
         </Routes>
       </main>

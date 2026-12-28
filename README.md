@@ -37,3 +37,22 @@ Peta di halaman detail dan di halaman daftar (tombol "Lihat di peta") memakai ti
 - `src/data/rekreasi.json`: data tiap tempat rekreasi
 - `src/data/umum.json`: isi halaman Panduan
 - `public/foto`: foto, dengan versi kecil berakhiran `-kecil`
+
+## Rencana perjalanan dan Firebase
+
+Rencana tersimpan di browser. Kalau masuk dengan Google, daftar tempatnya disinkronkan lewat Firestore. Titik berangkat tidak ikut dikirim.
+
+Konfigurasi di `src/data/firebase.ts` memang publik. Datanya dilindungi aturan Firestore ini, yang dipasang lewat Firebase Console:
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /pengguna/{uid}/{dokumen=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+```
+
+Kalau web dipasang di alamat baru, tambahkan domainnya di Authentication, Settings, Authorized domains.

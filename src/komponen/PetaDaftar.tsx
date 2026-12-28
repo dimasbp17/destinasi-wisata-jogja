@@ -6,6 +6,7 @@ import { dariSvg, kunci } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
 import Ikon from './Ikon'
 import { buatPeta } from './petaDasar'
+import { TombolRencana } from './Rencana'
 import StatusMobil from './StatusMobil'
 import TanpaFoto from './TanpaFoto'
 
@@ -174,6 +175,7 @@ export default function PetaDaftar({ tampil, tampilKategori, onGagal }: PropsPet
                 )}
               </span>
             </Link>
+            <TombolRencana data={dipilih} className="absolute bottom-4.5 left-4.5" />
             <button
               type="button"
               aria-label="Tutup kartu"

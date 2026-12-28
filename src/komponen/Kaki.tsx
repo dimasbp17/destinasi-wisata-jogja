@@ -16,6 +16,7 @@ const kolom = [
   {
     judul: 'Rencanakan',
     isi: [
+      ['/rencana', 'Rencana perjalanan'],
       ['/panduan', 'Tips sebelum ke pantai'],
     ],
   },

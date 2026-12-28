@@ -7,6 +7,7 @@ import Kartu from '../komponen/Kartu'
 import Keterangan from '../komponen/Keterangan'
 import PetaDetail from '../komponen/PetaDetail'
 import TanpaFoto from '../komponen/TanpaFoto'
+import { TombolRencana } from '../komponen/Rencana'
 import StatusMobil from '../komponen/StatusMobil'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
 import { usePilihAcak } from '../komponen/usePilihAcak'
@@ -81,6 +82,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
           <a href={d.maps} target="_blank" rel="noreferrer" className="tombol mt-5 w-full">
             Buka rute di Google Maps
           </a>
+          <TombolRencana data={d} lebar className="mt-2 w-full" />
           <div className="mt-4">
             <PetaDetail key={d.slug} data={d} rute={rute} />
           </div>
