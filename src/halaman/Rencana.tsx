@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 're
 import { Link, useSearchParams } from 'react-router-dom'
 import { tautan, urlFoto } from '../data'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
+import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
 import { dariSvg, hitungPerjalanan, kunci, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
 import {
   dariTeksTautan,
@@ -15,6 +16,7 @@ import {
   singgahBawaan,
   susunJadwal,
   tautanMaps,
+  urutkanTanggal,
   type Hari,
 } from '../data/rencana'
 import { useBerangkat } from '../komponen/Berangkat'
@@ -22,9 +24,11 @@ import Ikon from '../komponen/Ikon'
 import PerkiraanBiaya from '../komponen/PerkiraanBiaya'
 import Pilihan from '../komponen/Pilihan'
 import type Peta from '../komponen/PetaRencana'
+import { meter, TautanSumber } from '../komponen/PrakiraanCuaca'
 import { useRencana } from '../komponen/Rencana'
 import StatusMobil from '../komponen/StatusMobil'
 import TanpaFoto from '../komponen/TanpaFoto'
+import { useCuaca } from '../komponen/useCuaca'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 
 const PetaRencana = lazy<typeof Peta>(() => import('../komponen/PetaRencana').catch(() => ({ default: () => <></> })))
@@ -144,6 +148,10 @@ export default function Rencana() {
     })),
   )
   const lama = (k: string) => singgah[k] ?? singgahBawaan
+  const hariIni = new Date().toLocaleDateString('sv-SE')
+  const batasCuaca = new Date(Date.now() + (hariPrakiraan - 1) * 86400000).toLocaleDateString('sv-SE')
+  const adaPrakiraan = (h: Hari) => h.tanggal >= hariIni && h.tanggal <= batasCuaca
+  const { cari: cariCuaca, gagal: cuacaGagal } = useCuaca(hari.filter(adaPrakiraan).flatMap((h) => h.isi.map((k) => peta.get(k)!)))
   const km = kaki?.flat().reduce((a, [k]) => a + k, 0)
   const tiket = hari.flatMap((h) => tiketSehari(h.isi.map((k) => ({ kunci: k, retribusi: peta.get(k)!.retribusi }))))
   const sulit = tempat.filter((d) => d.tutup || d.peringatan || d.mobil.level === 'tidak')
@@ -224,9 +232,19 @@ export default function Rencana() {
               const jadwal = kakiHari && susunJadwal(h.jam, kakiHari, h.isi.map(lama))
               return (
                 <div key={h.isi[0]} className={n ? 'mt-8 border-t border-garis pt-6' : 'mt-5'}>
-                  <div className="flex flex-wrap items-end justify-between gap-3">
-                    <label className="block w-40">
-                      <span className="label">{hari.length > 1 ? `Hari ${n + 1}, berangkat` : 'Jam berangkat'}</span>
+                  {hari.length > 1 && <h3 className="mb-3 text-xl">Hari {n + 1}</h3>}
+                  <div className="flex flex-wrap items-end gap-3">
+                    <label className="block w-48">
+                      <span className="label">Tanggal</span>
+                      <input
+                        type="date"
+                        className="isian"
+                        value={h.tanggal}
+                        onChange={(e) => aturHari(urutkanTanggal(hari.map((x, i) => (i === n ? { ...x, tanggal: e.target.value } : x))))}
+                      />
+                    </label>
+                    <label className="block w-36">
+                      <span className="label">Jam berangkat</span>
                       <input
                         type="time"
                         className="isian"
@@ -235,16 +253,33 @@ export default function Rencana() {
                       />
                     </label>
                     {n > 0 && (
-                      <button type="button" className="tautan min-h-11 cursor-pointer" onClick={() => aturHari(satukan(hari, n))}>
+                      <button type="button" className="tautan min-h-12 cursor-pointer" onClick={() => aturHari(satukan(hari, n))}>
                         Gabung dengan hari {n}
                       </button>
                     )}
                   </div>
+                  {!adaPrakiraan(h) || cuacaGagal ? (
+                    <p className="mt-2 text-base text-redup">
+                      {!h.tanggal
+                        ? 'Isi tanggalnya untuk melihat prakiraan cuaca.'
+                        : h.tanggal < hariIni
+                          ? 'Tanggal ini sudah lewat.'
+                          : cuacaGagal
+                            ? 'Prakiraan cuaca tidak bisa dimuat. Cek internet, lalu buka lagi halaman ini.'
+                            : `Prakiraan cuaca baru ada untuk ${hariPrakiraan} hari ke depan.`}
+                    </p>
+                  ) : (
+                    <p className="mt-2 text-base text-redup">
+                      Cuaca saat kamu di sana, dari <TautanSumber />. Bisa berubah, jadi cek lagi menjelang berangkat.
+                    </p>
+                  )}
                   <ol className="mt-1">
                     {h.isi.map((k, i) => {
                       const d = peta.get(k)!
                       const nomor = tempat.indexOf(d) + 1
                       const waktu = jadwal?.singgah[i]
+                      const cuaca = waktu && adaPrakiraan(h) ? cariCuaca(d) : undefined
+                      const saatItu = cuaca && cuacaSinggah(cuaca, h.tanggal, waktu!.tiba, waktu!.pergi)
                       return (
                         <li key={k}>
                           <Kaki kaki={kakiHari?.[i]}>
@@ -267,6 +302,19 @@ export default function Rencana() {
                             </span>
                             <div className="flex min-w-0 flex-1 flex-col">
                               <p className="font-bold text-aksen tabular-nums">{waktu ? `${jam(waktu.tiba)}–${jam(waktu.pergi)}` : '…'}</p>
+                              {saatItu && (
+                                <p className="mt-0.5 mb-1.5 flex items-start gap-1.5 text-base leading-snug">
+                                  <Ikon nama={artiKode(saatItu.kode).ikon} className="size-5" />
+                                  <span>
+                                    {artiKode(saatItu.kode).label}, {Math.round(saatItu.suhu)}°C, peluang hujan {saatItu.hujan}%
+                                    {saatItu.ombak !== undefined && (
+                                      <span className={saatItu.ombak >= 2.5 ? 'font-semibold text-awas' : ''}>
+                                        , ombak {meter(saatItu.ombak)} ({kategoriOmbak(saatItu.ombak)})
+                                      </span>
+                                    )}
+                                  </span>
+                                </p>
+                              )}
                               <Link to={tautan(d)} className="font-judul text-lg leading-tight font-bold underline-offset-4 hover:underline">
                                 {d.nama}
                               </Link>

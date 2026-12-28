@@ -26,6 +26,7 @@ const kolom = [
 const sumber = [
   ['https://project-osrm.org', 'Rute dari OSRM'],
   ['https://www.openstreetmap.org/copyright', 'Peta © kontributor OpenStreetMap'],
+  ['https://open-meteo.com', 'Cuaca dari Open-Meteo, CC BY 4.0'],
   ['https://commons.wikimedia.org', 'Foto dari Wikimedia Commons'],
   ['https://cloudless.eox.at', 'Citra satelit EOxCloudless 2016, CC BY 4.0'],
 ]

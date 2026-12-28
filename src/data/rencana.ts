@@ -1,7 +1,7 @@
 import { biayaBawaan, rapikanBiaya, type Biaya } from './biaya'
 
 /** Satu hari perjalanan: berangkat dari titik berangkat, lalu pulang lagi. `isi` berupa kunci tempat, seperti "pantai/drini". */
-export type Hari = { jam: string; isi: string[] }
+export type Hari = { /** Seperti "2026-12-28", atau kosong kalau belum ditentukan. */ tanggal: string; jam: string; isi: string[] }
 /** Rencana hanya menyimpan kunci tempat dan jadwalnya. Info tempat selalu diambil dari data web. */
 export type Awan = {
   hari: Hari[]
@@ -26,12 +26,28 @@ export const bersihkan = (isi: unknown): string[] =>
 
 export const semuaIsi = (hari: Hari[]) => hari.flatMap((h) => h.isi)
 
+const tanggalSah = (t: unknown) => typeof t === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(t) && !Number.isNaN(Date.parse(t))
+
+/** Hari setelah `tanggal`. */
+export const besok = (tanggal: string) => new Date(Date.parse(tanggal) + 86400000).toISOString().slice(0, 10)
+
+/** Tanggal yang sama atau mundur dari hari sebelumnya digeser maju. */
+export function urutkanTanggal(hari: Hari[]): Hari[] {
+  let lalu = ''
+  return hari.map((h) => {
+    const tanggal = h.tanggal && lalu && h.tanggal <= lalu ? besok(lalu) : h.tanggal
+    lalu = tanggal || lalu
+    return { ...h, tanggal }
+  })
+}
+
 /** Membuang tempat ganda, jam yang salah, dan hari yang kosong. */
 export function rapikan(hari: unknown): Hari[] {
   if (!Array.isArray(hari)) return []
   const boleh = new Set(bersihkan(hari.flatMap((h) => (Array.isArray(h?.isi) ? h.isi : []))))
   return hari
     .map((h) => ({
+      tanggal: tanggalSah(h?.tanggal) ? (h.tanggal as string) : '',
       jam: /^([01]\d|2[0-3]):[0-5]\d$/.test(h?.jam) ? (h.jam as string) : jamBawaan,
       isi: bersihkan(h?.isi).filter((k) => boleh.delete(k)),
     }))
@@ -60,7 +76,7 @@ export function sesuaikanIsi(hari: Hari[], isi: string[]): Hari[] {
   const lama = new Set(semuaIsi(hari))
   const tambahan = isi.filter((k) => !lama.has(k))
   const sisa = hari.map((h) => ({ ...h, isi: h.isi.filter((k) => isi.includes(k)) })).filter((h) => h.isi.length)
-  if (!sisa.length) return rapikan([{ jam: hari[0]?.jam, isi: tambahan }])
+  if (!sisa.length) return rapikan([{ ...hari[0], isi: tambahan }])
   return rapikan(sisa.map((h, i) => (i === sisa.length - 1 ? { ...h, isi: [...h.isi, ...tambahan] } : h)))
 }
 
@@ -76,7 +92,7 @@ export function geser(hari: Hari[], h: number, i: number, arah: -1 | 1): Hari[] 
 
 /** Memulai hari baru dari tempat ke-`i` pada hari ke-`h`. */
 export const pisah = (hari: Hari[], h: number, i: number): Hari[] =>
-  rapikan(hari.flatMap((x, n) => (n === h ? [{ ...x, isi: x.isi.slice(0, i) }, { ...x, isi: x.isi.slice(i) }] : [x])))
+  urutkanTanggal(rapikan(hari.flatMap((x, n) => (n === h ? [{ ...x, isi: x.isi.slice(0, i) }, { ...x, isi: x.isi.slice(i) }] : [x]))))
 
 /** Menggabungkan hari ke-`h` dengan hari sebelumnya. */
 export const satukan = (hari: Hari[], h: number): Hari[] =>

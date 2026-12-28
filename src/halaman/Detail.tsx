@@ -9,6 +9,7 @@ import KunjunganSaya from '../komponen/KunjunganSaya'
 import PetaDetail from '../komponen/PetaDetail'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { TombolRencana } from '../komponen/Rencana'
+import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
 import StatusMobil from '../komponen/StatusMobil'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
 import { usePilihAcak } from '../komponen/usePilihAcak'
@@ -115,6 +116,8 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
               </p>
             </section>
           )}
+
+          <PrakiraanCuaca data={d} />
 
           <KunjunganSaya data={d} />
 
