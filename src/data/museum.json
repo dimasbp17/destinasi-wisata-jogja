@@ -2338,7 +2338,17 @@
    "singkat": "Mudah, jalan raya bisa padat",
    "saran": "Saat libur, cek kepadatan di Kalasan dan Prambanan sebelum berangkat."
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "museum-gula-gondang-1",
+    "judul": "Museum Gula Jawa Tengah",
+    "pembuat": "Wfwardana",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Gula_Jawa_Tengah.jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   }
+  ],
   "sumber": [
    {
     "judul": "Kisah Kelam Pabrik Gula Gondang Klaten yang Kini Jadi Spot Pre-Wedding (IDN Times)",

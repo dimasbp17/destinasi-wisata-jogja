@@ -309,7 +309,26 @@
    "singkat": "Lewat Jalan Kaliurang",
    "saran": null
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "candi-kimpulan-1",
+    "judul": "Candi induk dan perwara Kimpulan",
+    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Candi_induk_dan_perwara_Kimpulan.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "candi-kimpulan-2",
+    "judul": "Antefiks Candi Kimpulan",
+    "pembuat": "Risanprasetyo/Febri Ady Prasetyo",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Antefiks_Candi_Kimpulan.jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   }
+  ],
   "sumber": [
    {
     "judul": "Sudah Tahu Belum? Ada Candi Lho di Kampus UII Jogja (detikJogja)",

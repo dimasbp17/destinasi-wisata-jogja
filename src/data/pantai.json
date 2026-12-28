@@ -917,7 +917,17 @@
    "singkat": "5–10 menit ke mangrove (2020)",
    "saran": "Jalan pelan. Setelah hujan, tanyakan kondisi jalan ke warga."
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "baros-1",
+    "judul": "Burung Kuntul di Kawasan Konservasi Baros Jogja",
+    "pembuat": "Arief1802",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Burung_Kuntul_di_Kawasan_Konservasi_Baros_Jogja.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   }
+  ],
   "sumber": [
    {
     "judul": "Perbup Bantul Nomor 48 Tahun 2026 tentang Perubahan Tarif Retribusi",
@@ -1630,7 +1640,26 @@
    "singkat": "dekat jalan (peta)",
    "saran": null
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "pandansari-1",
+    "judul": "Pantai Pandansari Yogyakarta",
+    "pembuat": "Eryantii",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pantai_Pandansari_Yogyakarta.jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   },
+   {
+    "file": "pandansari-2",
+    "judul": "Menara suar pantai pandansari",
+    "pembuat": "Mrajak Semi",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Menara_suar_pantai_pandansari.jpg",
+    "lebar": 720,
+    "tinggi": 1280
+   }
+  ],
   "sumber": [
    {
     "judul": "Pemkab Bantul: tarif masuk 9 pantai wilayah barat menjadi Rp5.000",
@@ -1898,7 +1927,17 @@
    "singkat": "jarak belum pasti",
    "saran": null
   },
-  "foto": [],
+  "foto": [
+   {
+    "file": "parangkusumo-1",
+    "judul": "Olahraga Gantole",
+    "pembuat": "Fatihrafif",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Olahraga_Gantole.jpg",
+    "lebar": 1280,
+    "tinggi": 853
+   }
+  ],
   "sumber": [
    {
     "judul": "Perbup Bantul Nomor 48 Tahun 2026 tentang Perubahan Tarif Retribusi",
