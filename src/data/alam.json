@@ -214,6 +214,245 @@
  },
  {
   "urutan": 3,
+  "slug": "curug-sidoharjo",
+  "pendek": "Curug Sidoharjo",
+  "nama": "Curug Sidoharjo",
+  "wilayah": "Kulon Progo",
+  "alamat": "Gonolangu, Kalurahan Sidoharjo, Kapanewon Samigaluh, Kulon Progo",
+  "km": 22.8,
+  "menit": 30,
+  "retribusi": "± Rp3.000",
+  "lat": -7.67476,
+  "lon": 110.2015,
+  "x": -48.5,
+  "y": -80.2,
+  "jalur": "50.0,30.0 47.3,27.7 43.8,27.1 43.9,26.1 40.8,24.7 41.1,23.7 35.2,19.9 35.4,18.2 40.0,11.3 32.0,8.3 7.2,4.6 10.9,-8.7 -4.6,-16.9 -3.0,-19.9 -15.0,-29.2 -18.1,-30.1 -19.6,-33.2 -25.0,-38.4 -17.8,-44.8 -24.5,-51.6 -24.2,-56.7 -25.3,-58.7 -28.3,-59.6 -33.4,-64.2 -35.3,-77.0 -38.9,-78.1 -41.4,-81.3 -43.4,-81.3 -43.2,-79.2 -45.6,-77.7 -48.9,-78.2 -48.6,-80.3",
+  "rute": "Jalan utama yang dilalui: Jalan Bibis, Jalan Godean, Jalan Barosan, Jalan Dekso-Minggir.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Curug+Sidoharjo%2C+Kulon+Progo",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Curug%20Sidoharjo%20Kulon%20Progo",
+  "jenis": "Air terjun dan sungai",
+  "tutup": null,
+  "peringatan": "Longsor di kalurahan ini menewaskan 2 wisatawan (18 Desember 2026). Jangan datang saat hujan.",
+  "ramah": null,
+  "deskripsi": "Air terjun di Perbukitan Menoreh, setinggi sekitar 75 meter menurut kebanyakan sumber (IDN Times 2025 menulis 30 meter). Dicapai dengan jalan kaki lewat sawah dan kebun dari Embung Canggal. Alirannya deras saat musim hujan dan bisa hampir kering saat kemarau.",
+  "kelebihan": [
+   "Air terjun tinggi",
+   "Murah",
+   "Bisa sekalian ke Embung Canggal untuk matahari terbenam"
+  ],
+  "kekurangan": [
+   "Jalurnya rawan longsor saat hujan",
+   "Air bisa surut sekali saat kemarau",
+   "Pengelolaan kurang: ada sampah dan bangunan terbengkalai menurut pengunjung (2025–2026)"
+  ],
+  "aktivitas": [
+   "Melihat air terjun",
+   "Berjalan kaki lewat sawah",
+   "Melihat matahari terbenam di Embung Canggal"
+  ],
+  "fasilitas": [
+   "Parkiran di Embung Canggal",
+   "Toilet (terbatas)",
+   "Musala dan gazebo di Embung Canggal",
+   "Warung di sekitar embung, terutama sore"
+  ],
+  "tiket": "Rp3.000 per orang termasuk parkir (detikJogja, Juni 2025). IDN Times (Februari 2025) menulis gratis masuk.",
+  "parkir": "Termasuk tiket menurut detikJogja (Juni 2025). Sumber lama menulis mobil Rp5.000 (2020).",
+  "jam": "Buka 24 jam setiap hari (IDN Times, Februari 2025). Datanglah pagi dan pulang sebelum hujan sore.",
+  "akses": "Lewat Jalan Godean ke Dekso, lalu naik ke Samigaluh. Arahkan peta ke Embung Canggal, bukan langsung ke curug, supaya tidak tersesat ke permukiman (detikJogja, Juni 2025). Sinyal ponsel bisa hilang (Dinas Pariwisata DIY, 2020). Titik parkir di peta ini perkiraan.",
+  "kabar": "18 Desember 2026: longsor menutup Jalan Dekso-Samigaluh, lalu longsor susulan di jalur alternatif Pucung-Sulur (Gebang, Sidoharjo) menyeret 3 mobil wisatawan ke jurang; 2 orang meninggal. Gebang sekitar 2 km garis lurus dari curug ini. Korban menuju Tumpeng Menoreh, bukan curug. Per 22 Desember 2026 kedua jalan sudah bisa dilalui, tetapi berpotensi licin, dan lalu lintas diatur saat hujan deras lama. Tidak ditemukan kabar khusus tentang curug ini setelah longsor, jadi belum jelas kondisi jalan masuk dan jalur kakinya.",
+  "keamanan": "Jangan berangkat saat atau setelah hujan deras karena tebing di jalur Samigaluh rawan longsor. Jaga jarak sekitar 5 meter dari air terjun (detikJogja, Juni 2025). Jalur kakinya licin saat hujan, dan air bisa mendadak membesar.",
+  "tips": [
+   "Cek kabar longsor dan cuaca pada hari berangkat",
+   "Lebih aman menunda sampai cuaca membaik",
+   "Tanyakan kondisi jalan ke warga di Dekso",
+   "Bawa bekal dan bawa pulang sampah"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Berkelok, menanjak, dan rawan longsor. Jalan Dekso-Samigaluh dan Pucung-Sulur sudah dibuka per 22 Desember 2026, tetapi bisa licin.",
+   "parkiran": "Parkir di Embung Canggal (Februari dan Juli 2025).",
+   "jalanKaki": "Sekitar 800 m–1 km atau 10 menit dari Embung Canggal (2025). detikJogja (Juni 2025) menulis minimal 200 m dari parkiran.",
+   "singkat": "Berkelok, rawan longsor",
+   "saran": "Jangan lewat saat hujan. Kalau ada pengalihan jalan, lebih baik putar balik."
+  },
+  "foto": [
+   {
+    "file": "alam-curug-sidoharjo-1",
+    "judul": "Curug Sidoharjo",
+    "pembuat": "Andrianto Androzmeda",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Curug_Sidoharjo.jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Longsor Jalur Destinasi, Kunjungan Samigaluh Diklaim Stabil (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/r-1283487/longsor-jalur-destinasi-telan-korban-jiwa-kunjungan-wisata-samigaluh-diklaim-stabil",
+    "tahun": 2026
+   },
+   {
+    "judul": "Longsor Samigaluh Seret 3 Mobil ke Jurang (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/r-1283142/longsor-samigaluh-seret-3-mobil-ke-jurang-2-orang-tewas",
+    "tahun": 2026
+   },
+   {
+    "judul": "Longsor di Kulon Progo; 2 Orang Meninggal Dunia (NU Online)",
+    "url": "https://nu.or.id/daerah/longsor-di-kulon-progo-2-orang-meninggal-dunia-akses-jalan-sempat-terputus-G1wb0",
+    "tahun": 2026
+   },
+   {
+    "judul": "Mengunjungi Curug Sidoharjo Tersembunyi di Menoreh (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7985031/mengunjungi-curug-sidoharjo-tersembunyi-di-menoreh-kulon-progo",
+    "tahun": 2025
+   },
+   {
+    "judul": "Air Terjun Sidoharjo, Hidden Gems Kulon Progo (IDN Times)",
+    "url": "https://jogja.idntimes.com/travel/destination/air-terjun-sidoharjo-hidden-gems-wisata-kulon-progo-00-qt91m-f351yf",
+    "tahun": 2025
+   },
+   {
+    "judul": "Air Terjun Sidoharjo (Wanderlog, memuat ulasan pengunjung)",
+    "url": "https://wanderlog.com/place/details/2430654",
+    "tahun": 2026
+   },
+   {
+    "judul": "The Fresh Waterfall of Sidoharjo (Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/17071/enjoying-the-fresh-waterfall-of-sidoharjo-the-higest-waterfall-in-yogyakarta/",
+    "tahun": 2020
+   },
+   {
+    "judul": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 4,
+  "slug": "watu-purbo",
+  "pendek": "Grojogan Watu Purbo",
+  "nama": "Grojogan Watu Purbo",
+  "wilayah": "Sleman",
+  "alamat": "Bangunrejo, Kalurahan Merdikorejo, Kapanewon Tempel, Sleman",
+  "km": 23,
+  "menit": 30,
+  "retribusi": "± Rp5.000",
+  "lat": -7.6307,
+  "lon": 110.34083,
+  "x": 90.8,
+  "y": -124.3,
+  "jalur": "50.0,30.0 48.8,28.6 50.0,21.1 53.3,15.1 68.2,18.9 70.4,10.5 70.3,-3.8 74.2,-16.6 80.0,-21.6 85.7,-36.4 95.0,-43.2 97.7,-48.2 98.4,-54.5 89.3,-72.7 85.6,-82.1 76.2,-97.5 75.6,-101.1 76.6,-102.9 77.8,-102.6 81.2,-106.4 81.8,-108.5 83.6,-110.2 83.3,-112.1 84.8,-114.1 83.9,-115.3 85.6,-116.4 85.2,-116.9 90.8,-124.3",
+  "rute": "Jalan utama yang dilalui: Jalan Godean, Jalan Sidomoyo, Jalan Gajah Mada, Jalan Dokter Radjimin, Jalan Magelang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Grojogan+Watu+Purbo%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Grojogan%20Watu%20Purbo%20Sleman",
+  "jenis": "Air terjun dan sungai",
+  "tutup": null,
+  "peringatan": "Merapi Siaga, dan tempatnya di alur Kali Krasak. Jangan datang saat hujan.",
+  "ramah": null,
+  "deskripsi": "Air terjun bertingkat enam yang sebenarnya bendung penahan lahar (sabo) buatan 1975. Tiap undakannya lebar dan punya tangga, jadi bisa didekati. Tempat ini mulai ramai dikunjungi pada akhir 2019 dan dikelola warga.",
+  "kelebihan": [
+   "Tiap undakan punya anak tangga",
+   "Kolam paling bawah dangkal",
+   "Parkiran dekat"
+  ],
+  "kekurangan": [
+   "Rawan banjir mendadak saat hujan",
+   "Jalan menyempit di dekat lokasi",
+   "Pengunjung menurun, jadi belum tentu semua warung buka"
+  ],
+  "aktivitas": [
+   "Bermain air di undakan bawah saat cuaca cerah",
+   "Memotret",
+   "Duduk di gazebo"
+  ],
+  "fasilitas": [
+   "Parkiran",
+   "Toilet",
+   "Musala",
+   "Gazebo",
+   "Warung"
+  ],
+  "tiket": "Rp5.000 per orang, belum termasuk parkir (Patmamedia, Februari 2026). Sebelumnya tanpa tiket masuk (Dinas Pariwisata DIY 2022, Travelspromo 2024).",
+  "parkir": "Mobil Rp10.000, motor Rp5.000 (2022 dan 2024).",
+  "jam": "06.00–18.00 (Travelspromo, 2024) atau 07.00–17.00 (Jatim Times, 2023).",
+  "akses": "Sekitar 22 km dari pusat Kota Yogyakarta lewat Jalan Magelang, kira-kira 40 menit (Januari 2026).",
+  "kabar": "Per 26 Desember 2026 Merapi masih Siaga (Level III). Potensi bahaya guguran lava dan awan panas di Sungai Krasak maksimal 7 km dari puncak, sedangkan tempat ini sekitar 17 km dari puncak (Kompas, 2021). Tidak ditemukan kabar penutupan. Pedagang di sini menyebut pengunjung terus menurun (1 Desember 2026).",
+  "keamanan": "BPPTKG (21 Desember 2026) meminta warga menjauhi alur sungai yang berhulu di Merapi dan mewaspadai lahar, terutama saat hujan. Hujan di puncak bisa membuat sungai banjir walaupun di sini cerah. Segera naik kalau air mendadak keruh atau membesar.",
+  "tips": [
+   "Datang pagi saat cuaca cerah",
+   "Cek info BPPTKG dan cuaca di puncak Merapi dulu",
+   "Bawa baju ganti",
+   "Titik kumpul darurat: Gedung Serbaguna Bangunrejo (Kompas, 2021)"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Mobil bisa sampai, tetapi jalannya menyempit di dekat lokasi (Januari 2026).",
+   "parkiran": "Parkiran luas (2023).",
+   "jalanKaki": "Sekitar 100 m garis lurus dari parkiran ke air terjun (OpenStreetMap), lalu turun tangga.",
+   "singkat": "Jalan akhir menyempit",
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Grojogan Watu Purba, Terlalu Indah untuk Berduaan (Patmamedia)",
+    "url": "https://patmamedia.com/berita/grojogan-watu-purba-terlalu-indah-untuk-berduaan",
+    "tahun": 2026
+   },
+   {
+    "judul": "Watu Purbo, Grojogan Berundak di Sleman (Kelana Wisata)",
+    "url": "https://kelanawisata.id/post-grojogan-berundak-di-kabupaten-sleman-watu-purbo-menghadirkan-sensasi-wisata-alam-134",
+    "tahun": 2026
+   },
+   {
+    "judul": "Laporan pedagang di Grojogan Watu Purbo (Suara Desa)",
+    "url": "https://suaradesa.co/ekonomi/58836/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Merapi 14 Kali Semburkan Awan Panas, Status Siaga (CNN Indonesia)",
+    "url": "https://www.cnnindonesia.com/nasional/20261221125131-20-1441331/merapi-14-kali-semburkan-awan-panas-selama-3-hari-status-siaga",
+    "tahun": 2026
+   },
+   {
+    "judul": "Awan Panas Merapi Meluncur 1,7 Km, Wisatawan Nataru Diminta Waspada (Sinar Harapan)",
+    "url": "https://www.sinarharapan.co/kesra/38518089502/awan-panas-merapi-meluncur-17-km-wisatawan-nataru-diminta-waspada",
+    "tahun": 2026
+   },
+   {
+    "judul": "Grojogan Watu Purbo (Travelspromo)",
+    "url": "https://travelspromo.com/htm-wisata/grojogan-watu-purbo-sleman/",
+    "tahun": 2024
+   },
+   {
+    "judul": "Pesona Grojogan Watu Purbo (Jatim Times)",
+    "url": "https://jatimtimes.com/amp/baca/284963/20230306/191300/pesona-grojogan-watu-purbo-air-terjun-6-tingkat-di-yogyakarta",
+    "tahun": 2023
+   },
+   {
+    "judul": "The beauty of Grojogan Watu Purbo (Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=18177",
+    "tahun": 2022
+   },
+   {
+    "judul": "Grojogan Watu Purbo Tetap Buka meski Merapi Siaga (Kompas)",
+    "url": "https://travel.kompas.com/read/2021/02/03/101000027/grojogan-watu-purbo-tetap-buka-meski-gunung-merapi-berstatus-siaga?page=all",
+    "tahun": 2021
+   },
+   {
+    "judul": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 5,
   "slug": "blue-lagoon",
   "pendek": "Blue Lagoon",
   "nama": "Blue Lagoon Tirta Budi",
@@ -315,7 +554,7 @@
   ]
  },
  {
-  "urutan": 4,
+  "urutan": 6,
   "slug": "kembang-soka",
   "pendek": "Kembang Soka",
   "nama": "Air Terjun Kembang Soka",
@@ -420,7 +659,7 @@
   ]
  },
  {
-  "urutan": 5,
+  "urutan": 7,
   "slug": "sungai-mudal",
   "pendek": "Sungai Mudal",
   "nama": "Ekowisata Taman Sungai Mudal",
@@ -521,7 +760,86 @@
   ]
  },
  {
-  "urutan": 6,
+  "urutan": 8,
+  "slug": "watu-goyang",
+  "pendek": "Watu Goyang",
+  "nama": "Watu Goyang",
+  "wilayah": "Bantul",
+  "alamat": "Cempluk, Mangunan, Dlingo, Bantul",
+  "km": 26.7,
+  "menit": 30,
+  "retribusi": "Rp5–10 ribu",
+  "lat": -7.92706,
+  "lon": 110.41207,
+  "x": 162.1,
+  "y": 172.1,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 132.0,165.9 132.3,167.4 139.1,168.3 139.6,170.2 143.9,169.9 145.8,168.6 149.3,170.5 153.9,171.0 156.2,172.8 158.4,171.7 162.0,172.9 162.2,172.2",
+  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Barongan - Imogiri, Jalan Imogiri - Dlingo. Hindari Jalan Cinomati yang curam; pakai jalur Imogiri–Mangunan atau Jalan Wonosari–Patuk.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Watu+Goyang%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Watu%20Goyang%20Bantul",
+  "jenis": "Gunung dan bukit",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bukit batu di antara Imogiri dan Mangunan dengan batu besar yang menjadi ciri khasnya. Dari atas terlihat perbukitan dan hutan. Orang biasanya datang sore untuk melihat matahari terbenam.",
+  "kelebihan": [
+   "Pemandangan matahari terbenam",
+   "Relatif sepi menurut JawaPos 2025",
+   "Searah dengan jalur ke Mangunan"
+  ],
+  "kekurangan": [
+   "Informasi jam buka dan parkir mobil belum jelas",
+   "Jalur Imogiri-Dlingo menanjak"
+  ],
+  "aktivitas": [
+   "Melihat matahari terbenam",
+   "Berfoto di gardu pandang"
+  ],
+  "fasilitas": [
+   "Gardu pandang",
+   "Area duduk"
+  ],
+  "tiket": "Sekitar Rp5.000-10.000 per orang (JawaPos, Desember 2025)",
+  "parkir": "Belum pasti",
+  "jam": "Belum pasti",
+  "akses": null,
+  "kabar": "JawaPos masih merekomendasikan tempat ini pada 12 Desember 2025. Tidak ditemukan sumber 2026 yang memastikan tempat ini buka. JawaPos 17 Desember 2026: selama libur Nataru 2026/2027 wisatawan disarankan menghindari Jalan Cinomati yang curam dan memakai jalur Imogiri-Mangunan atau Jalan Wonosari-Patuk.",
+  "keamanan": "Hati-hati di atas batu dan tepi bukit, terutama saat basah atau mulai gelap. Pakai gigi rendah saat menanjak dan menurun. Pada Mei 2022 sebuah mikrobus tidak kuat menanjak di Sukorame, Mangunan, lalu mundur dan menabrak dua mobil.",
+  "tips": [
+   "Datang sore sebelum matahari terbenam",
+   "Tanyakan jam buka dan parkir mobil dulu",
+   "Bisa digabung dengan tempat lain di Mangunan"
+  ],
+  "mobil": {
+   "level": "belum",
+   "status": "Belum jelas",
+   "jalan": "Jalur Imogiri-Dlingo punya tanjakan dan turunan tajam serta panjang (iNews 2022). Jalan Cinomati curam dan disarankan dihindari (JawaPos 2026). Kondisi jalan masuk ke parkiran belum ada sumbernya.",
+   "parkiran": null,
+   "jalanKaki": null,
+   "singkat": "Jalan masuk dan parkir belum jelas",
+   "saran": "Lewat Imogiri-Mangunan atau Wonosari-Patuk, jangan lewat Jalan Cinomati"
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "7 spot tersembunyi di Jogja (JawaPos)",
+    "url": "https://www.jawapos.com/hobi-kesenangan/2512120390/mau-wisata-murah-di-jogja-ini-7-spot-tersembunyi-yang-bagus",
+    "tahun": 2025
+   },
+   {
+    "judul": "2 rute alternatif menuju Mangunan-Dlingo, hindari Cinomati (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2612170270/2-rute-alternatif-menuju-mangunan-dlingo-hindari-jalur-cinomati-saat-libur-nataru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tak kuat menanjak di Mangunan Dlingo, bus hantam 2 mobil (iNews)",
+    "url": "https://www.inews.id/regional/yogya/tak-kuat-menanjak-di-mangunan-dlingo-bus-hantam-2-mobil-di-belakangnya",
+    "tahun": 2022
+   }
+  ]
+ },
+ {
+  "urutan": 9,
   "slug": "ledok-sambi",
   "pendek": "Ledok Sambi",
   "nama": "Ledok Sambi Ecopark",
@@ -634,7 +952,7 @@
   ]
  },
  {
-  "urutan": 7,
+  "urutan": 10,
   "slug": "kedung-pedut",
   "pendek": "Kedung Pedut",
   "nama": "Air Terjun Kedung Pedut",
@@ -743,7 +1061,7 @@
   ]
  },
  {
-  "urutan": 8,
+  "urutan": 11,
   "slug": "puncak-suroloyo",
   "pendek": "Puncak Suroloyo",
   "nama": "Puncak Suroloyo",
@@ -866,7 +1184,7 @@
   ]
  },
  {
-  "urutan": 9,
+  "urutan": 12,
   "slug": "tebing-breksi",
   "pendek": "Tebing Breksi",
   "nama": "Taman Tebing Breksi",
@@ -982,7 +1300,7 @@
   ]
  },
  {
-  "urutan": 10,
+  "urutan": 13,
   "slug": "kalibiru",
   "pendek": "Kalibiru",
   "nama": "Wisata Alam Kalibiru",
@@ -1104,7 +1422,111 @@
   ]
  },
  {
-  "urutan": 11,
+  "urutan": 14,
+  "slug": "seribu-batu",
+  "pendek": "Seribu Batu",
+  "nama": "Seribu Batu Songgo Langit",
+  "wilayah": "Bantul",
+  "alamat": "Jalan Hutan Pinus Nganjir, Sukorame, Mangunan, Dlingo, Bantul",
+  "km": 29,
+  "menit": 30,
+  "retribusi": "Rp5–10 ribu",
+  "lat": -7.93059,
+  "lon": 110.43114,
+  "x": 181.1,
+  "y": 175.6,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 132.0,165.9 132.3,167.4 139.1,168.3 139.7,170.2 143.9,169.9 145.8,168.6 149.3,170.5 153.9,171.0 156.2,172.8 158.4,171.7 161.1,172.1 167.3,175.9 169.3,175.2 171.6,176.7 175.0,176.1 177.8,176.9 180.7,175.8",
+  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Barongan - Imogiri, Jalan Imogiri - Dlingo. Hindari Jalan Cinomati yang curam; pakai jalur Imogiri–Mangunan atau Jalan Wonosari–Patuk.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Seribu+Batu+Songgo+Langit%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Seribu%20Batu%20Songgo%20Langit%20Bantul",
+  "jenis": "Hutan dan kebun",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Hutan pinus dengan banyak batu besar di kawasan Mangunan. Di dalamnya ada rumah hobbit, rumah kayu, dan jembatan kayu untuk berfoto. Jalan setapak menanjak dari sini ke puncak Songgo Langit, yang namanya berarti menyangga langit.",
+  "kelebihan": [
+   "Banyak tempat berfoto di antara pohon pinus",
+   "Anak-anak bisa bermain di rumah kayu dan ayunan",
+   "Ada pemandangan dari puncak Songgo Langit",
+   "Ada toilet, musala, dan warung"
+  ],
+  "kekurangan": [
+   "Ke puncak harus berjalan menanjak sekitar 30 menit",
+   "Jalan setapak licin saat hujan",
+   "Beberapa tempat berfoto mungkin berbayar lagi",
+   "Jam buka berbeda antarsumber"
+  ],
+  "aktivitas": [
+   "Berfoto di rumah hobbit dan rumah kayu",
+   "Berjalan ke puncak Songgo Langit",
+   "Flying fox",
+   "Berkemah atau glamping",
+   "Keliling dengan jeep"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Musala",
+   "Warung",
+   "Area berkemah",
+   "Glamping"
+  ],
+  "tiket": "Rata-rata Rp5.000-10.000 per orang (Telkomsel 2025); Rp5.000 (detik 2023). Tempat berfoto tertentu bisa kena tambahan sekitar Rp3.000-5.000 (2025). Harga akhir 2026 belum ditemukan.",
+  "parkir": "Mobil Rp10.000 (Visiting Jogja 2020); tarif terbaru belum pasti",
+  "jam": "Berbeda antarsumber: umumnya 06.00-18.00 (Telkomsel 2025), 06.00-19.00 (Wanderlog 2026), 06.00-21.00 (detik 2023)",
+  "akses": "Jalan kaki santai sekitar 30 menit sampai puncak Songgo Langit (ulasan 2021 di Wanderlog).",
+  "kabar": "Ada ulasan pengunjung bertanggal Oktober 2026 yang menyebut tempatnya terawat dan sepi. JawaPos 17 Desember 2026: selama libur Nataru 2026/2027 wisatawan disarankan menghindari Jalan Cinomati yang curam dan memakai jalur Imogiri-Mangunan atau Jalan Wonosari-Patuk. Tidak ditemukan berita penutupan pada Desember 2026.",
+  "keamanan": "Jalan setapak ke puncak licin saat hujan, dan ada tepi tebing di atas. Pakai gigi rendah saat menanjak dan menurun. Pada Mei 2022 sebuah mikrobus tidak kuat menanjak di Sukorame, Mangunan, lalu mundur dan menabrak dua mobil.",
+  "tips": [
+   "Pakai sepatu yang tidak licin",
+   "Datang pagi supaya lebih sepi",
+   "Tanyakan tempat berfoto mana yang berbayar"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Rute menanjak dan berkelok; pastikan rem baik (Telkomsel 2025). Jalur Imogiri-Dlingo punya tanjakan dan turunan tajam serta panjang (iNews 2022). Jalan Cinomati curam dan disarankan dihindari (JawaPos 2026).",
+   "parkiran": "Ada area parkir mobil (2020)",
+   "jalanKaki": "Sekitar 30 menit menanjak kalau sampai puncak",
+   "singkat": "Jalan menanjak dan berkelok",
+   "saran": "Lewat Imogiri-Mangunan atau Wonosari-Patuk, jangan lewat Jalan Cinomati"
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Seribu Batu Songgo Langit Bantul (Telkomsel Jelajah)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/seribu-batu-songgo-langit-bantul-hutan-pinus-negeri-dongeng",
+    "tahun": 2025
+   },
+   {
+    "judul": "7 hutan pinus Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7079190/7-hutan-pinus-jogja-pesona-wisata-alam-yang-wajib-dikunjungi",
+    "tahun": 2023
+   },
+   {
+    "judul": "Thousand Stones of Songgo Langit (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/wp-json/wp/v2/posts/16057",
+    "tahun": 2020
+   },
+   {
+    "judul": "Seribu Batu Songgo Langit, jam dan ulasan pengunjung (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/553198",
+    "tahun": 2026
+   },
+   {
+    "judul": "2 rute alternatif menuju Mangunan-Dlingo, hindari Cinomati (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2612170270/2-rute-alternatif-menuju-mangunan-dlingo-hindari-jalur-cinomati-saat-libur-nataru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tak kuat menanjak di Mangunan Dlingo, bus hantam 2 mobil (iNews)",
+    "url": "https://www.inews.id/regional/yogya/tak-kuat-menanjak-di-mangunan-dlingo-bus-hantam-2-mobil-di-belakangnya",
+    "tahun": 2022
+   }
+  ]
+ },
+ {
+  "urutan": 15,
   "slug": "kebun-buah-mangunan",
   "pendek": "Kebun Buah Mangunan",
   "nama": "Kebun Buah Mangunan",
@@ -1220,7 +1642,7 @@
   ]
  },
  {
-  "urutan": 12,
+  "urutan": 16,
   "slug": "waduk-sermo",
   "pendek": "Waduk Sermo",
   "nama": "Waduk Sermo",
@@ -1345,7 +1767,7 @@
   ]
  },
  {
-  "urutan": 13,
+  "urutan": 17,
   "slug": "pinus-sari",
   "pendek": "Pinus Sari",
   "nama": "Hutan Pinus Sari Mangunan",
@@ -1458,13 +1880,110 @@
   ]
  },
  {
-  "urutan": 14,
+  "urutan": 18,
+  "slug": "jurang-tembelan",
+  "pendek": "Jurang Tembelan",
+  "nama": "Jurang Tembelan Kanigoro",
+  "wilayah": "Bantul",
+  "alamat": "Kanigoro, Mangunan, Dlingo, Bantul",
+  "km": 29.8,
+  "menit": 30,
+  "retribusi": "± Rp5.000",
+  "lat": -7.93999,
+  "lon": 110.42984,
+  "x": 179.8,
+  "y": 185,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 132.0,165.9 132.3,167.4 139.1,168.3 139.7,170.2 143.9,169.9 145.8,168.6 149.3,170.5 153.9,171.0 156.2,172.8 158.4,171.7 161.1,172.1 167.3,175.9 169.3,175.2 171.6,176.7 174.7,176.1 178.7,176.7 179.4,177.1 178.3,181.2 179.9,184.8",
+  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Barongan - Imogiri, Jalan Imogiri - Dlingo. Hindari Jalan Cinomati yang curam; pakai jalur Imogiri–Mangunan atau Jalan Wonosari–Patuk.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Jurang+Tembelan+Kanigoro%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Jurang%20Tembelan%20Kanigoro%20Bantul",
+  "jenis": "Gunung dan bukit",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Tepi jurang di Mangunan dengan pemandangan perbukitan Sewu dan Sungai Oyo. Ada anjungan kayu berbentuk perahu yang menjorok ke jurang. Pagi hari kadang ada kabut di lembah, dan sore hari bisa melihat matahari terbenam. Letaknya tidak jauh dari Kebun Buah Mangunan.",
+  "kelebihan": [
+   "Pemandangan Sungai Oyo dari atas",
+   "Tempat parkir luas",
+   "Tiket murah",
+   "Dekat Kebun Buah Mangunan"
+  ],
+  "kekurangan": [
+   "Isinya terutama tempat berfoto, tidak banyak jalur jalan kaki",
+   "Anjungan di ketinggian kurang cocok bagi yang takut tinggi",
+   "Bisa licin saat musim hujan",
+   "Harga dan jam buka berbeda antarsumber"
+  ],
+  "aktivitas": [
+   "Melihat kabut pagi",
+   "Berfoto di anjungan perahu",
+   "Melihat matahari terbenam"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Musala",
+   "Warung",
+   "Gazebo",
+   "Gardu pandang"
+  ],
+  "tiket": "Rp5.000 per orang (Orami 2023). Visiting Jogja menulis tanpa tiket, hanya bayar seikhlasnya untuk tempat berfoto tertentu (tahun tidak disebut). Harga 2026 belum ditemukan.",
+  "parkir": "Mobil Rp5.000 (2023)",
+  "jam": "Sekitar 05.00/05.30-17.30, Sabtu dan Minggu sampai 18.00 (Wanderlog 2026). Orami 2023 menulis buka 24 jam.",
+  "akses": "Ikuti petunjuk ke Kebun Buah Mangunan, lalu ke Jurang Tembelan.",
+  "kabar": "Ada ulasan pengunjung bertanggal Agustus 2026, tetapi tidak ditemukan berita yang memastikan tempat ini buka pada Desember 2026. JawaPos 17 Desember 2026: selama libur Nataru 2026/2027 wisatawan disarankan menghindari Jalan Cinomati yang curam dan memakai jalur Imogiri-Mangunan atau Jalan Wonosari-Patuk.",
+  "keamanan": "Anjungan berada di tepi jurang. Awasi anak-anak, jangan berdesakan, dan jangan naik saat hujan atau angin kencang. Pakai gigi rendah saat menanjak dan menurun. Pada Mei 2022 sebuah mikrobus tidak kuat menanjak di Sukorame, Mangunan, lalu mundur dan menabrak dua mobil.",
+  "tips": [
+   "Datang pagi untuk kabut atau sore untuk matahari terbenam",
+   "Bawa uang kecil untuk parkir dan tempat berfoto",
+   "Gabungkan dengan Kebun Buah Mangunan"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalur Imogiri-Dlingo punya tanjakan dan turunan tajam serta panjang (iNews 2022). Jalan Cinomati curam dan disarankan dihindari (JawaPos 2026).",
+   "parkiran": "Luas, juga untuk bus (Visiting Jogja)",
+   "jalanKaki": "Belum ada sumber yang menyebut jaraknya",
+   "singkat": "Jalur menanjak, parkir luas",
+   "saran": "Lewat Imogiri-Mangunan atau Wonosari-Patuk, jangan lewat Jalan Cinomati"
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Wisata Jurang Tembelan (Orami)",
+    "url": "https://www.orami.co.id/magazine/jurang-tembelan",
+    "tahun": 2023
+   },
+   {
+    "judul": "Tembelan Gorge (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/?p=17427",
+    "tahun": null
+   },
+   {
+    "judul": "Jurang Tembelan Kanigoro, jam dan ulasan pengunjung (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/80812/jurang-tembelan-kanigoro",
+    "tahun": 2026
+   },
+   {
+    "judul": "2 rute alternatif menuju Mangunan-Dlingo, hindari Cinomati (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2612170270/2-rute-alternatif-menuju-mangunan-dlingo-hindari-jalur-cinomati-saat-libur-nataru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tak kuat menanjak di Mangunan Dlingo, bus hantam 2 mobil (iNews)",
+    "url": "https://www.inews.id/regional/yogya/tak-kuat-menanjak-di-mangunan-dlingo-bus-hantam-2-mobil-di-belakangnya",
+    "tahun": 2022
+   }
+  ]
+ },
+ {
+  "urutan": 19,
   "slug": "kebun-teh-nglinggo",
   "pendek": "Kebun Teh Nglinggo",
   "nama": "Kebun Teh Nglinggo",
   "wilayah": "Kulon Progo",
   "alamat": "Nglinggo Barat, Kalurahan Pagerharjo, Kapanewon Samigaluh, Kabupaten Kulon Progo",
-  "km": 30.0,
+  "km": 30,
   "menit": 40,
   "retribusi": "±Rp5.000",
   "lat": -7.64732,
@@ -1585,7 +2104,106 @@
   ]
  },
  {
-  "urutan": 15,
+  "urutan": 20,
+  "slug": "goa-cerme",
+  "pendek": "Goa Cerme",
+  "nama": "Goa Cerme",
+  "wilayah": "Bantul",
+  "alamat": "Dusun Srunggo, Kalurahan Selopamioro, Kapanewon Imogiri, Bantul",
+  "km": 30.6,
+  "menit": 40,
+  "retribusi": "± Rp3–5 ribu",
+  "lat": -7.97948,
+  "lon": 110.38039,
+  "x": 130.4,
+  "y": 224.5,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 128.8,163.4 126.7,164.6 123.4,170.4 124.5,191.0 128.4,196.4 130.6,197.0 131.1,202.2 133.7,205.0 130.4,208.4 129.9,210.7 126.2,213.7 124.0,218.5 124.8,221.4 126.9,223.5 130.4,224.5",
+  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Imogiri Siluk Panggang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Goa+Cerme%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Goa%20Cerme%20Bantul",
+  "jenis": "Gua",
+  "tutup": null,
+  "peringatan": "Saat musim hujan, air di dalam gua bisa setinggi dada. Tanya pengelola dulu.",
+  "ramah": null,
+  "deskripsi": "Gua berair sepanjang sekitar 1,5 km yang menembus dari Bantul ke Panggang, Gunungkidul. Di dalamnya ada sungai bawah tanah, air terjun kecil, stalaktit, dan kelelawar. Menyusurinya berarti berjalan di dalam air dan gelap.",
+  "kelebihan": [
+   "Susur gua dengan sungai bawah tanah",
+   "Tiket dan pemandu murah",
+   "Bisa tembus sampai sisi Gunungkidul"
+  ],
+  "kekurangan": [
+   "Pasti basah dan harus berjalan di dalam air",
+   "Banyak anak tangga",
+   "Kurang cocok saat musim hujan"
+  ],
+  "aktivitas": [
+   "Susur gua bersama pemandu",
+   "Melihat stalaktit dan stalagmit"
+  ],
+  "fasilitas": [
+   "Parkiran",
+   "Toilet",
+   "Warung",
+   "Sewa lampu kepala",
+   "Jasa pemandu"
+  ],
+  "tiket": "Rp5.000 per orang (Travelspromo, Mei 2026) atau Rp3.000 (Salsawisata, 2023). Pemandu Rp35.000 (2026), Rp50.000 per rombongan (2023), atau Rp70.000 yang dibayar satu rombongan mahasiswa (Desember 2024). Sewa lampu kepala Rp5.000–10.000.",
+  "parkir": "Mobil Rp5.000, motor Rp2.000 (2023).",
+  "jam": "Setiap hari 07.00–18.00 (2023 dan Mei 2026).",
+  "akses": "Dari Jogja ke selatan lewat Jalan Imogiri menuju Siluk dan Selopamioro. Setelah jembatan Sungai Oya, ikuti jalan ke Goa Cerme. Bagian akhirnya cukup menanjak (Dinas Pariwisata DIY, 2020).",
+  "kabar": "Tidak ditemukan berita tentang gua ini pada Desember 2026, termasuk kabar penutupan. BMKG (11 Desember 2026) memperingatkan hujan lebat dan longsor untuk 11–16 Desember, termasuk Bantul bagian utara. Hubungi pengelola sebelum berangkat.",
+  "keamanan": "Wajib bersama pemandu karena guanya bercabang. Kedalaman air sekitar 0,5–1,5 meter, dan di beberapa titik air hampir menyentuh atap gua (Mei 2026). Jangan masuk saat hujan atau mendung tebal. Pakai helm, lampu kepala, dan sepatu yang tidak licin.",
+  "tips": [
+   "Datang saat musim kemarau",
+   "Bawa baju ganti dan kantong kedap air",
+   "Datang pagi supaya tidak terburu-buru",
+   "Tanyakan ketinggian air ke pemandu sebelum masuk"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalannya bagus, tetapi beberapa kilometer terakhir naik turun, berkelok, dan sempit (Alodiatour, tanpa tahun). Dinas Pariwisata DIY (2020) menyebut cukup menanjak.",
+   "parkiran": "Ada parkiran (Dinas Pariwisata DIY, 2020), tarif mobil Rp5.000 (2023).",
+   "jalanKaki": "Sekitar 760 anak tangga turun menurut dua situs wisata, lalu gua sepanjang 1,5 km.",
+   "singkat": "Menanjak, berkelok, sempit",
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Goa Cerme (Travelspromo)",
+    "url": "https://travelspromo.com/htm-wisata/goa-cerme-bantul/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Eksplorasi Kapalasastra UGM di Gua Cerme (Good News From Indonesia)",
+    "url": "https://ceritakawan.goodnewsfromindonesia.id/kampus/kilau-dalam-kegelapan-eksplorasi-kapalasastra-ugm-di-gua-cerme",
+    "tahun": 2025
+   },
+   {
+    "judul": "Goa Cerme (Salsawisata)",
+    "url": "https://salsawisata.com/goa-cerme/",
+    "tahun": 2023
+   },
+   {
+    "judul": "Cerme Cave (Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/16054/cerme-cave-2/",
+    "tahun": 2020
+   },
+   {
+    "judul": "Goa Cerme (Alodiatour)",
+    "url": "https://alodiatour.com/goa-cerme/",
+    "tahun": null
+   },
+   {
+    "judul": "BMKG prediksi hujan lebat di Yogyakarta hingga 16 Desember (Metro TV News)",
+    "url": "https://www.metrotvnews.com/read/Ky6Cqm1r-bmkg-prediksi-hujan-lebat-di-yogyakarta-hingga-16-desember",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 21,
   "slug": "pinus-pengger",
   "pendek": "Pinus Pengger",
   "nama": "Hutan Pinus Pengger",
@@ -1688,7 +2306,221 @@
   ]
  },
  {
-  "urutan": 16,
+  "urutan": 22,
+  "slug": "gunung-ireng",
+  "pendek": "Gunung Ireng",
+  "nama": "Gunung Ireng",
+  "wilayah": "Gunungkidul",
+  "alamat": "Ngrancahan, Kalurahan Pengkok, Kapanewon Patuk, Gunungkidul",
+  "km": 31.8,
+  "menit": 35,
+  "retribusi": "Rp3–5 ribu",
+  "lat": -7.88186,
+  "lon": 110.48905,
+  "x": 239.1,
+  "y": 126.9,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.6,89.5 229.3,92.0 230.2,92.8 229.5,94.0 231.5,92.9 230.2,96.5 233.1,102.0 230.2,104.7 229.2,109.9 232.4,111.9 231.7,117.0 233.8,119.5 233.7,124.0 235.7,126.3 238.5,126.0 239.0,126.9",
+  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Gunung+Ireng%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gunung%20Ireng%20Gunungkidul",
+  "jenis": "Gunung dan bukit",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bukit batu yang dikenal untuk melihat matahari terbit dan kabut pagi. Dari puncaknya terlihat Pegunungan Sewu dan cekungan Wonosari. Jalan kaki dari parkiran ke puncak hanya sekitar lima menit (2025).",
+  "kelebihan": [
+   "Jalan kaki dari parkiran sekitar 5 menit",
+   "Matahari terbit dan terbenam bisa dilihat dari tempat yang sama",
+   "Tiket murah"
+  ],
+  "kekurangan": [
+   "Harus berangkat sangat pagi untuk matahari terbit",
+   "Batuannya licin saat hujan dan tidak ada pagar pengaman",
+   "Jalan ke lokasi kurang terang dan sebagian rusak menurut pengunjung"
+  ],
+  "aktivitas": [
+   "Melihat matahari terbit",
+   "Melihat matahari terbenam",
+   "Berkemah",
+   "Memotret"
+  ],
+  "fasilitas": [
+   "Parkiran",
+   "Toilet",
+   "Musala",
+   "Gazebo",
+   "Warung",
+   "Area berkemah"
+  ],
+  "tiket": "Rp3.000 per orang (Explore Jogja, Juli 2025). Salsawisata (2023) dan ulasan September 2024 menulis Rp5.000. Tarif 2026 tidak ditemukan.",
+  "parkir": "Mobil Rp5.000 (Juli 2025) atau Rp10.000 (Salsawisata, 2023).",
+  "jam": "Tercatat buka 24 jam setiap hari (Wanderlog, dilihat Desember 2026). Hipwee (2020) menulis dari subuh sampai magrib.",
+  "akses": "Dari Jalan Wonosari lewat Bukit Bintang, belok kanan setelah tugu selamat datang Gunungkidul ke Jalan Patuk-Pengkok. Sekitar 3,6 km kemudian ada Tugu Semar Pengkok, lalu belok kanan dan ikuti petunjuk (Harian Jogja, 2022).",
+  "kabar": "Masih dikunjungi menurut ulasan 14 Mei dan 31 Juli 2026. Tidak ditemukan berita tentang tempat ini pada Desember 2026, termasuk kabar penutupan.",
+  "keamanan": "Jalur ke puncak berbatu dan bisa licin saat hujan. Seorang pengunjung (April 2026) menulis tidak ada pagar pengaman, jadi jaga anak-anak dan jauhi tepi bukit.",
+  "tips": [
+   "Tiba sebelum pukul 05.00–05.30 untuk matahari terbit",
+   "Pakai sepatu yang tidak licin",
+   "Musim kemarau lebih cocok; saat musim hujan matahari terbit sering tertutup awan",
+   "Bawa senter karena jalannya kurang terang"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Mobil bisa sampai. Beberapa ratus meter terakhir berupa jalan cor yang agak sempit tetapi baik (Juli 2025). Ulasan pengunjung (Mei 2026) menyebut jalan setelah Jalan Wonosari kurang terang.",
+   "parkiran": "Parkiran cukup luas untuk mobil (Juli 2025).",
+   "jalanKaki": "Sekitar 5 menit dari parkiran ke puncak (Juli 2025).",
+   "singkat": "Jalan akhir agak sempit",
+   "saran": "Kalau berangkat subuh, jalan pelan karena jalannya gelap."
+  },
+  "foto": [
+   {
+    "file": "alam-gunung-ireng-1",
+    "judul": "Gunung Ireng yg Eksotis",
+    "pembuat": "Hari Catur Prasetyo",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gunung_Ireng_yg_Eksotis.jpg",
+    "lebar": 720,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Gunung Ireng (Explore Jogja)",
+    "url": "https://xplorejogja.com/gunung-ireng/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Gunung Ireng (Wanderlog, memuat ulasan pengunjung)",
+    "url": "https://wanderlog.com/place/details/2153008/gunung-ireng",
+    "tahun": 2026
+   },
+   {
+    "judul": "Cara ke Gunung Ireng (Harian Jogja)",
+    "url": "https://wisata.harianjogja.com/read/2022/03/27/504/1097933/cara-ke-gunung-ireng-lokasi-baru-sport-tourism-di-gunungkidul",
+    "tahun": 2022
+   },
+   {
+    "judul": "Gunung Ireng (Salsawisata)",
+    "url": "https://salsawisata.com/gunung-ireng/",
+    "tahun": 2023
+   },
+   {
+    "judul": "Gunung Ireng Jogja (Hipwee)",
+    "url": "https://www.hipwee.com/travel/gunung-ireng-jogja/",
+    "tahun": 2020
+   }
+  ]
+ },
+ {
+  "urutan": 23,
+  "slug": "bukit-panguk",
+  "pendek": "Bukit Panguk",
+  "nama": "Bukit Panguk Kediwung",
+  "wilayah": "Bantul",
+  "alamat": "Kediwung, Mangunan, Dlingo, Bantul",
+  "km": 32.8,
+  "menit": 40,
+  "retribusi": "± Rp10.000",
+  "lat": -7.95837,
+  "lon": 110.44076,
+  "x": 190.8,
+  "y": 203.4,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 107.0,73.0 108.0,74.0 108.0,77.1 108.8,78.3 116.4,80.8 124.3,81.3 124.5,125.9 122.6,145.9 122.8,158.6 132.0,165.9 132.3,167.4 139.1,168.3 139.7,170.2 143.9,169.9 145.8,168.6 149.3,170.5 153.9,171.0 156.2,172.8 158.4,171.7 161.1,172.1 167.3,175.9 169.3,175.2 171.6,176.7 175.0,176.1 184.2,177.2 186.9,182.3 185.8,183.8 186.8,185.8 185.5,193.6 186.9,194.0 188.8,202.2 189.9,202.4",
+  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Prof. Dr. Wirjono Prodjodikoro, Jalan Imogiri Barat, Jalan Barongan - Imogiri, Jalan Imogiri - Dlingo. Hindari Jalan Cinomati yang curam; pakai jalur Imogiri–Mangunan atau Jalan Wonosari–Patuk.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Bukit+Panguk+Kediwung%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bukit%20Panguk%20Kediwung%20Bantul",
+  "jenis": "Gunung dan bukit",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bukit di tepi lembah Sungai Oyo yang dibuka warga pada 2016. Orang datang sebelum matahari terbit untuk melihat kabut menutup lembah di bawah. Di tepi tebing ada anjungan kayu dengan bentuk perahu, delman, dan lainnya. Letaknya sekitar 2 km dari Kebun Buah Mangunan.",
+  "kelebihan": [
+   "Matahari terbit dan kabut lembah",
+   "Jalan kaki dari parkiran mudah",
+   "Lebih sepi daripada beberapa tempat lain di sekitarnya menurut ulasan 2023",
+   "Ada warung, toilet, dan musala"
+  ],
+  "kekurangan": [
+   "Harus berangkat sebelum subuh",
+   "Tempat berfoto bisa dikenai biaya lagi",
+   "Jalan ke lokasi disebut menantang",
+   "Ulasan 2025 menyebut tempatnya perlu perawatan"
+  ],
+  "aktivitas": [
+   "Melihat matahari terbit",
+   "Berfoto di anjungan",
+   "Berkemah"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Musala",
+   "Gazebo",
+   "Warung"
+  ],
+  "tiket": "Sekitar Rp11.000 per orang (Orami 2023); Rp10.000 menurut ulasan 2023. Beberapa anjungan dibayar terpisah, Rp3.000 per 3 menit pada 2020. Harga 2026 belum ditemukan.",
+  "parkir": "Mobil Rp5.000 (2023)",
+  "jam": "05.00-18.00 setiap hari (Orami 2023). Wanderlog menulis 24 jam.",
+  "akses": "Dari parkiran berjalan sebentar tanpa pendakian (ulasan 2019).",
+  "kabar": "Ulasan terbaru yang ditemukan bertanggal Juni 2025. Tidak ditemukan berita penutupan, tetapi juga tidak ada sumber yang memastikan tempat ini buka pada Desember 2026. JawaPos 17 Desember 2026: selama libur Nataru 2026/2027 wisatawan disarankan menghindari Jalan Cinomati yang curam dan memakai jalur Imogiri-Mangunan atau Jalan Wonosari-Patuk.",
+  "keamanan": "Sebagian anjungan tidak berpagar pengaman (Orami 2023). Jangan naik saat kayu basah, dan awasi anak-anak. Jalan gelap dan bisa berkabut sebelum matahari terbit. Pakai gigi rendah saat menanjak dan menurun. Pada Mei 2022 sebuah mikrobus tidak kuat menanjak di Sukorame, Mangunan, lalu mundur dan menabrak dua mobil.",
+  "tips": [
+   "Tiba sekitar pukul 05.00-05.30",
+   "Setelah pukul 07.00 kabut biasanya sudah hilang",
+   "Kalau malamnya hujan, matahari terbit sering tidak terlihat",
+   "Bawa jaket dan uang kecil"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalan ke lokasi beraspal dan berkelok (Visiting Jogja 2020), tetapi ulasan 2023 menyebutnya sangat menantang. Jalur Imogiri-Dlingo punya tanjakan dan turunan tajam serta panjang (iNews 2022). Jalan Cinomati curam dan disarankan dihindari (JawaPos 2026).",
+   "parkiran": "Luas menurut Orami 2023; ulasan 2021 menyebut permukaannya berbatu",
+   "jalanKaki": "Dekat dan mudah dari parkiran (2019)",
+   "singkat": "Jalan menanjak dan berkelok",
+   "saran": "Lewat Imogiri-Mangunan atau Wonosari-Patuk, jangan lewat Jalan Cinomati; pastikan rem dan lampu baik karena berangkat gelap"
+  },
+  "foto": [
+   {
+    "file": "alam-bukit-panguk-1",
+    "judul": "Bukit Panguk Kediwung",
+    "pembuat": "Jones Averino",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bukit_Panguk_Kediwung.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Bukit Panguk Kediwung (Orami)",
+    "url": "https://www.orami.co.id/magazine/bukit-panguk-kediwung",
+    "tahun": 2023
+   },
+   {
+    "judul": "An Incredible Charm of Panguk Kediwung Hill (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/wp-json/wp/v2/posts/17053",
+    "tahun": 2020
+   },
+   {
+    "judul": "Bukit Panguk Kediwung, ulasan pengunjung (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/134363/bukit-panguk-kediwung",
+    "tahun": 2025
+   },
+   {
+    "judul": "2 rute alternatif menuju Mangunan-Dlingo, hindari Cinomati (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2612170270/2-rute-alternatif-menuju-mangunan-dlingo-hindari-jalur-cinomati-saat-libur-nataru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tak kuat menanjak di Mangunan Dlingo, bus hantam 2 mobil (iNews)",
+    "url": "https://www.inews.id/regional/yogya/tak-kuat-menanjak-di-mangunan-dlingo-bus-hantam-2-mobil-di-belakangnya",
+    "tahun": 2022
+   }
+  ]
+ },
+ {
+  "urutan": 24,
   "slug": "kaliurang",
   "pendek": "Kaliurang",
   "nama": "Kawasan Wisata Kaliurang",
@@ -1812,7 +2644,7 @@
   ]
  },
  {
-  "urutan": 17,
+  "urutan": 25,
   "slug": "nglanggeran",
   "pendek": "Nglanggeran",
   "nama": "Gunung Api Purba dan Embung Nglanggeran",
@@ -1823,7 +2655,7 @@
   "retribusi": "Rp10.000",
   "lat": -7.84313,
   "lon": 110.53797,
-  "x": 288.0,
+  "x": 288,
   "y": 88.1,
   "jalur": "50.0,30.0 70.8,38.2 72.7,39.3 72.3,40.7 79.0,44.7 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 229.4,91.9 229.4,93.9 231.2,92.7 246.2,100.4 254.9,102.3 259.2,105.3 261.9,101.8 264.1,102.9 267.5,100.9 270.1,96.4 280.2,94.0 283.4,90.4 287.0,90.4 287.9,88.1",
   "rute": "Jalan utama yang dilalui: Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta.",
@@ -1929,7 +2761,221 @@
   ]
  },
  {
-  "urutan": 18,
+  "urutan": 26,
+  "slug": "plunyon-kalikuning",
+  "pendek": "Plunyon Kalikuning",
+  "nama": "Plunyon Kalikuning",
+  "wilayah": "Sleman",
+  "alamat": "Kedungsriti, Umbulharjo, Cangkringan, Sleman",
+  "km": 34.9,
+  "menit": 35,
+  "retribusi": "Rp12–15 ribu",
+  "lat": -7.60494,
+  "lon": 110.43512,
+  "x": 185.1,
+  "y": -150.1,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 94.2,-10.7 96.3,-11.1 115.8,-4.6 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.5,-130.6 177.0,-131.6 178.7,-130.1 183.6,-129.0 183.3,-133.3 185.5,-145.7 185.1,-150.1",
+  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang, Jalan Raya Merapi Golf.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Plunyon+Kalikuning%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Plunyon%20Kalikuning%20Sleman",
+  "jenis": "Air terjun dan sungai",
+  "tutup": null,
+  "peringatan": "Merapi Siaga. Cek info BPPTKG dulu, dan jauhi sungai saat hujan.",
+  "ramah": null,
+  "deskripsi": "Kawasan hutan pinus dan sungai di lereng selatan Merapi, dikelola Taman Nasional Gunung Merapi. Yang paling dikenal adalah Jembatan Plunyon, salah satu lokasi syuting film KKN di Desa Penari. Jalurnya sekitar 3 km dan bisa ditempuh 1-2 jam. Kawasan ini rusak oleh erupsi 2010, dan jembatannya diperbaiki pada 2018.",
+  "kelebihan": [
+   "Hutan, sungai, dan jembatan dalam satu jalur",
+   "Jalur jalan kaki tergolong ringan",
+   "Merapi terlihat saat cerah",
+   "Ada toilet, gazebo, dan warung"
+  ],
+  "kekurangan": [
+   "Tutup setiap Senin menurut Antara 2025",
+   "Jalan masuk hanya cukup untuk satu mobil",
+   "Jalur Watu Gebyok ditutup karena banjir (Juni 2026)",
+   "Ramai saat libur, sebagian fasilitas rusak (Juni 2026)"
+  ],
+  "aktivitas": [
+   "Berjalan menyusuri sungai",
+   "Berfoto di Jembatan Plunyon",
+   "Piknik",
+   "Berkemah"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Gazebo",
+   "Warung",
+   "Sewa sepeda",
+   "Area berkemah"
+  ],
+  "tiket": "Rp12.000 (Mojok, Juni 2026). Tarif hari libur kawasan taman nasional Rp15.000 per orang, wisatawan asing Rp150.000 (Maret 2026). Pada 2025 masih Rp5.000 hari biasa dan Rp7.500 akhir pekan, ditambah asuransi Rp2.000. Tarif libur Nataru 2026/2027 belum ditemukan.",
+  "parkir": "Bayar terpisah; tarif mobil belum pasti",
+  "jam": "08.00-16.00 (detik, Maret 2026). Sumber lain: 07.00-16.00 kecuali Senin (Antara 2025) dan loket 07.00-15.00 (Mojok, Juni 2026).",
+  "akses": "Dari area parkir berjalan ke loket, lalu ke jembatan. Jalurnya tanah, kerikil, dan bebatuan.",
+  "kabar": "Per 26 Desember 2026 Merapi masih Siaga (Level III). Pada 18-24 Desember tercatat 15 awan panas guguran, terjauh 2,5 km. Potensi bahaya: Sungai Boyong maksimal 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Kali Kuning tidak termasuk daftar itu, dan jaraknya sekitar 7 km dari puncak (dihitung dari koordinat). Pada Juli 2026 kepala taman nasional menyebut Plunyon berada di luar radius bahaya. Pembatasan Desember 2026 yang ditemukan hanya untuk Kalitalang; tidak ditemukan pengumuman penutupan Plunyon, tetapi juga tidak ada yang memastikan tempat ini buka.",
+  "keamanan": "Kali Kuning berhulu di Merapi. Segera naik dari sungai kalau hujan, langit di hulu gelap, atau air mulai keruh, karena banjir dan lahar bisa datang tiba-tiba. Jalur kerikil bisa licin, dan ada saluran air terbuka di dekat jembatan. Ikuti batas yang dipasang petugas.",
+  "tips": [
+   "Cek akun Instagram @btn_gn_merapi sebelum berangkat",
+   "Jangan datang hari Senin tanpa memastikan dulu",
+   "Datang pagi supaya lebih sepi dan Merapi lebih mungkin terlihat",
+   "Pakai alas kaki yang tidak licin"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Aspal baik dengan beberapa tanjakan cukup curam (GNFI 2025). Jalan masuk hanya cukup untuk satu mobil kecil, jadi mobil besar perlu lebih hati-hati (Antara 2025).",
+   "parkiran": "Cukup luas (2025)",
+   "jalanKaki": "Jalur keliling sekitar 3 km, 1-2 jam (2026)",
+   "singkat": "Jalan masuk sempit, ada tanjakan",
+   "saran": "Utamakan mobil kecil dan bergantian saat berpapasan"
+  },
+  "foto": [
+   {
+    "file": "alam-plunyon-kalikuning-1",
+    "judul": "Plunyon Kalikuning Bridge",
+    "pembuat": "Fandy Aprianto Rohman and Erlyndita Setyawardani",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Plunyon_Kalikuning_Bridge.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Plunyon Kalikuning, wisata alam di lereng Merapi (Antara)",
+    "url": "https://jogja.antaranews.com/berita/746669/plunyon-kalikuning-wisata-alam-di-lereng-merapi",
+    "tahun": 2025
+   },
+   {
+    "judul": "Wisatawan di Plunyon Kalikuning (Mojok)",
+    "url": "https://mojok.co/liputan/catatan/wisatawan-jamet-di-plunyon-kalikuning-jogja-bikin-risih/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Umbul Wadon Plunyon (Mojok)",
+    "url": "https://mojok.co/liputan/catatan/jasa-besar-umbul-wadon-plunyon-di-balik-kengeriannya/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Menemukan kedamaian di Plunyon Kalikuning (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/menemukan-kedamaian-di-plunyon-kalikuning",
+    "tahun": 2025
+   },
+   {
+    "judul": "Wisata Gunung Merapi tutup 21 Maret (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-8407566/wisata-gunung-merapi-tutup-21-maret",
+    "tahun": 2026
+   },
+   {
+    "judul": "BTNGM tegaskan pendakian belum dibuka (iNews via RCTI+)",
+    "url": "https://www.rctiplus.com/news/detail/berita-utama/5419932/viral-ajakan-naik-gunung-merapi--btngm-tegaskan-pendakian-belum-dibuka",
+    "tahun": 2026
+   },
+   {
+    "judul": "Awan panas Merapi meluncur 1,7 km, wisatawan Nataru diminta waspada (Sinar Harapan)",
+    "url": "https://www.sinarharapan.co/kesra/38518089502/awan-panas-merapi-meluncur-17-km-wisatawan-nataru-diminta-waspada",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 27,
+  "slug": "nawang-jagad",
+  "pendek": "Nawang Jagad",
+  "nama": "Nawang Jagad",
+  "wilayah": "Sleman",
+  "alamat": "Jalan Nawang Jagad, Kaliurang Barat, Hargobinangun, Pakem, Sleman",
+  "km": 35.1,
+  "menit": 35,
+  "retribusi": "± Rp10–15 ribu",
+  "lat": -7.59765,
+  "lon": 110.4234,
+  "x": 173.4,
+  "y": -157.4,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 94.2,-10.7 96.3,-11.1 115.8,-4.6 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.4,-127.8 175.6,-133.5 174.9,-134.8 175.9,-136.2 176.8,-143.9 176.2,-145.3 177.5,-146.3 177.3,-149.1 178.4,-150.1 177.1,-151.5 177.5,-154.2 176.4,-156.2 173.0,-155.8 172.9,-157.5",
+  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Nawang+Jagad%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Nawang%20Jagad%20Sleman",
+  "jenis": "Hutan dan kebun",
+  "tutup": null,
+  "peringatan": "Merapi Siaga. Cek info BPPTKG dulu, dan jangan masuk alur Kali Boyong.",
+  "ramah": null,
+  "deskripsi": "Tempat piknik dan berkemah di antara pepohonan Kaliurang, di sebelah Museum Ullen Sentalu. Namanya berarti memandang semesta. Ada hammock, bean bag, dan menara pandang untuk melihat Merapi saat cerah. Tempat ini dikelola kelompok warga setempat.",
+  "kelebihan": [
+   "Teduh dan sejuk",
+   "Jalan kaki dari parkiran pendek",
+   "Dekat Museum Ullen Sentalu",
+   "Alat berkemah bisa disewa"
+  ],
+  "kekurangan": [
+   "Perlu reservasi dan jumlah pengunjung dibatasi",
+   "Area piknik tutup hari Senin menurut sumber 2023",
+   "Harga berbeda antarsumber",
+   "Belum ada sumber 2026 yang memastikan masih buka"
+  ],
+  "aktivitas": [
+   "Piknik dan bersantai di hammock",
+   "Berkemah",
+   "Melihat Merapi dari menara pandang",
+   "Naik jeep, ATV, atau motor trail"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Tempat ibadah",
+   "Menara pandang",
+   "Hammock dan bean bag",
+   "Sewa tenda",
+   "Makanan dan minuman"
+  ],
+  "tiket": "Berbeda antarsumber: Rp10.000 untuk area piknik (2023), Rp15.000 termasuk parkir dan minuman (GNFI, Desember 2024), atau seikhlasnya (Telkomsel, Januari 2025). Berkemah mulai Rp20.000 per orang per malam (2025); Rp25.000-35.000 (2023).",
+  "parkir": "Sudah termasuk tiket Rp15.000 (2024); tarif sekarang belum pasti",
+  "jam": "Area piknik Selasa-Minggu 08.00-16.00, Senin tutup. Berkemah masuk pukul 14.00, keluar pukul 12.00 (JatimTimes 2023).",
+  "akses": "Dari parkiran berjalan sedikit menanjak ke pos tiket (2025). Titik di peta ini perkiraan, diambil dari Museum Ullen Sentalu di sebelahnya.",
+  "kabar": "Tidak ditemukan berita 2026 tentang tempat ini, baik buka maupun tutup. Hubungi pengelola dulu. Per 26 Desember 2026 Merapi masih Siaga (Level III). Pada 18-24 Desember tercatat 15 awan panas guguran, terjauh 2,5 km. Potensi bahaya: Sungai Boyong maksimal 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Tempat ini berjarak sekitar 6,8 km dari puncak (dihitung dari koordinat perkiraan).",
+  "keamanan": "Tempat ini berada di lereng Merapi yang berstatus Siaga. Ikuti arahan petugas dan jangan turun ke alur Sungai Boyong. Saat hujan, jalan licin dan ada risiko lahar di sungai yang berhulu di Merapi. Hindari berteduh di bawah pohon tinggi saat angin kencang.",
+  "tips": [
+   "Pesan lewat Instagram pengelola paling lambat H-3 (2025)",
+   "Tanyakan apakah masih buka dan berapa tiketnya",
+   "Datang pagi supaya Merapi lebih mungkin terlihat",
+   "Gabungkan dengan Ullen Sentalu atau Kaliurang"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Tidak jauh dari jalan provinsi di kawasan Kaliurang (Telkomsel 2025). Kondisi jalan masuknya tidak dirinci.",
+   "parkiran": "Luas dan dekat area berkemah (2025)",
+   "jalanKaki": "Sedikit menanjak dari parkiran ke pos tiket",
+   "singkat": "Parkir luas, jalan kaki pendek",
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Mengulas Nawang Jagad (Telkomsel Jelajah)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/mengulas-nawang-jagad-wisata-alam-indah-di-jogjakarta",
+    "tahun": 2025
+   },
+   {
+    "judul": "Spot syahdu di Kaliurang (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/2024/12/18/rekomendasi-spot-syahdu-di-kaliurang-yogyakarta-cocok-untuk-me-time",
+    "tahun": 2024
+   },
+   {
+    "judul": "Tarif camping di Nawang Jagad (JatimTimes)",
+    "url": "https://jatimtimes.com/baca/287325/20230420/211100/privacy",
+    "tahun": 2023
+   },
+   {
+    "judul": "Awan panas Merapi meluncur 1,7 km, wisatawan Nataru diminta waspada (Sinar Harapan)",
+    "url": "https://www.sinarharapan.co/kesra/38518089502/awan-panas-merapi-meluncur-17-km-wisatawan-nataru-diminta-waspada",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 28,
   "slug": "gumuk-pasir",
   "pendek": "Gumuk Pasir",
   "nama": "Gumuk Pasir Parangkusumo",
@@ -2045,7 +3091,125 @@
   ]
  },
  {
-  "urutan": 19,
+  "urutan": 29,
+  "slug": "puncak-becici",
+  "pendek": "Puncak Becici",
+  "nama": "Puncak Becici (Hutan Pinus Becici)",
+  "wilayah": "Bantul",
+  "alamat": "Gunung Cilik RT 07/RW 02, Muntuk, Dlingo, Bantul",
+  "km": 35.8,
+  "menit": 35,
+  "retribusi": "Rp2–5 ribu",
+  "lat": -7.90216,
+  "lon": 110.43783,
+  "x": 187.8,
+  "y": 147.2,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.4,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.4,91.9 230.2,92.8 229.5,94.0 231.5,92.9 230.6,95.2 227.3,94.8 223.5,99.8 222.7,106.3 220.5,106.9 218.1,110.9 211.7,112.9 210.7,115.3 207.2,118.6 204.8,123.8 202.8,125.3 202.0,130.2 200.5,132.4 200.3,136.1 195.5,137.4 193.9,142.2 191.5,142.9 190.0,145.8 187.6,147.3",
+  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta, Jalan Sindangsari, Jalan Raya Becici. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026. Hindari Jalan Cinomati yang curam.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Puncak+Becici+(Hutan+Pinus+Becici)%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Puncak%20Becici%20(Hutan%20Pinus%20Becici)%20Bantul",
+  "jenis": "Hutan dan kebun",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Puncak Becici adalah hutan pinus di perbukitan Dlingo dengan gardu pandang menghadap Jogja. Banyak orang datang sore untuk melihat matahari terbenam, lalu lampu kota pada malam hari. Barack Obama pernah berkunjung ke sini. Menurut cerita setempat, nama Becici berasal dari kata ambeg dan suci, terkait putra pendiri Desa Muntuk yang bertapa di bukit ini.",
+  "kelebihan": [
+   "Pemandangan matahari terbenam dan lampu kota",
+   "Tiket murah",
+   "Tempat parkirnya bisa untuk mobil dan bus",
+   "Ada gazebo, musala, dan toilet"
+  ],
+  "kekurangan": [
+   "Dari parkiran masih berjalan di jalan setapak",
+   "Jalan ke Dlingo menanjak",
+   "Harga dan jam buka berbeda antarsumber"
+  ],
+  "aktivitas": [
+   "Melihat matahari terbenam dari gardu pandang",
+   "Berjalan di hutan pinus",
+   "Berkemah",
+   "Flying fox",
+   "Keliling dengan jeep"
+  ],
+  "fasilitas": [
+   "Parkir mobil dan bus",
+   "Toilet",
+   "Musala",
+   "Gazebo",
+   "Gardu pandang",
+   "Warung",
+   "Sewa tenda"
+  ],
+  "tiket": "Rp2.000-5.000 per orang (Telkomsel 2025). Sumber lain: Rp2.500 (Orami 2024) dan Rp3.000 (detik 2023). Berkemah Rp5.000 dan flying fox Rp20.000 (2025). Jeep Rp250.000-500.000 (2024). Harga akhir 2026 belum ditemukan.",
+  "parkir": "Mobil Rp5.000-10.000 (2025); Rp5.000 (2023 dan 2024)",
+  "jam": "07.30-22.00 setiap hari (detik 2023). Orami 2024 menulis 07.00-22.00.",
+  "akses": "Dari parkiran berjalan di jalan setapak ke dalam hutan pinus (2024).",
+  "kabar": "JawaPos 17 Desember 2026: selama libur Nataru 2026/2027 wisatawan disarankan menghindari Jalan Cinomati yang curam dan memakai jalur Imogiri-Mangunan atau Jalan Wonosari-Patuk. Tidak ditemukan berita penutupan Puncak Becici pada 2026, tetapi juga tidak ada sumber yang memastikan jam buka saat libur Nataru.",
+  "keamanan": "Hati-hati di tepi gardu pandang dan di jalan setapak yang naik turun. Pakai gigi rendah saat menanjak dan menurun. Pada Mei 2022 sebuah mikrobus tidak kuat menanjak di Sukorame, Mangunan, lalu mundur dan menabrak dua mobil.",
+  "tips": [
+   "Datang sore untuk matahari terbenam",
+   "Bawa jaket dan sepatu yang nyaman",
+   "Hindari Jalan Cinomati walaupun disarankan aplikasi peta"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalan ke lokasi sudah bagus (Orami 2024) dan cocok untuk kendaraan kecil (Telkomsel 2025), tetapi kawasan Dlingo menanjak. Jalan Cinomati curam dan disarankan dihindari (JawaPos 2026).",
+   "parkiran": "Ada, juga untuk elf dan bus (2023)",
+   "jalanKaki": "Jalan setapak dari parkiran, jaraknya tidak disebut sumber",
+   "singkat": "Jalan bagus, kawasan menanjak",
+   "saran": "Lewat Imogiri-Mangunan atau Wonosari-Patuk, jangan lewat Jalan Cinomati"
+  },
+  "foto": [
+   {
+    "file": "alam-puncak-becici-1",
+    "judul": "Puncak Becici Jogjakarta",
+    "pembuat": "WMWis",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puncak_Becici_Jogjakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   },
+   {
+    "file": "alam-puncak-becici-2",
+    "judul": "Puncak Pinus Becici",
+    "pembuat": "Fandy Aprianto Rohman",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puncak_Pinus_Becici.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Puncak Becici Jogja (Telkomsel Jelajah)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/puncak-becici-jogja-rahasia-alam-yang-wajib-kamu-kunjungi",
+    "tahun": 2025
+   },
+   {
+    "judul": "Puncak Pinus Becici (Orami)",
+    "url": "https://www.orami.co.id/magazine/puncak-pinus-becici",
+    "tahun": 2024
+   },
+   {
+    "judul": "7 hutan pinus Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7079190/7-hutan-pinus-jogja-pesona-wisata-alam-yang-wajib-dikunjungi",
+    "tahun": 2023
+   },
+   {
+    "judul": "2 rute alternatif menuju Mangunan-Dlingo, hindari Cinomati (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2612170270/2-rute-alternatif-menuju-mangunan-dlingo-hindari-jalur-cinomati-saat-libur-nataru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tak kuat menanjak di Mangunan Dlingo, bus hantam 2 mobil (iNews)",
+    "url": "https://www.inews.id/regional/yogya/tak-kuat-menanjak-di-mangunan-dlingo-bus-hantam-2-mobil-di-belakangnya",
+    "tahun": 2022
+   }
+  ]
+ },
+ {
+  "urutan": 30,
   "slug": "kaliadem",
   "pendek": "Kaliadem",
   "nama": "Lava Tour Merapi dan Bunker Kaliadem",
@@ -2170,7 +3334,136 @@
   ]
  },
  {
-  "urutan": 20,
+  "urutan": 31,
+  "slug": "paralayang-watugupit",
+  "pendek": "Paralayang Watugupit",
+  "nama": "Bukit Paralayang Watugupit",
+  "wilayah": "Gunungkidul",
+  "alamat": "Kalurahan Giricahyo, Kapanewon Purwosari, Gunungkidul (di atas Pantai Parangtritis)",
+  "km": 38.4,
+  "menit": 40,
+  "retribusi": "Rp5–10 ribu",
+  "lat": -8.02652,
+  "lon": 110.34641,
+  "x": 96.4,
+  "y": 271.5,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 78.0,47.2 77.8,49.7 78.2,67.1 80.4,67.6 84.9,70.6 104.2,72.7 103.1,79.7 100.8,83.6 96.8,86.8 93.0,94.5 90.3,106.3 83.7,124.6 97.1,128.1 96.3,132.7 97.4,134.9 94.6,152.8 102.1,154.8 100.5,172.6 79.8,190.6 70.5,209.8 65.4,233.2 65.2,245.2 70.7,258.9 73.0,261.9 75.6,263.0 78.2,266.2 81.5,267.4 87.0,267.9 88.5,265.4 89.8,267.4 93.0,267.0 96.4,271.5",
+  "rute": "Jalan utama yang dilalui: Jalan Sunan Kudus, Jalan Brawijaya, Jalan Bantul, Jalan Tentara Pelajar, Jalan Parangtritis. Rute ini naik lewat tanjakan Paralayang yang curam. Tanyakan jalur yang boleh dipakai selama Nataru.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Bukit+Paralayang+Watugupit%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bukit%20Paralayang%20Watugupit%20Gunungkidul",
+  "jenis": "Gunung dan bukit",
+  "tutup": null,
+  "peringatan": "Tanjakan menuju ke sini curam. Pastikan rem dan mesin baik.",
+  "ramah": null,
+  "deskripsi": "Bukit di sebelah timur Pantai Parangtritis yang dipakai sebagai tempat lepas landas paralayang. Kebanyakan orang datang sore hari untuk melihat matahari terbenam dan garis pantai dari atas. Terbang paralayang dilakukan bersama instruktur dan bergantung pada angin.",
+  "kelebihan": [
+   "Pemandangan garis pantai Parangtritis dari atas",
+   "Bagus untuk matahari terbenam",
+   "Ada warung dan tempat duduk"
+  ],
+  "kekurangan": [
+   "Jalan naik dan turun curam",
+   "Banyak anak tangga yang sempit",
+   "Tepi tebing tidak berpagar"
+  ],
+  "aktivitas": [
+   "Melihat matahari terbenam",
+   "Memotret",
+   "Terbang paralayang bersama instruktur"
+  ],
+  "fasilitas": [
+   "Parkiran",
+   "Toilet",
+   "Musala",
+   "Warung",
+   "Tempat duduk"
+  ],
+  "tiket": "Rp5.000 per orang (Travelspromo, Juni 2026) atau Rp10.000 (Catperku, September 2026). Kalau lewat pintu masuk Parangtritis, ada retribusi pantai Rp15.000 per orang (2026). Terbang paralayang sekitar Rp350.000–500.000 (2026).",
+  "parkir": "Mobil Rp10.000, motor Rp5.000 (Koran Jakarta, 2024).",
+  "jam": "Berbeda antarsumber: 08.00–20.00 (Juni 2026) atau 09.00–19.00 (September 2026).",
+  "akses": "Menuju Parangtritis dulu, lalu ambil jalan naik ke timur ke arah Panggang. Letaknya sekitar 2–3 km dari Pantai Parangtritis.",
+  "kabar": "Panduan wisata yang terbit atau diperbarui pada Juni dan September 2026 masih memuat tempat ini. Tidak ditemukan kabar penutupan atau longsor di jalurnya pada Desember 2026. Menurut Travelspromo (Juni 2026), musim terbangnya Desember sampai awal April.",
+  "keamanan": "Tangga ke puncak lebarnya kurang dari 1,5 meter dengan jurang di satu sisi (2024), dan tepi tebing tidak berpagar (Juni 2026). Awasi anak-anak. Untuk paralayang, terbang hanya dengan instruktur dan jangan memaksa saat angin kencang atau hujan.",
+  "tips": [
+   "Datang sore sebelum matahari terbenam",
+   "Pakai gigi rendah saat turun",
+   "Bawa jaket karena anginnya kencang",
+   "Tanyakan jadwal terbang dulu kalau ingin paralayang"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalannya mulus (Juni 2026), tetapi tanjakan dan turunannya curam. Cukup untuk dua mobil berpapasan, kecuali di tikungan sempit (2024).",
+   "parkiran": "Parkir mobil di halaman warung (2024).",
+   "jalanKaki": "Naik ratusan anak tangga yang curam dari parkiran (2024 dan 2026).",
+   "singkat": "Tanjakan curam, lalu tangga",
+   "saran": "Pastikan rem dan mesin baik. Beri jalan kendaraan lain di tikungan sempit."
+  },
+  "foto": [
+   {
+    "file": "alam-paralayang-watugupit-1",
+    "judul": "Paralayang Watugupit, 2022-01-03",
+    "pembuat": "Dede2008",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Paralayang_Watugupit,_2022-01-03.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "alam-paralayang-watugupit-2",
+    "judul": "Bukit Paralayang - Pantai Parangtritits",
+    "pembuat": "Jones Averino",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bukit_Paralayang_-_Pantai_Parangtritits.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Bukit Paralayang Watugupit (Travelspromo)",
+    "url": "https://travelspromo.com/htm-wisata/bukit-paralayang-watugupit/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Panduan Lengkap Wisata Bukit Paralayang Watugupit (Catperku)",
+    "url": "https://catperku.com/bukit-watugupit-wisata-paralayang-parangtritis/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bukit Paralayang Watugupit, Tempat Ngabuburit (Koran Jakarta)",
+    "url": "https://koran-jakarta.com/2024-03-23/bukit-paralayang-watugupit-tempat-ngabuburit-di-pesisir-selatan-yogyakarta",
+    "tahun": 2024
+   },
+   {
+    "judul": "Bukit Paralayang Watugupit (Harga Tiket Jadwal)",
+    "url": "https://hargatiketjadwal.com/paralayang-jogja/",
+    "tahun": null
+   },
+   {
+    "judul": "Perbup Bantul Nomor 48 Tahun 2026 tentang Perubahan Tarif Retribusi",
+    "url": "https://peraturan.bpk.go.id/Download/417734/Perbup%20Bantul%20Nomor%2048%20Tahun%202026.pdf",
+    "tahun": 2026
+   },
+   {
+    "judul": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tahun": 2026
+   },
+   {
+    "judul": "Dua Tanjakan Ekstrem di Gunungkidul Jadi Sorotan Jelang Nataru (Kompas)",
+    "url": "https://regional.kompas.com/read/2025/12/11/191000078/dua-tanjakan-ekstrem-di-gunungkidul-jadi-sorotan-jelang-nataru-jalur",
+    "tahun": 2025
+   },
+   {
+    "judul": "Libur Nataru, Wisatawan Diminta Hindari Kawasan Bundelan-Tanjakan ke Obelix (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-8254763/libur-nataru-wisatawan-diminta-hindari-kawasan-bundelan-tanjakan-ke-obelix",
+    "tahun": 2025
+   }
+  ]
+ },
+ {
+  "urutan": 32,
   "slug": "klangon",
   "pendek": "Klangon",
   "nama": "Bukit Klangon (Wisata Alam Bukit Glagaharjo)",
@@ -2297,7 +3590,127 @@
   ]
  },
  {
-  "urutan": 21,
+  "urutan": 33,
+  "slug": "kali-talang",
+  "pendek": "Kali Talang",
+  "nama": "Kali Talang (Kalitalang)",
+  "wilayah": "Klaten",
+  "alamat": "Jalan Kalitalang Km 3, Balerante, Kemalang, Klaten",
+  "km": 42,
+  "menit": 55,
+  "retribusi": "Rp5–15 ribu",
+  "lat": -7.58244,
+  "lon": 110.46129,
+  "x": 211.3,
+  "y": -172.6,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.6,44.9 81.6,22.2 90.7,-5.2 94.2,-10.7 96.3,-11.1 115.8,-4.6 128.7,-3.0 133.6,-0.5 168.5,-60.4 169.5,-72.3 167.4,-76.7 167.7,-87.5 168.9,-87.8 173.8,-99.6 172.9,-100.6 175.8,-117.0 174.5,-130.6 177.0,-131.6 178.7,-130.1 183.6,-129.0 183.3,-133.3 185.9,-147.5 190.1,-147.3 195.6,-152.7 201.5,-151.4 202.7,-148.8 202.7,-145.4 204.5,-145.0 207.0,-147.6 210.3,-146.4 210.8,-154.7 212.5,-154.8 212.1,-156.9 214.1,-157.3 212.2,-164.6 213.0,-165.1 212.8,-168.9 211.3,-172.6",
+  "rute": "Jalan utama yang dilalui: Jalan Siliwangi, Jalan Padjajaran, Jalan Kaliurang, Jalan Raya Merapi Golf.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Kali+Talang+(Kalitalang)%2C+Klaten",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kali%20Talang%20(Kalitalang)%20Klaten",
+  "jenis": "Gunung dan bukit",
+  "tutup": null,
+  "peringatan": "Merapi Siaga. Pengunjung hanya boleh sampai Pos III.",
+  "ramah": null,
+  "deskripsi": "Tempat melihat Merapi dari dekat di Desa Balerante, di dalam kawasan Taman Nasional Gunung Merapi. Ketinggiannya sekitar 1.120 mdpl. Ada padang rumput, gardu pandang, dan jalur jalan kaki dengan beberapa pos. Wisata ini dirintis pemuda desa pada 2016.",
+  "kelebihan": [
+   "Merapi terlihat dekat saat cerah",
+   "Dari parkiran hanya sekitar 5 menit jalan kaki",
+   "Ada padang rumput dan gardu pandang"
+  ],
+  "kekurangan": [
+   "Jalur dibatasi sampai Pos III",
+   "Merapi sering tertutup kabut",
+   "Fasilitas sederhana",
+   "Bisa ditutup mendadak kalau aktivitas Merapi naik"
+  ],
+  "aktivitas": [
+   "Melihat Merapi",
+   "Berjalan kaki sampai Pos III",
+   "Berfoto",
+   "Bersepeda downhill"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Warung",
+   "Toilet sederhana",
+   "Gardu pandang"
+  ],
+  "tiket": "Rp5.000 per orang (Orami 2024). Tarif hari libur kawasan taman nasional Rp15.000, wisatawan asing Rp150.000 (Maret 2026). Tarif libur Nataru 2026/2027 belum ditemukan.",
+  "parkir": "Mobil Rp5.000 (2024)",
+  "jam": "06.30-16.00 (detik, Maret 2026). Orami 2024 menulis 07.00-17.00.",
+  "akses": "Dari parkiran sekitar 5 menit jalan kaki (2024).",
+  "kabar": "Tetap buka per 21 Desember 2026 menurut pengelola. Taman nasional lalu membatasi kunjungan sampai Pos III (23 dan 26 Desember 2026). BPBD Klaten menyebut Pos IV hanya sekitar 3,2 km dari puncak. Per 26 Desember 2026 Merapi masih Siaga (Level III). Pada 18-24 Desember tercatat 15 awan panas guguran, terjauh 2,5 km. Potensi bahaya: Sungai Boyong maksimal 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Titik wisatanya sekitar 5 km dari puncak (dihitung dari koordinat). Guguran pada Desember mengarah ke barat daya, bukan ke sisi Klaten.",
+  "keamanan": "Jangan melewati Pos III dan ikuti arahan petugas. Kalau terdengar gemuruh besar atau turun hujan abu, segera kembali ke mobil dan turun. Jauhi alur Sungai Woro dan Gendol, terutama saat hujan, karena ada risiko awan panas dan lahar.",
+  "tips": [
+   "Cek akun Instagram @btn_gn_merapi pada hari berangkat",
+   "Datang pagi supaya Merapi lebih mungkin terlihat",
+   "Bawa masker dan jaket",
+   "Tanyakan izin berkemah dulu karena ada pembatasan"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalan ke lokasi cukup memadai dan sudah diperkeras (Orami 2024). Jalan masuk terakhir lebih sempit (Rumah123, tahun tidak disebut).",
+   "parkiran": "Ada, dengan warung di sekitarnya",
+   "jalanKaki": "Sekitar 5 menit dari parkiran (2024)",
+   "singkat": "Jalan masuk menyempit",
+   "saran": "Parkir menghadap arah pulang supaya mudah turun kalau ada peringatan"
+  },
+  "foto": [
+   {
+    "file": "alam-kali-talang-1",
+    "judul": "Kalitalang",
+    "pembuat": "Ake Widyastomo Putro",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kalitalang.jpg",
+    "lebar": 720,
+    "tinggi": 1280
+   },
+   {
+    "file": "alam-kali-talang-2",
+    "judul": "Kali Talang, Jogja",
+    "pembuat": "Novi Purwanti 1",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kali_Talang,_Jogja.jpg",
+    "lebar": 723,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Kalitalang dibatasi hingga Pos III (Metro TV News)",
+    "url": "https://www.metrotvnews.com/read/b3JC9rvw-aktivitas-gunung-merapi-meningkat-wisata-kalitalang-dibatasi-hingga-pos-iii",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tracking di Kalitalang Klaten sampai pos 3 (detikJateng)",
+    "url": "https://www.detik.com/jateng/berita/d-8808182/aktivitas-merapi-naik-tracking-di-kalitalang-klaten-sampai-pos-3",
+    "tahun": 2026
+   },
+   {
+    "judul": "Awan panas Merapi meluncur 1,7 km, wisatawan Nataru diminta waspada (Sinar Harapan)",
+    "url": "https://www.sinarharapan.co/kesra/38518089502/awan-panas-merapi-meluncur-17-km-wisatawan-nataru-diminta-waspada",
+    "tahun": 2026
+   },
+   {
+    "judul": "Wisata Gunung Merapi tutup 21 Maret (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-8407566/wisata-gunung-merapi-tutup-21-maret",
+    "tahun": 2026
+   },
+   {
+    "judul": "Wisata Kali Talang Klaten (Orami)",
+    "url": "https://www.orami.co.id/magazine/kali-talang",
+    "tahun": 2024
+   },
+   {
+    "judul": "Kalitalang (Rumah123)",
+    "url": "https://www.rumah123.com/explore/kab-klaten/kalitalang/",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "urutan": 34,
   "slug": "ketep-pass",
   "pendek": "Ketep Pass",
   "nama": "Ketep Pass",
@@ -2418,7 +3831,7 @@
   ]
  },
  {
-  "urutan": 22,
+  "urutan": 35,
   "slug": "punthuk-setumbu",
   "pendek": "Punthuk Setumbu",
   "nama": "Punthuk Setumbu",
@@ -2529,7 +3942,7 @@
   ]
  },
  {
-  "urutan": 23,
+  "urutan": 36,
   "slug": "goa-pindul",
   "pendek": "Goa Pindul",
   "nama": "Goa Pindul",
@@ -2647,7 +4060,7 @@
   ]
  },
  {
-  "urutan": 24,
+  "urutan": 37,
   "slug": "sri-gethuk",
   "pendek": "Sri Gethuk",
   "nama": "Air Terjun Sri Gethuk",
@@ -2760,7 +4173,221 @@
   ]
  },
  {
-  "urutan": 25,
+  "urutan": 38,
+  "slug": "embung-batara-sriten",
+  "pendek": "Embung Batara Sriten",
+  "nama": "Embung Batara Sriten",
+  "wilayah": "Gunungkidul",
+  "alamat": "Padukuhan Sriten, Kalurahan Pilangrejo, Kapanewon Nglipar, Gunungkidul",
+  "km": 55.6,
+  "menit": 60,
+  "retribusi": "± Rp5.000",
+  "lat": -7.83266,
+  "lon": 110.63227,
+  "x": 382.3,
+  "y": 77.7,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.4,91.9 230.2,92.8 229.4,94.0 231.2,92.7 236.1,95.9 246.2,100.4 249.9,101.0 257.8,107.0 259.0,110.1 260.9,111.2 261.6,109.3 264.8,109.2 269.2,114.4 271.0,113.8 273.1,114.3 273.5,115.6 275.1,115.9 282.4,122.3 284.1,121.1 292.9,123.1 298.3,123.4 302.8,120.3 305.7,120.0 317.4,126.3 318.5,129.0 324.0,131.7 325.2,128.2 327.5,127.3 330.3,128.9 334.6,129.7 339.6,129.9 346.6,128.4 351.1,131.5 354.2,131.8 355.9,133.0 361.9,132.3 361.9,129.3 366.5,124.2 369.8,122.5 369.8,119.6 373.4,112.4 375.6,110.4 379.8,110.6 382.8,108.4 385.8,108.6 388.8,107.1 389.8,105.0 389.3,99.5 393.7,93.8 394.2,91.5 393.4,90.3 395.2,87.3 392.6,82.6 393.6,79.8 386.2,79.6 384.1,80.9 382.4,80.4 378.8,81.3 381.0,79.1 381.0,77.7 382.3,77.6",
+  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta, Jalan Sambipitu - Nglipar - Wonosari, Jalan Nglipar - Wonosari, Jalan Nglipar - Ngawen. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Embung+Batara+Sriten%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Embung%20Batara%20Sriten%20Gunungkidul",
+  "jenis": "Danau dan waduk",
+  "tutup": null,
+  "peringatan": "Jalan curam dengan tikungan tajam. Pastikan rem baik.",
+  "ramah": null,
+  "deskripsi": "Embung atau kolam tampungan air buatan di perbukitan utara Gunungkidul. Dibangun pada 2014 untuk mengairi kebun buah warga. Ketinggiannya sekitar 859–900 meter menurut sumber yang berbeda. Dari sini terlihat Gunung Lawu di timur serta Merapi dan Merbabu di utara.",
+  "kelebihan": [
+   "Pemandangan luas ke beberapa gunung",
+   "Matahari terbit dan terbenam terlihat tanpa halangan",
+   "Parkiran dekat dengan embung"
+  ],
+  "kekurangan": [
+   "Jalan sempit, curam, dan bertikungan tajam",
+   "Sering berkabut",
+   "Termasuk tempat yang dinilai sepi oleh Pemkab (Oktober 2026)"
+  ],
+  "aktivitas": [
+   "Melihat matahari terbit dan terbenam",
+   "Berjalan di sekitar embung",
+   "Memotret",
+   "Berkemah (tanyakan dulu ke pengelola)"
+  ],
+  "fasilitas": [
+   "Toilet",
+   "Musala",
+   "Gazebo",
+   "Pendapa",
+   "Warung",
+   "Parkiran"
+  ],
+  "tiket": "Rp5.000 per orang (Orami, Agustus 2022). Tarif 2026 tidak ditemukan.",
+  "parkir": "Mobil Rp5.000, motor Rp2.000 (2022).",
+  "jam": "Setiap hari 04.30–18.00 (Orami, 2022). Airial menulis 05.00–18.00. Sebuah artikel lama Hipwee menulis tutup setiap Jumat, jadi pastikan dulu.",
+  "akses": "Lewat Jalan Wonosari ke Patuk dan pertigaan Sambipitu, belok kiri ke Nglipar, lalu Jalan Nglipar-Ngawen sampai Kedungpoh. Dari pertigaan dekat kantor Kalurahan Pilangrejo, ikuti petunjuk arah (2022).",
+  "kabar": "22 Oktober 2026: Bupati Gunungkidul meminta evaluasi tempat wisata yang sepi, dan embung ini diarahkan untuk berkemah serta kegiatan luar ruang. Itu masih rencana. Tidak ditemukan kabar penutupan, tetapi kondisi warung dan petugasnya saat ini belum jelas.",
+  "keamanan": "Pada 8 Oktober 2025 seorang pengendara motor meninggal di tikungan Ngangkruk, jalur turunan embung, setelah remnya diduga blong. Pakai gigi rendah saat turun dan pastikan rem baik. Hindari datang saat hujan atau kabut tebal.",
+  "tips": [
+   "Periksa rem dan isi bahan bakar sebelum naik",
+   "Datang saat cuaca cerah karena sering berkabut",
+   "Bawa jaket",
+   "Bawa bekal karena belum pasti ada warung yang buka"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Sempit dan curam, campuran aspal, cor, dan batu (2022). Artikel Juni 2026 menyebut jalurnya sudah dicor, tetapi kondisi terbarunya tidak dirinci.",
+   "parkiran": "Ada parkiran di dekat embung (OpenStreetMap), dengan tarif mobil tersendiri (2022).",
+   "jalanKaki": "Sekitar 100 m garis lurus dari parkiran ke embung (OpenStreetMap), ada tangga.",
+   "singkat": "Tanjakan curam, sempit",
+   "saran": "Hanya kalau rem dan mesin prima serta sopir terbiasa di tanjakan. Hindari saat hujan."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Gunungkidul Evaluasi Wisata Sepi, Embung Sriten Disiapkan untuk Camping (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/r-1275973/gunungkidul-evaluasi-wisata-sepi-embung-sriten-disiapkan-untuk-camping",
+    "tahun": 2026
+   },
+   {
+    "judul": "Embung Sriten: Pesona di Puncak Tertinggi Gunungkidul (Ruang.id)",
+    "url": "https://www.ruang.id/embung-sriten-pesona-puncak-tertinggi-di-gunungkidul/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Jalur Curam Embung Sriten Telan Korban (Kabar Jawa)",
+    "url": "https://kabarjawa.com/warta/kabar-diy/jalur-curam-embung-sriten-telan-korban-petani-kehilangan-nyawa-jatuh-ke-jurang-20-meter-akibat-rem-blong",
+    "tahun": 2025
+   },
+   {
+    "judul": "Embung Batara Sriten (Orami)",
+    "url": "https://www.orami.co.id/magazine/embung-batara-sriten",
+    "tahun": 2022
+   },
+   {
+    "judul": "Embung Batara Sriten (Airial)",
+    "url": "https://airial.travel/attractions/indonesia/embung-batara-sriten-0DPvTlDa",
+    "tahun": null
+   },
+   {
+    "judul": "5 Waduk di Jogja yang Jadi Tempat Wisata (Hipwee)",
+    "url": "https://www.hipwee.com/travel/selain-pantai-ini-5-rekomendasi-waduk-dan-embung-di-yogyakarta-yang-nggak-kalah-segar-dengan-pemandangan-alam-yang-indah/",
+    "tahun": null
+   },
+   {
+    "judul": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "urutan": 39,
+  "slug": "goa-ngingrong",
+  "pendek": "Goa Ngingrong",
+  "nama": "Goa Ngingrong (Lembah Karst Mulo)",
+  "wilayah": "Gunungkidul",
+  "alamat": "Jalan Baron Km 6, simpang tiga Mulo, Kalurahan Mulo, Kapanewon Wonosari, Gunungkidul",
+  "km": 55.6,
+  "menit": 50,
+  "retribusi": "± Rp3.000",
+  "lat": -8.02784,
+  "lon": 110.59051,
+  "x": 340.5,
+  "y": 272.8,
+  "jalur": "50.0,30.0 49.3,29.0 70.7,38.1 72.7,39.3 72.3,40.7 79.2,44.8 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 231.7,82.4 234.5,82.8 236.2,80.9 235.7,83.8 233.1,84.9 232.1,89.1 230.7,89.5 229.4,91.9 230.2,92.8 229.4,94.0 231.2,92.7 236.1,95.9 246.2,100.4 249.9,101.0 257.8,107.0 259.0,110.1 260.9,111.2 261.6,109.3 264.8,109.2 269.2,114.4 271.0,113.8 273.1,114.3 273.5,115.6 275.1,115.9 282.4,122.3 284.1,121.1 291.0,122.3 297.4,135.5 299.7,145.6 300.7,147.0 304.9,148.9 303.1,152.8 307.1,162.9 347.4,207.6 354.9,215.0 346.9,226.3 340.4,251.8 337.4,257.2 336.5,270.8 340.7,272.5",
+  "rute": "Jalan utama yang dilalui: Jalan Wates, Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta, Jalan KH. Agus Salim, Jalan Wonosari - Baron. Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&origin=Rewulu+Kulon%2C+Godean%2C+Sleman&destination=Goa+Ngingrong+(Lembah+Karst+Mulo)%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Goa%20Ngingrong%20(Lembah%20Karst%20Mulo)%20Gunungkidul",
+  "jenis": "Gua",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Lembah karst sedalam sekitar 80 meter yang terbentuk dari runtuhan, dengan mulut gua besar di dasarnya. Tempat ini termasuk geosite Gunung Sewu. Letaknya di tepi jalan menuju Pantai Baron dan Tepus, jadi bisa dipakai singgah. Lembahnya bisa dilihat dari atas tanpa ikut susur gua.",
+  "kelebihan": [
+   "Di tepi jalan utama ke pantai",
+   "Lembahnya bisa dilihat dari atas tanpa turun",
+   "Ada pasar kuliner Sabtu dan Minggu pagi"
+  ],
+  "kekurangan": [
+   "Susur gua mahal, berat, dan makan waktu lama",
+   "Tarif berbeda jauh antarsumber",
+   "Hari biasa belum tentu ada wahana atau pedagang"
+  ],
+  "aktivitas": [
+   "Melihat lembah dari atas",
+   "Susur gua bersama pemandu",
+   "Turun tebing dengan tali",
+   "Flying fox",
+   "Naik ATV",
+   "Jajan di Pasar Ngingrong (Sabtu dan Minggu)"
+  ],
+  "fasilitas": [
+   "Toilet",
+   "Gazebo",
+   "Warung",
+   "Pendapa"
+  ],
+  "tiket": "Masuk Rp3.000 per orang (detik 2022, iTrip 2023). Flying fox Rp35.000 duduk, Rp50.000 gaya superman, Rp70.000 tandem (Mei 2025). Susur gua Rp50.000–500.000 tergantung guanya (Mei 2025); sumber 2022 menulis Rp650.000 per orang. Traveloka (November 2026) menyebut belum ada tarif terkini yang pasti.",
+  "parkir": "Belum pasti untuk mobil.",
+  "jam": "07.00–17.00 (iTrip, 2023). Pasar kuliner hanya Sabtu dan Minggu mulai pukul 06.00 (Mei 2025).",
+  "akses": "Dari Wonosari ikuti Jalan Baron ke selatan sampai simpang tiga Mulo. Sekitar 20 menit dari pusat Wonosari (iTrip, 2023).",
+  "kabar": "Masih ditulis sebagai tujuan wisata oleh RRI (24 September 2026) dan Traveloka (November 2026). Tidak ditemukan kabar penutupan atau jadwal khusus libur Nataru 2026/2027. Tanyakan dulu kalau ingin susur gua atau flying fox.",
+  "keamanan": "Susur gua harus bersama pemandu dan memakai alat pengaman. Turunnya hampir 100 meter dan kegiatannya minimal 6 jam (detik, 2022). Di dasar gua ada air, jadi tanyakan kondisinya saat musim hujan. Jaga anak-anak di tepi lembah.",
+  "tips": [
+   "Cocok untuk singgah sebelum ke pantai",
+   "Datang Sabtu atau Minggu pagi kalau ingin ke pasar kuliner",
+   "Pesan susur gua jauh hari ke pengelola",
+   "Pakai sepatu yang tidak licin"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Di tepi jalan utama beraspal dari Wonosari ke pantai selatan (detik 2022, OpenStreetMap).",
+   "parkiran": "Luas parkiran mobil tidak disebut di sumber.",
+   "jalanKaki": "Tidak perlu jauh untuk melihat lembah dari atas. Ke gua harus menuruni lembah sekitar 200 m (Pemkab Gunungkidul, 2021).",
+   "singkat": "Di tepi jalan utama",
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Ngingrong Cave Offers Adventure and Natural Beauty (RRI)",
+    "url": "https://rri.co.id/en/tourism/2752845/ngingrong-cave-offers-adventure-and-natural-beauty",
+    "tahun": 2026
+   },
+   {
+    "judul": "Goa Ngingrong Gunungkidul (Traveloka)",
+    "url": "https://www.traveloka.com/id-id/explore/destination/goa-ngingrong-gunungkidul/1012654",
+    "tahun": 2026
+   },
+   {
+    "judul": "Gua Ngingrong, dari Hutan Angker Jadi Destinasi Wisata (Liputan6)",
+    "url": "https://www.liputan6.com/regional/read/6011971/gua-ngingrong-dari-hutan-angker-jadi-destinasi-wisata-edukatif-dan-seru",
+    "tahun": 2025
+   },
+   {
+    "judul": "Geosite Ngingrong (iTrip)",
+    "url": "https://www.itrip.id/geosite-ngingrong-gunung-kidul",
+    "tahun": 2023
+   },
+   {
+    "judul": "Ini Ngingrong Gunungkidul (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-6009800/ini-ngingrong-gunungkidul-destinasi-ciamik-buat-susur-gua-flying-fox",
+    "tahun": 2022
+   },
+   {
+    "judul": "Goa Ngingrong (Dinas Pariwisata Gunungkidul)",
+    "url": "https://wisata.gunungkidulkab.go.id/?p=1695",
+    "tahun": 2022
+   },
+   {
+    "judul": "Geosite Ngingrong, Tempat Singgah Sebelum ke Pantai (Pemkab Gunungkidul)",
+    "url": "https://ppid.gunungkidulkab.go.id/berita/158887/detail",
+    "tahun": 2021
+   }
+  ]
+ },
+ {
+  "urutan": 40,
   "slug": "kalisuci",
   "pendek": "Kalisuci",
   "nama": "Kalisuci Cave Tubing",
@@ -2771,7 +4398,7 @@
   "retribusi": "Rp70.000",
   "lat": -8.00981,
   "lon": 110.639,
-  "x": 389.0,
+  "x": 389,
   "y": 254.8,
   "jalur": "50.0,30.0 70.8,38.2 79.0,44.7 101.8,46.0 99.5,56.9 134.1,61.8 146.2,58.3 146.4,55.5 157.4,55.9 166.1,63.0 184.5,71.9 203.8,74.1 228.0,84.1 236.3,80.9 229.4,94.0 231.2,92.7 249.8,101.0 259.0,110.1 264.8,109.2 282.3,122.3 291.3,122.5 299.7,145.6 304.9,148.9 303.1,152.9 307.1,162.9 367.7,227.4 379.9,232.8 377.9,255.4 389.1,254.8",
   "rute": "Jalan utama yang dilalui: Jalan Wonosari, Jalan Raya Wonosari - Yogyakarta, Jalan Pacarejo.",
@@ -2864,7 +4491,7 @@
   ]
  },
  {
-  "urutan": 26,
+  "urutan": 41,
   "slug": "goa-jomblang",
   "pendek": "Goa Jomblang",
   "nama": "Goa Jomblang",

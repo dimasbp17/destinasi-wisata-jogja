@@ -58,11 +58,11 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   alam: {
     judul: 'Wisata alam di sekitar Jogja',
     contoh: 'air terjun, sunrise, jip',
-    ket: 'Gunung, gua, air terjun, dan hutan di DIY dan Magelang, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Gunung, gua, air terjun, dan hutan di DIY, Magelang, dan Klaten, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Longsor di Samigaluh pada 18 Desember 2026 menewaskan 2 wisatawan. Jalurnya sudah dibuka lagi, tetapi tunda ke Kebun Teh Nglinggo dan Puncak Suroloyo kalau hujan deras.',
-      'Merapi berstatus Siaga per 26 Desember 2026. Bunker Kaliadem dan Bukit Klangon hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG dulu.',
-      'Ke Mangunan, hindari Jalan Cinomati yang curam.',
+      'Merapi berstatus Siaga per 26 Desember 2026. Bunker Kaliadem, Bukit Klangon, dan Kali Talang hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG dulu. Kali Talang dibatasi sampai Pos III.',
+      'Ke Mangunan, hindari Jalan Cinomati yang curam. Lewat Jalan Wonosari, pelan-pelan di km 15,5 karena jalannya menyempit akibat longsor 21 Desember 2026.',
       'Susur gua dan main di sungai bisa dihentikan mendadak saat hujan. Hubungi pengelola pada pagi hari.',
     ],
     catatan:
