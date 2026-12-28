@@ -1,6 +1,7 @@
 import { Link, useLocation, useParams } from 'react-router-dom'
 import { useBerangkat, useRute } from '../komponen/Berangkat'
 import { daftarTerakhir } from '../komponen/daftarTerakhir'
+import CaraKeSana from '../komponen/CaraKeSana'
 import DaftarSumber from '../komponen/DaftarSumber'
 import Ikon from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
@@ -8,12 +9,13 @@ import Keterangan from '../komponen/Keterangan'
 import KunjunganSaya from '../komponen/KunjunganSaya'
 import PetaDetail from '../komponen/PetaDetail'
 import TanpaFoto from '../komponen/TanpaFoto'
+import TeksRapi from '../komponen/TeksRapi'
 import { TombolRencana } from '../komponen/Rencana'
 import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
 import StatusAkses from '../komponen/StatusAkses'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
-import { aksesMotor, angkutanUmum } from '../data/akses'
+import { angkutanUmum } from '../data/akses'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
 
@@ -139,47 +141,38 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
 
           <section className="mt-10">
             <h2 className="text-2xl">Cara ke sana</h2>
+            <CaraKeSana data={d} />
             <Keterangan
               isi={[
-                ['Mobil', d.mobil.status],
-                ['Motor', aksesMotor(d)],
-                ['Angkutan umum', umum.teks],
-                ...(d.mobil.saran ? ([['Saran', d.mobil.saran]] as [string, string][]) : []),
                 ...barisRute,
-                ['Jalan terakhir', d.mobil.jalan],
+                ['Kondisi jalan', d.mobil.jalan],
                 ['Parkiran mobil', d.mobil.parkiran],
-                [`Parkiran ke ${kategori === 'alam' || kategori === 'kota' || kategori === 'rekreasi' ? 'lokasi' : kuliner ? 'tempat makan' : kategori}`, d.mobil.jalanKaki],
-                ...(pantai ? ([['Keterangan lain', d.akses]] as [string, string | null][]) : []),
+                ['Dari parkiran', d.mobil.jalanKaki],
+                ...(d.akses ? ([['Petunjuk lain', d.akses]] as [string, string][]) : []),
                 ['Koordinat', `${d.lat.toFixed(5)}, ${d.lon.toFixed(5)}`],
               ]}
             />
-            {umum.sumber.length > 0 && (
-              <p className="mt-3 max-w-prose text-base text-redup">
-                Letak halte dan stasiun dari OpenStreetMap, jaraknya garis lurus. Jadwal bisa berubah saat libur. Sumber angkutan:{' '}
-                {umum.sumber.map((s, i) => (
-                  <span key={s.url}>
-                    {i > 0 && ', '}
-                    <a className="tautan" href={s.url} target="_blank" rel="noreferrer">
-                      {s.judul}
-                    </a>
-                  </span>
-                ))}
-                .
-              </p>
-            )}
           </section>
 
           <section className="mt-10">
-            <h2 className="text-2xl">Biaya dan kabar</h2>
+            <h2 className="text-2xl">Biaya dan jam buka</h2>
             <Keterangan
               isi={[
-                [kuliner ? 'Harga menu' : 'Tiket masuk', d.tiket],
-                ['Parkir', d.parkir],
                 ['Jam buka', d.jam],
-                ['Kabar terbaru', d.kabar],
+                [kuliner ? 'Harga menu' : 'Tiket masuk', d.tiket],
+                ['Tarif parkir', d.parkir],
               ]}
             />
           </section>
+
+          {d.kabar && (
+            <section className="mt-10">
+              <h2 className="text-2xl">Kabar terbaru</h2>
+              <div className="kotak mt-4 p-5">
+                <TeksRapi teks={d.kabar} />
+              </div>
+            </section>
+          )}
 
           <div className="mt-10 grid gap-8 md:grid-cols-2">
             <Butir judul={kuliner ? 'Menu' : 'Aktivitas'} isi={d.aktivitas} />

@@ -21,16 +21,43 @@ const khususMotor: Record<string, { level: LevelAkses; teks: string }> = {
   'candi/asu': { level: 'belum', teks: 'iNews (2022) menulis tempat ini hanya bisa dicapai dengan motor atau jalan kaki.' },
 }
 
-const bus: Record<string, string> = {
-  'pantai/parangtritis':
-    'Bus KSPN dari Malioboro (depan BI) Rp12.000, berangkat pukul 07.30, 08.30, 09.30, 11.00, 13.00, dan 14.30. Bus terakhir pulang pukul 17.00 (Harian Jogja, 27 Desember 2026).',
-  'pantai/drini':
-    'Bus KSPN dari Malioboro (depan BI) Rp26.000, berangkat pukul 07.30, 08.30, dan 10.00. Pulangnya pukul 12.00, 14.30, dan 16.00 (Harian Jogja, 30 November 2026).',
-  'pantai/baron':
-    'Bus KSPN Malioboro–Drini lewat sini, berangkat dari Malioboro (depan BI) pukul 07.30, 08.30, dan 10.00 (Harian Jogja, 30 November 2026). Tanyakan tarif dan jam pulangnya ke petugas.',
-  'rekreasi/obelix-sea-view':
-    'Bus KSPN dari Malioboro (depan BI) Rp12.000, berangkat pukul 07.30, 08.30, 09.30, 11.00, 13.00, dan 14.30. Bus terakhir pulang pukul 17.00 (Harian Jogja, 30 November 2026).',
-  'candi/borobudur': 'Pernah ada bus DAMRI dari Malioboro (2025). Jadwal dan tarif 2026 belum pasti, jadi cek ke DAMRI dulu.',
+/** Satu angkutan umum. `jam` berisi pasangan label dan jamnya. */
+export type Angkutan = { nama: string; naik: string; tarif?: string; jalur?: string[]; jam?: [string, string][] }
+
+const bus: Record<string, Angkutan> = {
+  'pantai/parangtritis': {
+    nama: 'Bus KSPN',
+    naik: 'Naik dari Malioboro, di depan BI.',
+    tarif: 'Rp12.000',
+    jam: [
+      ['Berangkat', '07.30, 08.30, 09.30, 11.00, 13.00, 14.30'],
+      ['Pulang', '09.00, 10.00, 11.00, 14.00, 15.30, 17.00'],
+    ],
+  },
+  'pantai/drini': {
+    nama: 'Bus KSPN',
+    naik: 'Naik dari Malioboro, di depan BI.',
+    tarif: 'Rp26.000',
+    jam: [
+      ['Berangkat', '07.30, 08.30, 10.00'],
+      ['Pulang', '12.00, 14.30, 16.00'],
+    ],
+  },
+  'pantai/baron': {
+    nama: 'Bus KSPN',
+    naik: 'Naik bus Malioboro–Drini yang lewat sini, dari depan BI. Tanyakan tarif dan jam pulangnya ke petugas.',
+    jam: [['Berangkat', '07.30, 08.30, 10.00']],
+  },
+  'rekreasi/obelix-sea-view': {
+    nama: 'Bus KSPN',
+    naik: 'Naik dari Malioboro, di depan BI.',
+    tarif: 'Rp12.000',
+    jam: [
+      ['Berangkat', '07.30, 08.30, 09.30, 11.00, 13.00, 14.30'],
+      ['Pulang', '09.00, 10.30, 12.00, 14.00, 15.30, 17.00'],
+    ],
+  },
+  'candi/borobudur': { nama: 'Bus DAMRI', naik: 'Pernah ada dari Malioboro (2025). Jadwal dan tarif 2026 belum pasti, jadi cek ke DAMRI dulu.' },
 }
 /** Bus yang masih perlu dipastikan, jadi tidak ikut saringan angkutan umum. */
 const belumPasti = ['candi/borobudur']
@@ -63,14 +90,20 @@ const sumberBus: Record<string, (typeof sumber)['krl']> = {
 }
 
 /** `ringkas` hanya terisi kalau halte atau stasiunnya paling jauh 1 km, atau ada bus sampai ke tempatnya. */
-export function angkutanUmum(d: Destinasi): { ringkas: string | null; teks: string; sumber: { judul: string; url: string }[] } {
+export function angkutanUmum(d: Destinasi): { ringkas: string | null; rincian: Angkutan[]; sumber: { judul: string; url: string }[] } {
   const k = kunci(d)
   const { halte, stasiun } = henti[k] ?? {}
-  const teks = [
-    bus[k],
-    halte && `Trans Jogja: turun di Halte ${halte[0]}, sekitar ${meter(halte[1])} dari sini. Jalur ${halte[2].join(', ')} berhenti di sekitar sini. Tarifnya Rp2.700 nontunai atau Rp3.500 tunai, pukul 05.30–20.30.`,
-    stasiun && `KRL Jogja–Solo: turun di Stasiun ${stasiun[0]}, sekitar ${meter(stasiun[1])} dari sini. Tarifnya Rp8.000.`,
-  ].filter(Boolean)
+  const rincian: Angkutan[] = []
+  if (bus[k]) rincian.push(bus[k])
+  if (halte)
+    rincian.push({
+      nama: 'Trans Jogja',
+      naik: `Turun di Halte ${halte[0]}, ± ${meter(halte[1])} dari sini.`,
+      tarif: 'Rp2.700–3.500',
+      jalur: halte[2],
+      jam: [['Beroperasi', '05.30–20.30']],
+    })
+  if (stasiun) rincian.push({ nama: 'KRL Jogja–Solo', naik: `Turun di Stasiun ${stasiun[0]}, ± ${meter(stasiun[1])} dari sini.`, tarif: 'Rp8.000' })
   const ringkas =
     bus[k] && !belumPasti.includes(k)
       ? 'Ada bus dari Malioboro'
@@ -79,13 +112,7 @@ export function angkutanUmum(d: Destinasi): { ringkas: string | null; teks: stri
         : stasiun && stasiun[1] <= 1000
           ? `Stasiun ± ${meter(stasiun[1])}`
           : null
-  return {
-    ringkas,
-    sumber: [sumberBus[k], halte && sumber.transJogja, stasiun && sumber.krl].filter((x) => !!x),
-    teks: teks.length
-      ? teks.join(' ')
-      : 'Tidak ditemukan halte atau stasiun di dekat sini. Kalau naik ojek atau taksi daring, pastikan dulu ada kendaraan untuk pulang.',
-  }
+  return { ringkas, rincian, sumber: [sumberBus[k], halte && sumber.transJogja, stasiun && sumber.krl].filter((x) => !!x) }
 }
 
 export const labelAkses: Record<LevelAkses, string> = {
