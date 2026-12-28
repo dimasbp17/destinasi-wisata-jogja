@@ -24,6 +24,7 @@ const sumber = [
   ['https://project-osrm.org', 'Rute dari OSRM'],
   ['https://www.openstreetmap.org/copyright', 'Peta © kontributor OpenStreetMap'],
   ['https://commons.wikimedia.org', 'Foto dari Wikimedia Commons'],
+  ['https://cloudless.eox.at', 'Citra satelit EOxCloudless 2016, CC BY 4.0'],
 ]
 
 const gaya = 'inline-block py-1 text-redup underline-offset-3 hover:text-tinta hover:underline'

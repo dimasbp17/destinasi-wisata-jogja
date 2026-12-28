@@ -131,4 +131,7 @@ export function terdekatDari(d: Destinasi, semua: Destinasi[], jumlah: number) {
 
 export const formatKm = (km: number) => `${km.toLocaleString('id-ID', { minimumFractionDigits: 1 })} km`
 
+/** Citra satelit untuk tempat yang belum punya foto. */
+export const urlSatelit = (d: Destinasi) => `./satelit/${d.kategori}-${d.slug}.webp`
+
 export const urlFoto = (file: string, kecil = false) => `./foto/${file}${kecil ? '-kecil' : ''}.webp`

@@ -193,7 +193,7 @@ export default function Beranda() {
                     {d.foto[0] ? (
                       <img src={urlFoto(d.foto[0].file, true)} alt="" loading="lazy" className="size-full object-cover" />
                     ) : (
-                      <TanpaFoto kategori={d.kategori} />
+                      <TanpaFoto data={d} />
                     )}
                   </span>
                   <span className="flex flex-col justify-between gap-4 py-2 pr-2">

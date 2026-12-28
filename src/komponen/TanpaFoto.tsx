@@ -1,4 +1,6 @@
-import type { Kategori } from '../data'
+import { useState } from 'react'
+import { urlSatelit, type Destinasi, type Kategori } from '../data'
+import Ikon from './Ikon'
 
 const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
   pantai: {
@@ -23,16 +25,33 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
   },
 }
 
-/** Pengganti foto pada kartu bila belum ada foto berlisensi bebas. */
-export default function TanpaFoto({ kategori }: { kategori: Kategori }) {
+/** Pengganti foto: citra satelit lokasinya, atau ilustrasi kalau berkas citranya belum dibuat. */
+export default function TanpaFoto({ data: d }: { data: Destinasi }) {
+  const [gagal, setGagal] = useState(false)
+  if (gagal)
+    return (
+      <span className="relative block size-full">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" className="size-full">
+          <circle cx={310} cy={82} r={26} className="fill-white" />
+          <path d={bentuk[d.kategori].belakang} className="fill-langit/50" />
+          <path d={bentuk[d.kategori].depan} fillRule="evenodd" className="fill-langit" />
+        </svg>
+        <span className="absolute top-4 right-4 text-sm text-redup">Belum ada foto</span>
+      </span>
+    )
   return (
     <span className="relative block size-full">
-      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" className="size-full">
-        <circle cx={310} cy={82} r={26} className="fill-white" />
-        <path d={bentuk[kategori].belakang} className="fill-langit/50" />
-        <path d={bentuk[kategori].depan} fillRule="evenodd" className="fill-langit" />
-      </svg>
-      <span className="absolute top-4 right-4 text-sm text-redup">Belum ada foto</span>
+      <img
+        src={urlSatelit(d)}
+        alt=""
+        width={640}
+        height={480}
+        loading="lazy"
+        onError={() => setGagal(true)}
+        className="absolute inset-0 size-full object-cover"
+      />
+      <Ikon nama="pin" className="absolute top-1/2 left-1/2 size-9 -translate-x-1/2 -translate-y-[88%] fill-aksen! text-white" />
+      <span className="absolute top-3 right-3 rounded-full bg-tinta/70 px-2.5 py-0.5 text-sm text-white">Citra satelit 2016</span>
     </span>
   )
 }

@@ -19,7 +19,7 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
         {d.foto[0] ? (
           <img src={urlFoto(d.foto[0].file, true)} alt="" width={640} height={480} loading="lazy" className="size-full object-cover" />
         ) : (
-          <TanpaFoto kategori={d.kategori} />
+          <TanpaFoto data={d} />
         )}
         {tampilKategori && <span className="lencana absolute top-3 left-3">{namaKategori[d.kategori]}</span>}
         {(d.tutup || d.peringatan) && (

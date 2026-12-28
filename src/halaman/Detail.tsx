@@ -6,6 +6,7 @@ import Ikon from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
 import Keterangan from '../komponen/Keterangan'
 import PetaDetail from '../komponen/PetaDetail'
+import TanpaFoto from '../komponen/TanpaFoto'
 import StatusMobil from '../komponen/StatusMobil'
 import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
 import { usePilihAcak } from '../komponen/usePilihAcak'
@@ -182,12 +183,22 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
 function Galeri({ data: d }: { data: Destinasi }) {
   if (d.foto.length === 0)
     return (
-      <p className="mt-6 rounded-3xl bg-kabut p-6">
-        Belum ada foto berlisensi bebas untuk tempat ini.{' '}
-        <a className="tautan" href={d.fotoMaps} target="_blank" rel="noreferrer">
-          Lihat foto pengunjung di Google Maps
-        </a>
-      </p>
+      <figure className="mt-6">
+        <span className="block h-72 overflow-hidden rounded-2xl bg-kabut md:h-112">
+          <TanpaFoto data={d} />
+        </span>
+        <figcaption className="mt-2 text-sm text-redup">
+          Belum ada foto berlisensi bebas untuk tempat ini, jadi yang tampil citra satelit tahun 2016. Keadaannya bisa sudah berubah.{' '}
+          <a className="tautan" href={d.fotoMaps} target="_blank" rel="noreferrer">
+            Lihat foto pengunjung di Google Maps
+          </a>
+          . Citra:{' '}
+          <a className="tautan" href="https://cloudless.eox.at" target="_blank" rel="noreferrer">
+            EOxCloudless
+          </a>{' '}
+          oleh EOX IT Services GmbH (memuat data Copernicus Sentinel 2016 yang diubah), CC BY 4.0, dicerahkan.
+        </figcaption>
+      </figure>
     )
   return (
     <div className={`mt-6 grid gap-4 ${d.foto.length > 1 ? 'md:grid-cols-[1.8fr_1fr]' : ''}`}>
