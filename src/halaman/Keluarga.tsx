@@ -19,7 +19,7 @@ export default function Keluarga() {
   const { titik, cari } = useBerangkat()
   return (
     <div className="wadah py-10">
-      <title>Untuk keluarga | Destinasi Wisata Jogja</title>
+      <title>Untuk keluarga | Wisata Jogja</title>
       <h1 className="text-3xl sm:text-4xl">Pantai untuk bayi 1 tahun dan yang susah jalan jauh</h1>
       <p className="mt-3 max-w-prose">Untuk 5 orang dewasa dan 1 anak, naik mobil dari Rewulu Kulon.</p>
       {titik && (
@@ -28,8 +28,8 @@ export default function Keluarga() {
           halaman ini tetap ditulis dari Rewulu Kulon.
         </p>
       )}
-      <div className="mt-5 max-w-prose rounded-2xl bg-laut-muda p-5">
-        <p className="text-lg font-bold text-laut">Saran: pilih Pantai Drini, sisi timur, dan datang pagi.</p>
+      <div className="mt-5 max-w-prose rounded-2xl bg-kabut p-5">
+        <p className="text-lg font-bold text-tinta">Saran: pilih Pantai Drini, sisi timur, dan datang pagi.</p>
         <p className="mt-1">
           Parkirannya dekat pasir, airnya paling tenang menurut beberapa sumber, dan ada gazebo untuk duduk. Kalau
           penuh, lanjut ke Ngandong atau Sadranan yang bersebelahan.
@@ -40,7 +40,7 @@ export default function Keluarga() {
         <h2 className="text-2xl">Perbandingan cepat</h2>
         <div className="kotak mt-4 overflow-x-auto" tabIndex={0} role="region" aria-label="Tabel perbandingan pantai">
           <table className="w-full min-w-170 text-left text-base">
-            <thead className="bg-laut-muda text-laut">
+            <thead className="bg-kabut text-tinta">
               <tr>
                 {['Pantai', 'Jarak', 'Jalan kaki dari parkiran', 'Ombak', 'Tempat teduh'].map((j) => (
                   <th key={j} scope="col" className="px-4 py-3">
@@ -128,7 +128,7 @@ export default function Keluarga() {
         <dl className="kotak mt-4 divide-y divide-garis px-5">
           {hindari.map(([alasan, slugs]) => (
             <div key={alasan} className="py-3 sm:grid sm:grid-cols-[17rem_1fr] sm:gap-4">
-              <dt className="font-bold text-laut">{alasan}</dt>
+              <dt className="font-bold text-tinta">{alasan}</dt>
               <dd className="flex flex-wrap gap-x-4">
                 {slugs.map((s) => (
                   <Link key={s} className="tautan py-1" to={`/pantai/${s}`}>

@@ -1,6 +1,7 @@
-import { useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import { bacaKoordinat, bulatkan, type Titik } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
+import Ikon from './Ikon'
 
 const pesanLokasi: Record<number, string> = {
   1: 'Izin lokasi ditolak. Izinkan lewat pengaturan browser, atau isi koordinatnya.',
@@ -8,10 +9,13 @@ const pesanLokasi: Record<number, string> = {
   3: 'Mencari lokasi terlalu lama. Coba lagi, atau isi koordinatnya.',
 }
 
-/** Bilah di bawah menu untuk melihat dan mengganti titik berangkat. */
+const id = 'pilih-titik-berangkat'
+export const bukaTitikBerangkat = () => (document.getElementById(id) as HTMLDialogElement | null)?.showModal()
+
+/** Jendela untuk melihat dan mengganti titik berangkat. Dibuka lewat `bukaTitikBerangkat()`. */
 export default function TitikBerangkat() {
   const { titik, ganti, kembalikan } = useBerangkat()
-  const [buka, setBuka] = useState(false)
+  const jendela = useRef<HTMLDialogElement>(null)
   const [teks, setTeks] = useState('')
   const [proses, setProses] = useState('')
   const [galat, setGalat] = useState('')
@@ -22,7 +26,7 @@ export default function TitikBerangkat() {
     try {
       await ganti(baru)
       setTeks('')
-      setBuka(false)
+      jendela.current?.close()
     } catch (e) {
       setGalat((e as Error).message)
     }
@@ -51,76 +55,69 @@ export default function TitikBerangkat() {
   }
 
   return (
-    <section aria-label="Titik berangkat" className="bg-laut-muda">
-      <div className="wadah py-1.5 text-base">
-        <div className="flex items-center justify-between gap-3">
-          <p>
-            Berangkat dari{' '}
-            <strong className="text-laut">{titik ? `${titik.lat}, ${titik.lon}` : 'Rewulu Kulon'}</strong>
-          </p>
-          <button
-            type="button"
-            aria-expanded={buka}
-            onClick={() => {
-              setBuka(!buka)
-              setGalat('')
-            }}
-            className="tautan min-h-11 cursor-pointer px-1 font-bold"
-          >
-            {buka ? 'Tutup' : 'Ganti'}
+    <dialog
+      ref={jendela}
+      id={id}
+      aria-labelledby="judul-titik"
+      onClose={() => setGalat('')}
+      onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
+      className="m-auto w-[calc(100%-2rem)] max-w-xl rounded-3xl bg-white text-tinta backdrop:bg-tinta/60"
+    >
+      <form onSubmit={kirim} className="p-5 sm:p-8">
+        <div className="flex items-start justify-between gap-4">
+          <h2 id="judul-titik" className="pt-1.5 text-2xl sm:text-3xl">
+            Mau berangkat dari mana?
+          </h2>
+          <button type="button" aria-label="Tutup" onClick={() => jendela.current?.close()} className="tombol-bulat -mt-1 -mr-1 shrink-0">
+            <Ikon nama="tutup" />
           </button>
         </div>
-        {buka && (
-          <form onSubmit={kirim} className="max-w-2xl pt-1 pb-4">
-            <label>
-              <span className="mb-1 block font-bold">Koordinat titik berangkat</span>
-              <input
-                value={teks}
-                onChange={(e) => setTeks(e.target.value)}
-                placeholder="Contoh: -7.7829, 110.3671"
-                autoComplete="off"
-                aria-invalid={!!galat}
-                aria-describedby="bantuan-titik"
-                className="isian"
-              />
-            </label>
-            <div className="mt-3 flex flex-wrap gap-2">
-              <button type="submit" disabled={!!proses} className="tombol cursor-pointer disabled:opacity-60">
-                Hitung jarak
-              </button>
-              <button
-                type="button"
-                disabled={!!proses}
-                onClick={pakaiLokasi}
-                className="tombol-garis cursor-pointer bg-white disabled:opacity-60"
-              >
-                Pakai lokasi saya
-              </button>
-              {titik && (
-                <button
-                  type="button"
-                  disabled={!!proses}
-                  onClick={() => {
-                    kembalikan()
-                    setGalat('')
-                    setBuka(false)
-                  }}
-                  className="tombol-garis cursor-pointer bg-white disabled:opacity-60"
-                >
-                  Kembali ke Rewulu Kulon
-                </button>
-              )}
-            </div>
-            <p id="bantuan-titik" className="mt-3 text-redup">
-              Di Google Maps, klik kanan atau tekan lama di peta untuk menyalin koordinat. Titik ini disimpan di browser
-              ini saja, tetapi dikirim ke OSRM untuk menghitung rute dan ke Google saat tautan Maps dibuka.
-            </p>
-          </form>
-        )}
-        <p role="status" className={proses || galat ? 'pb-3' : ''}>
-          {proses || <span className="font-bold text-awas">{galat}</span>}
+        <p className="mt-2 text-redup">
+          Sekarang dari <strong className="text-tinta">{titik ? `${titik.lat}, ${titik.lon}` : 'Rewulu Kulon'}</strong>. Jarak,
+          waktu, dan urutan semua tempat mengikuti titik ini.
         </p>
-      </div>
-    </section>
+        <label className="mt-6 block">
+          <span className="label">Koordinat titik berangkat</span>
+          <input
+            value={teks}
+            onChange={(e) => setTeks(e.target.value)}
+            placeholder="Contoh: -7.7829, 110.3671"
+            autoComplete="off"
+            aria-invalid={!!galat}
+            aria-describedby="bantuan-titik"
+            className="isian"
+          />
+        </label>
+        <p role="status" className={proses || galat ? 'mt-2' : ''}>
+          {proses || <span className="font-semibold text-awas">{galat}</span>}
+        </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <button type="submit" disabled={!!proses} className="tombol">
+            Hitung jarak
+          </button>
+          <button type="button" disabled={!!proses} onClick={pakaiLokasi} className="tombol-garis">
+            <Ikon nama="pin" />
+            Pakai lokasi saya
+          </button>
+          {titik && (
+            <button
+              type="button"
+              disabled={!!proses}
+              onClick={() => {
+                kembalikan()
+                jendela.current?.close()
+              }}
+              className="tombol-garis"
+            >
+              Kembali ke Rewulu Kulon
+            </button>
+          )}
+        </div>
+        <p id="bantuan-titik" className="mt-5 text-base text-redup">
+          Di Google Maps, klik kanan atau tekan lama di peta untuk menyalin koordinat. Titik ini disimpan di browser ini
+          saja, tetapi dikirim ke OSRM untuk menghitung rute dan ke Google saat tautan Maps dibuka.
+        </p>
+      </form>
+    </dialog>
   )
 }

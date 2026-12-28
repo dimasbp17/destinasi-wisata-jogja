@@ -60,15 +60,15 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
     // Jalur bawaan disederhanakan dan titik awalnya disamarkan, jadi perbesarannya dibatasi.
     p.setMaxZoom(titik ? 18 : 13)
     grup.clearLayers()
-    L.polyline(garis.map(pasangan), { className: 'stroke-rute', weight: 5, opacity: 0.85, interactive: false }).addTo(grup)
+    L.polyline(garis.map(pasangan), { className: 'stroke-aksen', weight: 5, opacity: 0.85, interactive: false }).addTo(grup)
     const tanda = (t: { lat: number; lon: number }, nama: string, warna: string, diAtas: boolean) =>
       L.circleMarker(pasangan(t), { radius: 8, weight: 3, fillOpacity: 1, className: `stroke-white ${warna}`, interactive: false })
         .bindTooltip(nama, { permanent: true, direction: diAtas ? 'top' : 'bottom', offset: [0, diAtas ? -8 : 8], className: 'font-sans font-bold' })
         .addTo(grup)
     const mulaiDiUtara = mulai.lat > d.lat
     tanda(mulai, titik ? 'Titik berangkat' : 'Rewulu Kulon', 'fill-tinta', mulaiDiUtara)
-    tanda(d, d.pendek, 'fill-awas', !mulaiDiUtara)
-    p.fitBounds(L.latLngBounds([mulai, d, ...garis].map(pasangan)), { padding: [45, 45], animate: false })
+    tanda(d, d.pendek, 'fill-aksen', !mulaiDiUtara)
+    p.fitBounds(L.latLngBounds([mulai, d, ...garis].map(pasangan)), { paddingTopLeft: [45, 45], paddingBottomRight: [45, 65], animate: false })
   }, [d, titik, rute])
 
   return (

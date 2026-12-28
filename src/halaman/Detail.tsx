@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { useBerangkat, useRute } from '../komponen/Berangkat'
 import DaftarSumber from '../komponen/DaftarSumber'
+import Ikon from '../komponen/Ikon'
 import Kartu from '../komponen/Kartu'
 import Keterangan from '../komponen/Keterangan'
 import PetaDetail from '../komponen/PetaDetail'
@@ -25,16 +26,21 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
 
   return (
     <article className="wadah py-8">
-      <title>{`${d.nama} | Destinasi Wisata Jogja`}</title>
-      <Link className="tombol-garis" to={`/${kategori}`}>
+      <title>{`${d.nama} | Wisata Jogja`}</title>
+      <Link className="tombol-garis pl-4" to={`/${kategori}`}>
+        <Ikon nama="kiri" />
         Semua {sebutan[kategori]}
       </Link>
-      <h1 className="mt-5 text-4xl sm:text-5xl">{d.nama}</h1>
-      <p className="mt-2 text-redup">{d.alamat}</p>
+      <h1 className="mt-6 max-w-4xl text-4xl sm:text-6xl">{d.nama}</h1>
+      <p className="mt-3 flex items-start gap-2 text-redup">
+        <Ikon nama="pin" className="mt-1 size-5" />
+        {d.alamat}
+      </p>
       {[d.tutup, d.peringatan].map(
         (t) =>
           t && (
-            <p key={t} className="mt-4 rounded-2xl bg-awas px-5 py-3 text-lg font-bold text-white">
+            <p key={t} className="mt-4 flex gap-3 rounded-2xl bg-awas px-5 py-3.5 text-lg font-semibold text-white">
+              <Ikon nama="awas" className="mt-0.5 size-6" />
               {t}
             </p>
           ),
@@ -43,7 +49,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
       <Galeri data={d} />
 
       <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1fr_22rem]">
-        <aside className="rounded-3xl bg-laut-muda p-5 lg:sticky lg:top-6 lg:order-2" aria-label="Info singkat">
+        <aside className="rounded-3xl bg-kabut p-5 sm:p-6 lg:sticky lg:top-6 lg:order-2" aria-label="Info singkat">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
             <Ringkas label="Jarak">{formatKm(d.km)}</Ringkas>
             <Ringkas label="Tanpa macet">± {d.menit} menit</Ringkas>
@@ -78,15 +84,15 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
           )}
 
           <div className="mt-8 grid gap-4 md:grid-cols-2">
-            <div className="kotak p-5">
+            <div className="kotak p-6">
               <Butir judul="Kelebihan" isi={d.kelebihan} />
             </div>
-            <div className="kotak p-5">
+            <div className="kotak p-6">
               <Butir judul="Kekurangan" isi={d.kekurangan} awas />
             </div>
           </div>
 
-          <section className="mt-6 rounded-2xl bg-awas-muda p-5">
+          <section className="mt-6 rounded-2xl bg-awas-muda p-6">
             <h2 className="text-xl text-awas">{pantai ? 'Keamanan' : 'Perhatikan'}</h2>
             <p className="mt-2 max-w-prose">{d.keamanan}</p>
           </section>
@@ -170,7 +176,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
 function Galeri({ data: d }: { data: Destinasi }) {
   if (d.foto.length === 0)
     return (
-      <p className="mt-6 rounded-3xl bg-laut-muda p-6">
+      <p className="mt-6 rounded-3xl bg-kabut p-6">
         Belum ada foto berlisensi bebas untuk tempat ini.{' '}
         <a className="tautan" href={d.fotoMaps} target="_blank" rel="noreferrer">
           Lihat foto pengunjung di Google Maps
@@ -186,7 +192,7 @@ function Galeri({ data: d }: { data: Destinasi }) {
             alt={`${d.nama}: ${f.judul}`}
             width={f.lebar}
             height={f.tinggi}
-            className={`w-full rounded-3xl object-cover md:h-112 ${i === 0 ? 'h-72' : 'h-56'}`}
+            className={`w-full rounded-2xl object-cover md:h-112 ${i === 0 ? 'h-72' : 'h-56'}`}
           />
           <figcaption className="mt-2 text-sm text-redup">
             Foto:{' '}
@@ -205,7 +211,7 @@ function Ringkas({ label, lebar = false, children }: { label: string; lebar?: bo
   return (
     <div className={lebar ? 'col-span-2' : ''}>
       <dt className="text-base text-redup">{label}</dt>
-      <dd className="text-lg leading-snug font-bold">{children}</dd>
+      <dd className="font-judul text-xl leading-snug font-bold">{children}</dd>
     </div>
   )
 }

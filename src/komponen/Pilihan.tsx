@@ -61,7 +61,7 @@ export default function Pilihan({ label, opsi, nilai, onGanti }: Props) {
 
   return (
     <div className="relative">
-      <span id={`${id}-label`} className="mb-1 block text-base font-bold" onClick={() => tombol.current?.focus()}>
+      <span id={`${id}-label`} className="label" onClick={() => tombol.current?.focus()}>
         {label}
       </span>
       <button
@@ -80,7 +80,7 @@ export default function Pilihan({ label, opsi, nilai, onGanti }: Props) {
         }}
         onKeyDown={saatTombol}
         onBlur={() => setBuka(false)}
-        className={`isian flex cursor-pointer items-center justify-between gap-2 text-left ${buka ? 'border-laut bg-laut-muda' : ''} ${nilai ? 'border-laut font-bold text-laut' : ''}`}
+        className={`isian flex cursor-pointer items-center justify-between gap-2 text-left ${buka ? 'border-aksen bg-kabut' : ''} ${nilai ? 'border-aksen font-bold text-tinta' : ''}`}
       >
         <span id={`${id}-nilai`} className="truncate">
           {opsi[terpilih].label}
@@ -88,7 +88,7 @@ export default function Pilihan({ label, opsi, nilai, onGanti }: Props) {
         <svg
           viewBox="0 0 16 16"
           aria-hidden="true"
-          className={`size-4 shrink-0 fill-none stroke-laut stroke-2 transition-transform motion-reduce:transition-none ${buka ? 'rotate-180' : ''}`}
+          className={`size-4 shrink-0 fill-none stroke-aksen stroke-2 transition-transform motion-reduce:transition-none ${buka ? 'rotate-180' : ''}`}
         >
           <path d="m4 6 4 4 4-4" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
@@ -100,7 +100,7 @@ export default function Pilihan({ label, opsi, nilai, onGanti }: Props) {
           role="listbox"
           aria-labelledby={`${id}-label`}
           onMouseDown={(e) => e.preventDefault()}
-          className="absolute top-full right-0 z-20 mt-2 max-h-80 w-full min-w-full scroll-my-3 space-y-0.5 overflow-y-auto rounded-2xl border border-garis bg-white p-1.5 shadow-lg shadow-laut/15 sm:w-max"
+          className="absolute top-full right-0 z-20 mt-2 max-h-80 w-full min-w-full scroll-my-3 space-y-0.5 overflow-y-auto rounded-2xl border border-garis bg-white p-1.5 shadow-lg shadow-tinta/15 sm:w-max"
         >
           {opsi.map((o, i) => (
             <li
@@ -110,11 +110,11 @@ export default function Pilihan({ label, opsi, nilai, onGanti }: Props) {
               aria-selected={i === terpilih}
               onClick={() => pilih(i)}
               onMouseMove={() => i !== aktif && setAktif(i)}
-              className={`flex min-h-11 cursor-pointer items-center justify-between gap-4 rounded-xl px-3 text-base ${i === aktif ? 'bg-laut-muda' : ''} ${i === terpilih ? 'font-bold text-laut' : ''}`}
+              className={`flex min-h-11 cursor-pointer items-center justify-between gap-4 rounded-xl px-3 text-base ${i === aktif ? 'bg-kabut' : ''} ${i === terpilih ? 'font-bold text-tinta' : ''}`}
             >
               {o.label}
               {i === terpilih && (
-                <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4 shrink-0 fill-none stroke-laut stroke-2">
+                <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4 shrink-0 fill-none stroke-aksen stroke-2">
                   <path d="m3 8.5 3.5 3.5L13 4.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               )}

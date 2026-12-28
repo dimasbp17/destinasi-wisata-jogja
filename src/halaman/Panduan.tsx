@@ -36,10 +36,10 @@ export default function Panduan() {
   return (
     <div className="wadah py-10">
       <div className="max-w-prose">
-      <title>Panduan pantai | Destinasi Wisata Jogja</title>
+      <title>Panduan pantai | Wisata Jogja</title>
       <h1 className="text-3xl sm:text-4xl">Panduan sebelum ke pantai</h1>
       <p className="mt-3">Keadaan per 27 Desember 2026, termasuk libur Natal dan tahun baru.</p>
-      <nav aria-label="Isi panduan" className="mt-5 rounded-2xl bg-laut-muda p-5">
+      <nav aria-label="Isi panduan" className="mt-5 rounded-2xl bg-kabut p-5">
         <ul className="daftar">
           {bagian.map((b) => (
             <li key={b.id}>

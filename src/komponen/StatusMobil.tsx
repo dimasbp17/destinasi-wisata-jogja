@@ -1,8 +1,8 @@
 import type { LevelMobil } from '../data'
 
 const gaya: Record<LevelMobil, string> = {
-  bisa: 'text-laut',
-  hati: 'text-rute',
+  bisa: 'text-aman',
+  hati: 'text-hati',
   tidak: 'text-awas',
   belum: 'text-redup',
 }

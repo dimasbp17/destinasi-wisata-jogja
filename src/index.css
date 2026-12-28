@@ -1,16 +1,20 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Atkinson Hyperlegible', 'Segoe UI', sans-serif;
-  --font-judul: 'Bricolage Grotesque Variable', 'Atkinson Hyperlegible', sans-serif;
-  --color-laut: #0f4c55;
-  --color-laut-muda: #e6f0f0;
-  --color-tinta: #1c2b2e;
-  --color-redup: #52656a;
-  --color-garis: #d3dedd;
-  --color-rute: #c2571a;
-  --color-awas: #9f2d20;
-  --color-awas-muda: #fbeeea;
+  --font-sans: 'Red Hat Text Variable', 'Segoe UI', sans-serif;
+  --font-judul: 'Red Hat Display Variable', 'Red Hat Text Variable', sans-serif;
+  --color-aksen: #e5203f;
+  --color-aksen-tua: #bd1230;
+  --color-tinta: #161a2b;
+  --color-redup: #59617a;
+  --color-garis: #dbe2ee;
+  --color-kabut: #eef3fb;
+  --color-langit: #a9c0de;
+  /* Khusus bahaya dan penutupan, sengaja lebih tua dari aksen. */
+  --color-awas: #8c1a10;
+  --color-awas-muda: #fff4e3;
+  --color-aman: #0b7350;
+  --color-hati: #9a5200;
 }
 
 @layer base {
@@ -20,13 +24,14 @@
   h1,
   h2,
   h3 {
-    @apply font-judul font-bold leading-tight text-laut;
+    @apply font-judul leading-[1.12] font-bold tracking-[-0.015em] text-tinta;
     text-wrap: balance;
   }
   a,
   button,
-  input {
-    @apply outline-offset-2 focus-visible:outline-3 focus-visible:outline-rute;
+  input,
+  summary {
+    @apply outline-offset-2 focus-visible:outline-3 focus-visible:outline-aksen;
   }
 }
 
@@ -34,26 +39,66 @@
   .wadah {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
   }
-  /* Bentuk dasar: kotak info 2xl, kolom isian dan tombol xl. */
+  /* Bentuk dasar: tombol dan isian berbentuk pil, foto dan kotak bersudut 2xl. */
   .kotak {
     @apply rounded-2xl border border-garis bg-white;
   }
   .isian {
-    @apply h-12 w-full rounded-xl border border-redup/60 bg-white px-4 text-base placeholder:text-redup hover:border-laut;
+    @apply h-12 w-full rounded-full border border-garis bg-white px-5 text-base placeholder:text-redup hover:border-redup;
+  }
+  .label {
+    @apply mb-1.5 block text-base font-semibold;
   }
   .tombol {
-    @apply inline-flex min-h-12 items-center justify-center rounded-xl bg-laut px-5 font-bold text-white hover:bg-tinta;
+    @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-full bg-aksen px-6 font-semibold text-white hover:bg-aksen-tua disabled:cursor-default disabled:opacity-60;
   }
   .tombol-garis {
-    @apply inline-flex min-h-12 items-center rounded-xl border border-garis px-4 font-bold text-laut hover:border-laut hover:bg-laut-muda;
+    @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-full border border-garis bg-white px-5 font-semibold text-tinta hover:border-aksen hover:text-aksen-tua disabled:cursor-default disabled:opacity-60;
+  }
+  .tombol-bulat {
+    @apply grid size-12 cursor-pointer place-items-center rounded-full border border-aksen bg-white text-aksen hover:bg-aksen hover:text-white disabled:cursor-default disabled:border-garis disabled:bg-white disabled:text-langit;
+  }
+  /* Pil pilihan, dengan garis aksen pada yang aktif. */
+  .pil {
+    @apply inline-flex min-h-11 cursor-pointer items-center rounded-full border border-transparent px-2.5 text-base font-semibold sm:px-4 hover:text-aksen-tua aria-pressed:border-aksen aria-pressed:text-aksen;
   }
   .lencana {
-    @apply inline-flex items-center rounded-full bg-white px-3 py-1 text-sm font-bold text-tinta;
+    @apply inline-flex items-center rounded-full bg-white px-3 py-1 text-sm font-semibold text-tinta;
   }
   .tautan {
-    @apply text-laut underline decoration-laut/40 underline-offset-3 hover:decoration-laut;
+    @apply text-aksen-tua underline decoration-aksen/40 underline-offset-3 hover:decoration-aksen;
   }
   .daftar {
-    @apply list-disc space-y-1 pl-5 marker:text-laut;
+    @apply list-disc space-y-1 pl-5 marker:text-aksen;
+  }
+  /* Kartu pencarian yang menimpa foto pembuka. */
+  .kartu-cari {
+    @apply relative z-10 rounded-3xl bg-white p-4 shadow-[0_24px_60px_-24px_rgb(22_26_43/0.35)] sm:p-6;
+  }
+  /* Deretan yang digeser: sejajar dengan .wadah di kiri, menerus sampai tepi layar. */
+  .deret {
+    --tepi: max(1rem, calc(50% - 34.5rem));
+    @apply flex snap-x overflow-x-auto;
+    padding-inline: var(--tepi);
+    scroll-padding-inline: var(--tepi);
+    scrollbar-width: none;
+  }
+}
+
+@media (min-width: 40rem) {
+  .deret {
+    --tepi: max(1.5rem, calc(50% - 34.5rem));
+  }
+}
+
+/* Satu-satunya gerak saat halaman dibuka: foto pembuka mengendap pelan. */
+@media (prefers-reduced-motion: no-preference) {
+  .mengendap {
+    animation: mengendap 1.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  @keyframes mengendap {
+    from {
+      scale: 1.08;
+    }
   }
 }

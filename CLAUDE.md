@@ -52,18 +52,21 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 
 ## Tampilan
 
-- Sederhana, mudah dibaca, dan sudutnya membulat. Pakai warna dan kelas dasar dari `index.css`.
+- Foto besar, tombol dan isian berbentuk pil, sudut membulat. Pakai warna dan kelas dasar dari `index.css`.
+- `aksen` untuk tombol, pilihan aktif, dan jarak. `awas` hanya untuk bahaya dan penutupan, supaya tidak tertukar dengan tombol.
+- Beranda dan halaman daftar dibuka dengan `Sampul.tsx`, dan menunya menumpang di atas foto. Kalau menambah halaman seperti ini, daftarkan rutenya di `berfoto` dalam `App.tsx`.
+- Jangan menambah rating, ulasan, atau angka yang tidak ada sumbernya.
 - Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
 - Menu atas harus tetap muat di layar 390px.
 
 ## Menambah kategori
 
 1. Buat `src/data/<kategori>.json`, lalu daftarkan di `src/data/index.ts` (`Kategori`, `perKategori`, `namaKategori`, `sebutan`, `semuaDestinasi`).
-2. Tambahkan menu dan dua rute di `App.tsx`.
-3. Lengkapi `Daftar.tsx` (`tab`, `isi`), `Beranda.tsx` (`kategori`, `pilihan`, `judulPilihan`, `sampul`), `Peta.tsx` (`bidang`), dan `TanpaFoto.tsx` (`bentuk`).
+2. Tambahkan dua rute dan `berfoto` di `App.tsx`.
+3. Lengkapi `Daftar.tsx` (`sampul`, `isi`), `TabKategori.tsx` (`tab`), `Ikon.tsx` (`bentuk`), `Kepala.tsx` (`menu`), `Kaki.tsx` (`kolom`), `Beranda.tsx` (`kategori`, `pilihan`), `Peta.tsx` (`bidang`), dan `TanpaFoto.tsx` (`bentuk`).
 4. Cari teks yang menyebut daftar kategori atau jumlah tempat, termasuk di `README.md` dan `index.html`.
 
-`pnpm build` akan menunjukkan sebagian besar yang terlewat, kecuali `tab` di `Daftar.tsx`, `kategori` di `Beranda.tsx`, menu, rute, dan teks.
+`pnpm build` akan menunjukkan sebagian besar yang terlewat, kecuali `tab`, `menu`, `kolom`, `kategori` di `Beranda.tsx`, `berfoto` dan rute di `App.tsx`, serta teks.
 
 ## Keputusan pemilik
 

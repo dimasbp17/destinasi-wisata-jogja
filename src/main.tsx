@@ -1,6 +1,5 @@
-import '@fontsource/atkinson-hyperlegible/latin-400.css'
-import '@fontsource/atkinson-hyperlegible/latin-700.css'
-import '@fontsource-variable/bricolage-grotesque'
+import '@fontsource-variable/red-hat-display'
+import '@fontsource-variable/red-hat-text'
 import './index.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

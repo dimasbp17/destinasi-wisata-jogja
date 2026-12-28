@@ -25,8 +25,8 @@ export default function TanpaFoto({ kategori }: { kategori: Kategori }) {
     <span className="relative block size-full">
       <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" className="size-full">
         <circle cx={310} cy={82} r={26} className="fill-white" />
-        <path d={bentuk[kategori].belakang} className="fill-laut/20" />
-        <path d={bentuk[kategori].depan} fillRule="evenodd" className="fill-laut/35" />
+        <path d={bentuk[kategori].belakang} className="fill-langit/50" />
+        <path d={bentuk[kategori].depan} fillRule="evenodd" className="fill-langit" />
       </svg>
       <span className="absolute top-4 right-4 text-sm text-redup">Belum ada foto</span>
     </span>

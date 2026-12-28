@@ -1,30 +1,34 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { useBerangkat } from '../komponen/Berangkat'
 import Kartu from '../komponen/Kartu'
+import Ikon from '../komponen/Ikon'
 import Peta from '../komponen/Peta'
 import Pilihan from '../komponen/Pilihan'
+import Sampul from '../komponen/Sampul'
 import { labelMobil } from '../komponen/StatusMobil'
-import { sebutan, type Destinasi, type Kategori, type LevelMobil } from '../data'
+import TabKategori from '../komponen/TabKategori'
+import { sebutan, tautan, type Destinasi, type Kategori, type LevelMobil } from '../data'
 
-const tab = [
-  { ke: '/jelajah', id: undefined, label: 'Semua' },
-  { ke: '/pantai', id: 'pantai', label: 'Pantai' },
-  { ke: '/candi', id: 'candi', label: 'Candi' },
-  { ke: '/alam', id: 'alam', label: 'Alam' },
-  { ke: '/museum', id: 'museum', label: 'Museum' },
-] as const
+/** Foto pembuka tiap halaman, diambil dari foto tempat yang disebut. */
+const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string]; posisi?: string }> = {
+  semua: { foto: 'alam-kaliadem-1', dari: ['alam', 'kaliadem'], posisi: 'object-[50%_60%]' },
+  pantai: { foto: 'sampul-pantai', dari: ['pantai', 'drini'] },
+  candi: { foto: 'candi-ratu-boko-1', dari: ['candi', 'ratu-boko'] },
+  alam: { foto: 'sampul-alam', dari: ['alam', 'puncak-suroloyo'] },
+  museum: { foto: 'museum-vredeburg-1', dari: ['museum', 'vredeburg'] },
+}
 
 // {asal} di `ket` diganti dengan nama titik berangkat.
 const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
   semua: {
     judul: 'Semua destinasi',
-    contoh: 'Contoh: Drini, senja, camping',
+    contoh: 'Drini, senja, camping',
     ket: 'Pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
     judul: 'Pantai Gunungkidul',
-    contoh: 'Contoh: Drini, snorkeling, gazebo',
+    contoh: 'Drini, snorkeling, gazebo',
     ket: 'Diurutkan dari yang terdekat lewat jalan darat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Bawa QRIS atau e-money. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
@@ -39,7 +43,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   },
   candi: {
     judul: 'Candi di sekitar Jogja',
-    contoh: 'Contoh: Plaosan, relief, senja',
+    contoh: 'Plaosan, relief, senja',
     ket: 'Candi di Sleman, Klaten, dan Magelang, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Candi Mendut tutup sampai Agustus 2027 karena pemugaran.',
@@ -51,7 +55,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   },
   alam: {
     judul: 'Wisata alam di sekitar Jogja',
-    contoh: 'Contoh: air terjun, sunrise, jip',
+    contoh: 'air terjun, sunrise, jip',
     ket: 'Gunung, gua, air terjun, dan hutan di DIY dan Magelang, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Longsor di Samigaluh pada 18 Desember 2026 menewaskan 2 wisatawan. Jalurnya sudah dibuka lagi, tetapi tunda ke Kebun Teh Nglinggo dan Puncak Suroloyo kalau hujan deras.',
@@ -64,7 +68,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   },
   museum: {
     judul: 'Museum di sekitar Jogja',
-    contoh: 'Contoh: wayang, pesawat, batik',
+    contoh: 'wayang, pesawat, batik',
     ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum, terutama untuk 1 Januari 2027.',
@@ -90,7 +94,7 @@ const cocokKata = (d: Destinasi, kata: string) =>
     .includes(kata)
 
 export default function Daftar({ kategori }: { kategori?: Kategori }) {
-  const { asal, semua, perKategori } = useBerangkat()
+  const { asal, semua, perKategori, cari: cariTempat } = useBerangkat()
   const data = kategori ? perKategori[kategori] : semua
   const teks = isi[kategori ?? 'semua']
 
@@ -129,105 +133,122 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   }, [data, cari, wilayah, jenis, mobil])
 
   const satuan = kategori ? sebutan[kategori] : 'destinasi'
+  const foto = sampul[kategori ?? 'semua']
+  const asalFoto = cariTempat(...foto.dari)!
+  const daftar = useRef<HTMLElement>(null)
   const berjenis = kategori && kategori !== 'pantai'
 
   return (
-    <div className="wadah py-10">
-      <title>{`${teks.judul} | Destinasi Wisata Jogja`}</title>
-      <div className="grid items-center gap-8 lg:grid-cols-[1fr_24rem]">
-        <div>
-          <h1 className="text-4xl sm:text-5xl">{teks.judul}</h1>
-          <p className="mt-3 max-w-prose text-lg">{teks.ket.replace('{asal}', asal)}</p>
+    <>
+      <title>{`${teks.judul} | Wisata Jogja`}</title>
+      <Sampul
+        foto={foto.foto}
+        posisi={foto.posisi}
+        className="min-h-128 sm:min-h-136"
+        tindih="h-24"
+        kredit={
+          <Link className="underline underline-offset-3" to={tautan(asalFoto)}>
+            Foto: {asalFoto.nama}
+          </Link>
+        }
+      >
+        <h1 className="mt-36 text-[2.6rem] text-white sm:mt-40 sm:text-6xl">{teks.judul}</h1>
+        <p className="mt-4 max-w-2xl text-lg">{teks.ket.replace('{asal}', asal)}</p>
+      </Sampul>
+
+      <div className="wadah">
+        <search className="kartu-cari -mt-24 block">
+          <TabKategori
+            aktif={kategori}
+            alamat={(id) => `/${id ?? 'jelajah'}${cari ? `?cari=${encodeURIComponent(cari)}` : ''}`}
+          />
+          <div
+            className={`mt-5 grid items-end gap-4 sm:grid-cols-2 ${berjenis ? 'lg:grid-cols-[1.5fr_1fr_1.15fr_1.15fr_auto]' : kategori ? 'lg:grid-cols-[1.6fr_1fr_1.1fr_auto]' : 'lg:grid-cols-[2fr_1fr_auto]'}`}
+          >
+            <label>
+              <span className="label">Nama, kegiatan, atau fasilitas</span>
+              <input
+                type="search"
+                value={cari}
+                onChange={(e) => setCari(e.target.value)}
+                placeholder={teks.contoh}
+                className="isian"
+              />
+            </label>
+            {kategori && (
+              <Pilihan
+                label={kategori === 'pantai' ? 'Kapanewon' : kategori === 'museum' ? 'Kabupaten/kota' : 'Kabupaten'}
+                opsi={opsi(kategori === 'pantai' ? 'Semua kapanewon' : kategori === 'museum' ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
+                nilai={wilayah}
+                onGanti={setWilayah}
+              />
+            )}
+            {berjenis && (
+              <Pilihan
+                label={kategori === 'candi' ? 'Corak' : 'Jenis'}
+                opsi={opsi(kategori === 'candi' ? 'Semua corak' : 'Semua jenis', unik(data.map((d) => d.jenis)))}
+                nilai={jenis}
+                onGanti={setJenis}
+              />
+            )}
+            <Pilihan label="Akses mobil" opsi={pilihanMobil} nilai={mobil} onGanti={setMobil} />
+            <button type="button" className="tombol w-full lg:w-auto" onClick={() => daftar.current?.scrollIntoView()}>
+              <Ikon nama="cari" />
+              Lihat {hasil.length} hasil
+            </button>
+          </div>
+        </search>
+
+        <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_22rem] lg:grid-rows-[auto_1fr]">
           {teks.penting && (
-            <div className="mt-6 max-w-prose rounded-3xl bg-awas-muda p-5 sm:p-6">
-              <h2 className="text-lg text-awas">Penting sebelum berangkat</h2>
-              <ul className="daftar mt-2 marker:text-awas">
+            <section className="rounded-2xl bg-awas-muda p-5 lg:col-start-2 lg:p-6">
+              <h2 className="flex items-center gap-2 text-xl text-awas">
+                <Ikon nama="awas" className="size-6" />
+                Penting sebelum berangkat
+              </h2>
+              <ul className="daftar mt-3 text-base marker:text-awas">
                 {teks.penting.map((t, i) => (
                   <li key={i}>{t}</li>
                 ))}
               </ul>
-            </div>
+            </section>
           )}
-        </div>
-        <div>
-          <Peta kategori={kategori} tampil={hasil} />
+          <div className={`self-start lg:sticky lg:top-6 lg:col-start-2 ${teks.penting ? 'lg:row-start-2' : 'lg:row-start-1'}`}>
+            <Peta kategori={kategori} tampil={hasil} />
+          </div>
+          <section ref={daftar} aria-label="Hasil" className="scroll-mt-6 lg:col-start-1 lg:row-span-2 lg:row-start-1">
+            <p className="font-judul text-2xl font-bold" aria-live="polite">
+              {hasil.length} {satuan} ditemukan
+            </p>
+            {hasil.length > 0 ? (
+              <ol className="mt-5 grid gap-x-6 gap-y-10 sm:grid-cols-2">
+                {hasil.map((d) => (
+                  <li key={d.kategori + d.slug}>
+                    <Kartu data={d} tampilKategori={!kategori} />
+                  </li>
+                ))}
+              </ol>
+            ) : (
+              <div className="kotak mt-3 p-6">
+                <p>Tidak ada {satuan} yang cocok. Coba kata lain atau hapus saringannya.</p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setCari('')
+                    setWilayah('')
+                    setJenis('')
+                    setMobil('')
+                  }}
+                  className="tombol mt-4"
+                >
+                  Hapus saringan
+                </button>
+              </div>
+            )}
+            {teks.catatan && <p className="mt-10 max-w-prose text-base text-redup">{teks.catatan}</p>}
+          </section>
         </div>
       </div>
-
-      <nav aria-label="Kategori" className="mt-10 inline-flex gap-1 rounded-2xl bg-laut-muda p-1.5">
-        {tab.map((t) => (
-          <Link
-            key={t.ke}
-            to={cari ? `${t.ke}?cari=${encodeURIComponent(cari)}` : t.ke}
-            aria-current={t.id === kategori ? 'page' : undefined}
-            className={`rounded-xl px-2 py-2 text-base font-bold sm:px-4 sm:text-[length:inherit] ${t.id === kategori ? 'bg-laut text-white' : 'text-laut hover:bg-white'}`}
-          >
-            {t.label}
-          </Link>
-        ))}
-      </nav>
-
-      <search
-        className={`mt-4 grid items-end gap-3 sm:grid-cols-2 ${berjenis ? 'lg:grid-cols-[1.6fr_1fr_1.2fr_1.2fr]' : kategori ? 'lg:grid-cols-[2fr_1fr_1fr]' : 'lg:grid-cols-[2fr_1fr]'}`}
-      >
-        <label className={kategori === 'pantai' ? 'sm:col-span-2 lg:col-span-1' : ''}>
-          <span className="mb-1 block text-base font-bold">Cari nama, kegiatan, atau fasilitas</span>
-          <input
-            type="search"
-            value={cari}
-            onChange={(e) => setCari(e.target.value)}
-            placeholder={teks.contoh}
-            className="isian"
-          />
-        </label>
-        {kategori && (
-          <Pilihan
-            label={kategori === 'pantai' ? 'Kapanewon' : kategori === 'museum' ? 'Kabupaten/kota' : 'Kabupaten'}
-            opsi={opsi(kategori === 'pantai' ? 'Semua kapanewon' : kategori === 'museum' ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
-            nilai={wilayah}
-            onGanti={setWilayah}
-          />
-        )}
-        {berjenis && (
-          <Pilihan
-            label={kategori === 'candi' ? 'Corak' : 'Jenis'}
-            opsi={opsi(kategori === 'candi' ? 'Semua corak' : 'Semua jenis', unik(data.map((d) => d.jenis)))}
-            nilai={jenis}
-            onGanti={setJenis}
-          />
-        )}
-        <Pilihan label="Akses mobil" opsi={pilihanMobil} nilai={mobil} onGanti={setMobil} />
-      </search>
-
-      <p className="mt-6 text-base text-redup" aria-live="polite">
-        {hasil.length} {satuan} ditemukan
-      </p>
-      {hasil.length > 0 ? (
-        <ol className="mt-4 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-          {hasil.map((d) => (
-            <li key={d.kategori + d.slug}>
-              <Kartu data={d} tampilKategori={!kategori} />
-            </li>
-          ))}
-        </ol>
-      ) : (
-        <div className="kotak mt-3 p-6">
-          <p>Tidak ada {satuan} yang cocok. Coba kata lain atau hapus saringannya.</p>
-          <button
-            type="button"
-            onClick={() => {
-              setCari('')
-              setWilayah('')
-              setJenis('')
-              setMobil('')
-            }}
-            className="tombol mt-4 cursor-pointer"
-          >
-            Hapus saringan
-          </button>
-        </div>
-      )}
-      {teks.catatan && <p className="mt-8 max-w-prose text-base text-redup">{teks.catatan}</p>}
-    </div>
+    </>
   )
 }

@@ -104,7 +104,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
             ? `Peta rute dari ${asal} ke ${terpilih.nama}, ${formatKm(terpilih.km)}`
             : `Peta ${titik ? 'letak' : 'rute dari'} ${asal}${titik ? ' dan' : ' ke'} ${tampil.length} ${kategori ? sebutan[kategori] : 'destinasi'}`
         }
-        className="w-full rounded-3xl bg-laut-muda"
+        className="w-full rounded-3xl bg-kabut"
       >
         {jalur.map((j) => (
           <polyline
@@ -113,7 +113,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
             fill="none"
             strokeWidth={4 * s}
             strokeLinejoin="round"
-            className="stroke-rute/80"
+            className="stroke-aksen/80"
           />
         ))}
         {kotaTampil
@@ -133,7 +133,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
             cy={d.y}
             r={5.5 * s}
             onClick={() => navigate(tautan(d))}
-            className="cursor-pointer fill-laut stroke-white hover:fill-rute"
+            className="cursor-pointer fill-aksen stroke-white hover:fill-tinta"
           >
             <title>{`${d.nama}, ${formatKm(d.km)}`}</title>
           </circle>
@@ -146,12 +146,12 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
           textAnchor={kanan ? 'start' : 'end'}
           strokeWidth={5 * s}
           paintOrder="stroke"
-          className={`fill-tinta font-bold ${terpilih ? 'stroke-white' : 'stroke-laut-muda'}`}
+          className={`fill-tinta font-bold ${terpilih ? 'stroke-white' : 'stroke-kabut'}`}
         >
           {titik ? 'Titik berangkat' : 'Rewulu Kulon'}
         </text>
         {terpilih && (
-          <g className="fill-awas">
+          <g className="fill-aksen">
             <circle cx={terpilih.x} cy={terpilih.y} r={10 * s} strokeWidth={3} className="stroke-white" />
             <text
               x={terpilih.x}
