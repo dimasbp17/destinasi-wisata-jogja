@@ -28,7 +28,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 ## Aturan data
 
 - Tiap JSON harus urut menurut `km`, dan `urutan` bernomor 1 sampai habis. Kalau menyisipkan tempat, nomori ulang.
-- `pantai.json` memakai `kapanewon` dan `candi.json` memakai `corak`. Keduanya diubah menjadi `wilayah` dan `jenis` di `index.ts`.
+- `pantai.json` memakai `kabupaten` (`Kulon Progo`, `Bantul`, atau `Gunungkidul`) dan `candi.json` memakai `corak`. Keduanya diubah menjadi `wilayah` dan `jenis` di `index.ts`. Pantai juga punya `kapanewon` untuk saringan kedua.
 - `x`, `y`, dan `jalur` adalah koordinat peta SVG: `x = (lon - 110.25) * 1000`, `y = (-7.755 - lat) * 1000`.
 - Repo ini publik. Jangan menulis koordinat persis titik berangkat atau data pribadi lain di kode, data, maupun dokumen. Tautan `maps` memakai nama "Rewulu Kulon, Godean, Sleman", dan titik awal di peta (50, 30 di `Peta.tsx` dan awal tiap `jalur`) sengaja disamarkan.
 - `km`, `menit`, dan `rute` berasal dari OSRM, tanpa memperhitungkan macet. Kalau titik berangkat dipindah, hitung ulang semuanya beserta urutannya.

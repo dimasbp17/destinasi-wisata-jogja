@@ -34,8 +34,7 @@ export default function Kaki() {
         <div>
           <p className="font-judul text-xl font-extrabold tracking-tight">Wisata Jogja</p>
           <p className="mt-3 max-w-sm text-redup">
-            Data pantai disusun 27 Desember 2026. Data candi, wisata alam, dan museum disusun 28 Desember 2026. Semuanya
-            tidak diperbarui otomatis.
+            Data disusun 27–28 Desember 2026 dan tidak diperbarui otomatis.
           </p>
         </div>
         {kolom.map((k) => (

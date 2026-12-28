@@ -17,7 +17,7 @@ const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum']
 
 // Dipilih karena terkenal, bisa dicapai mobil, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
-  pantai: ['drini', 'kukup', 'krakal', 'indrayanti'],
+  pantai: ['drini', 'depok', 'glagah', 'indrayanti'],
   candi: ['prambanan', 'plaosan', 'sambisari', 'borobudur'],
   alam: ['tebing-breksi', 'kaliurang', 'pinus-pengger', 'nglanggeran'],
   museum: ['sonobudoyo', 'vredeburg', 'dirgantara', 'ullen-sentalu'],
@@ -202,7 +202,7 @@ export default function Beranda() {
                     </span>
                     <span>
                       <span className="block font-judul text-lg leading-snug font-bold underline-offset-4 group-hover:underline">{d.nama}</span>
-                      <span className="block text-base text-redup">{d.wilayah}</span>
+                      <span className="block text-base text-redup">{[d.kapanewon, d.wilayah].filter(Boolean).join(', ')}</span>
                     </span>
                   </span>
                 </Link>

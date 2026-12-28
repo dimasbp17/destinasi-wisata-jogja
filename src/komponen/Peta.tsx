@@ -20,7 +20,7 @@ const kota = [
 
 /** Bagian peta yang ditampilkan: kiri, atas, lebar, tinggi, dan skala tulisan. */
 const bidang: Record<Kategori | 'semua', { kotak: [number, number, number, number]; skala: number }> = {
-  pantai: { kotak: [0, 0, 580, 495], skala: 1 },
+  pantai: { kotak: [-250, -5, 860, 500], skala: 1.3 },
   candi: { kotak: [-120, -355, 430, 445], skala: 0.85 },
   alam: { kotak: [-215, -300, 700, 610], skala: 1.2 },
   museum: { kotak: [-85, -200, 465, 370], skala: 0.85 },

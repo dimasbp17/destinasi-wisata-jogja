@@ -28,19 +28,19 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ket: 'Pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
-    judul: 'Pantai Gunungkidul',
+    judul: 'Pantai di Jogja',
     contoh: 'Drini, snorkeling, gazebo',
-    ket: 'Diurutkan dari yang terdekat lewat jalan darat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Pantai di Kulon Progo, Bantul, dan Gunungkidul, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
-      'Bawa QRIS atau e-money. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
+      'Di Gunungkidul, bawa QRIS atau e-money. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
       'Kelok 23 (dulu Kelok 18) ditutup selama Nataru.',
-      'Hampir semua pantai punya arus balik. Ikuti arahan petugas.',
+      'Jangan berenang di pantai Bantul dan Kulon Progo. Di Gunungkidul pun hampir semua pantai punya arus balik, jadi ikuti arahan petugas.',
       <Link className="tautan font-bold" to="/panduan">
         Baca tips lengkap
       </Link>,
     ],
     catatan:
-      'Retribusi per orang menurut daftar yang berlaku sejak Januari 2024. Tanda * berarti diambil dari situs wisata karena tidak ada di daftar itu.',
+      'Retribusi per orang menurut tarif resmi: Gunungkidul sejak Januari 2024, Bantul sejak Juli 2026, dan Kulon Progo menurut Perda 2026. Tanda * berarti diambil dari situs wisata karena tidak ada di daftar resmi.',
   },
   candi: {
     judul: 'Candi di sekitar Jogja',
@@ -89,7 +89,7 @@ const opsi = (semua: string, nilai: string[]) => [
 ]
 
 const cocokKata = (d: Destinasi, kata: string) =>
-  [d.nama, d.alamat, d.jenis, d.deskripsi, ...d.kelebihan, ...d.aktivitas, ...d.fasilitas]
+  [d.nama, d.alamat, d.kapanewon, d.wilayah, d.jenis, d.deskripsi, ...d.kelebihan, ...d.aktivitas, ...d.fasilitas]
     .join(' ')
     .toLowerCase()
     .includes(kata)
@@ -103,6 +103,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const [param, setParam] = useSearchParams()
   const [cari, setCari] = useState(param.get('cari') ?? '')
   const [wilayah, setWilayah] = useState(param.get('wilayah') ?? '')
+  const [kapanewon, setKapanewon] = useState(param.get('kapanewon') ?? '')
   const [jenis, setJenis] = useState(param.get('jenis') ?? '')
   const [mobil, setMobil] = useState(param.get('mobil') ?? '')
 
@@ -116,12 +117,13 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     tertulis.current = param.toString()
     setCari(param.get('cari') ?? '')
     setWilayah(param.get('wilayah') ?? '')
+    setKapanewon(param.get('kapanewon') ?? '')
     setJenis(param.get('jenis') ?? '')
     setMobil(param.get('mobil') ?? '')
   }, [param])
 
   useEffect(() => {
-    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, jenis, mobil }).filter(([, nilai]) => nilai))
+    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, mobil }).filter(([, nilai]) => nilai))
     if (terisi.toString() === tertulis.current) return
     const jeda = setTimeout(() => {
       tertulis.current = terisi.toString()
@@ -129,7 +131,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     }, 150)
     return () => clearTimeout(jeda)
     // setParam berganti identitas setiap URL berubah, jadi sengaja tidak dipantau.
-  }, [cari, wilayah, jenis, mobil])
+  }, [cari, wilayah, kapanewon, jenis, mobil])
 
   const pilihanMobil = useMemo(() => {
     const ada = new Set(data.map((d) => d.mobil.level))
@@ -146,17 +148,19 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
       (d) =>
         (!kata || cocokKata(d, kata)) &&
         (!wilayah || d.wilayah === wilayah) &&
+        (!kapanewon || d.kapanewon === kapanewon) &&
         (!jenis || d.jenis === jenis) &&
         (!mobil || d.mobil.level === mobil),
     )
-  }, [data, cari, wilayah, jenis, mobil])
+  }, [data, cari, wilayah, kapanewon, jenis, mobil])
 
   const lebar = useRef(matchMedia('(min-width: 64rem)').matches).current
   const [bukaPeta, setBukaPeta] = useState(false)
-  const adaSaringan = !!(cari || wilayah || jenis || mobil)
+  const adaSaringan = !!(cari || wilayah || kapanewon || jenis || mobil)
   const hapusSaringan = () => {
     setCari('')
     setWilayah('')
+    setKapanewon('')
     setJenis('')
     setMobil('')
   }
@@ -165,7 +169,14 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const foto = sampul[kategori ?? 'semua']
   const asalFoto = cariTempat(...foto.dari)!
   const daftar = useRef<HTMLElement>(null)
-  const berjenis = kategori && kategori !== 'pantai'
+  const pantai = kategori === 'pantai'
+  const berjenis = kategori && !pantai
+  // Kapanewon milik kabupaten lain tidak ditawarkan, dan pilihannya dilepas kalau kabupatennya diganti.
+  const pilihanKapanewon = unik(data.filter((d) => !wilayah || d.wilayah === wilayah).map((d) => d.kapanewon)).sort()
+  const gantiWilayah = (nilai: string) => {
+    setWilayah(nilai)
+    if (nilai && !data.some((d) => d.wilayah === nilai && d.kapanewon === kapanewon)) setKapanewon('')
+  }
 
   return (
     <>
@@ -192,7 +203,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             alamat={(id) => `/${id ?? 'jelajah'}${cari ? `?cari=${encodeURIComponent(cari)}` : ''}`}
           />
           <div
-            className={`mt-5 grid items-end gap-4 sm:grid-cols-2 ${berjenis ? 'lg:grid-cols-[1.5fr_1fr_1.15fr_1.15fr_auto]' : kategori ? 'lg:grid-cols-[1.6fr_1fr_1.1fr_auto]' : 'lg:grid-cols-[2fr_1fr_auto]'}`}
+            className={`mt-5 grid items-end gap-4 sm:grid-cols-2 ${kategori ? 'lg:grid-cols-[1.5fr_1fr_1.15fr_1.15fr_auto]' : 'lg:grid-cols-[2fr_1fr_auto]'}`}
           >
             <label>
               <span className="label">Nama, kegiatan, atau fasilitas</span>
@@ -206,11 +217,14 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             </label>
             {kategori && (
               <Pilihan
-                label={kategori === 'pantai' ? 'Kapanewon' : kategori === 'museum' ? 'Kabupaten/kota' : 'Kabupaten'}
-                opsi={opsi(kategori === 'pantai' ? 'Semua kapanewon' : kategori === 'museum' ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
+                label={kategori === 'museum' ? 'Kabupaten/kota' : 'Kabupaten'}
+                opsi={opsi(kategori === 'museum' ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}
                 nilai={wilayah}
-                onGanti={setWilayah}
+                onGanti={gantiWilayah}
               />
+            )}
+            {pantai && (
+              <Pilihan label="Kapanewon" opsi={opsi('Semua kapanewon', pilihanKapanewon)} nilai={kapanewon} onGanti={setKapanewon} />
             )}
             {berjenis && (
               <Pilihan

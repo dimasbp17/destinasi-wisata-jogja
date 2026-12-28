@@ -3,10 +3,12 @@ import { umum } from '../data'
 
 const bagian = [
   { id: 'rute', judul: 'Kondisi jalan dan rute', teks: umum.jjls_rute },
-  { id: 'nontunai', judul: 'Pembayaran nontunai', teks: umum.nontunai },
-  { id: 'retribusi', judul: 'Retribusi', teks: umum.retribusi },
-  { id: 'parkir', judul: 'Parkir dan pungutan liar', teks: umum.parkir_pungli },
-  { id: 'gelombang', judul: 'Gelombang dan arus balik', teks: umum.gelombang },
+  { id: 'nontunai', judul: 'Pembayaran nontunai di Gunungkidul', teks: umum.nontunai },
+  { id: 'retribusi', judul: 'Retribusi Gunungkidul', teks: umum.retribusi },
+  { id: 'retribusi-barat', judul: 'Retribusi Bantul dan Kulon Progo', teks: umum.retribusi_barat },
+  { id: 'parkir', judul: 'Parkir dan pungutan liar di Gunungkidul', teks: umum.parkir_pungli },
+  { id: 'gelombang', judul: 'Gelombang dan arus balik di Gunungkidul', teks: umum.gelombang },
+  { id: 'gelombang-barat', judul: 'Bahaya laut di Bantul dan Kulon Progo', teks: umum.gelombang_barat },
   {
     id: 'jarak',
     judul: 'Cara membaca jarak dan waktu',
@@ -20,7 +22,7 @@ const bagian = [
   {
     id: 'cakupan',
     judul: 'Pantai yang belum dimuat',
-    teks: 'Gunungkidul masih memiliki pantai kecil lain, misalnya Widodaren, Torohudan, Nguluran, Buron, Trenggole, Watunene, Ngedan, dan Butuh.',
+    teks: 'Masih ada pantai kecil yang belum dimuat karena letak persisnya atau sumbernya belum cukup jelas. Di Gunungkidul misalnya Grigak, Nungguran, Kepek, Ngluwen, Peyuyon, Buron, dan Kajar. Di Bantul misalnya Tanggul Tirto, Pelangi, dan Dewaruci. Di Kulon Progo misalnya Imorenggo dan Garongan.',
   },
 ]
 
@@ -38,7 +40,7 @@ export default function Panduan() {
       <div className="max-w-prose">
       <title>Tips pantai | Wisata Jogja</title>
       <h1 className="text-3xl sm:text-4xl">Tips sebelum ke pantai</h1>
-      <p className="mt-3">Keadaan per 27 Desember 2026, termasuk libur Natal dan tahun baru.</p>
+      <p className="mt-3">Keadaan per 28 Desember 2026, termasuk libur Natal dan tahun baru.</p>
       <nav aria-label="Isi panduan" className="mt-5 rounded-2xl bg-kabut p-5">
         <ul className="daftar">
           {bagian.map((b) => (

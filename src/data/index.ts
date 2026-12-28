@@ -26,8 +26,10 @@ export type Destinasi = {
   slug: string
   pendek: string
   nama: string
-  /** Kapanewon untuk pantai, kabupaten untuk yang lain. */
+  /** Kabupaten atau kota. */
   wilayah: string
+  /** Hanya terisi untuk pantai. */
+  kapanewon?: string
   alamat: string
   km: number
   menit: number
@@ -76,17 +78,19 @@ export type Destinasi = {
 
 export type Umum = {
   retribusi: string
+  retribusi_barat: string
   nontunai: string
   parkir_pungli: string
   gelombang: string
+  gelombang_barat: string
   jjls_rute: string
   sumber: Sumber[]
 }
 
-export const daftarPantai = pantaiJson.map(({ kapanewon, ...p }) => ({
+export const daftarPantai = pantaiJson.map(({ kabupaten, ...p }) => ({
   ...p,
   kategori: 'pantai',
-  wilayah: kapanewon,
+  wilayah: kabupaten,
 })) as Destinasi[]
 export const daftarCandi = candiJson.map(({ corak, ...c }) => ({ ...c, jenis: corak, kategori: 'candi' })) as Destinasi[]
 export const daftarAlam = alamJson.map((a) => ({ ...a, kategori: 'alam' })) as Destinasi[]
