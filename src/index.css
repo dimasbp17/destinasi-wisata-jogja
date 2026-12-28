@@ -17,9 +17,8 @@
   --color-hati: #9a5200;
 }
 
-/* Menu dua baris di layar kecil, satu baris mulai lg. */
 :root {
-  --tinggi-kepala: 6.5rem;
+  --tinggi-kepala: 3.75rem;
 }
 
 @media (min-width: 64rem) {

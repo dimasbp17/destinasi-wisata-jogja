@@ -4,6 +4,7 @@ const bentuk = {
   kiri: 'M14.5 6l-6 6 6 6',
   kanan: 'M9.5 6l6 6-6 6',
   tutup: 'M6 6l12 12 M18 6L6 18',
+  menu: 'M4 7h16 M4 12h16 M4 17h16',
   awas: 'M12 4 2.8 20h18.4Z M12 10v4.5 M12 17.2v.1',
   mobil: 'M4 16v-3.5L6 7h12l2 5.5V16 M3.5 16h17v2.5h-17Z M4 12.5h16 M7 14.3v.1 M17 14.3v.1',
   kabar: 'M5 4h11v16H7a2 2 0 0 1-2-2Z M16 9h3v9a2 2 0 0 1-2 2 M8 8h5 M8 12h5 M8 16h3',

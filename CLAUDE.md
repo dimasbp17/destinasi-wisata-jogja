@@ -56,7 +56,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - Beranda dan halaman daftar dibuka dengan `Sampul.tsx`, dan menunya menumpang di atas foto. Kalau menambah halaman seperti ini, daftarkan rutenya di `berfoto` dalam `App.tsx`.
 - Jangan menambah rating, ulasan, atau angka yang tidak ada sumbernya.
 - Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
-- Menu atas harus tetap muat di layar 360px dan 390px. Halaman Panduan disebut "Tips pantai" di menu karena isinya khusus pantai. Di HP cukup "Tips" supaya ketujuh menunya muat.
+- Menu atas (`Kepala.tsx`): di bawah `lg` semuanya ada di balik tombol ikon, di desktop berjajar. Kalau isinya lebih dari `maksBerjajar`, sisanya otomatis masuk dropdown "Lainnya". Baris atasnya harus tetap muat di layar 360px. Halaman Panduan disebut "Tips pantai" karena isinya khusus pantai.
 - Menu bersembunyi saat digulir turun dan muncul saat digulir naik (`Kepala.tsx`). Tingginya diatur `--tinggi-kepala` di `index.css`.
 - Tautan kembali ke daftar memakai `daftarTerakhir()` dan `state: { pulihkan: true }`, supaya saringan dan posisi gulirnya tidak hilang.
 - Jendela titik berangkat menambah satu entri riwayat supaya tombol kembali menutupnya. Buka lewat `bukaTitikBerangkat()`, jangan `showModal()` langsung.
