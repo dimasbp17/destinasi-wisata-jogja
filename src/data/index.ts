@@ -172,4 +172,11 @@ export const namaJarak = (d: Destinasi) => (d.km === undefined ? d.nama : `${d.n
 /** Citra satelit untuk tempat yang belum punya foto. */
 export const urlSatelit = (d: Destinasi) => `./satelit/${d.kategori}-${d.slug}.webp`
 
+/** Halaman lisensi, dari teks seperti "CC BY-SA 4.0". `undefined` untuk domain publik. */
+export function urlLisensi(lisensi: string) {
+  if (lisensi === 'CC0') return 'https://creativecommons.org/publicdomain/zero/1.0/deed.id'
+  const [, jenis, versi] = /^CC (BY(?:-SA)?) (\d\.\d)$/.exec(lisensi) ?? []
+  return jenis && `https://creativecommons.org/licenses/${jenis.toLowerCase()}/${versi}/deed.id`
+}
+
 export const urlFoto = (file: string, kecil = false) => `./foto/${file}${kecil ? '-kecil' : ''}.webp`

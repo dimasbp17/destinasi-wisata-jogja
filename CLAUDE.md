@@ -52,7 +52,7 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 ## Foto
 
 - Tiap foto perlu dua berkas di `public/foto`: `<file>.webp` (sisi terpanjang 1280px) dan `<file>-kecil.webp` (640×480).
-- Ambil dari Wikimedia Commons dengan lisensi bebas, lalu isi `pembuat`, `lisensi`, dan `url`. Pastikan fotonya memang tempat yang dimaksud.
+- Ambil dari Wikimedia Commons dengan lisensi bebas, lalu isi `pembuat`, `lisensi`, dan `url`. Tulis lisensinya persis seperti `CC BY-SA 4.0`, `CC0`, atau `Public domain`, karena tautannya dibuat oleh `urlLisensi()`. Pastikan fotonya memang tempat yang dimaksud.
 - Khusus kuliner dan oleh-oleh, foto menu atau barangnya boleh dipakai kalau foto tempatnya tidak ada, dengan `contoh: true` supaya diberi label "Contoh menu" atau "Contoh produk".
 - Kalau belum ada foto, biarkan `foto: []`. `TanpaFoto` akan menampilkan citra satelit dari `public/satelit/<kategori>-<slug>.webp`, atau ilustrasi kalau berkasnya tidak ada. Citranya dari WMS EOX, lapisan `s2cloudless` (Sentinel-2 2016, CC BY 4.0), 640×480 dengan lebar 3,5 km dan titik tempatnya tepat di tengah. Hapus berkasnya kalau tempat itu sudah punya foto.
 

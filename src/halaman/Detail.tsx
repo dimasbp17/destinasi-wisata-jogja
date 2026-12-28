@@ -14,7 +14,7 @@ import { TombolRencana } from '../komponen/Rencana'
 import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
 import StatusAkses from '../komponen/StatusAkses'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
-import { labelContoh, formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
+import { labelContoh, formatKm, sebutan, tautan, terdekatDari, urlFoto, urlLisensi, type Destinasi, type Kategori } from '../data'
 import { angkutanUmum } from '../data/akses'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
@@ -252,7 +252,15 @@ function Galeri({ data: d }: { data: Destinasi }) {
             <a className="tautan" href={f.url} target="_blank" rel="noreferrer">
               {f.judul}
             </a>
-            , {f.pembuat}, {f.lisensi}
+            , {f.pembuat},{' '}
+            {urlLisensi(f.lisensi) ? (
+              <a className="tautan" href={urlLisensi(f.lisensi)} target="_blank" rel="license noreferrer">
+                {f.lisensi}
+              </a>
+            ) : (
+              'domain publik'
+            )}
+            . Diperkecil dan dipotong{f.lisensi.includes('SA') && ', dengan lisensi yang sama'}.
           </figcaption>
         </figure>
       ))}

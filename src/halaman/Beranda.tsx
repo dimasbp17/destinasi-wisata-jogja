@@ -10,7 +10,7 @@ import TabKategori from '../komponen/TabKategori'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
-import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
+import { namaKategori, sebutan, tautan, urlFoto, urlLisensi, type Kategori } from '../data'
 import { opsiAkses } from '../data/akses'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner', 'oleh-oleh']
@@ -64,14 +64,17 @@ export default function Beranda() {
         className="min-h-184"
         tindih="h-40 lg:h-28"
         kredit={
-          <a
-            className="underline underline-offset-3"
-            href="https://commons.wikimedia.org/wiki/File:Kemegahan_Candi_Plaosan.jpg"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Foto: Candi Plaosan, Yasuspade, CC BY-SA 4.0
-          </a>
+          <>
+            Foto:{' '}
+            <a className="underline underline-offset-3" href="https://commons.wikimedia.org/wiki/File:Kemegahan_Candi_Plaosan.jpg" target="_blank" rel="noreferrer">
+              Candi Plaosan
+            </a>
+            , Yasuspade,{' '}
+            <a className="underline underline-offset-3" href={urlLisensi('CC BY-SA 4.0')} target="_blank" rel="license noreferrer">
+              CC BY-SA 4.0
+            </a>
+            , dipotong
+          </>
         }
       >
         <h1 className="mt-40 max-w-4xl text-[2.6rem] text-white sm:mt-44 sm:text-6xl lg:text-7xl">

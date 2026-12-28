@@ -70,7 +70,7 @@ export default function Kaki() {
                 </a>
               </li>
             ))}
-            <li className="py-1">Kredit foto ada di halaman tiap tempat.</li>
+            <li className="py-1">Kredit dan lisensi foto ada di halaman tiap tempat. Semua foto diperkecil, sebagian dipotong.</li>
           </ul>
         </div>
       </div>
