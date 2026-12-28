@@ -2,7 +2,6 @@ import { Route, Routes, useLocation } from 'react-router-dom'
 import Beranda from './halaman/Beranda'
 import Daftar from './halaman/Daftar'
 import Detail from './halaman/Detail'
-import Keluarga from './halaman/Keluarga'
 import Panduan from './halaman/Panduan'
 import TidakAda from './halaman/TidakAda'
 import Kaki from './komponen/Kaki'
@@ -32,7 +31,6 @@ export default function App() {
           <Route path="/candi/:slug" element={<Detail kategori="candi" />} />
           <Route path="/alam/:slug" element={<Detail kategori="alam" />} />
           <Route path="/museum/:slug" element={<Detail kategori="museum" />} />
-          <Route path="/keluarga" element={<Keluarga />} />
           <Route path="/panduan" element={<Panduan />} />
           <Route path="*" element={<TidakAda />} />
         </Routes>

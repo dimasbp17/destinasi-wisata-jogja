@@ -8,7 +8,6 @@ const menu = [
   { ke: '/candi', label: 'Candi' },
   { ke: '/alam', label: 'Alam' },
   { ke: '/museum', label: 'Museum' },
-  { ke: '/keluarga', label: 'Keluarga' },
   { ke: '/panduan', label: 'Panduan' },
 ]
 

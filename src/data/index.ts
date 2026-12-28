@@ -62,7 +62,6 @@ export type Destinasi = {
     singkat: string | null
     saran: string | null
   }
-  keluarga: number | null
   /** Corak agama untuk candi, jenis tempat untuk alam dan museum. */
   jenis?: string | null
   abad?: string | null

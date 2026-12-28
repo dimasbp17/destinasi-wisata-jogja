@@ -58,7 +58,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "gesing-1",
@@ -171,7 +170,6 @@
    "singkat": "± 600 m–1 km, berbatu",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "wohkudu-1",
@@ -283,7 +281,6 @@
    "singkat": "± 500 m, bisa licin",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "kesirat-1",
@@ -389,7 +386,6 @@
    "singkat": "± 30 m (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "nguyahan-1",
@@ -482,7 +478,6 @@
    "singkat": "± 30 m (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "ngobaran-1",
@@ -594,7 +589,6 @@
    "singkat": "dekat (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "ngrenehan-1",
@@ -709,7 +703,6 @@
    "singkat": "dekat jalan (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "baron-1",
@@ -837,7 +830,6 @@
    "singkat": "± 280 m (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "kukup-1",
@@ -947,7 +939,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -1032,7 +1023,6 @@
    "singkat": "turunan agak sulit",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "sanglen-1",
@@ -1153,7 +1143,6 @@
    "singkat": "± 45 m (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "sepanjang-1",
@@ -1271,7 +1260,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": 4,
   "foto": [
    {
     "file": "watu-kodok-1",
@@ -1392,7 +1380,6 @@
    "singkat": "tangga (bagian tengah)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -1481,7 +1468,6 @@
    "singkat": "dekat bibir pantai",
    "saran": null
   },
-  "keluarga": 1,
   "foto": [
    {
     "file": "drini-1",
@@ -1597,7 +1583,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "porok-1",
@@ -1691,7 +1676,6 @@
    "singkat": "± 400 m, setapak",
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -1789,7 +1773,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -1889,7 +1872,6 @@
    "singkat": "dekat pantai",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "krakal-1",
@@ -2026,7 +2008,6 @@
    "singkat": "dekat pintu masuk",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "slili-1",
@@ -2167,7 +2148,6 @@
    "singkat": "dekat bibir pantai",
    "saran": null
   },
-  "keluarga": 3,
   "foto": [
    {
     "file": "sadranan-1",
@@ -2302,7 +2282,6 @@
    "singkat": "dekat jalan (peta)",
    "saran": null
   },
-  "keluarga": 5,
   "foto": [
    {
     "file": "indrayanti-1",
@@ -2430,7 +2409,6 @@
    "singkat": "dekat jalan (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -2528,7 +2506,6 @@
    "singkat": "jalan kaki singkat",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "watu-lawang-1",
@@ -2642,7 +2619,6 @@
    "singkat": "dekat jalan (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "sundak-1",
@@ -2770,7 +2746,6 @@
    "singkat": "langsung di pantai",
    "saran": null
   },
-  "keluarga": 2,
   "foto": [
    {
     "file": "ngandong-1",
@@ -2887,7 +2862,6 @@
    "singkat": "dekat jalan (peta)",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "pok-tunggal-1",
@@ -3005,7 +2979,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "seruni-1",
@@ -3129,7 +3102,6 @@
    "singkat": null,
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -3242,7 +3214,6 @@
    "singkat": "± 3 km, naik jeep/ojek",
    "saran": "Berhenti di titik parkir dan lanjutkan dengan jeep atau ojek. Angka jarak di halaman ini mengikuti jalan di peta sampai dekat pantai."
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "timang-1",
@@ -3370,7 +3341,6 @@
    "singkat": "10-15 menit, tangga curam",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "jogan-1",
@@ -3506,7 +3476,6 @@
    "singkat": "± 300-500 m, ada ojek",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "nglambor-1",
@@ -3620,7 +3589,6 @@
    "singkat": "Dekat, beberapa menit",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "siung-1",
@@ -3757,7 +3725,6 @@
    "singkat": "200 m-30 mnt, turunan",
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -3867,7 +3834,6 @@
    "singkat": "± 50 m, tangga turun",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "wediombo-1",
@@ -4008,7 +3974,6 @@
    "singkat": "± 1 km dari Wediombo",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "jungwok-1",
@@ -4132,7 +4097,6 @@
    "singkat": "± 1 km, setapak berbukit",
    "saran": "Jadikan parkiran Wediombo (83,6 km dari Rewulu Kulon) sebagai tujuan mobil, lalu tanyakan jalur dan kondisi jalan kepada petugas. Angka jarak di halaman ini mengikuti jalan di peta sampai dekat pantai."
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -4232,7 +4196,6 @@
    "singkat": "10-60 menit, berbatu",
    "saran": "Jadikan parkiran Wediombo (83,6 km dari Rewulu Kulon) sebagai tujuan mobil, lalu tanyakan jalur dan kondisi jalan kepada petugas. Angka jarak di halaman ini mengikuti jalan di peta sampai dekat pantai."
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "sedahan-1",
@@ -4338,7 +4301,6 @@
    "singkat": "± 150 m, turun berbatu",
    "saran": null
   },
-  "keluarga": null,
   "foto": [],
   "sumber": [
    {
@@ -4437,7 +4399,6 @@
    "singkat": "Dekat dermaga",
    "saran": null
   },
-  "keluarga": null,
   "foto": [
    {
     "file": "sadeng-1",

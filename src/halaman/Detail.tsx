@@ -75,13 +75,6 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
         <div className="min-w-0">
           <p className="max-w-prose text-lg">{d.deskripsi}</p>
           {d.abad && <p className="mt-3 text-redup">Perkiraan masa pembangunan: {d.abad.toLowerCase()}.</p>}
-          {d.keluarga && (
-            <p className="mt-3">
-              <Link className="tautan" to="/keluarga">
-                Masuk pilihan ke-{d.keluarga} untuk bayi dan yang susah jalan jauh
-              </Link>
-            </p>
-          )}
 
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             <div className="kotak p-6">

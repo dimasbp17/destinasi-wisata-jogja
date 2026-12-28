@@ -16,7 +16,7 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 ## Susunan
 
 - `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
-- `src/data/{pantai,candi,alam,museum}.json`: data tiap tempat. `umum.json` untuk halaman Panduan, `keluarga.ts` untuk halaman Keluarga.
+- `src/data/{pantai,candi,alam,museum}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
 - `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Data di JSON tetap dari Rewulu Kulon.
 - `src/komponen/PetaJalan.tsx`: peta di halaman detail, memakai Leaflet dan tile OpenStreetMap. Atribusinya wajib tampil. `Peta.tsx` (SVG) dipakai di halaman daftar dan sebagai cadangan kalau tile gagal. Untuk titik bawaan, perbesaran dibatasi sampai 13 karena jalurnya disederhanakan dan titik awalnya disamarkan.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
@@ -34,7 +34,6 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - `km`, `menit`, dan `rute` berasal dari OSRM, tanpa memperhitungkan macet. Kalau titik berangkat dipindah, hitung ulang semuanya beserta urutannya.
 - `mobil.level`: `bisa`, `hati`, `tidak`, atau `belum` (belum jelas).
 - `tutup` untuk tempat yang sedang ditutup, `peringatan` untuk bahaya yang perlu dicek sebelum berangkat. Keduanya tampil merah di kartu dan halaman detail.
-- `keluarga` adalah peringkat di halaman Keluarga. Samakan dengan urutan `pilihan` di `keluarga.ts`.
 
 ### Isi harus bisa dipercaya
 
@@ -70,5 +69,4 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 
 ## Keputusan pemilik
 
-- Pantai Slili tidak dimasukkan ke halaman Keluarga.
 - PDF di `../Data Pantai Gunungkidul` terpisah dari web dan tidak ikut berubah saat JSON diubah.

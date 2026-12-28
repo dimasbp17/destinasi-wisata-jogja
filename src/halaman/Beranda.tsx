@@ -165,28 +165,6 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section className="wadah mt-24 grid gap-10 lg:grid-cols-[1fr_1.25fr] lg:gap-14">
-        <div className="flex flex-col justify-between gap-8">
-          <h2 className="text-3xl sm:text-5xl">Bawa bayi, atau ada yang susah jalan jauh?</h2>
-          <div className="grid grid-cols-[1fr_1.1fr] items-end gap-5">
-            <img src={urlFoto('ngandong-1', true)} alt="Perahu di Pantai Ngandong" loading="lazy" className="aspect-square w-full rounded-2xl object-cover" />
-            <p className="text-redup">Lima pantai dibandingkan dari jalan kakinya, ombaknya, dan tempat teduhnya.</p>
-          </div>
-        </div>
-        <div className="grid items-stretch gap-6 sm:grid-cols-[1.15fr_1fr]">
-          <img src={urlFoto('drini-2')} alt="Pantai Drini" loading="lazy" className="h-72 w-full rounded-2xl object-cover sm:h-full sm:max-h-112" />
-          <div className="flex flex-col items-start justify-between gap-6">
-            <div>
-              <h3 className="text-2xl">Saran utamanya Pantai Drini, sisi timur, pagi hari</h3>
-              <p className="mt-3 text-redup">Ada juga contoh rencana setengah hari dan perkiraan biayanya.</p>
-            </div>
-            <Link to="/keluarga" className="tombol">
-              Bandingkan pantainya
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <section className="mt-24 bg-linear-to-b from-white via-kabut to-kabut pb-20">
         <div className="wadah">
           <h2 className="text-center text-3xl sm:text-5xl">Yang bisa kamu cek di tiap tempat</h2>

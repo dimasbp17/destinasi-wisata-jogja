@@ -34,5 +34,4 @@ Peta di halaman detail memakai tile OpenStreetMap. Kalau tidak bisa dimuat, yang
 - `src/data/alam.json`: data tiap wisata alam
 - `src/data/museum.json`: data tiap museum
 - `src/data/umum.json`: isi halaman Panduan
-- `src/data/keluarga.ts`: isi halaman Untuk keluarga
 - `public/foto`: foto, dengan versi kecil berakhiran `-kecil`
