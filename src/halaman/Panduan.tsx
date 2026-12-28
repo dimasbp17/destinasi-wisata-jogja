@@ -10,7 +10,7 @@ const bagian = [
   {
     id: 'jarak',
     judul: 'Cara membaca jarak dan waktu',
-    teks: 'Jarak dihitung dengan OSRM di atas data OpenStreetMap dari titik keberangkatan di Rewulu Kulon, dengan ketelitian sekitar 100 m. Selisih di bawah 1 km antarpantai jangan dianggap pasti. Waktu tempuh adalah hitungan tanpa macet; sumber wisata umumnya menyebut 1,5–2,5 jam dari Yogyakarta, dan lebih lama saat libur.',
+    teks: 'Jarak dihitung dengan OSRM di atas data OpenStreetMap dari titik keberangkatan di Rewulu Kulon, dengan ketelitian sekitar 100 m. Kalau titiknya diganti, semuanya dihitung ulang dengan cara yang sama. Selisih di bawah 1 km antarpantai jangan dianggap pasti. Waktu tempuh adalah hitungan tanpa macet; sumber wisata umumnya menyebut 1,5–2,5 jam dari Yogyakarta, dan lebih lama saat libur.',
   },
   {
     id: 'mobil',

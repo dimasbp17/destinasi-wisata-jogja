@@ -95,6 +95,7 @@ export const daftarMuseum = museumJson.map((m) => ({ ...m, kategori: 'museum' })
 export const semuaDestinasi = [...daftarPantai, ...daftarCandi, ...daftarAlam, ...daftarMuseum].sort((a, b) => a.km - b.km)
 export const umum = umumJson as Umum
 
+/** Data bawaan dari Rewulu Kulon. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
 export const perKategori: Record<Kategori, Destinasi[]> = {
   pantai: daftarPantai,
   candi: daftarCandi,
@@ -110,16 +111,12 @@ export const sebutan: Record<Kategori, string> = {
   museum: 'museum',
 }
 
-export const cariDestinasi = (kategori: Kategori, slug: string | undefined) =>
-  perKategori[kategori].find((d) => d.slug === slug)
-export const cariPantai = (slug: string | undefined) => cariDestinasi('pantai', slug)
-
 export const tautan = (d: Destinasi) => `/${d.kategori}/${d.slug}`
 
-/** Destinasi lain dengan jarak garis lurus terpendek dari `d`. */
-export function terdekatDari(d: Destinasi, jumlah: number) {
+/** Destinasi lain di `semua` dengan jarak garis lurus terpendek dari `d`. */
+export function terdekatDari(d: Destinasi, semua: Destinasi[], jumlah: number) {
   const jarak = (l: Destinasi) => Math.hypot(l.lat - d.lat, l.lon - d.lon)
-  return semuaDestinasi
+  return semua
     .filter((l) => l !== d)
     .sort((a, b) => jarak(a) - jarak(b))
     .slice(0, jumlah)

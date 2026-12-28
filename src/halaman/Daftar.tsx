@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import { useBerangkat } from '../komponen/Berangkat'
 import Kartu from '../komponen/Kartu'
 import Peta from '../komponen/Peta'
 import Pilihan from '../komponen/Pilihan'
 import { labelMobil } from '../komponen/StatusMobil'
-import { perKategori, sebutan, semuaDestinasi, type Destinasi, type Kategori, type LevelMobil } from '../data'
+import { sebutan, type Destinasi, type Kategori, type LevelMobil } from '../data'
 
 const tab = [
   { ke: '/jelajah', id: undefined, label: 'Semua' },
@@ -14,16 +15,17 @@ const tab = [
   { ke: '/museum', id: 'museum', label: 'Museum' },
 ] as const
 
+// {asal} di `ket` diganti dengan nama titik berangkat.
 const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Contoh: Drini, senja, camping',
-    ket: 'Pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari Rewulu Kulon. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Pantai, candi, wisata alam, dan museum, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
   },
   pantai: {
     judul: 'Pantai Gunungkidul',
     contoh: 'Contoh: Drini, snorkeling, gazebo',
-    ket: 'Diurutkan dari yang terdekat lewat jalan darat dari Rewulu Kulon, Godean. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Diurutkan dari yang terdekat lewat jalan darat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Bawa QRIS atau e-money. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
       'Kelok 23 (dulu Kelok 18) ditutup selama Nataru.',
@@ -38,7 +40,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   candi: {
     judul: 'Candi di sekitar Jogja',
     contoh: 'Contoh: Plaosan, relief, senja',
-    ket: 'Candi di Sleman, Klaten, dan Magelang, diurutkan dari yang terdekat dari Rewulu Kulon, Godean. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Candi di Sleman, Klaten, dan Magelang, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Candi Mendut tutup sampai Agustus 2027 karena pemugaran.',
       'Borobudur buka sampai 21.00 pada 25 Desember–3 Januari. Tiket naik ke struktur candi berkuota, jadi pesan dulu.',
@@ -50,7 +52,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   alam: {
     judul: 'Wisata alam di sekitar Jogja',
     contoh: 'Contoh: air terjun, sunrise, jip',
-    ket: 'Gunung, gua, air terjun, dan hutan di DIY dan Magelang, diurutkan dari yang terdekat dari Rewulu Kulon, Godean. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Gunung, gua, air terjun, dan hutan di DIY dan Magelang, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Longsor di Samigaluh pada 18 Desember 2026 menewaskan 2 wisatawan. Jalurnya sudah dibuka lagi, tetapi tunda ke Kebun Teh Nglinggo dan Puncak Suroloyo kalau hujan deras.',
       'Merapi berstatus Siaga per 26 Desember 2026. Bunker Kaliadem dan Bukit Klangon hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG dulu.',
@@ -63,7 +65,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   museum: {
     judul: 'Museum di sekitar Jogja',
     contoh: 'Contoh: wayang, pesawat, batik',
-    ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten, diurutkan dari yang terdekat dari Rewulu Kulon, Godean. Waktu tempuh dihitung untuk mobil tanpa macet.',
+    ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten, diurutkan dari yang terdekat dari {asal}. Waktu tempuh dihitung untuk mobil tanpa macet.',
     penting: [
       'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum, terutama untuk 1 Januari 2027.',
       'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Pengumuman resminya tidak ditemukan.',
@@ -88,7 +90,8 @@ const cocokKata = (d: Destinasi, kata: string) =>
     .includes(kata)
 
 export default function Daftar({ kategori }: { kategori?: Kategori }) {
-  const data = kategori ? perKategori[kategori] : semuaDestinasi
+  const { asal, semua, perKategori } = useBerangkat()
+  const data = kategori ? perKategori[kategori] : semua
   const teks = isi[kategori ?? 'semua']
 
   // Saringan disalin ke URL agar tetap ada saat kembali dari halaman detail.
@@ -134,7 +137,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
       <div className="grid items-center gap-8 lg:grid-cols-[1fr_24rem]">
         <div>
           <h1 className="text-4xl sm:text-5xl">{teks.judul}</h1>
-          <p className="mt-3 max-w-prose text-lg">{teks.ket}</p>
+          <p className="mt-3 max-w-prose text-lg">{teks.ket.replace('{asal}', asal)}</p>
           {teks.penting && (
             <div className="mt-6 max-w-prose rounded-3xl bg-awas-muda p-5 sm:p-6">
               <h2 className="text-lg text-awas">Penting sebelum berangkat</h2>
@@ -146,7 +149,9 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             </div>
           )}
         </div>
-        <Peta kategori={kategori} tampil={hasil} />
+        <div>
+          <Peta kategori={kategori} tampil={hasil} />
+        </div>
       </div>
 
       <nav aria-label="Kategori" className="mt-10 inline-flex gap-1 rounded-2xl bg-laut-muda p-1.5">

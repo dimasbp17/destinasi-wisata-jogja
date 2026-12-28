@@ -1,18 +1,27 @@
 import { Link, useParams } from 'react-router-dom'
+import { useBerangkat, useRute } from '../komponen/Berangkat'
 import DaftarSumber from '../komponen/DaftarSumber'
 import Kartu from '../komponen/Kartu'
 import Keterangan from '../komponen/Keterangan'
-import Peta from '../komponen/Peta'
+import PetaDetail from '../komponen/PetaDetail'
 import StatusMobil from '../komponen/StatusMobil'
-import { cariDestinasi, formatKm, perKategori, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
+import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Kategori } from '../data'
 import TidakAda from './TidakAda'
 
 export default function Detail({ kategori }: { kategori: Kategori }) {
-  const d = cariDestinasi(kategori, useParams().slug)
+  const { titik, semua, perKategori, cari } = useBerangkat()
+  const d = cari(kategori, useParams().slug)
+  const rute = useRute(d)
   if (!d) return <TidakAda />
   const sebelum = perKategori[kategori][d.urutan - 2]
   const sesudah = perKategori[kategori][d.urutan]
   const pantai = kategori === 'pantai'
+  const barisRute: [string, string][] = titik
+    ? [
+        ['Rute', rute === 'memuat' ? 'Memuat rute…' : rute === 'gagal' || !rute ? 'Rute gagal dimuat. Buka lewat Google Maps saja.' : rute.jalan],
+        ['Rute dari Rewulu Kulon', d.rute],
+      ]
+    : [['Rute', d.rute]]
 
   return (
     <article className="wadah py-8">
@@ -52,8 +61,8 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
           <a href={d.maps} target="_blank" rel="noreferrer" className="tombol mt-5 w-full">
             Buka rute di Google Maps
           </a>
-          <div className="mt-4 [&>svg]:bg-white">
-            <Peta kategori={kategori} terpilih={d} />
+          <div className="mt-4">
+            <PetaDetail key={d.slug} data={d} rute={rute} />
           </div>
         </aside>
 
@@ -97,7 +106,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
               isi={[
                 ['Status', d.mobil.status],
                 ...(d.mobil.saran ? ([['Saran', d.mobil.saran]] as [string, string][]) : []),
-                ['Rute', d.rute],
+                ...barisRute,
                 ['Jalan terakhir', d.mobil.jalan],
                 ['Parkiran mobil', d.mobil.parkiran],
                 [`Parkiran ke ${kategori === 'alam' ? 'lokasi' : kategori}`, d.mobil.jalanKaki],
@@ -132,7 +141,7 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
       <section className="mt-14">
         <h2 className="text-3xl">Tempat lain di dekatnya</h2>
         <ul className="mt-6 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-          {terdekatDari(d, 3).map((l) => (
+          {terdekatDari(d, semua, 3).map((l) => (
             <li key={l.slug}>
               <Kartu data={l} tampilKategori />
             </li>

@@ -6,6 +6,7 @@ import Keluarga from './halaman/Keluarga'
 import Panduan from './halaman/Panduan'
 import TidakAda from './halaman/TidakAda'
 import PosisiGulir from './komponen/PosisiGulir'
+import TitikBerangkat from './komponen/TitikBerangkat'
 
 const menu = [
   { ke: '/pantai', label: 'Pantai' },
@@ -40,6 +41,7 @@ export default function App() {
           </nav>
         </div>
       </header>
+      <TitikBerangkat />
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<Beranda />} />

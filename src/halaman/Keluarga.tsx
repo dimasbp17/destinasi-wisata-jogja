@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
+import { useBerangkat } from '../komponen/Berangkat'
 import DaftarSumber from '../komponen/DaftarSumber'
 import Keterangan from '../komponen/Keterangan'
-import { cariPantai, formatKm, urlFoto } from '../data'
+import { formatKm, urlFoto } from '../data'
 import {
   biaya,
   hindari,
@@ -15,11 +16,18 @@ import {
 } from '../data/keluarga'
 
 export default function Keluarga() {
+  const { titik, cari } = useBerangkat()
   return (
     <div className="wadah py-10">
       <title>Untuk keluarga | Destinasi Wisata Jogja</title>
       <h1 className="text-3xl sm:text-4xl">Pantai untuk bayi 1 tahun dan yang susah jalan jauh</h1>
       <p className="mt-3 max-w-prose">Untuk 5 orang dewasa dan 1 anak, naik mobil dari Rewulu Kulon.</p>
+      {titik && (
+        <p className="mt-3 max-w-prose rounded-2xl bg-awas-muda p-5">
+          Jarak dan waktu di tabel dan kartu sudah mengikuti titik berangkatmu. Saran, alasan, dan contoh rencana di
+          halaman ini tetap ditulis dari Rewulu Kulon.
+        </p>
+      )}
       <div className="mt-5 max-w-prose rounded-2xl bg-laut-muda p-5">
         <p className="text-lg font-bold text-laut">Saran: pilih Pantai Drini, sisi timur, dan datang pagi.</p>
         <p className="mt-1">
@@ -43,7 +51,7 @@ export default function Keluarga() {
             </thead>
             <tbody className="divide-y divide-garis">
               {pilihan.map((p) => {
-                const pantai = cariPantai(p.slug)!
+                const pantai = cari('pantai', p.slug)!
                 return (
                   <tr key={p.slug} className="align-top">
                     <th scope="row" className="px-4 py-3 whitespace-nowrap">
@@ -105,7 +113,7 @@ export default function Keluarga() {
         <h2 className="text-2xl">Contoh rencana setengah hari ke Drini</h2>
         <Keterangan isi={rencana} />
         <p className="mt-3 max-w-prose text-base text-redup">
-          Jamnya perkiraan. Saat libur bisa jauh lebih lama; puncak keramaian berikutnya diperkirakan 31 Desember–3
+          {titik && 'Jam dan rutenya ditulis dari Rewulu Kulon. '}Jamnya perkiraan. Saat libur bisa jauh lebih lama; puncak keramaian berikutnya diperkirakan 31 Desember–3
           Januari. Rombongan ini berjumlah 6 orang, jadi perlu mobil 7 penumpang.
         </p>
       </section>
@@ -124,7 +132,7 @@ export default function Keluarga() {
               <dd className="flex flex-wrap gap-x-4">
                 {slugs.map((s) => (
                   <Link key={s} className="tautan py-1" to={`/pantai/${s}`}>
-                    {cariPantai(s)!.pendek}
+                    {cari('pantai', s)!.pendek}
                   </Link>
                 ))}
               </dd>
@@ -140,7 +148,7 @@ export default function Keluarga() {
             <div key={s} className="py-3 sm:grid sm:grid-cols-[11rem_1fr] sm:gap-4">
               <dt>
                 <Link className="tautan font-bold" to={`/pantai/${s}`}>
-                  {cariPantai(s)!.pendek}
+                  {cari('pantai', s)!.pendek}
                 </Link>
               </dt>
               <dd>{alasan}</dd>
@@ -158,7 +166,7 @@ export default function Keluarga() {
 }
 
 function Kartu({ data, nomor }: { data: Pilihan; nomor: number }) {
-  const p = cariPantai(data.slug)!
+  const p = useBerangkat().cari('pantai', data.slug)!
   return (
     <li className="kotak grid gap-5 p-4 md:grid-cols-[17rem_1fr] md:p-5">
       <img

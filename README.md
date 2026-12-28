@@ -21,6 +21,12 @@ pnpm preview
 
 Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun.
 
+## Titik berangkat
+
+Bawaannya Rewulu Kulon. Tekan "Ganti" di bawah menu untuk memakai koordinat lain atau lokasi saat ini. Jarak, waktu, dan urutannya dihitung ulang lewat server demo OSRM, jadi perlu internet. Titiknya disimpan di browser.
+
+Peta di halaman detail memakai tile OpenStreetMap. Kalau tidak bisa dimuat, yang tampil peta sederhana.
+
 ## Mengubah data
 
 - `src/data/pantai.json`: data tiap pantai

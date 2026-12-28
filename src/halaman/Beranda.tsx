@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import Kartu from '../komponen/Kartu'
-import { cariDestinasi, perKategori, sebutan, semuaDestinasi, urlFoto, type Kategori } from '../data'
+import { useBerangkat } from '../komponen/Berangkat'
+import { sebutan, urlFoto, type Kategori } from '../data'
 
 const kategori: { id: Kategori; judul: string; ket: string }[] = [
   { id: 'pantai', judul: 'Pantai', ket: 'Sepanjang pesisir Gunungkidul, dari Gesing sampai Sadeng' },
@@ -34,6 +35,7 @@ const sampul: Record<Kategori, string> = {
 
 export default function Beranda() {
   const navigate = useNavigate()
+  const { asal, semua, perKategori, cari: cariTempat } = useBerangkat()
   const [cari, setCari] = useState('')
 
   return (
@@ -52,7 +54,7 @@ export default function Beranda() {
         <div className="wadah flex min-h-128 flex-col justify-end py-10 sm:min-h-144 sm:py-14">
           <h1 className="max-w-3xl text-4xl text-white sm:text-6xl">Mau jalan-jalan ke mana di Jogja?</h1>
           <p className="mt-4 max-w-xl text-lg text-white">
-            {semuaDestinasi.length} pantai, candi, wisata alam, dan museum, lengkap dengan jarak dari Rewulu Kulon, akses mobil, biaya, dan
+            {semua.length} pantai, candi, wisata alam, dan museum, lengkap dengan jarak dari {asal}, akses mobil, biaya, dan
             kondisi terbarunya.
           </p>
           <form
@@ -127,7 +129,7 @@ export default function Beranda() {
             <ul className="mt-6 grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
               {pilihan[k].map((s) => (
                 <li key={s}>
-                  <Kartu data={cariDestinasi(k, s)!} />
+                  <Kartu data={cariTempat(k, s)!} />
                 </li>
               ))}
             </ul>
