@@ -1,3 +1,5 @@
+import { biayaBawaan, rapikanBiaya, type Biaya } from './biaya'
+
 /** Satu hari perjalanan: berangkat dari titik berangkat, lalu pulang lagi. `isi` berupa kunci tempat, seperti "pantai/drini". */
 export type Hari = { jam: string; isi: string[] }
 /** Rencana hanya menyimpan kunci tempat dan jadwalnya. Info tempat selalu diambil dari data web. */
@@ -5,6 +7,7 @@ export type Awan = {
   hari: Hari[]
   /** Lama singgah dalam menit. Hanya berisi tempat yang diubah dari `singgahBawaan`. */
   singgah: Record<string, number>
+  biaya: Biaya
   diubah: number
 }
 /** `uid` adalah akun terakhir yang disinkronkan dengan rencana di perangkat ini. */
@@ -13,7 +16,7 @@ export type Simpanan = Awan & { uid?: string }
 export const maksRencana = 25
 export const singgahBawaan = 60
 export const jamBawaan = '08:00'
-const kosong: Simpanan = { hari: [], singgah: {}, diubah: 0 }
+const kosong: Simpanan = { hari: [], singgah: {}, biaya: biayaBawaan, diubah: 0 }
 
 /** Membersihkan daftar dari luar (penyimpanan, tautan, database) supaya isinya pasti berupa kunci tempat. */
 export const bersihkan = (isi: unknown): string[] =>
@@ -40,7 +43,7 @@ export function bacaAwan(d: any): Awan {
   const singgah = Object.entries(d?.singgah ?? {}).filter(
     (e): e is [string, number] => bersihkan([e[0]]).length > 0 && Number.isInteger(e[1]) && (e[1] as number) > 0 && (e[1] as number) <= 1440,
   )
-  return { hari: rapikan(d?.hari ?? [{ isi: d?.isi }]), singgah: Object.fromEntries(singgah), diubah: Number(d?.diubah) || 0 }
+  return { hari: rapikan(d?.hari ?? [{ isi: d?.isi }]), singgah: Object.fromEntries(singgah), biaya: rapikanBiaya(d?.biaya), diubah: Number(d?.diubah) || 0 }
 }
 
 export function bacaSimpanan(teks: string | null): Simpanan {
@@ -109,6 +112,7 @@ export function gabung(lokal: Simpanan, awan: Awan | null, uid: string): Simpana
   return {
     hari: sesuaikanIsi(awan.hari, semua),
     singgah: { ...lokal.singgah, ...awan.singgah },
+    biaya: awan.biaya,
     diubah: Math.max(Date.now(), awan.diubah + 1),
     uid,
   }

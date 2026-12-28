@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { tautan, urlFoto } from '../data'
+import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
 import { dariSvg, hitungPerjalanan, kunci, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
 import {
   dariTeksTautan,
@@ -18,6 +19,7 @@ import {
 } from '../data/rencana'
 import { useBerangkat } from '../komponen/Berangkat'
 import Ikon from '../komponen/Ikon'
+import PerkiraanBiaya from '../komponen/PerkiraanBiaya'
 import Pilihan from '../komponen/Pilihan'
 import type Peta from '../komponen/PetaRencana'
 import { useRencana } from '../komponen/Rencana'
@@ -41,7 +43,7 @@ const jarak = (km: number) => `± ${Math.max(1, Math.round(km))} km`
 
 export default function Rencana() {
   const { titik, asal, semua } = useBerangkat()
-  const { isi, hari: tersimpan, singgah, atur, aturHari, aturSinggah, siapkanAkun } = useRencana()
+  const { isi, hari: tersimpan, singgah, biaya, atur, aturHari, aturSinggah, siapkanAkun } = useRencana()
   const [param, setParam] = useSearchParams()
   const [pesan, setPesan] = useState('')
   const [mengurutkan, setMengurutkan] = useState(false)
@@ -142,6 +144,8 @@ export default function Rencana() {
     })),
   )
   const lama = (k: string) => singgah[k] ?? singgahBawaan
+  const km = kaki?.flat().reduce((a, [k]) => a + k, 0)
+  const tiket = hari.flatMap((h) => tiketSehari(h.isi.map((k) => ({ kunci: k, retribusi: peta.get(k)!.retribusi }))))
   const sulit = tempat.filter((d) => d.tutup || d.peringatan || d.mobil.level === 'tidak')
 
   return (
@@ -307,15 +311,24 @@ export default function Rencana() {
 
           <aside aria-label="Ringkasan perjalanan" className="lg:sticky lg:top-24">
             <div className="rounded-3xl bg-kabut p-5 sm:p-6">
-              {jalan?.data ? (
+              {jalan?.data && km !== undefined ? (
                 <dl className="grid grid-cols-2 gap-4">
                   <div>
                     <dt className="text-redup">Total jarak</dt>
-                    <dd className="font-judul text-2xl font-bold">{jarak(jalan.data.kaki.flat().reduce((a, [km]) => a + km, 0))}</dd>
+                    <dd className="font-judul text-2xl font-bold">{jarak(km)}</dd>
                   </div>
                   <div>
                     <dt className="text-redup">Total di jalan</dt>
                     <dd className="font-judul text-2xl font-bold">± {durasi(jalan.data.kaki.flat().reduce((a, [, m]) => a + m, 0))}</dd>
+                  </div>
+                  <div className="col-span-2">
+                    <dt className="text-redup">
+                      Perkiraan biaya {biaya.orang} orang,{' '}
+                      <button type="button" className="tautan cursor-pointer" onClick={() => document.getElementById('biaya')?.scrollIntoView()}>
+                        lihat rincian
+                      </button>
+                    </dt>
+                    <dd className="font-judul text-2xl font-bold">± {rentang(hitungBiaya(tiket, km, biaya).total)}</dd>
                   </div>
                 </dl>
               ) : (
@@ -356,6 +369,8 @@ export default function Rencana() {
           </aside>
         </div>
       )}
+
+      {tempat.length > 0 && <PerkiraanBiaya tiket={tiket} tempat={(k) => peta.get(k)!} km={km} />}
 
       <Sinkron />
     </div>
@@ -398,7 +413,7 @@ function Sinkron() {
         <p className="mt-1 text-base text-redup">
           {akun
             ? `Masuk sebagai ${akun.nama}. Rencana ini ikut muncul di perangkat lain yang memakai akun yang sama. Kalau keluar, rencananya dihapus dari browser ini, tapi tetap ada di akunmu.`
-            : 'Tanpa masuk, rencana hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya daftar tempat dan jadwalnya, bukan titik berangkatmu.'}
+            : 'Tanpa masuk, rencana hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya daftar tempat, jadwal, dan pilihan biayanya, bukan titik berangkatmu.'}
         </p>
         {galat && (
           <p role="alert" className="mt-2 text-base font-semibold text-awas">

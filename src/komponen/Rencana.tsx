@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { Destinasi } from '../data'
+import type { Biaya } from '../data/biaya'
 import type { Akun } from '../data/firebase'
 import { kunci } from '../data/osrm'
 import { bacaSimpanan, bersihkan, gabung, maksRencana, rapikan, semuaIsi, sesuaikanIsi, type Hari, type Simpanan } from '../data/rencana'
@@ -14,6 +15,8 @@ type Nilai = {
   /** Mengganti pembagian hari, jam berangkat, atau urutannya. */
   aturHari: (hari: Hari[]) => void
   aturSinggah: (kunci: string, menit: number) => void
+  biaya: Biaya
+  aturBiaya: (ubahan: Partial<Biaya>) => void
   akun: Akun | null
   /** Pesan kalau masuk atau sinkron gagal. */
   galat: string
@@ -139,6 +142,8 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
       isi: semuaIsi(simpanan.hari),
       hari: simpanan.hari,
       singgah: simpanan.singgah,
+      biaya: simpanan.biaya,
+      aturBiaya: (b) => ubah((s) => ({ biaya: { ...s.biaya, ...b } })),
       atur: (isi) =>
         ubah((s) => {
           const baru = bersihkan(isi)

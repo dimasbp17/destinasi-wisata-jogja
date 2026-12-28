@@ -38,4 +38,4 @@ export const pantauRencana = (uid: string, saat: (awan: Awan | null) => void, ga
     gagal,
   )
 
-export const kirimRencana = (uid: string, { hari, singgah, diubah }: Awan) => setDoc(dokumen(uid), { hari, singgah, diubah })
+export const kirimRencana = (uid: string, { hari, singgah, biaya, diubah }: Awan) => setDoc(dokumen(uid), { hari, singgah, biaya, diubah })
