@@ -14,6 +14,8 @@ export default function PosisiGulir() {
   const awal = useRef(true)
 
   useLayoutEffect(() => {
+    // Saringan mengganti `key` tanpa menggulir, jadi posisinya disalin ke `key` yang baru.
+    if (kunci.current.pathname === pathname) posisi.set(key, window.scrollY)
     kunci.current = { key, pathname }
   }, [key, pathname])
 
