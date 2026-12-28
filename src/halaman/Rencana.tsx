@@ -1,10 +1,24 @@
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { tautan, urlFoto, type Destinasi } from '../data'
+import { tautan, urlFoto } from '../data'
 import { dariSvg, hitungPerjalanan, kunci, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
-import { bersihkan, tautanMaps } from '../data/rencana'
+import {
+  dariTeksTautan,
+  geser,
+  keTautan,
+  maksRencana,
+  pisah,
+  satukan,
+  semuaIsi,
+  sesuaikanIsi,
+  singgahBawaan,
+  susunJadwal,
+  tautanMaps,
+  type Hari,
+} from '../data/rencana'
 import { useBerangkat } from '../komponen/Berangkat'
 import Ikon from '../komponen/Ikon'
+import Pilihan from '../komponen/Pilihan'
 import type Peta from '../komponen/PetaRencana'
 import { useRencana } from '../komponen/Rencana'
 import StatusMobil from '../komponen/StatusMobil'
@@ -17,11 +31,17 @@ const durasi = (menit: number) => {
   const m = Math.round(menit / 5) * 5
   return [m >= 60 && `${Math.floor(m / 60)} jam`, (m % 60 > 0 || m < 60) && `${Math.max(5, m % 60)} menit`].filter(Boolean).join(' ')
 }
+/** Dibulatkan ke 5 menit, karena waktu tempuhnya perkiraan. */
+const jam = (menit: number) => {
+  const m = (Math.round(menit / 5) * 5) % 1440
+  return `${String(Math.floor(m / 60)).padStart(2, '0')}.${String(m % 60).padStart(2, '0')}`
+}
+const lamaSinggah = [15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 480]
 const jarak = (km: number) => `± ${Math.max(1, Math.round(km))} km`
 
 export default function Rencana() {
   const { titik, asal, semua } = useBerangkat()
-  const { isi, atur, siapkanAkun } = useRencana()
+  const { isi, hari: tersimpan, singgah, atur, aturHari, aturSinggah, siapkanAkun } = useRencana()
   const [param, setParam] = useSearchParams()
   const [pesan, setPesan] = useState('')
   const [mengurutkan, setMengurutkan] = useState(false)
@@ -29,31 +49,40 @@ export default function Rencana() {
   useEffect(siapkanAkun, [])
 
   const peta = useMemo(() => new Map(semua.map((d) => [kunci(d), d])), [semua])
-  const tempat = useMemo(() => isi.map((k) => peta.get(k)).filter((d): d is Destinasi => !!d), [isi, peta])
+  // Hanya tempat yang masih ada di web.
+  const hari = useMemo(
+    () => tersimpan.map((h) => ({ ...h, isi: h.isi.filter((k) => peta.has(k)) })).filter((h) => h.isi.length),
+    [tersimpan, peta],
+  )
+  const tempat = useMemo(() => semuaIsi(hari).map((k) => peta.get(k)!), [hari, peta])
   const hilang = isi.length - tempat.length
   const mulai = useMemo(() => titik ?? dariSvg({ x: 50, y: 30 }), [titik])
 
   // Rencana dari tautan yang dibagikan. Tempat yang tidak dikenal dibuang.
   const dariTautan = param.get('isi')
-  const kiriman = useMemo(() => bersihkan(dariTautan?.split(',')).filter((k) => peta.has(k)), [dariTautan, peta])
+  const hariKiriman = useMemo(
+    () => dariTeksTautan(dariTautan).map((h) => ({ ...h, isi: h.isi.filter((k) => peta.has(k)) })).filter((h) => h.isi.length),
+    [dariTautan, peta],
+  )
+  const kiriman = semuaIsi(hariKiriman)
   const lupakanTautan = () => setParam({}, { replace: true })
   useEffect(() => {
     if (dariTautan === null) return
     if (!kiriman.length) setPesan('Tautan rencananya tidak berisi tempat yang dikenal.')
-    else if (!isi.length) atur(kiriman)
-    else if (kiriman.join() !== isi.join()) return
+    else if (!isi.length) aturHari(hariKiriman)
+    else if (keTautan(hariKiriman) !== keTautan(tersimpan)) return
     lupakanTautan()
   }, [dariTautan])
 
   const [hasil, setHasil] = useState<{ id: string; data: Perjalanan | null; galat?: string }>()
-  const id = `${mulai.lat},${mulai.lon}>${tempat.map(kunci)}`
+  const id = `${mulai.lat},${mulai.lon}>${keTautan(hari)}`
   useEffect(() => {
     if (!tempat.length) return
     let batal = false
     // Jeda singkat, supaya memindahkan urutan beberapa kali tidak meminta rute berkali-kali.
     const jeda = setTimeout(
       () =>
-        hitungPerjalanan(mulai, tempat)
+        hitungPerjalanan(mulai, hari.map((h) => h.isi.map((k) => peta.get(k)!)))
           .then((data) => ({ id, data }))
           .catch((e: Error) => ({ id, data: null, galat: e.message }))
           .then((h) => !batal && setHasil(h)),
@@ -67,28 +96,31 @@ export default function Rencana() {
   const jalan = hasil?.id === id ? hasil : undefined
   const kaki = jalan?.data?.kaki
 
-  const pindah = (i: number, ke: number) => {
-    const baru = tempat.map(kunci)
-    ;[baru[i], baru[ke]] = [baru[ke], baru[i]]
-    atur(baru)
-  }
-
   const urutkan = async () => {
     setPesan('')
     setMengurutkan(true)
     try {
-      const urut = await urutkanPerjalanan(mulai, tempat)
-      const baru = urut.map((i) => kunci(tempat[i]))
-      setPesan(baru.join() === isi.join() ? 'Urutannya sudah yang tercepat.' : 'Urutannya sudah disusun ulang.')
-      atur(baru)
+      const baru: Hari[] = []
+      for (const h of hari) {
+        const urut = h.isi.length > 2 ? await urutkanPerjalanan(mulai, h.isi.map((k) => peta.get(k)!)) : h.isi.map((_, i) => i)
+        baru.push({ ...h, isi: urut.map((i) => h.isi[i]) })
+      }
+      setPesan(keTautan(baru) === keTautan(hari) ? 'Urutannya sudah yang tercepat.' : 'Urutannya sudah disusun ulang.')
+      aturHari(baru)
     } catch (e) {
       setPesan((e as Error).message)
     }
     setMengurutkan(false)
   }
 
+  const tambahKiriman = () => {
+    const semuaTempat = [...new Set([...isi, ...kiriman])]
+    if (semuaTempat.length > maksRencana) setPesan(`Rencana dibatasi ${maksRencana} tempat, jadi sebagian tidak ikut ditambahkan.`)
+    aturHari(sesuaikanIsi(tersimpan, semuaTempat))
+  }
+
   const bagikan = async () => {
-    const url = `${location.href.split('#')[0]}#/rencana?isi=${tempat.map(kunci).join()}`
+    const url = `${location.href.split('#')[0]}#/rencana?isi=${keTautan(hari)}`
     try {
       if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: 'Rencana jalan-jalan Jogja', url })
       await navigator.clipboard.writeText(url)
@@ -99,11 +131,17 @@ export default function Rencana() {
   }
 
   // Google Maps di browser HP hanya menerima 3 titik singgah, di desktop 9.
-  const maps = tautanMaps(
-    titik ? `${titik.lat},${titik.lon}` : 'Rewulu Kulon, Godean, Sleman',
-    tempat.map((d) => new URL(d.maps).searchParams.get('destination')!),
-    matchMedia('(pointer: coarse)').matches ? 3 : 9,
+  const maps = hari.flatMap((h, n) =>
+    tautanMaps(
+      titik ? `${titik.lat},${titik.lon}` : 'Rewulu Kulon, Godean, Sleman',
+      h.isi.map((k) => new URL(peta.get(k)!.maps).searchParams.get('destination')!),
+      matchMedia('(pointer: coarse)').matches ? 3 : 9,
+    ).map((url, i, bagian) => ({
+      url,
+      label: [hari.length > 1 && `hari ${n + 1}`, bagian.length > 1 && `bagian ${i + 1} dari ${bagian.length}`].filter(Boolean).join(', '),
+    })),
   )
+  const lama = (k: string) => singgah[k] ?? singgahBawaan
   const sulit = tempat.filter((d) => d.tutup || d.peringatan || d.mobil.level === 'tidak')
 
   return (
@@ -124,10 +162,10 @@ export default function Rencana() {
             {kiriman.map((k) => peta.get(k)!.nama).join(', ')}. Rencanamu sekarang berisi {isi.length} tempat.
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
-            <button type="button" className="tombol-garis" onClick={() => (atur([...isi, ...kiriman]), lupakanTautan())}>
+            <button type="button" className="tombol-garis" onClick={() => (tambahKiriman(), lupakanTautan())}>
               Tambahkan ke rencanaku
             </button>
-            <button type="button" className="tombol-garis" onClick={() => (atur(kiriman), lupakanTautan())}>
+            <button type="button" className="tombol-garis" onClick={() => (aturHari(hariKiriman), lupakanTautan())}>
               Ganti rencanaku
             </button>
             <button type="button" className="tombol-garis" onClick={lupakanTautan}>
@@ -164,45 +202,107 @@ export default function Rencana() {
         <div className="mt-8 grid items-start gap-8 lg:grid-cols-[1fr_26rem]">
           <section aria-label="Urutan tempat" className="min-w-0">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="text-2xl">{tempat.length} tempat</h2>
-              {tempat.length > 2 && (
+              <h2 className="text-2xl">
+                {tempat.length} tempat{hari.length > 1 && `, ${hari.length} hari`}
+              </h2>
+              {hari.some((h) => h.isi.length > 2) && (
                 <button type="button" className="tombol-garis" onClick={urutkan} disabled={mengurutkan}>
                   <Ikon nama="rencana" />
                   {mengurutkan ? 'Menyusun…' : 'Susun urutan tercepat'}
                 </button>
               )}
             </div>
-            <ol className="mt-4">
-              {tempat.map((d, i) => (
-                <li key={kunci(d)}>
-                  <Kaki kaki={kaki?.[i]} />
-                  <div className="kotak relative flex gap-4 p-3">
-                    <span className="relative block h-28 w-24 shrink-0 overflow-hidden rounded-xl bg-kabut sm:w-36">
-                      {d.foto[0] ? <img src={urlFoto(d.foto[0].file, true)} alt="" loading="lazy" className="size-full object-cover" /> : <TanpaFoto data={d} ringkas />}
-                      <span className="absolute bottom-1.5 left-1.5 grid size-8 place-items-center rounded-full border-2 border-white bg-aksen font-bold text-white">
-                        {i + 1}
-                      </span>
-                    </span>
-                    <div className="flex min-w-0 flex-1 flex-col">
-                      <Link to={tautan(d)} className="font-judul text-lg leading-tight font-bold underline-offset-4 hover:underline">
-                        {d.nama}
-                      </Link>
-                      <p className="mt-0.5 text-base text-redup">{d.wilayah}</p>
-                      <p className="text-base">
-                        {d.retribusi} <span className="text-redup">·</span> <StatusMobil level={d.mobil.level} />
-                      </p>
-                      {(d.tutup || d.peringatan) && <p className="mt-1 text-base leading-snug font-semibold text-awas">{d.tutup ?? d.peringatan}</p>}
-                      <div className="-mb-1 -ml-3 mt-auto flex text-redup">
-                        <Aksi ikon="naik" label={`Majukan ${d.nama}`} mati={i === 0} onKlik={() => pindah(i, i - 1)} />
-                        <Aksi ikon="turun" label={`Mundurkan ${d.nama}`} mati={i === tempat.length - 1} onKlik={() => pindah(i, i + 1)} />
-                        <Aksi ikon="tutup" label={`Hapus ${d.nama} dari rencana`} onKlik={() => atur(isi.filter((k) => k !== kunci(d)))} />
-                      </div>
-                    </div>
+            <p className="mt-2 text-base text-redup">
+              Lama singgah awalnya 1 jam di tiap tempat, jadi sesuaikan sendiri. Jam tibanya perkiraan tanpa macet.
+            </p>
+            {hari.map((h, n) => {
+              const kakiHari = kaki?.[n]
+              const jadwal = kakiHari && susunJadwal(h.jam, kakiHari, h.isi.map(lama))
+              return (
+                <div key={h.isi[0]} className={n ? 'mt-8 border-t border-garis pt-6' : 'mt-5'}>
+                  <div className="flex flex-wrap items-end justify-between gap-3">
+                    <label className="block w-40">
+                      <span className="label">{hari.length > 1 ? `Hari ${n + 1}, berangkat` : 'Jam berangkat'}</span>
+                      <input
+                        type="time"
+                        className="isian"
+                        value={h.jam}
+                        onChange={(e) => e.target.value && aturHari(hari.map((x, i) => (i === n ? { ...x, jam: e.target.value } : x)))}
+                      />
+                    </label>
+                    {n > 0 && (
+                      <button type="button" className="tautan min-h-11 cursor-pointer" onClick={() => aturHari(satukan(hari, n))}>
+                        Gabung dengan hari {n}
+                      </button>
+                    )}
                   </div>
-                </li>
-              ))}
-            </ol>
-            <Kaki kaki={kaki?.[tempat.length]} pulang />
+                  <ol className="mt-1">
+                    {h.isi.map((k, i) => {
+                      const d = peta.get(k)!
+                      const nomor = tempat.indexOf(d) + 1
+                      const waktu = jadwal?.singgah[i]
+                      return (
+                        <li key={k}>
+                          <Kaki kaki={kakiHari?.[i]}>
+                            {i > 0 && (
+                              <button type="button" className="tautan ml-auto min-h-11 cursor-pointer" onClick={() => aturHari(pisah(hari, n, i))}>
+                                Mulai hari baru
+                              </button>
+                            )}
+                          </Kaki>
+                          <div className="kotak relative flex gap-4 p-3">
+                            <span className="relative block h-28 w-24 shrink-0 overflow-hidden rounded-xl bg-kabut sm:w-36">
+                              {d.foto[0] ? (
+                                <img src={urlFoto(d.foto[0].file, true)} alt="" loading="lazy" className="size-full object-cover" />
+                              ) : (
+                                <TanpaFoto data={d} ringkas />
+                              )}
+                              <span className="absolute bottom-1.5 left-1.5 grid size-8 place-items-center rounded-full border-2 border-white bg-aksen font-bold text-white">
+                                {nomor}
+                              </span>
+                            </span>
+                            <div className="flex min-w-0 flex-1 flex-col">
+                              <p className="font-bold text-aksen tabular-nums">{waktu ? `${jam(waktu.tiba)}–${jam(waktu.pergi)}` : '…'}</p>
+                              <Link to={tautan(d)} className="font-judul text-lg leading-tight font-bold underline-offset-4 hover:underline">
+                                {d.nama}
+                              </Link>
+                              <p className="mt-0.5 text-base text-redup">{d.wilayah}</p>
+                              <p className="text-base">
+                                {d.retribusi} <span className="text-redup">·</span> <StatusMobil level={d.mobil.level} />
+                              </p>
+                              <p className="mt-1 line-clamp-2 text-base leading-snug text-redup">Jam buka: {d.jam ?? 'Belum pasti'}</p>
+                              {(d.tutup || d.peringatan) && (
+                                <p className="mt-1 text-base leading-snug font-semibold text-awas">{d.tutup ?? d.peringatan}</p>
+                              )}
+                              <div className="mt-2 w-40">
+                                <Pilihan
+                                  label="Lama singgah"
+                                  opsi={[...new Set([...lamaSinggah, lama(k)])].sort((a, b) => a - b).map((m) => ({ nilai: String(m), label: durasi(m) }))}
+                                  nilai={String(lama(k))}
+                                  onGanti={(m) => aturSinggah(k, Number(m))}
+                                />
+                              </div>
+                              <div className="mt-1 -mb-1 -ml-3 flex text-redup">
+                                <Aksi ikon="naik" label={`Majukan ${d.nama}`} mati={nomor === 1} onKlik={() => aturHari(geser(hari, n, i, -1))} />
+                                <Aksi ikon="turun" label={`Mundurkan ${d.nama}`} mati={nomor === tempat.length} onKlik={() => aturHari(geser(hari, n, i, 1))} />
+                                <Aksi ikon="tutup" label={`Hapus ${d.nama} dari rencana`} onKlik={() => atur(isi.filter((x) => x !== k))} />
+                              </div>
+                            </div>
+                          </div>
+                        </li>
+                      )
+                    })}
+                  </ol>
+                  <Kaki kaki={kakiHari?.[h.isi.length]} />
+                  {jadwal && (
+                    <p className="ml-7 pl-5 font-semibold">
+                      Tiba kembali ± {jam(jadwal.pulang)}
+                      {Math.round(jadwal.pulang / 5) * 5 >= 1440 && <span className="text-awas"> (lewat tengah malam)</span>}
+                    </p>
+                  )}
+                </div>
+              )
+            })}
           </section>
 
           <aside aria-label="Ringkasan perjalanan" className="lg:sticky lg:top-24">
@@ -211,17 +311,17 @@ export default function Rencana() {
                 <dl className="grid grid-cols-2 gap-4">
                   <div>
                     <dt className="text-redup">Total jarak</dt>
-                    <dd className="font-judul text-2xl font-bold">{jarak(jalan.data.kaki.reduce((a, [km]) => a + km, 0))}</dd>
+                    <dd className="font-judul text-2xl font-bold">{jarak(jalan.data.kaki.flat().reduce((a, [km]) => a + km, 0))}</dd>
                   </div>
                   <div>
                     <dt className="text-redup">Total di jalan</dt>
-                    <dd className="font-judul text-2xl font-bold">± {durasi(jalan.data.kaki.reduce((a, [, m]) => a + m, 0))}</dd>
+                    <dd className="font-judul text-2xl font-bold">± {durasi(jalan.data.kaki.flat().reduce((a, [, m]) => a + m, 0))}</dd>
                   </div>
                 </dl>
               ) : (
                 <p className={jalan?.galat ? 'font-semibold text-awas' : 'text-redup'}>{jalan?.galat ?? 'Menghitung jarak…'}</p>
               )}
-              <p className="mt-3 text-base text-redup">Sampai pulang lagi, tanpa macet dan belum termasuk waktu di tiap tempat.</p>
+              <p className="mt-3 text-base text-redup">{hari.length > 1 ? 'Untuk semua hari, pulang ke titik berangkat tiap hari.' : 'Sampai pulang lagi.'} Tanpa macet dan belum termasuk waktu di tiap tempat.</p>
               {sulit.length > 0 && (
                 <p className="mt-3 flex gap-2 text-base font-semibold text-awas">
                   <Ikon nama="awas" className="mt-0.5 size-5" />
@@ -229,9 +329,9 @@ export default function Rencana() {
                 </p>
               )}
               <div className="mt-5 grid gap-2">
-                {maps.map((url, i) => (
+                {maps.map(({ url, label }) => (
                   <a key={url} href={url} target="_blank" rel="noreferrer" className="tombol">
-                    {maps.length > 1 ? `Google Maps, bagian ${i + 1} dari ${maps.length}` : 'Buka rute di Google Maps'}
+                    {label ? `Google Maps, ${label}` : 'Buka rute di Google Maps'}
                   </a>
                 ))}
                 <button type="button" className="tombol-garis" onClick={bagikan}>
@@ -265,12 +365,12 @@ export default function Rencana() {
 const tanpaGaris: Perjalanan['garis'] = []
 
 /** Jarak dari tempat sebelumnya. */
-function Kaki({ kaki, pulang }: { kaki?: [number, number]; pulang?: boolean }) {
+function Kaki({ kaki, children }: { kaki?: [number, number]; children?: ReactNode }) {
   return (
-    <p className="ml-7 flex min-h-11 items-center gap-2 border-l-2 border-dashed border-langit pl-5 text-base text-redup tabular-nums">
-      {pulang && <span className="font-semibold text-tinta">Pulang</span>}
+    <div className="ml-7 flex min-h-11 items-center gap-2 border-l-2 border-dashed border-langit pl-5 text-base text-redup tabular-nums">
       {kaki ? `${jarak(kaki[0])}, ${durasi(kaki[1])}` : '…'}
-    </p>
+      {children}
+    </div>
   )
 }
 
@@ -298,7 +398,7 @@ function Sinkron() {
         <p className="mt-1 text-base text-redup">
           {akun
             ? `Masuk sebagai ${akun.nama}. Rencana ini ikut muncul di perangkat lain yang memakai akun yang sama. Kalau keluar, rencananya dihapus dari browser ini, tapi tetap ada di akunmu.`
-            : 'Tanpa masuk, rencana hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya daftar tempatnya, bukan titik berangkatmu.'}
+            : 'Tanpa masuk, rencana hanya tersimpan di browser ini. Kalau masuk, yang disimpan di akunmu hanya daftar tempat dan jadwalnya, bukan titik berangkatmu.'}
         </p>
         {galat && (
           <p role="alert" className="mt-2 text-base font-semibold text-awas">

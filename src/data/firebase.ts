@@ -1,7 +1,7 @@
 import { initializeApp } from 'firebase/app'
 import { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut } from 'firebase/auth'
 import { doc, getFirestore, onSnapshot, setDoc } from 'firebase/firestore'
-import { bersihkan, type Awan } from './rencana'
+import { bacaAwan, type Awan } from './rencana'
 
 // Bukan rahasia: konfigurasi web Firebase memang terlihat publik. Yang melindungi datanya adalah aturan Firestore di README.
 const app = initializeApp({
@@ -33,9 +33,9 @@ export const pantauRencana = (uid: string, saat: (awan: Awan | null) => void, ga
     (s) => {
       if (s.metadata.fromCache || s.metadata.hasPendingWrites) return
       const d = s.data()
-      saat(d ? { isi: bersihkan(d.isi), diubah: Number(d.diubah) || 0 } : null)
+      saat(d ? bacaAwan(d) : null)
     },
     gagal,
   )
 
-export const kirimRencana = (uid: string, { isi, diubah }: Awan) => setDoc(dokumen(uid), { isi, diubah })
+export const kirimRencana = (uid: string, { hari, singgah, diubah }: Awan) => setDoc(dokumen(uid), { hari, singgah, diubah })

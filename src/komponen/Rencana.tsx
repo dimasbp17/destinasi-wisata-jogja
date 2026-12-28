@@ -2,13 +2,18 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { Destinasi } from '../data'
 import type { Akun } from '../data/firebase'
 import { kunci } from '../data/osrm'
-import { bacaSimpanan, bersihkan, gabung, maksRencana, type Simpanan } from '../data/rencana'
+import { bacaSimpanan, bersihkan, gabung, maksRencana, rapikan, semuaIsi, sesuaikanIsi, type Hari, type Simpanan } from '../data/rencana'
 import Ikon from './Ikon'
 
 type Nilai = {
   isi: string[]
-  /** Mengganti seluruh isi rencana, termasuk urutannya. */
+  hari: Hari[]
+  singgah: Record<string, number>
+  /** Menambah atau menghapus tempat. Pembagian hari yang ada dipertahankan. */
   atur: (isi: string[]) => void
+  /** Mengganti pembagian hari, jam berangkat, atau urutannya. */
+  aturHari: (hari: Hari[]) => void
+  aturSinggah: (kunci: string, menit: number) => void
   akun: Akun | null
   /** Pesan kalau masuk atau sinkron gagal. */
   galat: string
@@ -124,15 +129,23 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
       .catch(() => setGalat('Rencana belum bisa disinkronkan. Perubahanmu tetap tersimpan di perangkat ini.'))
   }, [simpanan, siap, uid])
 
-  const atur = useCallback(
-    (isi: string[]) => setSimpanan((s) => ({ ...s, isi: bersihkan(isi), diubah: Math.max(Date.now(), s.diubah + 1) })),
+  const ubah = useCallback(
+    (f: (s: Simpanan) => Partial<Simpanan>) => setSimpanan((s) => ({ ...s, ...f(s), diubah: Math.max(Date.now(), s.diubah + 1) })),
     [],
   )
 
   const nilai = useMemo<Nilai>(
     () => ({
-      isi: simpanan.isi,
-      atur,
+      isi: semuaIsi(simpanan.hari),
+      hari: simpanan.hari,
+      singgah: simpanan.singgah,
+      atur: (isi) =>
+        ubah((s) => {
+          const baru = bersihkan(isi)
+          return { hari: sesuaikanIsi(s.hari, baru), singgah: Object.fromEntries(Object.entries(s.singgah).filter(([k]) => baru.includes(k))) }
+        }),
+      aturHari: (hari) => ubah(() => ({ hari: rapikan(hari) })),
+      aturSinggah: (k, menit) => ubah((s) => ({ singgah: { ...s.singgah, [k]: menit } })),
       akun,
       galat,
       siapkanAkun: () => setPakaiAkun(true),
@@ -159,7 +172,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
         }
       },
     }),
-    [simpanan, akun, galat, atur],
+    [simpanan, akun, galat, ubah],
   )
 
   return <Konteks value={nilai}>{children}</Konteks>

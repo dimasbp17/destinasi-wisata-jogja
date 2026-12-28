@@ -69,17 +69,17 @@ export async function hitungTabel(dari: Titik, tujuan: Destinasi[]): Promise<Tab
   return Object.fromEntries(hasil.flat())
 }
 
-/** `kaki` berisi jarak (km) dan waktu (menit) tiap ruas, dari berangkat sampai pulang. */
-export type Perjalanan = { kaki: [km: number, menit: number][]; garis: Titik[] }
+/** `kaki` berisi jarak (km) dan waktu (menit) tiap ruas untuk tiap hari, dari berangkat sampai pulang. */
+export type Perjalanan = { kaki: [km: number, menit: number][][]; garis: Titik[] }
 
-const pulangPergi = (mulai: Titik, tempat: Titik[]) => [mulai, ...tempat, mulai].map((t) => `${t.lon},${t.lat}`).join(';')
-
-/** Rute dari titik berangkat ke semua tempat sesuai urutannya, lalu pulang. */
-export async function hitungPerjalanan(mulai: Titik, tempat: Titik[]): Promise<Perjalanan> {
-  const isi = await minta(`/route/v1/driving/${pulangPergi(mulai, tempat)}?overview=full&geometries=geojson`)
+/** Rute semua hari sekaligus. Tiap hari berangkat dari `mulai` dan pulang ke sana lagi. */
+export async function hitungPerjalanan(mulai: Titik, hari: Titik[][]): Promise<Perjalanan> {
+  const titik = [mulai, ...hari.flatMap((h) => [...h, mulai])].map((t) => `${t.lon},${t.lat}`).join(';')
+  const isi = await minta(`/route/v1/driving/${titik}?overview=full&geometries=geojson`)
   const rute = isi.routes[0]
+  const kaki: [number, number][] = rute.legs.map((l: { distance: number; duration: number }) => [l.distance / 1000, l.duration / 60])
   return {
-    kaki: rute.legs.map((l: { distance: number; duration: number }) => [l.distance / 1000, l.duration / 60]),
+    kaki: hari.map((h) => kaki.splice(0, h.length + 1)),
     garis: rute.geometry.coordinates.map(([lon, lat]: [number, number]) => ({ lat, lon })),
   }
 }
