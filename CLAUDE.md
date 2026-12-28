@@ -18,7 +18,7 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 - `src/data/index.ts`: tipe `Destinasi`, penggabungan data, dan fungsi bantu. Ambil data lewat berkas ini, jangan impor JSON langsung dari komponen.
 - `src/data/{pantai,candi,alam,museum,kota}.json`: data tiap tempat. `umum.json` untuk halaman Panduan.
 - `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Data di JSON tetap dari Rewulu Kulon.
-- `src/komponen/PetaJalan.tsx`: peta di halaman detail, memakai Leaflet dan tile OpenStreetMap. Atribusinya wajib tampil. `Peta.tsx` (SVG) dipakai di halaman daftar dan sebagai cadangan kalau tile gagal. Untuk titik bawaan, perbesaran dibatasi sampai 13 karena jalurnya disederhanakan dan titik awalnya disamarkan.
+- `src/komponen/PetaJalan.tsx` (halaman detail) dan `PetaDaftar.tsx` (halaman daftar, lewat tombol "Lihat di peta" atau `?tampilan=peta`): peta Leaflet dengan tile OpenStreetMap dari `petaDasar.ts`. Atribusinya wajib tampil. `Peta.tsx` (SVG) hanya cadangan saat peta dimuat atau tile gagal. Di `PetaDaftar`, titik bawaan disembunyikan di atas perbesaran 13. Di `PetaJalan`, perbesaran untuk titik bawaan dibatasi sampai 13 karena jalurnya disederhanakan dan titik awalnya disamarkan.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
 - `src/komponen`: bagian yang dipakai ulang.
 - `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.

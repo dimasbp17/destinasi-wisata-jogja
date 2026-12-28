@@ -3,7 +3,7 @@ import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { useBerangkat } from '../komponen/Berangkat'
 import Kartu from '../komponen/Kartu'
 import Ikon from '../komponen/Ikon'
-import Peta from '../komponen/Peta'
+import PetaHasil from '../komponen/PetaHasil'
 import Pilihan from '../komponen/Pilihan'
 import Sampul from '../komponen/Sampul'
 import { catatDaftar } from '../komponen/daftarTerakhir'
@@ -120,6 +120,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const [kapanewon, setKapanewon] = useState(param.get('kapanewon') ?? '')
   const [jenis, setJenis] = useState(param.get('jenis') ?? '')
   const [mobil, setMobil] = useState(param.get('mobil') ?? '')
+  const [tampilan, setTampilan] = useState(param.get('tampilan') ?? '')
 
   const tertulis = useRef(param.toString())
   const { pathname } = useLocation()
@@ -134,10 +135,11 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     setKapanewon(param.get('kapanewon') ?? '')
     setJenis(param.get('jenis') ?? '')
     setMobil(param.get('mobil') ?? '')
+    setTampilan(param.get('tampilan') ?? '')
   }, [param])
 
   useEffect(() => {
-    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, mobil }).filter(([, nilai]) => nilai))
+    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, mobil, tampilan }).filter(([, nilai]) => nilai))
     if (terisi.toString() === tertulis.current) return
     const jeda = setTimeout(() => {
       tertulis.current = terisi.toString()
@@ -145,7 +147,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     }, 150)
     return () => clearTimeout(jeda)
     // setParam berganti identitas setiap URL berubah, jadi sengaja tidak dipantau.
-  }, [cari, wilayah, kapanewon, jenis, mobil])
+  }, [cari, wilayah, kapanewon, jenis, mobil, tampilan])
 
   const pilihanMobil = useMemo(() => {
     const ada = new Set(data.map((d) => d.mobil.level))
@@ -169,7 +171,11 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   }, [data, cari, wilayah, kapanewon, jenis, mobil])
 
   const lebar = useRef(matchMedia('(min-width: 64rem)').matches).current
-  const [bukaPeta, setBukaPeta] = useState(false)
+  const diPeta = tampilan === 'peta'
+  const gantiTampilan = () => {
+    setTampilan(diPeta ? '' : 'peta')
+    if (!diPeta) requestAnimationFrame(() => daftar.current?.scrollIntoView())
+  }
   const adaSaringan = !!(cari || wilayah || kapanewon || jenis || mobil)
   const hapusSaringan = () => {
     setCari('')
@@ -215,7 +221,10 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         <search className="kartu-cari -mt-24 block">
           <TabKategori
             aktif={kategori}
-            alamat={(id) => `/${id ?? 'jelajah'}${cari ? `?cari=${encodeURIComponent(cari)}` : ''}`}
+            alamat={(id) => {
+              const bawa = new URLSearchParams(Object.entries({ cari, tampilan }).filter(([, nilai]) => nilai))
+              return `/${id ?? 'jelajah'}${bawa.size ? `?${bawa}` : ''}`
+            }}
           />
           <div
             className={`mt-5 grid items-end gap-4 sm:grid-cols-2 ${kategori ? 'lg:grid-cols-[1.5fr_1fr_1.15fr_1.15fr_auto]' : 'lg:grid-cols-[2fr_1fr_auto]'}`}
@@ -263,55 +272,58 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
           )}
         </search>
 
-        <div className="mt-8 grid gap-3 lg:mt-12 lg:gap-10 lg:grid-cols-[1fr_22rem] lg:grid-rows-[auto_1fr]">
-          {teks.penting && (
-            <details open={lebar} className="group rounded-2xl bg-awas-muda px-5 py-3 lg:col-start-2 lg:p-6">
-              <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2 text-awas [&::-webkit-details-marker]:hidden">
-                <Ikon nama="awas" className="size-6" />
-                <h2 className="text-lg text-awas lg:text-xl">{teks.penting.length} hal penting sebelum berangkat</h2>
-                <Ikon nama="kanan" className="ml-auto size-5 rotate-90 group-open:-rotate-90" />
-              </summary>
-              <ul className="daftar mt-3 text-base marker:text-awas">
-                {teks.penting.map((t, i) => (
-                  <li key={i}>{t}</li>
-                ))}
-              </ul>
-            </details>
-          )}
-          <button type="button" className="tombol-garis lg:hidden" aria-expanded={bukaPeta} onClick={() => setBukaPeta(!bukaPeta)}>
-            <Ikon nama="pin" />
-            {bukaPeta ? 'Tutup peta' : `Lihat ${hasil.length} tempat di peta`}
-          </button>
-          <div className={`${bukaPeta ? '' : 'hidden'} self-start lg:sticky lg:top-24 lg:block lg:col-start-2 ${teks.penting ? 'lg:row-start-2' : 'lg:row-start-1'}`}>
-            <Peta kategori={kategori} tampil={hasil} />
-          </div>
-          <section ref={daftar} id="hasil" tabIndex={-1} aria-label="Hasil" className="mt-5 scroll-mt-6 outline-none lg:col-start-1 lg:mt-0 lg:row-span-2 lg:row-start-1">
+        {teks.penting && (
+          <details open={lebar} className="group mt-8 rounded-2xl bg-awas-muda px-5 py-3 lg:px-6 lg:py-4">
+            <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2 text-awas [&::-webkit-details-marker]:hidden">
+              <Ikon nama="awas" className="size-6" />
+              <h2 className="text-lg text-awas lg:text-xl">{teks.penting.length} hal penting sebelum berangkat</h2>
+              <Ikon nama="kanan" className="ml-auto size-5 rotate-90 group-open:-rotate-90" />
+            </summary>
+            <ul className="daftar mt-3 gap-x-12 pb-1 text-base marker:text-awas lg:grid lg:grid-cols-2">
+              {teks.penting.map((t, i) => (
+                <li key={i}>{t}</li>
+              ))}
+            </ul>
+          </details>
+        )}
+        <section ref={daftar} id="hasil" tabIndex={-1} aria-label="Hasil" className="mt-8 scroll-mt-6 outline-none lg:mt-10">
+          <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
             <p className="font-judul text-2xl font-bold" aria-live="polite">
               {hasil.length} {satuan} ditemukan
             </p>
-            {hasil.length > 0 ? (
-              <ol className="mt-5 grid gap-x-6 gap-y-10 sm:grid-cols-2">
-                {hasil.map((d) => (
-                  <li key={d.kategori + d.slug}>
-                    <Kartu data={d} tampilKategori={!kategori} />
-                  </li>
-                ))}
-              </ol>
-            ) : (
-              <div className="kotak mt-3 p-6">
-                <p>Tidak ada {satuan} yang cocok. Coba kata lain atau hapus saringannya.</p>
-                <button
-                  type="button"
-                  onClick={hapusSaringan}
-                  className="tombol mt-4"
-                >
-                  Hapus saringan
-                </button>
-              </div>
+            {hasil.length > 0 && (
+              <button type="button" className="tombol-garis" onClick={gantiTampilan}>
+                <Ikon nama={diPeta ? 'semua' : 'pin'} />
+                {diPeta ? 'Lihat daftar' : 'Lihat di peta'}
+              </button>
             )}
-            {teks.catatan && <p className="mt-10 max-w-prose text-base text-redup">{teks.catatan}</p>}
-          </section>
-        </div>
+          </div>
+          {hasil.length > 0 && diPeta ? (
+            <div className="mt-5">
+              <PetaHasil kategori={kategori} tampil={hasil} />
+            </div>
+          ) : hasil.length > 0 ? (
+            <ol className="mt-5 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+              {hasil.map((d) => (
+                <li key={d.kategori + d.slug}>
+                  <Kartu data={d} tampilKategori={!kategori} />
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <div className="kotak mt-3 p-6">
+              <p>Tidak ada {satuan} yang cocok. Coba kata lain atau hapus saringannya.</p>
+              <button
+                type="button"
+                onClick={hapusSaringan}
+                className="tombol mt-4"
+              >
+                Hapus saringan
+              </button>
+            </div>
+          )}
+          {teks.catatan && <p className="mt-10 max-w-prose text-base text-redup">{teks.catatan}</p>}
+        </section>
       </div>
     </>
   )

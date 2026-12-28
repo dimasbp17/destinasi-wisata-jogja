@@ -1,9 +1,9 @@
 import L from 'leaflet'
-import 'leaflet/dist/leaflet.css'
 import { useEffect, useRef, useState } from 'react'
 import { formatKm, type Destinasi } from '../data'
 import { dariJalur, dariSvg, type Rute } from '../data/osrm'
 import { useBerangkat } from './Berangkat'
+import { buatPeta } from './petaDasar'
 
 export type PropsPetaJalan = {
   data: Destinasi
@@ -21,17 +21,7 @@ export default function PetaJalan({ data: d, rute, onGagal }: PropsPetaJalan) {
   const [terkunci, setTerkunci] = useState(L.Browser.mobile)
 
   useEffect(() => {
-    const p = L.map(wadah.current!, { zoomControl: false, scrollWheelZoom: false, dragging: !L.Browser.mobile })
-    p.attributionControl.setPrefix(false)
-    L.control.zoom({ zoomInTitle: 'Perbesar', zoomOutTitle: 'Perkecil' }).addTo(p)
-    let termuat = false
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution:
-        '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">kontributor OpenStreetMap</a>',
-    })
-      .on('tileload', () => (termuat = true))
-      .on('tileerror', () => !termuat && onGagal())
-      .addTo(p)
+    const p = buatPeta(wadah.current!, onGagal, { dragging: !L.Browser.mobile })
     isi.current = L.layerGroup().addTo(p)
     peta.current = p
 

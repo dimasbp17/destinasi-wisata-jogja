@@ -26,7 +26,7 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
 }
 
 /** Pengganti foto: citra satelit lokasinya, atau ilustrasi kalau berkas citranya belum dibuat. */
-export default function TanpaFoto({ data: d }: { data: Destinasi }) {
+export default function TanpaFoto({ data: d, ringkas = false }: { data: Destinasi; ringkas?: boolean }) {
   const [gagal, setGagal] = useState(false)
   if (gagal)
     return (
@@ -51,7 +51,9 @@ export default function TanpaFoto({ data: d }: { data: Destinasi }) {
         className="absolute inset-0 size-full object-cover"
       />
       <Ikon nama="pin" className="absolute top-1/2 left-1/2 size-9 -translate-x-1/2 -translate-y-[88%] fill-aksen! text-white" />
-      <span className="absolute top-3 right-3 rounded-full bg-tinta/70 px-2.5 py-0.5 text-sm text-white">Citra satelit 2016</span>
+      <span className={`absolute rounded-full bg-tinta/70 px-2.5 py-0.5 text-sm text-white ${ringkas ? 'top-1.5 left-1.5' : 'top-3 right-3'}`}>
+        {ringkas ? 'Satelit' : 'Citra satelit 2016'}
+      </span>
     </span>
   )
 }
