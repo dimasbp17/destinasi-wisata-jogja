@@ -1,0 +1,1171 @@
+[
+ {
+  "slug": "bakpia-juwara-satoe",
+  "pendek": "Bakpia Juwara Satoe",
+  "nama": "Bakpia Juwara Satoe",
+  "wilayah": "Sleman",
+  "alamat": "Berbah, Sleman (pabrik dan toko)",
+  "retribusi": "Rp25–30 ribu/kotak",
+  "lat": -7.78985,
+  "lon": 110.46469,
+  "x": 214.7,
+  "y": 34.9,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Bakpia+Juwara+Satoe%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakpia%20Juwara%20Satoe%20Sleman",
+  "jenis": "Bakpia",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bakpia Juwara Satoe berdiri pada November 2018 dan dibuat dengan mesin. Awalnya hanya bakpia kering yang tahan lama. Bakpia basahnya baru ada sejak 2021. Yang ditandai di sini adalah pabrik sekaligus tokonya.",
+  "kelebihan": [
+   "Lebih murah dari merek besar lain",
+   "Bakpia keringnya tahan berbulan-bulan",
+   "Sejalan dengan arah Candi Prambanan"
+  ],
+  "kekurangan": [
+   "Jauh dari pusat kota",
+   "Jam buka tidak ditemukan"
+  ],
+  "aktivitas": [
+   "Bakpia kering",
+   "Bakpia basah"
+  ],
+  "fasilitas": [
+   "Toko di lokasi pabrik"
+  ],
+  "tiket": "Perkiraan Rp25.000–30.000 per kotak isi 15 (Telkomsel, Januari 2026).",
+  "parkir": null,
+  "jam": "Belum pasti. Jam buka toko pabriknya tidak ditemukan.",
+  "akses": null,
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Hubungi tokonya dulu sebelum berangkat, karena jam bukanya belum pasti.",
+  "tips": [
+   "Pilih bakpia kering kalau perjalanan pulangmu lama. Tahannya sekitar 3–5 bulan, sedangkan yang basah sekitar dua minggu (Telkomsel).",
+   "Merek ini juga dijual di toko oleh-oleh sekitar Malioboro."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": null,
+   "parkiran": null,
+   "jalanKaki": null,
+   "singkat": "Parkir belum pasti",
+   "saran": "Hubungi tokonya dulu untuk memastikan jam buka dan parkir."
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-bakpia-juwara-satoe-1",
+    "judul": "Bakpia Juwara Satoe dalam kotak",
+    "pembuat": "Abdul Hanif Arromy",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakpia_Pathok_Juwara_Satoe.jpg",
+    "lebar": 1280,
+    "tinggi": 960,
+    "contoh": true
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Pusat Oleh-Oleh Jogja 2026 (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/pusat-oleh-oleh-jogja-2026-termurah-24-jam-dan-dekat-yia",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bakpia Juwara Satoe (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/bakpia-juwara-satoe-oleh-oleh-khas-jogja-yang-wajib-diburu",
+    "tahun": null
+   },
+   {
+    "judul": "Toko Oleh-oleh Khas Jogja (Bobobox)",
+    "url": "https://bobobox.com/blog/id/7-toko-oleh-oleh-khas-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "bakpia-kukus-tugu",
+  "pendek": "Bakpia Kukus Tugu",
+  "nama": "Bakpia Kukus Tugu Jogja",
+  "wilayah": "Sleman",
+  "alamat": "Jl. Colombo No. 20, Karang Malang, Caturtunggal, Depok, Sleman",
+  "retribusi": "Rp35–45 ribu/kotak",
+  "lat": -7.776971,
+  "lon": 110.382804,
+  "x": 132.8,
+  "y": 22,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Bakpia+Kukus+Tugu+Jogja%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakpia%20Kukus%20Tugu%20Jogja%20Sleman",
+  "jenis": "Bakpia",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bakpia ini dikukus, jadi teksturnya lembut seperti bolu dengan isian yang lumer. Tokonya ada banyak. Yang ditandai di sini adalah toko di Jalan Colombo, di kawasan kampus UNY dan UGM.",
+  "kelebihan": [
+   "Teksturnya lembut, beda dari bakpia biasa",
+   "Tempat parkirnya luas",
+   "Bisa bayar nontunai"
+  ],
+  "kekurangan": [
+   "Papan nama tokonya kecil",
+   "Isinya 10 per kotak, lebih sedikit dari bakpia biasa"
+  ],
+  "aktivitas": [
+   "Bakpia kukus kacang hijau, cokelat, dan keju",
+   "Bolu kukus aneka rasa",
+   "Rempeyek, kerupuk, dan wedang uwuh"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Pembayaran nontunai"
+  ],
+  "tiket": "Perkiraan Rp35.000–45.000 per kotak isi 10 (Telkomsel, Januari 2026). Bobobox menulis Rp40.000–45.000 (2025).",
+  "parkir": "Parkirannya disebut luas (Wanderlog, dibuka Desember 2026). Tarifnya tidak ditemukan.",
+  "jam": "Setiap hari 06.00–22.00 (Wanderlog, dibuka Desember 2026). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Toko lain ada di Jalan Malioboro No. 91, di dekat pintu masuk Stasiun Tugu, dan di Jalan Kaliurang.",
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Harga di toko resmi disebut lebih murah Rp2.000–5.000 daripada di agen (Tribun Travel, Oktober 2026).",
+  "tips": [
+   "Kalau pulang naik kereta, beli di toko dekat Stasiun Tugu.",
+   "Cek tanggal kedaluwarsa sebelum membeli."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Tokonya di tepi Jalan Colombo, jalan kota beraspal.",
+   "parkiran": "Ada, disebut luas (Wanderlog, dibuka Desember 2026).",
+   "jalanKaki": "Parkirannya di toko.",
+   "singkat": null,
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Bakpia Kukus Tugu Jogja Jalan Colombo (Wanderlog)",
+    "url": "https://extensionembed.wanderlog.com/place/details/2965411",
+    "tahun": null
+   },
+   {
+    "judul": "Pusat Oleh-Oleh Jogja 2026 (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/pusat-oleh-oleh-jogja-2026-termurah-24-jam-dan-dekat-yia",
+    "tahun": 2026
+   },
+   {
+    "judul": "5 Tempat Belanja Oleh-oleh di Jogja (Tribun Travel)",
+    "url": "https://travel.tribunnews.com/shopping/146793/5-tempat-belanja-oleh-oleh-di-jogja-ada-bakpia-hingga-batik",
+    "tahun": 2026
+   },
+   {
+    "judul": "7 Rekomendasi Pusat Oleh-Oleh Jogja (InJourney)",
+    "url": "https://injourneydestination.id/pusat-oleh-oleh-jogja/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Toko Oleh-oleh Khas Jogja (Bobobox)",
+    "url": "https://bobobox.com/blog/id/7-toko-oleh-oleh-khas-jogja/",
+    "tahun": 2025
+   }
+  ]
+ },
+ {
+  "slug": "bakpia-kurnia-sari",
+  "pendek": "Bakpia Kurnia Sari",
+  "nama": "Bakpia Kurnia Sari Glagahsari",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Glagahsari No. 91, Warungboto, Umbulharjo, Kota Yogyakarta",
+  "retribusi": "Mulai Rp52.000/kotak",
+  "lat": -7.808497,
+  "lon": 110.387833,
+  "x": 137.8,
+  "y": 53.5,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Bakpia+Kurnia+Sari+Glagahsari%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakpia%20Kurnia%20Sari%20Glagahsari%20Kota%20Yogyakarta",
+  "jenis": "Bakpia",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bakpia Kurnia Sari dikenal dengan kulit yang lembut dan isian yang padat. Merek ini sudah ada sejak 1996. Toko pusatnya di Jalan Glagahsari, di sisi timur kota.",
+  "kelebihan": [
+   "Isiannya padat dan ukurannya lebih besar",
+   "Banyak pilihan rasa",
+   "Di luar kawasan macet Malioboro"
+  ],
+  "kekurangan": [
+   "Tempat parkir mobil hanya sedikit",
+   "Harganya di atas bakpia lain",
+   "Jam tutup berbeda di tiap sumber"
+  ],
+  "aktivitas": [
+   "Bakpia kacang hijau, keju, cokelat, dan susu",
+   "Bakpia susu durian",
+   "Bakpia mini dan untir keju"
+  ],
+  "fasilitas": [
+   "Tempat parkir kecil",
+   "Toilet"
+  ],
+  "tiket": "Mulai Rp52.000 per kotak (Tribun Travel, April 2026). Telkomsel menulis Rp50.000–60.000 per kotak isi 15 (Januari 2026).",
+  "parkir": "Hanya cukup untuk 3–4 mobil (ulasan di Wanderlog). Tarifnya tidak ditemukan.",
+  "jam": "Pukul 08.00–20.45 (Tribun Travel, April 2026). YogYES menulis toko pusat tutup lebih cepat, pukul 15.45. Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Cabang lain ada di jalan besar dengan parkir lebih luas (YogYES).",
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Jalan Glagahsari tidak terlalu lebar. Jangan parkir sampai menutup jalan.",
+  "tips": [
+   "Datang sebelum pukul 15.45 supaya aman, karena sumber jam tutupnya berbeda.",
+   "Cek tanggal kedaluwarsa sebelum membeli."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir sedikit",
+   "jalan": "Jalan Glagahsari beraspal, tetapi tidak terlalu lebar (YogYES).",
+   "parkiran": "Hanya cukup untuk 3–4 mobil (ulasan di Wanderlog).",
+   "jalanKaki": "Parkirannya di toko.",
+   "singkat": "Parkir hanya 3–4 mobil",
+   "saran": "Kalau penuh, pilih cabang di jalan besar."
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-bakpia-kurnia-sari-1",
+    "judul": "Bakpia dalam kotak",
+    "pembuat": "Midori",
+    "lisensi": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakpia_Yogyakarta.JPG",
+    "lebar": 1280,
+    "tinggi": 960,
+    "contoh": true
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "5 Bakpia Klasik di Jogja (Tribun Travel)",
+    "url": "https://travel.tribunnews.com/shopping/142846/5-bakpia-klasik-di-jogja-oleh-oleh-favorit-sepanjang-masa",
+    "tahun": 2026
+   },
+   {
+    "judul": "Pusat Oleh-Oleh Jogja 2026 (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/pusat-oleh-oleh-jogja-2026-termurah-24-jam-dan-dekat-yia",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bakpia Kurnia Sari (YogYES)",
+    "url": "https://www.yogyes.com/id/yogyakarta-culinary/bakpia-kurnia-sari/",
+    "tahun": null
+   },
+   {
+    "judul": "Bakpia Kurnia Sari (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/737769",
+    "tahun": null
+   },
+   {
+    "judul": "Tempat Bakpia Enak di Yogyakarta (IDN Times)",
+    "url": "https://www.idntimes.com/food/dining-guide/tempat-bakpia-enak-di-yogyakarta-00-r86cj-y6j7gb/amp",
+    "tahun": 2023
+   }
+  ]
+ },
+ {
+  "slug": "bakpia-pathok-25",
+  "pendek": "Bakpia Pathok 25",
+  "nama": "Bakpia Pathok 25",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Sanggrahan Pathuk NG I/504, Jl. Karel Sasuit Tubun, Ngampilan, Kota Yogyakarta",
+  "retribusi": "Mulai Rp51.000/kotak",
+  "lat": -7.79683,
+  "lon": 110.36096,
+  "x": 111,
+  "y": 41.8,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Bakpia+Pathok+25%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bakpia%20Pathok%2025%20Kota%20Yogyakarta",
+  "jenis": "Bakpia",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Bakpia Pathok 25 adalah salah satu merek bakpia tertua di Jogja. Tokonya menyatu dengan tempat produksi di Ngampilan, kampung asal bakpia di sebelah barat Malioboro. Selain bakpia, ada yangko, geplak, wingko, dan camilan lain.",
+  "kelebihan": [
+   "Bakpia bisa dibeli hangat dari tempat produksinya",
+   "Dekat dengan Malioboro",
+   "Buka dari pagi sampai malam"
+  ],
+  "kekurangan": [
+   "Tempat parkirnya sering penuh",
+   "Masuk gang, jadi agak sulit ditemukan",
+   "Harganya berbeda di tiap sumber"
+  ],
+  "aktivitas": [
+   "Bakpia kacang hijau, keju, cokelat, dan nanas",
+   "Bakpia premium susu, green tea, ubi ungu, dan durian",
+   "Yangko, geplak, dan wingko"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet"
+  ],
+  "tiket": "Mulai Rp51.000 untuk varian original dan Rp75.000 untuk premium (GNFI, September 2026). Telkomsel menulis perkiraan Rp35.000–50.000 per kotak isi 15 (Januari 2026).",
+  "parkir": "Ada tempat parkir di toko (detikTravel, 2025). Tarifnya tidak ditemukan.",
+  "jam": "Setiap hari 06.00–23.30 (detikTravel, Juni 2025). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Merek ini punya sembilan cabang. Cabang di Jalan Wonosari km 10 paling luas, bisa dimasuki bus, dan buka 08.00–22.00 (RRI, Maret 2026).",
+  "kabar": "Penjualan bakpia rumahan di Ngampilan naik sekitar dua kali lipat selama libur Nataru. Puncaknya diperkirakan saat wisatawan mulai pulang (Harian Jogja, 28 Desember 2026).",
+  "keamanan": "Banyak toko memakai nama \"Pathok\" dengan nomor lain. Cocokkan nomor 25 dan alamatnya.",
+  "tips": [
+   "Beli menjelang pulang, dan cek tanggal kedaluwarsanya.",
+   "Bakpia basah biasanya hanya tahan 4–5 hari (Telkomsel, 2026).",
+   "Datang pagi supaya lebih mudah parkir."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir sering penuh",
+   "jalan": "Lewat Jalan Karel Sasuit Tubun, lalu masuk gang.",
+   "parkiran": "Ada di toko, tetapi sering penuh (ulasan di detikTravel, 2025).",
+   "jalanKaki": "Parkirannya di toko.",
+   "singkat": "Parkir sering penuh",
+   "saran": "Kalau penuh, coba cabang lain yang parkirnya lebih luas."
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-bakpia-pathok-25-1",
+    "judul": "Bakpia basah khas Yogyakarta",
+    "pembuat": "Pinerineks",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakpia_basah_Jogja.jpg",
+    "lebar": 1280,
+    "tinggi": 966,
+    "contoh": true
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Berburu Oleh-Oleh di Jogja (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/2026/09/08/pusat-oleh-oleh-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Pusat Oleh-Oleh Jogja 2026 (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/pusat-oleh-oleh-jogja-2026-termurah-24-jam-dan-dekat-yia",
+    "tahun": 2026
+   },
+   {
+    "judul": "10 Tempat Beli Oleh-oleh Sekitar Malioboro (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-7987113/10-tempat-beli-oleh-oleh-sekitar-malioboro-murah-dan-lengkap",
+    "tahun": 2025
+   },
+   {
+    "judul": "Penjualan Bakpia Ngampilan Naik hingga 200% (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/r-1284126/libur-nataru-penjualan-bakpia-ngampilan-naik-hingga-200",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bakpia 25 Buka Cabang Baru di Jalan Wonosari (RRI)",
+    "url": "https://rri.co.id/en/ekonomi/bisnis/2295244/bakpia-25-buka-cabang-baru-di-wonosari-tawarkan-fasilitas-lebih-luas",
+    "tahun": 2026
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "cokelat-monggo",
+  "pendek": "Cokelat Monggo",
+  "nama": "Cokelat Monggo Bangunjiwo",
+  "wilayah": "Bantul",
+  "alamat": "Jl. Tugu Gentong, Sribitan, Bangunjiwo, Kasihan, Bantul",
+  "retribusi": "Mulai Rp25.000/cokelat",
+  "lat": -7.84062,
+  "lon": 110.29795,
+  "x": 48,
+  "y": 85.6,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Cokelat+Monggo+Bangunjiwo%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Cokelat%20Monggo%20Bangunjiwo%20Bantul",
+  "jenis": "Camilan khas",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Cokelat Monggo dirintis oleh orang Belgia yang tinggal di Jogja, dengan kakao dari Indonesia. Di Bangunjiwo ada toko, museum cokelat, dan pabriknya. Pengunjung bisa belanja saja atau ikut mencetak cokelat sendiri.",
+  "kelebihan": [
+   "Toko, museum, dan pabrik ada di satu tempat",
+   "Anak bisa mencetak cokelat sendiri",
+   "Dekat dengan Kasongan"
+  ],
+  "kekurangan": [
+   "Cukup jauh dari pusat kota",
+   "Harga museum yang ditemukan dari 2023",
+   "Cokelat mudah meleleh di perjalanan"
+  ],
+  "aktivitas": [
+   "Belanja cokelat batang dan praline",
+   "Melihat museum dan pabrik",
+   "Mencetak cokelat"
+  ],
+  "fasilitas": [
+   "Toko",
+   "Museum"
+  ],
+  "tiket": "Cokelat Rp25.000–200.000, tergantung ukuran (detikJogja, November 2023). Masuk museum dan pabrik Rp40.000, dan mencetak cokelat Rp15.000 (2023). Harga 2026 tidak ditemukan.",
+  "parkir": null,
+  "jam": "Senin–Kamis 09.00–17.00, Jumat–Minggu 09.00–18.00 (detikJogja, November 2023). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Toko lain yang disebut masih ada pada 2023 terletak di Kotagede dan Jalan Tirtodipuran.",
+  "kabar": "Masih masuk rekomendasi JawaPos pada Januari 2026. Tidak ditemukan kabar khusus pada Desember 2026.",
+  "keamanan": "Tanya dulu ada tidaknya bahan yang membuatmu alergi, seperti susu dan kacang.",
+  "tips": [
+   "Jangan tinggalkan cokelat di mobil yang panas.",
+   "Pabriknya berproduksi pukul 09.00–15.00 (2023), jadi datang sebelum sore."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Lewat Jalan Tugu Gentong.",
+   "parkiran": null,
+   "jalanKaki": null,
+   "singkat": "Parkir belum pasti",
+   "saran": "Rombongan sebaiknya menghubungi tempatnya dulu."
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-cokelat-monggo-1",
+    "judul": "Museum Cokelat Monggo",
+    "pembuat": "Aurora Nadeea dan Fandy Aprianto Rohman",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Cokelat_Monggo_(1).jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "oleh-oleh-cokelat-monggo-2",
+    "judul": "Papan nama Chocolate Monggo",
+    "pembuat": "Sekar Kinanthi Kidung Wening",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Penanda_Museum_%26_Pabrik_Cokelat_Monggo_(1).jpg",
+    "lebar": 1280,
+    "tinggi": 964
+   },
+   {
+    "file": "oleh-oleh-cokelat-monggo-3",
+    "judul": "Diorama di Museum Cokelat Monggo",
+    "pembuat": "Aurora Nadeea dan Fandy Aprianto Rohman",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_Cokelat_Monggo_(5).jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Berkunjung ke Chocolate Monggo Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7042445/berkunjung-ke-chocolate-monggo-jogja-belajar-sambil-cicipi-cokelat-legendaris",
+    "tahun": 2023
+   },
+   {
+    "judul": "Tempat Berburu Cokelat di Yogyakarta (JawaPos)",
+    "url": "https://www.jawapos.com/kuliner/2601090217/menjelajah-tempat-berburu-cokelat-di-yogyakarta-dari-cokelat-lokal-legendaris-hingga-wisata-edukasi-kakao",
+    "tahun": 2026
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "dagadu",
+  "pendek": "Dagadu",
+  "nama": "Dagadu Djokdja Alun-Alun Utara",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Kawasan Alun-Alun Utara, Kota Yogyakarta",
+  "retribusi": "Belum pasti",
+  "lat": -7.80307,
+  "lon": 110.36583,
+  "x": 115.8,
+  "y": 48.1,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Dagadu+Djokdja+Alun-Alun+Utara%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Dagadu%20Djokdja%20Alun-Alun%20Utara%20Kota%20Yogyakarta",
+  "jenis": "Batik dan suvenir",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Dagadu adalah merek kaos asli Jogja dengan desain plesetan yang lucu. Selain kaos, ada tas, dompet, sandal, dan gantungan kunci. Yang ditandai di sini adalah toko di dekat Alun-Alun Utara.",
+  "kelebihan": [
+   "Desainnya khas Jogja",
+   "Ada ukuran anak dan dewasa",
+   "Dekat dengan Keraton dan Titik Nol"
+  ],
+  "kekurangan": [
+   "Harga terbaru tidak ditemukan",
+   "Kaos tiruannya banyak dijual di tempat lain"
+  ],
+  "aktivitas": [
+   "Kaos dewasa dan anak",
+   "Tas, dompet, dan sandal",
+   "Gantungan kunci dan mug"
+  ],
+  "fasilitas": [
+   "Toko kaos dan suvenir"
+  ],
+  "tiket": "Belum pasti. Harga kaos 2026 tidak ditemukan.",
+  "parkir": "Pakai kantong parkir resmi, misalnya Senopati atau Ngabean. Tarif resmi mobil di tempat khusus parkir (TKP) kota Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Pukul 08.00–22.00 (Bobobox, 2025). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Toko utamanya, Yogyatorium, ada di Jalan Gedongkuning Selatan No. 128, Kotagede. Parkirannya luas dan bukanya 09.00–21.00 (situs Indonesia Travel, dibuka Desember 2026).",
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Kaos bertulisan Dagadu yang dijual di luar toko resmi belum tentu asli.",
+  "tips": [
+   "Kalau naik mobil, Yogyatorium lebih mudah karena parkirannya luas.",
+   "Bisa digabung dengan kunjungan ke Keraton."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir di kantong resmi",
+   "jalan": "Jalan kota beraspal. Padat saat libur.",
+   "parkiran": "Kantong resmi di sekitarnya, seperti Senopati dan Ngabean.",
+   "jalanKaki": "Perlu berjalan dari kantong parkir. Jaraknya tergantung tempat parkirmu.",
+   "singkat": "Parkir di kantong resmi",
+   "saran": "Kalau membawa mobil, pilih Yogyatorium di Gedongkuning."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Toko Oleh-oleh Khas Jogja (Bobobox)",
+    "url": "https://bobobox.com/blog/id/7-toko-oleh-oleh-khas-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Yogyatourium Dagadu (Indonesia Travel)",
+    "url": "https://www.indonesia.travel/id-id/destination/java/yogyakarta/yogyatourium/",
+    "tahun": null
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "gathot-thiwul-yu-tum",
+  "pendek": "Gathot Thiwul Yu Tum",
+  "nama": "Gathot Thiwul Yu Tum",
+  "wilayah": "Gunungkidul",
+  "alamat": "Jl. Pramuka No. 36, Pandansari, Wonosari, Gunungkidul",
+  "retribusi": "Mulai Rp18 ribu/bungkus",
+  "lat": -7.966028,
+  "lon": 110.609694,
+  "x": 359.7,
+  "y": 211,
+  "catatanRute": "Kalau lewat Jalan Wonosari, jalannya menyempit di km 15,5 Piyungan karena longsor 21 Desember 2026.",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Gathot+Thiwul+Yu+Tum%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gathot%20Thiwul%20Yu%20Tum%20Gunungkidul",
+  "jenis": "Camilan khas",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Yu Tum menjual gathot dan tiwul, makanan khas Gunungkidul dari singkong kering, sejak 1985. Lantai satu untuk oleh-oleh dan lantai dua untuk restoran. Tempatnya cocok disinggahi saat pulang dari pantai.",
+  "kelebihan": [
+   "Khas Gunungkidul dan sulit dicari di kota",
+   "Tempat parkirnya luas, bus bisa masuk",
+   "Buka dari pagi"
+  ],
+  "kekurangan": [
+   "Tiwul basah tidak tahan lama",
+   "Harganya berbeda di tiap sumber"
+  ],
+  "aktivitas": [
+   "Tiwul original, keju, dan meses",
+   "Gathot dan gethuk goreng",
+   "Makan di restoran lantai dua"
+  ],
+  "fasilitas": [
+   "Tempat parkir luas",
+   "Toilet",
+   "Restoran"
+  ],
+  "tiket": "Tiwul mulai Rp18.000 (IDN Times, April 2024). YogYES menulis gathot-tiwul Rp8.000–70.000 dan gethuk goreng Rp10.000–30.000, tanpa tahun.",
+  "parkir": "Luas, cukup untuk mobil dan bus (YogYES). Tarifnya tidak ditemukan.",
+  "jam": "Setiap hari 06.00–20.00 (IDN Times, April 2024). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Titik di peta mengikuti YogYES dan bisa meleset sedikit. Cocokkan dengan alamat di Jalan Pramuka.",
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Tiwul basah sebaiknya cepat dimakan. Tanyakan tahan berapa lama sebelum membeli.",
+  "tips": [
+   "Mampir saat pulang dari pantai, sebelum pukul 20.00.",
+   "Kalau beruntung, dapur di belakang toko bisa dilihat (YogYES)."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Tokonya di pinggir jalan dan mudah dijangkau (YogYES).",
+   "parkiran": "Luas, bus bisa masuk (YogYES).",
+   "jalanKaki": "Parkirannya di toko.",
+   "singkat": null,
+   "saran": null
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-gathot-thiwul-yu-tum-1",
+    "judul": "Tiwul gula merah",
+    "pembuat": "Fido Cahya",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tiwul_Gula_Merah.jpg",
+    "lebar": 1280,
+    "tinggi": 960,
+    "contoh": true
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "4 Tempat Belanja Tiwul di Gunungkidul (IDN Times)",
+    "url": "https://jogja.idntimes.com/food/dining-guide/4-tempat-belanja-tiwul-di-gunungkidul-cocok-buat-oleh-oleh-mudik-00-5fz5v-53x65s",
+    "tahun": 2024
+   },
+   {
+    "judul": "Thiwul Yu Tum (YogYES)",
+    "url": "https://www.yogyes.com/id/places/gunungkidul/thiwul-yu-tum/",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "slug": "geplak-mbok-tumpuk",
+  "pendek": "Geplak Mbok Tumpuk",
+  "nama": "Geplak Mbok Tumpuk",
+  "wilayah": "Bantul",
+  "alamat": "Jl. KH Wahid Hasyim No. 104, Palbapang, Bantul",
+  "retribusi": "Belum pasti",
+  "lat": -7.897066,
+  "lon": 110.323286,
+  "x": 73.3,
+  "y": 142.1,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Geplak+Mbok+Tumpuk%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Geplak%20Mbok%20Tumpuk%20Bantul",
+  "jenis": "Camilan khas",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Geplak adalah camilan manis khas Bantul dari kelapa parut dan gula, biasanya berwarna-warni. Toko ini juga dikenal dengan peyek tumpuk, peyek kacang yang tebal dan bergumpal.",
+  "kelebihan": [
+   "Khas Bantul",
+   "Ada geplak, peyek, dan jenang",
+   "Searah dengan pantai di Bantul"
+  ],
+  "kekurangan": [
+   "Tokonya kecil",
+   "Harga terbaru dari toko tidak ditemukan",
+   "Ada ulasan yang mengeluhkan kemasan berdebu"
+  ],
+  "aktivitas": [
+   "Geplak aneka warna",
+   "Peyek tumpuk",
+   "Jenang"
+  ],
+  "fasilitas": [
+   "Toko camilan"
+  ],
+  "tiket": "Belum pasti. Harga di toko tidak ditemukan. Di toko daring, penjual lain memasang sekitar Rp100.000 per kilogram (Biggo, Oktober 2025).",
+  "parkir": null,
+  "jam": "Setiap hari 08.00–20.00 (Wanderlog, dibuka Desember 2026). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": null,
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Geplak sangat manis. Cek kemasan dan tanggalnya sebelum membeli.",
+  "tips": [
+   "Datang pagi, karena tokonya kecil dan ramai.",
+   "Tanyakan harga per kilogram sebelum ditimbang."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Tokonya di tepi Jalan KH Wahid Hasyim, Bantul.",
+   "parkiran": null,
+   "jalanKaki": null,
+   "singkat": "Parkir belum pasti",
+   "saran": null
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-geplak-mbok-tumpuk-1",
+    "judul": "Geplak khas Bantul",
+    "pembuat": "Danangtrihartanto",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:17._Geplak_1.jpg",
+    "lebar": 1280,
+    "tinggi": 960,
+    "contoh": true
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Geplak Mbok Tumpuk (Wanderlog)",
+    "url": "https://wanderlog.com/place/details/2675296/geplak-mbok-tumpuk",
+    "tahun": null
+   },
+   {
+    "judul": "Harga geplak Bantul di toko daring (Biggo)",
+    "url": "https://biggo.id/s/geplak%20mbok%20tumpuk",
+    "tahun": 2025
+   },
+   {
+    "judul": "Berburu Oleh-Oleh di Jogja (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/2026/09/08/pusat-oleh-oleh-jogja",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "hamzah-batik",
+  "pendek": "Hamzah Batik",
+  "nama": "Hamzah Batik",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Margo Mulyo No. 9, Ngupasan, Gondomanan, Kota Yogyakarta",
+  "retribusi": "Mulai Rp40 ribu/potong",
+  "lat": -7.79915,
+  "lon": 110.36471,
+  "x": 114.7,
+  "y": 44.2,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Hamzah+Batik%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Hamzah%20Batik%20Kota%20Yogyakarta",
+  "jenis": "Batik dan suvenir",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Dulu namanya Mirota Batik. Toko tiga lantai di depan Pasar Beringharjo ini menjual batik, suvenir, dan kerajinan dengan harga pas. Suasananya khas Jawa, dengan iringan gamelan dan wangi dupa.",
+  "kelebihan": [
+   "Harga pas, tidak perlu menawar",
+   "Batik dan suvenir ada di satu gedung",
+   "Buka sampai malam"
+  ],
+  "kekurangan": [
+   "Ramai saat libur",
+   "Tidak bisa parkir di depannya"
+  ],
+  "aktivitas": [
+   "Belanja batik di lantai satu",
+   "Mencari suvenir dan kerajinan di lantai dua",
+   "Makan di restoran lantai tiga",
+   "Melihat orang membatik"
+  ],
+  "fasilitas": [
+   "Restoran di lantai tiga"
+  ],
+  "tiket": "Batik mulai Rp40 ribuan (JawaPos, Oktober 2025). Masuk toko gratis.",
+  "parkir": "Pakai kantong parkir resmi di sekitar Malioboro. Tarif resmi mobil di tempat khusus parkir (TKP) kota Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Setiap hari 07.00–24.00 (detik, Juni dan Agustus 2025). Wanderlog menulis buka 24 jam. Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": null,
+  "kabar": "Kawasan Malioboro dikunjungi 235.030 orang pada 18–26 Desember 2026 (Radar Jogja).",
+  "keamanan": "Jaga tas dan dompet saat ramai.",
+  "tips": [
+   "Datang pagi supaya tidak berdesakan.",
+   "Untuk harga yang bisa ditawar, seberangi jalan ke Pasar Beringharjo.",
+   "Pertunjukan di lantai tiga biasanya ada pada Rabu, Jumat, dan Sabtu malam (Bobobox, 2025). Pastikan jadwalnya dulu."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir di kantong resmi",
+   "jalan": "Jalan kota beraspal. Mobil bisa dilarang masuk Malioboro pukul 17.00–22.00 selama libur.",
+   "parkiran": "Kantong resmi di sekitar Malioboro, seperti Ketandan dan Senopati.",
+   "jalanKaki": "Perlu berjalan dari kantong parkir. Jaraknya tergantung tempat parkirmu.",
+   "singkat": "Parkir di kantong resmi",
+   "saran": "Langsung menuju kantong parkir resmi."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "7 Rekomendasi Pusat Oleh-Oleh Jogja (InJourney)",
+    "url": "https://injourneydestination.id/pusat-oleh-oleh-jogja/",
+    "tahun": 2026
+   },
+   {
+    "judul": "10 Tempat Beli Oleh-oleh Sekitar Malioboro (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-7987113/10-tempat-beli-oleh-oleh-sekitar-malioboro-murah-dan-lengkap",
+    "tahun": 2025
+   },
+   {
+    "judul": "6 Toko Batik di Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-8072118/6-toko-batik-di-jogja-dari-yang-murah-sampai-eksklusif-kualitasnya-jempolan",
+    "tahun": 2025
+   },
+   {
+    "judul": "14 Rekomendasi Toko Batik di Jogja (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2510020284/14-rekomendasi-toko-batik-di-jogja-yang-bikin-tak-berpaling-wajib-masuk-daftar-tujuan-belanja-kamu",
+    "tahun": 2025
+   },
+   {
+    "judul": "Toko Oleh-oleh Khas Jogja (Bobobox)",
+    "url": "https://bobobox.com/blog/id/7-toko-oleh-oleh-khas-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Hamzah Batik (Wanderlog)",
+    "url": "https://app.wanderlog.com/place/details/81324",
+    "tahun": null
+   },
+   {
+    "judul": "Budget Wisatawan untuk Oleh-Oleh di Jogja (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/jogja/2612270047/wisatawan-siapkan-budget-rp-200-ribu-rp-500-ribu-untuk-beli-oleh-oleh-di-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "batik-giriloyo",
+  "pendek": "Kampung Batik Giriloyo",
+  "nama": "Kampung Batik Giriloyo",
+  "wilayah": "Bantul",
+  "alamat": "Giriloyo, Wukirsari, Imogiri, Bantul",
+  "retribusi": "Mulai Rp500 ribu/kain",
+  "lat": -7.915893,
+  "lon": 110.398302,
+  "x": 148.3,
+  "y": 160.9,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Kampung+Batik+Giriloyo%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kampung%20Batik%20Giriloyo%20Bantul",
+  "jenis": "Batik dan suvenir",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Warga Giriloyo membatik sejak sekitar abad ke-17, saat makam raja di Imogiri dibangun. Di sini batik tulis dibeli langsung dari perajinnya, dan pengunjung bisa belajar membatik di gazebo. Wukirsari terpilih sebagai desa wisata terbaik dunia pada 2024.",
+  "kelebihan": [
+   "Batik tulis langsung dari perajin",
+   "Bisa belajar membatik",
+   "Dekat dengan Makam Imogiri"
+  ],
+  "kekurangan": [
+   "Batik tulis harganya tinggi",
+   "Harga yang ditemukan dari 2023",
+   "Jam buka resmi tidak ditemukan"
+  ],
+  "aktivitas": [
+   "Memilih batik tulis motif klasik",
+   "Belajar membatik",
+   "Melihat perajin bekerja"
+  ],
+  "fasilitas": [
+   "Gazebo",
+   "Ruang pamer batik"
+  ],
+  "tiket": "Batik tulis ukuran 2,5 meter rata-rata di atas Rp500.000, dan ada yang lebih dari Rp2 juta (detik, Februari 2023). Paket belajar membatik mulai Rp250.000 untuk 5 lembar kain (2023). Harga 2026 tidak ditemukan.",
+  "parkir": null,
+  "jam": "Belum pasti. Satu toko batik di sini menulis buka 08.00–21.00 (situs Batik Tulis Giriloyo, dibuka Desember 2026). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Titik di peta adalah perkiraan kawasan kampungnya. Cocokkan dulu dengan tempat yang kamu tuju.",
+  "kabar": "Lebih dari 600 perajin tergabung di koperasi dan paguyuban (GNFI, Oktober 2025). Tidak ditemukan kabar khusus pada Desember 2026.",
+  "keamanan": "Tanyakan apakah kainnya batik tulis, cap, atau cetak sebelum membeli.",
+  "tips": [
+   "Hubungi pengelola dulu kalau mau belajar membatik.",
+   "Bisa digabung dengan Makam Imogiri atau hutan pinus Mangunan."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": null,
+   "parkiran": null,
+   "jalanKaki": null,
+   "singkat": "Parkir belum pasti",
+   "saran": "Rombongan sebaiknya menghubungi pengelola dulu."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Kampung Batik Giriloyo Bantul (detik)",
+    "url": "https://www.detik.com/jateng/jogja/d-6554686/kampung-batik-giriloyo-bantul-bangkit-usai-gempa-2006-kini-jadi-eduwisata",
+    "tahun": 2023
+   },
+   {
+    "judul": "Mengenal Kampung Batik Giriloyo (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/2025/10/08/mengenal-kampung-batik-giriloyo-ikon-desa-wisata-wukirsari-salah-satu-peraih-best-tourism-village-2024",
+    "tahun": 2025
+   },
+   {
+    "judul": "Batik Tulis Giriloyo",
+    "url": "https://batiktulisgiriloyo.com/",
+    "tahun": null
+   },
+   {
+    "judul": "Letak Kampung Batik Giriloyo (Airial)",
+    "url": "https://airial.travel/attractions/indonesia/giriloyo-batik-village-3uurZkUm",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "slug": "kondang-gangsar",
+  "pendek": "Kondang Gangsar",
+  "nama": "Toko Oleh-Oleh Kondang Gangsar",
+  "wilayah": "Sleman",
+  "alamat": "Jl. Jogja–Solo, Krajan, Tirtomartani, Kalasan, Sleman",
+  "retribusi": "Rp14–40 ribu/kotak",
+  "lat": -7.77136,
+  "lon": 110.46764,
+  "x": 217.6,
+  "y": 16.4,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Toko+Oleh-Oleh+Kondang+Gangsar%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Toko%20Oleh-Oleh%20Kondang%20Gangsar%20Sleman",
+  "jenis": "Serba ada",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Toko keluarga di tepi Jalan Jogja–Solo ini buka sejak 2009. Isinya bakpia, dodol, jenang, bakmi kering, dan camilan khas Jogja dan Jawa Tengah. Sebagian besar dibuat oleh keluarganya sendiri.",
+  "kelebihan": [
+   "Harga bakpianya mulai belasan ribu",
+   "Buka sampai malam",
+   "Searah dengan Candi Prambanan"
+  ],
+  "kekurangan": [
+   "Jauh dari pusat kota",
+   "Keterangan parkir tidak ditemukan"
+  ],
+  "aktivitas": [
+   "Bakpia",
+   "Dodol dan jenang",
+   "Bakmi kering dan camilan"
+  ],
+  "fasilitas": [
+   "Toko camilan"
+  ],
+  "tiket": "Bakpia Rp14.000–40.000 per kotak. Dodol dan beberapa produk lain sekitar Rp40.000 (RRI, Agustus 2026).",
+  "parkir": null,
+  "jam": "Setiap hari 08.00–22.00 (RRI, Agustus 2026). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Punya satu cabang di Muntilan (RRI, Agustus 2026).",
+  "kabar": "Tidak ditemukan kabar khusus untuk toko ini pada Desember 2026.",
+  "keamanan": "Jalan Jogja–Solo ramai dan kendaraannya kencang. Hati-hati saat keluar masuk toko.",
+  "tips": [
+   "Mampir saat pulang dari Prambanan.",
+   "Pembelian minimal 10 paket bisa diantar (RRI, 2026)."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir belum pasti",
+   "jalan": "Tokonya di tepi Jalan Jogja–Solo, jalan besar yang ramai.",
+   "parkiran": null,
+   "jalanKaki": null,
+   "singkat": "Parkir belum pasti",
+   "saran": null
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Kondang Gangsar Bertahan Jadi Destinasi Oleh-oleh Favorit (RRI)",
+    "url": "https://rri.co.id/yogyakarta/ekonomi/umkm/2624901/kondang-gangsar-bertahan-jadi-destinasi-oleh-oleh-favorit-di-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "krisna",
+  "pendek": "Krisna",
+  "nama": "Krisna Oleh-Oleh Jogja",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Plaza Malioboro, Jl. Mataram No. 31, Suryatmajan, Danurejan, Kota Yogyakarta",
+  "retribusi": "Mulai Rp34.000/kotak",
+  "lat": -7.79338,
+  "lon": 110.36665,
+  "x": 116.7,
+  "y": 38.4,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Krisna+Oleh-Oleh+Jogja%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Krisna%20Oleh-Oleh%20Jogja%20Kota%20Yogyakarta",
+  "jenis": "Serba ada",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Krisna awalnya toko oleh-oleh besar dari Bali. Cabang Jogja ada di dalam Plaza Malioboro, yang dulu bernama Malioboro Mall. Isinya bakpia, camilan, kopi, batik, dan produk perawatan tubuh.",
+  "kelebihan": [
+   "Semua ada di satu tempat ber-AC",
+   "Makanannya bisa dicicipi dulu",
+   "Dekat dengan Malioboro"
+  ],
+  "kekurangan": [
+   "Sebagian barangnya bukan khas Jogja",
+   "Jam tutup mengikuti mal"
+  ],
+  "aktivitas": [
+   "Bakpia, ampyang, dan wafel tiwul",
+   "Yangko dan wingko",
+   "Batik dan tas",
+   "Kopi dan produk perawatan tubuh"
+  ],
+  "fasilitas": [
+   "Ruangan ber-AC",
+   "Tempat parkir"
+  ],
+  "tiket": "Bakpia original Rp34.000 dan premium Rp59.000 per kotak. Yangko Rp27.000, dan wingko Rp42.000–50.000 (GNFI, September 2026).",
+  "parkir": "Parkirannya cukup, termasuk untuk bus (Tribun Travel, Oktober 2026). Tarifnya tidak ditemukan.",
+  "jam": "Pukul 09.00–20.00 (Bobobox, 2025). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Masuk dari Jalan Mataram, di sisi timur mal. Tokonya di lantai UG dan 1 (Bobobox, 2025).",
+  "kabar": "Kawasan Malioboro dikunjungi 235.030 orang pada 18–26 Desember 2026 (Radar Jogja).",
+  "keamanan": "Cek tanggal kedaluwarsa pada makanan.",
+  "tips": [
+   "Lewat Jalan Mataram, bukan Jalan Malioboro.",
+   "Cocok kalau waktumu sedikit sebelum pulang."
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa, sekitarnya macet",
+   "jalan": "Lewat Jalan Mataram, jalan kota beraspal. Padat saat libur.",
+   "parkiran": "Ada, termasuk untuk bus (Tribun Travel, Oktober 2026).",
+   "jalanKaki": "Tokonya di dalam mal.",
+   "singkat": null,
+   "saran": "Masuk dari Jalan Mataram supaya tidak lewat Jalan Malioboro."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "5 Tempat Belanja Oleh-oleh di Jogja (Tribun Travel)",
+    "url": "https://travel.tribunnews.com/shopping/146793/5-tempat-belanja-oleh-oleh-di-jogja-ada-bakpia-hingga-batik",
+    "tahun": 2026
+   },
+   {
+    "judul": "Berburu Oleh-Oleh di Jogja (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/2026/09/08/pusat-oleh-oleh-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Toko Oleh-oleh Khas Jogja (Bobobox)",
+    "url": "https://bobobox.com/blog/id/7-toko-oleh-oleh-khas-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Budget Wisatawan untuk Oleh-Oleh di Jogja (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/jogja/2612270047/wisatawan-siapkan-budget-rp-200-ribu-rp-500-ribu-untuk-beli-oleh-oleh-di-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "teras-malioboro",
+  "pendek": "Teras Malioboro",
+  "nama": "Teras Malioboro",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Margo Mulyo, Ngupasan, Gondomanan, Kota Yogyakarta",
+  "retribusi": "Gratis",
+  "lat": -7.7987,
+  "lon": 110.36433,
+  "x": 114.3,
+  "y": 43.7,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Teras+Malioboro%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Teras%20Malioboro%20Kota%20Yogyakarta",
+  "jenis": "Batik dan suvenir",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": null,
+  "deskripsi": "Teras Malioboro menampung pedagang yang dulu berjualan di trotoar Malioboro. Isinya kaos, batik, tas, gantungan kunci, dan camilan. Selain gedung di seberang Pasar Beringharjo ini, ada dua lokasi lain di Ketandan dan Beskalan.",
+  "kelebihan": [
+   "Banyak pilihan di satu tempat",
+   "Harganya bisa ditawar",
+   "Ada tempat makan, musala, dan toilet"
+  ],
+  "kekurangan": [
+   "Sangat ramai saat libur",
+   "Tidak bisa parkir di depannya",
+   "Barang antarlapak banyak yang mirip"
+  ],
+  "aktivitas": [
+   "Belanja kaos, batik, dan tas",
+   "Mencari gantungan kunci dan kerajinan",
+   "Mencicipi makanan"
+  ],
+  "fasilitas": [
+   "Tempat makan",
+   "Musala",
+   "Toilet"
+  ],
+  "tiket": "Tidak ada tiket masuk yang disebut sumber. Harga barang tergantung pedagang dan bisa ditawar.",
+  "parkir": "Pakai kantong parkir resmi, misalnya Ketandan atau Senopati. Tarif resmi mobil di tempat khusus parkir (TKP) kota Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "jam": "Setiap hari 06.00–23.00 (detikTravel, Juni 2025). Untuk Teras Malioboro Ketandan, RRI menulis 07.00–22.00 (2025). Jam khusus libur Nataru 2026/2027 tidak ditemukan.",
+  "akses": "Teras Malioboro 2 sudah pindah ke Ketandan (605 pedagang) dan Beskalan (436 pedagang) sejak Januari 2025 (kumparan).",
+  "kabar": "Kawasan Malioboro dikunjungi 235.030 orang pada 18–26 Desember 2026 (Radar Jogja). Rata-rata wisatawan menyiapkan Rp200.000–500.000 per orang untuk oleh-oleh (Radar Jogja, 27 Desember 2026).",
+  "keamanan": "Jaga tas dan dompet saat ramai.",
+  "tips": [
+   "Bandingkan harga di beberapa lapak sebelum menawar.",
+   "Datang pagi supaya tidak berdesakan."
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir di kantong resmi",
+   "jalan": "Jalan kota beraspal. Mobil bisa dilarang masuk Malioboro pukul 17.00–22.00 selama libur.",
+   "parkiran": "Kantong resmi di sekitar Malioboro, seperti Ketandan dan Senopati.",
+   "jalanKaki": "Perlu berjalan dari kantong parkir. Jaraknya tergantung tempat parkirmu.",
+   "singkat": "Parkir di kantong resmi",
+   "saran": "Langsung menuju kantong parkir resmi, jangan mencari parkir di Jalan Malioboro."
+  },
+  "foto": [
+   {
+    "file": "oleh-oleh-teras-malioboro-1",
+    "judul": "Pintu masuk Teras Malioboro 1",
+    "pembuat": "Muhammad Malik Ali",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teras_Malioboro_Satu.jpg",
+    "lebar": 1280,
+    "tinggi": 857
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "10 Tempat Beli Oleh-oleh Sekitar Malioboro (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-7987113/10-tempat-beli-oleh-oleh-sekitar-malioboro-murah-dan-lengkap",
+    "tahun": 2025
+   },
+   {
+    "judul": "5 Tempat Belanja Oleh-oleh di Jogja (Tribun Travel)",
+    "url": "https://travel.tribunnews.com/shopping/146793/5-tempat-belanja-oleh-oleh-di-jogja-ada-bakpia-hingga-batik",
+    "tahun": 2026
+   },
+   {
+    "judul": "Budget Wisatawan untuk Oleh-Oleh di Jogja (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/jogja/2612270047/wisatawan-siapkan-budget-rp-200-ribu-rp-500-ribu-untuk-beli-oleh-oleh-di-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Teras Malioboro Baru di Ketandan dan Beskalan (kumparan)",
+    "url": "https://kumparan.com/pandangan-jogja/mengunjungi-teras-malioboro-baru-usai-dipindah-dari-tm-2-24JsN5PjlCs",
+    "tahun": 2025
+   },
+   {
+    "judul": "Teras Malioboro 2 di Ketandan (RRI)",
+    "url": "https://rri.co.id/en/tourism/1507336/teras-malioboro-2-vibrant-new-shopping-experience-in-yogyakarta",
+    "tahun": 2025
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Letak toko di OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "tahun": 2026
+   }
+  ]
+ }
+]

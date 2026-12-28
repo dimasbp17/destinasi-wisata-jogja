@@ -27,6 +27,10 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
     belakang: 'M0 300V236h400v64Z',
     depan: 'M96 170h208a104 92 0 0 1-66 86v14h-76v-14a104 92 0 0 1-66-86Z M150 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M196 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M242 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z',
   },
+  'oleh-oleh': {
+    belakang: 'M0 300V236h400v64Z',
+    depan: 'M118 132h164l16 148H102Z M158 132v-18a42 42 0 0 1 84 0v18h-14v-18a28 28 0 0 0-56 0v18Z',
+  },
   rekreasi: {
     belakang: 'M0 300V248q50-30 100 0t100 0 100 0 100 0v52Z',
     depan: 'M200 64a86 86 0 1 0 .1 0Z M200 74a76 76 0 1 0 .1 0Z M195 72h10v156h-10Z M122 145h156v10H122Z M196 150h8l52 150h-14L200 180l-42 120h-14Z',

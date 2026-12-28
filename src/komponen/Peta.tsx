@@ -27,6 +27,7 @@ const bidang: Record<Kategori | 'semua', { kotak: [number, number, number, numbe
   kota: { kotak: [-25, -5, 270, 205], skala: 0.5 },
   rekreasi: { kotak: [-60, -210, 560, 560], skala: 1 },
   kuliner: { kotak: [-120, -210, 620, 560], skala: 1 },
+  'oleh-oleh': { kotak: [-60, -60, 520, 380], skala: 0.9 },
   semua: { kotak: [-215, -355, 815, 830], skala: 1.4 },
 }
 

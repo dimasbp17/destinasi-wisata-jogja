@@ -13,7 +13,7 @@ import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, type Kategori } from '../data'
 import { opsiAkses } from '../data/akses'
 
-const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner']
+const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner', 'oleh-oleh']
 
 // Dipilih karena terkenal, jalannya mudah, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
@@ -24,6 +24,7 @@ const pilihan: Record<Kategori, string[]> = {
   kota: ['tamansari', 'malioboro', 'kotagede', 'tugu-jogja'],
   rekreasi: ['gembira-loka', 'heha-sky-view', 'taman-pintar', 'obelix-hills'],
   kuliner: ['sate-klathak-pak-pong', 'gudeg-yu-djum-wijilan', 'kopi-joss-lik-man', 'mangut-lele-mbah-marto'],
+  'oleh-oleh': ['geplak-mbok-tumpuk', 'cokelat-monggo', 'teras-malioboro', 'bakpia-pathok-25'],
 }
 
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
@@ -77,7 +78,7 @@ export default function Beranda() {
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
-          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, dan tempat makan di Jogja dan sekitarnya.
+          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, tempat makan, dan tempat oleh-oleh di Jogja dan sekitarnya.
         </p>
         <Link
           to="/jelajah"

@@ -11,7 +11,7 @@ import PosisiGulir from './komponen/PosisiGulir'
 import TitikBerangkat from './komponen/TitikBerangkat'
 
 /** Halaman yang dibuka dengan foto selebar layar, jadi menunya menumpang di atas foto. */
-const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum', '/kota', '/rekreasi', '/kuliner']
+const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum', '/kota', '/rekreasi', '/kuliner', '/oleh-oleh']
 
 export default function App() {
   const { pathname } = useLocation()
@@ -38,6 +38,7 @@ export default function App() {
           <Route path="/kota" element={<Daftar key="kota" kategori="kota" />} />
           <Route path="/rekreasi" element={<Daftar key="rekreasi" kategori="rekreasi" />} />
           <Route path="/kuliner" element={<Daftar key="kuliner" kategori="kuliner" />} />
+          <Route path="/oleh-oleh" element={<Daftar key="oleh-oleh" kategori="oleh-oleh" />} />
           <Route path="/pantai/:slug" element={<Detail kategori="pantai" />} />
           <Route path="/candi/:slug" element={<Detail kategori="candi" />} />
           <Route path="/alam/:slug" element={<Detail kategori="alam" />} />
@@ -45,6 +46,7 @@ export default function App() {
           <Route path="/kota/:slug" element={<Detail kategori="kota" />} />
           <Route path="/rekreasi/:slug" element={<Detail kategori="rekreasi" />} />
           <Route path="/kuliner/:slug" element={<Detail kategori="kuliner" />} />
+          <Route path="/oleh-oleh/:slug" element={<Detail kategori="oleh-oleh" />} />
           <Route path="/panduan" element={<Panduan />} />
           <Route path="/rencana" element={<Rencana />} />
           <Route path="*" element={<TidakAda />} />

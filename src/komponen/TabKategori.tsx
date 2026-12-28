@@ -12,6 +12,7 @@ const tab: { id?: Kategori; label: string }[] = [
   { id: 'kota', label: 'Kota' },
   { id: 'rekreasi', label: 'Rekreasi' },
   { id: 'kuliner', label: 'Kuliner' },
+  { id: 'oleh-oleh', label: 'Oleh-oleh' },
 ]
 
 type Props = {

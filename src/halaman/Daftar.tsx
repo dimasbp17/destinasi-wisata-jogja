@@ -12,7 +12,7 @@ import { catatDaftar } from '../komponen/daftarTerakhir'
 import { cocokAkses, levelAkses, opsiAkses } from '../data/akses'
 import TabKategori from '../komponen/TabKategori'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
-import { sebutan, tautan, type Destinasi, type Kategori } from '../data'
+import { labelContoh, sebutan, tautan, type Destinasi, type Kategori } from '../data'
 
 /** Foto pembuka tiap halaman, diambil dari foto tempat yang disebut. */
 const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string]; posisi?: string }> = {
@@ -23,6 +23,7 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
   museum: { foto: 'museum-vredeburg-1', dari: ['museum', 'vredeburg'] },
   kota: { foto: 'kota-tamansari-1', dari: ['kota', 'tamansari'] },
   kuliner: { foto: 'kuliner-sate-klathak-pak-pong-1', dari: ['kuliner', 'sate-klathak-pak-pong'] },
+  'oleh-oleh': { foto: 'oleh-oleh-geplak-mbok-tumpuk-1', dari: ['oleh-oleh', 'geplak-mbok-tumpuk'] },
   rekreasi: { foto: 'rekreasi-heha-sky-view-1', dari: ['rekreasi', 'heha-sky-view'] },
 }
 
@@ -30,7 +31,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
   semua: {
     judul: 'Semua destinasi',
     contoh: 'Drini, senja, camping',
-    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, tempat rekreasi, serta tempat makan.',
+    ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, tempat rekreasi, tempat makan, serta tempat oleh-oleh.',
   },
   pantai: {
     judul: 'Pantai di Jogja',
@@ -110,6 +111,33 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ],
     catatan:
       'Harga di kartu adalah perkiraan makan satu orang, kecuali tertulis per paket atau per bungkus. Foto berlabel "Contoh menu" menunjukkan jenis makanannya, bukan foto dari warung itu.',
+  },
+  'oleh-oleh': {
+    judul: 'Oleh-oleh khas Jogja',
+    contoh: 'bakpia, batik, geplak',
+    ket: 'Toko bakpia, camilan khas, batik, dan suvenir di Kota Yogyakarta, Sleman, Bantul, dan Gunungkidul.',
+    penting: [
+      'Penjualan bakpia di Ngampilan naik sekitar dua kali lipat selama libur Nataru (Harian Jogja, 28 Desember 2026). Siapkan waktu lebih kalau membeli menjelang pulang.',
+      'Bakpia basah biasanya hanya tahan 4–5 hari. Beli di akhir perjalanan dan cek tanggal kedaluwarsanya.',
+      'Banyak toko punya nama yang mirip dan beberapa cabang. Cocokkan alamatnya sebelum berangkat.',
+      <>
+        Tempat belanja lain ada di kategori Kota, seperti{' '}
+        <Link className="tautan font-bold" to="/kota/pasar-beringharjo">
+          Pasar Beringharjo
+        </Link>
+        ,{' '}
+        <Link className="tautan font-bold" to="/kota/kotagede">
+          Kotagede
+        </Link>
+        , dan{' '}
+        <Link className="tautan font-bold" to="/kota/kasongan">
+          Kasongan
+        </Link>
+        .
+      </>,
+    ],
+    catatan:
+      'Harga di kartu adalah harga barangnya per kotak, bungkus, atau potong, bukan tiket masuk. Harganya bisa berubah, jadi cek tahunnya di halaman tiap toko. Foto berlabel "Contoh produk" menunjukkan jenis barangnya, bukan foto dari toko itu.',
   },
   rekreasi: {
     judul: 'Tempat rekreasi',
@@ -222,7 +250,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const asalFoto = cariTempat(...foto.dari)!
   const daftar = useRef<HTMLElement>(null)
   const pantai = kategori === 'pantai'
-  const berkota = kategori === 'museum' || kategori === 'kota' || kategori === 'rekreasi' || kategori === 'kuliner'
+  const berkota = kategori === 'museum' || kategori === 'kota' || kategori === 'rekreasi' || kategori === 'kuliner' || kategori === 'oleh-oleh'
   const berjenis = kategori && !pantai
   // Kapanewon milik kabupaten lain tidak ditawarkan, dan pilihannya dilepas kalau kabupatennya diganti.
   const pilihanKapanewon = unik(data.filter((d) => !wilayah || d.wilayah === wilayah).map((d) => d.kapanewon)).sort()
@@ -241,7 +269,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         tindih="h-24"
         kredit={
           <Link className="underline underline-offset-3" to={tautan(asalFoto)}>
-            {asalFoto.foto[0]?.contoh ? `Foto contoh menu, kreditnya di halaman ${asalFoto.nama}` : `Foto: ${asalFoto.nama}`}
+            {asalFoto.foto[0]?.contoh ? `Foto ${labelContoh(asalFoto).toLowerCase()}, kreditnya di halaman ${asalFoto.nama}` : `Foto: ${asalFoto.nama}`}
           </Link>
         }
       >
