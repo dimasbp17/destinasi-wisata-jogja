@@ -11,6 +11,7 @@ import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, urlLisensi, type Kategori } from '../data'
+import { teksDicek } from '../data/musiman'
 import { opsiAkses } from '../data/akses'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner', 'oleh-oleh']
@@ -182,7 +183,7 @@ export default function Beranda() {
             kepala={
               <>
                 <h2 className="text-3xl sm:text-4xl">Cek dulu sebelum ke sini</h2>
-                <p className="mt-2 text-redup">{perluCek.length} tempat sedang tutup atau punya peringatan, per 28 Desember 2026.</p>
+                <p className="mt-2 text-redup">{perluCek.length} tempat sedang tutup atau punya peringatan, per {teksDicek}.</p>
               </>
             }
           >

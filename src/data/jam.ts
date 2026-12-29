@@ -1,3 +1,4 @@
+import { selama } from './musiman'
 import type { Destinasi } from './index'
 import { kunci } from './osrm'
 
@@ -24,7 +25,7 @@ const daftarJam: Record<string, Jam> = {
   'candi/banyunibo': { aman: '07.00-17.00', longgar: '06.00-18.00' },
   'candi/barong': { aman: '08.00-17.00', longgar: '08.00-18.00' },
   // Sampai 21.00 hanya saat Nataru.
-  'candi/borobudur': { aman: '07.30-17.00', longgar: '07.30-21.00' },
+  'candi/borobudur': { aman: '07.30-17.00', longgar: selama('2027-01-03', '07.30-21.00', '07.30-17.00') },
   'candi/bubrah': { aman: '06.30-17.00', longgar: '06.30-17.30' },
   'candi/gebang': { aman: '08.00-17.00', longgar: '07.00-17.30' },
   'candi/ijo': { aman: '08.00-17.00', longgar: '06.00-17.30' },
@@ -35,7 +36,7 @@ const daftarJam: Record<string, Jam> = {
   'candi/pawon': { aman: '07.00-11.00+12.00-16.00' },
   'candi/plaosan': { aman: '07.30-17.00', longgar: '07.30-17.30' },
   'candi/prambanan': { aman: '06.30-17.00', longgar: '06.30-17.30' },
-  'candi/ratu-boko': { aman: '07.00-17.00', longgar: '07.00-17.15' },
+  'candi/ratu-boko': { aman: '07.00-17.00', longgar: selama('2027-01-02', '07.00-17.15', '07.00-17.00') },
   'candi/sambisari': { aman: 'sel-jum 08.00-16.00; sab,min 08.00-17.00', longgar: '07.00-17.00' },
   'candi/sari': { aman: '09.00-17.00' },
   'candi/selogriyo': { aman: '08.00-16.00' },
@@ -90,7 +91,7 @@ const daftarJam: Record<string, Jam> = {
   'rekreasi/gembira-loka': { aman: '08.00-16.00' },
   'rekreasi/heha-ocean-view': { aman: '10.00-18.00', longgar: 'sen-jum 09.00-21.00; sab,min 08.00-21.00', libur: 'minggu' },
   'rekreasi/heha-sky-view': { aman: '10.00-21.00', longgar: 'sen-jum 10.00-21.00; sab,min 08.00-21.00', libur: 'minggu' },
-  'rekreasi/kids-fun': { aman: 'sen-jum 10.00-17.00; sab,min 09.00-17.00', longgar: '08.00-18.00', libur: 'minggu' },
+  'rekreasi/kids-fun': { aman: 'sen-jum 10.00-17.00; sab,min 09.00-17.00', longgar: selama('2027-01-03', '08.00-18.00', '08.00-17.00'), libur: 'minggu' },
   'rekreasi/lost-world-castle': { aman: '08.00-17.00', longgar: '07.00-18.00' },
   'rekreasi/obelix-hills': { aman: 'sen-jum 10.00-19.00; sab,min 07.00-19.00', longgar: 'sen-jum 10.00-22.00; sab,min 07.00-22.00', libur: 'minggu' },
   'rekreasi/obelix-sea-view': { aman: 'sen-kam 09.00-21.00; jum-min 08.00-22.00', libur: 'minggu' },

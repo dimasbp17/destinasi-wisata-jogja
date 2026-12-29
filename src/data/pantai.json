@@ -289,7 +289,7 @@
   "jam": "24 jam (2022).",
   "akses": "Masuk lewat jalan keluar di timur gerbang (September 2026). Jaraknya sekitar 35 km atau 1 jam dari pusat Kota Jogja (2023).",
   "kabar": "Gerbang dan pos tiket baru dibangun sejak Agustus 2026, dengan target selesai November 2026. Belum ada kabar bahwa pembangunannya sudah selesai.",
-  "keamanan": "BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026). Pada Agustus 2026 gelombang tinggi merendam warung dan merobohkan gazebo.",
+  "keamanan": "BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. {sampai 2027-01-05: Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).} Pada Agustus 2026 gelombang tinggi merendam warung dan merobohkan gazebo.",
   "tips": [
    "Ikuti petunjuk arah masuk di lokasi",
    "Tanyakan harga makanan sebelum memesan",
@@ -419,7 +419,7 @@
   "parkir": "Motor Rp3.000 dan mobil Rp5.000–10.000 menurut situs wisata (2026).",
   "jam": "24 jam menurut situs wisata (2023 dan 2026).",
   "akses": "Sekitar 15–20 menit dari Wates (2026). Masuk lewat Jalan Pantai Bugel.",
-  "kabar": "Polisi berpatroli di sini pada 26 Desember 2026 dan melaporkan situasi aman. Ini bukan berarti lautnya aman untuk berenang.",
+  "kabar": "{sampai 2027-01-05: Polisi berpatroli di sini pada 26 Desember 2026 dan melaporkan situasi aman.} {sampai 2027-01-05: Ini bukan berarti lautnya aman untuk berenang.}",
   "keamanan": "Jangan berenang. Petugas menyebut pantai Kulon Progo curam, langsung turun ke palung (bagian laut yang dalam), dan punya banyak arus balik (Maret 2026).",
   "tips": [
    "Siapkan uang tunai",
@@ -776,7 +776,7 @@
   "jam": "Jamnya berbeda-beda: 06.00–18.00 (IDN Times, 2024) atau 24 jam (Travelspromo).",
   "akses": "Sekitar 29 km atau 1 jam dari pusat Kota Jogja (2024).",
   "kabar": "Acara musik Kerontjong Pesisir dijadwalkan di sini pada 20 Juni 2026.",
-  "keamanan": "Jangan berenang karena ada palung (bagian laut yang dalam). Ombak dan angin berbahaya dari sore sampai malam (Travelspromo). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).",
+  "keamanan": "Jangan berenang karena ada palung (bagian laut yang dalam). Ombak dan angin berbahaya dari sore sampai malam (Travelspromo). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. {sampai 2027-01-05: Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).}",
   "tips": [
    "Jangan berenang",
    "Bawa tikar kalau ingin duduk santai",
@@ -988,7 +988,7 @@
   "parkir": "Motor Rp2.000, mobil Rp4.000, minibus Rp7.000, dan bus Rp10.000 di lahan parkir milik pemda (Perda 2026). Tarif di lahan milik warga bisa berbeda. Traveloka menulis Rp10.000 (2026).",
   "jam": "24 jam menurut Traveloka (2026). Belum ada info jam resmi.",
   "akses": "Lewat Glagah, menyusuri jalan aspal tepi pantai (Desember 2025). Bisa juga dari Jalan Daendels lewat sisi barat bandara YIA. Jalan sisi barat ini rusak parah pada Januari 2026 dan masih perlu perbaikan pada November 2026.",
-  "kabar": "Pos SAR Congot siaga 24 jam selama libur Natal dan Tahun Baru 2026/2027. Pelebaran jalan Glagah–Congot dianggarkan untuk 2027. Polisi berpatroli di sini pada 26 Desember 2026.",
+  "kabar": "{sampai 2027-01-05: Pos SAR Congot siaga 24 jam selama libur Natal dan Tahun Baru 2026/2027.} Pelebaran jalan Glagah–Congot dianggarkan untuk 2027. {sampai 2027-01-05: Polisi berpatroli di sini pada 26 Desember 2026.}",
   "keamanan": "Jangan berenang. Petugas menyebut pantai Kulon Progo curam, langsung turun ke palung (bagian laut yang dalam), dan punya banyak arus balik (Maret 2026). Jauhi muara Bogowonto. Dua orang terseret ombak di sana pada Maret 2021 dan berhasil diselamatkan.",
   "tips": [
    "Coba lewat Glagah kalau jalan barat masih rusak",
@@ -1536,7 +1536,7 @@
   "parkir": "Motor Rp2.000, mobil Rp4.000, minibus Rp7.000, dan bus Rp10.000 di lahan parkir milik pemda (Perda 2026). Tarif di lahan milik warga bisa berbeda. Situs wisata menulis motor Rp3.000 dan mobil Rp10.000–15.000 (2026).",
   "jam": "24 jam menurut Astra Otoshop (2025). Belum ada info jam resmi.",
   "akses": "Sekitar 40 km atau 1–1,5 jam dari Kota Jogja lewat Jalan Wates, dan sekitar 5 km dari bandara YIA (2025).",
-  "kabar": "Pemkab mengatur parkir dan arus kendaraan ke Glagah karena jalannya terbatas saat ramai (Desember 2026). Pembayaran tiket secara digital sedang disiapkan untuk mengurangi antrean. Dinas tidak mengadakan konser atau kembang api tahun baru.",
+  "kabar": "Pemkab mengatur parkir dan arus kendaraan ke Glagah karena jalannya terbatas saat ramai (Desember 2026). Pembayaran tiket secara digital sedang disiapkan untuk mengurangi antrean. {sampai 2027-01-01: Dinas tidak mengadakan konser atau kembang api tahun baru.}",
   "keamanan": "Jangan berenang. Petugas menyebut pantai Kulon Progo curam, langsung turun ke palung (bagian laut yang dalam), dan punya banyak arus balik (Maret 2026). Jangan naik ke pemecah ombak saat ombak besar. Pakai pelampung saat naik perahu laguna.",
   "tips": [
    "Datang pagi saat libur panjang",
@@ -1680,7 +1680,7 @@
   "jam": "24 jam (2024).",
   "akses": "Sekitar 30 km dari pusat Kota Jogja (2024). Ada jalan masuk beraspal dari Jalan Lintas Selatan.",
   "kabar": "Pada 5 Juli 2026 seorang anak 8 tahun terseret ombak saat mencuci tangan dan kaki di tepi air. Ia ditemukan meninggal keesokan harinya di Pantai Bugel, Kulon Progo.",
-  "keamanan": "Jangan berenang karena ombak tinggi dan ada palung, yaitu bagian laut yang dalam (Januari 2026). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).",
+  "keamanan": "Jangan berenang karena ombak tinggi dan ada palung, yaitu bagian laut yang dalam (Januari 2026). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. {sampai 2027-01-05: Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).}",
   "tips": [
    "Awasi anak dan jauhi tepi air, termasuk saat mencuci kaki",
    "Bawa tikar untuk duduk di bawah cemara",
@@ -2361,7 +2361,7 @@
   "parkir": "Tarif belum pasti. Pengunjung West Paradis parkir di tempat yang disediakan, lalu naik bus antar-jemput (Desember 2026).",
   "jam": "Belum pasti.",
   "akses": "Jalan ke pantai melewati kawasan Pelabuhan Tanjung Adikarto (2018). West Paradis ada di timur dermaga pelabuhan. Titik pantai ini di peta hanya perkiraan, di dekat pemecah ombak.",
-  "kabar": "West Paradis dibuka tahap awal pada 23 Desember 2026. Polisi berpatroli di sana pada 26 Desember 2026. Info terbaru untuk pantai umum di luar West Paradis masih sedikit.",
+  "kabar": "West Paradis dibuka tahap awal pada 23 Desember 2026. {sampai 2027-01-05: Polisi berpatroli di sana pada 26 Desember 2026.} Info terbaru untuk pantai umum di luar West Paradis masih sedikit.",
   "keamanan": "Jangan berenang. Petugas menyebut pantai Kulon Progo curam, langsung turun ke palung (bagian laut yang dalam), dan punya banyak arus balik (Maret 2026). Hati-hati di pemecah ombak karena bisa licin dan tersapu ombak.",
   "tips": [
    "Tanyakan harga dan jam West Paradis sebelum berangkat",
@@ -2949,7 +2949,7 @@
   "jam": "Belum pasti. Pada 2022 tercatat 05.00–18.00.",
   "akses": "Berada di antara Pantai Baru dan Pantai Tanggul Tirto, dekat Jalan Lintas Selatan.",
   "kabar": "Kawasan ini masih sepi seperti kampung mati (Februari 2026). Garis pantainya mundur sekitar 20 meter. Banyak pedagang pindah ke Pantai Tanggul Tirto (2025).",
-  "keamanan": "Jauhi tepi pantai karena curam, ombaknya besar, dan terus terkikis (2025). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).",
+  "keamanan": "Jauhi tepi pantai karena curam, ombaknya besar, dan terus terkikis (2025). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. {sampai 2027-01-05: Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).}",
   "tips": [
    "Jangan mendekati bangunan rusak dan tepi yang terkikis",
    "Bawa makan dan minum sendiri",
@@ -3235,7 +3235,7 @@
   "parkir": "Motor Rp3.000 dan mobil Rp5.000 menurut situs wisata (2022).",
   "jam": "24 jam menurut situs wisata (2022 dan 2023).",
   "akses": "Sekitar 1 jam dari Kota Jogja naik mobil menurut Dinas Pariwisata DIY (2022).",
-  "kabar": "Polisi berpatroli di sini pada 26 Desember 2026 dan melaporkan situasi aman. Ini bukan berarti lautnya aman untuk berenang.",
+  "kabar": "{sampai 2027-01-05: Polisi berpatroli di sini pada 26 Desember 2026 dan melaporkan situasi aman.} {sampai 2027-01-05: Ini bukan berarti lautnya aman untuk berenang.}",
   "keamanan": "Jangan berenang. Petugas menyebut pantai Kulon Progo curam, langsung turun ke palung (bagian laut yang dalam), dan punya banyak arus balik (Maret 2026).",
   "tips": [
    "Bawa tikar",
@@ -4458,8 +4458,8 @@
   "parkir": "Motor Rp5.000, mobil Rp10.000 (Juli 2026).",
   "jam": "24 jam (2025). Jam buka mercusuar belum pasti.",
   "akses": "Sekitar 27 km atau 1 jam dari pusat Kota Jogja (2025). Lokasinya di jalur Jalan Lintas Selatan.",
-  "kabar": "Tujuh pantai di sisi barat Bantul total dikunjungi 849 orang pada 26 Desember 2026.",
-  "keamanan": "Dilarang berenang, karena ombaknya besar dan dasar lautnya curam (situs wisata, 2026). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).",
+  "kabar": "{sampai 2027-01-05: Tujuh pantai di sisi barat Bantul total dikunjungi 849 orang pada 26 Desember 2026.}",
+  "keamanan": "Dilarang berenang, karena ombaknya besar dan dasar lautnya curam (situs wisata, 2026). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. {sampai 2027-01-05: Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).}",
   "tips": [
    "Datang sore untuk melihat matahari terbenam",
    "Berteduh di bawah cemara kalau angin kencang",
@@ -4591,7 +4591,7 @@
   "jam": "Belum pasti",
   "akses": "Mudah dijangkau (Juni 2026). Letaknya di sebelah barat Pantai Baru, dekat Jembatan Pandansimo yang menghubungkan Bantul dan Kulon Progo.",
   "kabar": "Pada Agustus 2026 gelombang tinggi merobohkan tiga rumah semipermanen dan merusak warung. Sebagian warga mengungsi.",
-  "keamanan": "Jauhi tepi pantai yang terkena abrasi (Agustus 2026). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).",
+  "keamanan": "Jauhi tepi pantai yang terkena abrasi (Agustus 2026). BPBD DIY mengimbau wisatawan tidak bermain air atau mandi di pantai selatan. {sampai 2027-01-05: Gelombang bisa mencapai 2,5 meter selama libur Natal dan Tahun Baru (Desember 2026).}",
   "tips": [
    "Jauhi tepi pantai yang terkikis",
    "Cek info gelombang sebelum berangkat",
@@ -4930,8 +4930,8 @@
   "tiket": "Rp15.000 per orang, sudah termasuk asuransi Rp500. Tarif ini tidak berubah saat penyesuaian 1 Juli 2026. Satu karcis berlaku dari Parangtritis sampai Depok, jadi simpan dan tunjukkan karcisnya.",
   "parkir": "Motor Rp5.000, mobil Rp10.000, roda enam Rp20.000, kendaraan lebih besar Rp30.000 (Maret 2026, menurut Perda Bantul 6/2023).",
   "jam": "Belum pasti",
-  "akses": "Sekitar 27–30 km di selatan pusat Kota Yogyakarta lewat Jalan Parangtritis. Ada juga bus KSPN dari Malioboro lewat Terminal Giwangan (Desember 2026).",
-  "kabar": "Sejak 1 Juli 2026 retribusi Parangtritis–Depok dikelola Kalurahan Parangtritis. Mobil dan motor membayar di pintu-pintu masuk pantai, sedangkan pos retribusi utama (TPR) hanya melayani bus (Desember 2026). Libur Lebaran 2026 dikunjungi lebih dari 50 ribu orang. BMKG memperkirakan gelombang 1,25–2,5 meter di laut selatan DIY pada 25–28 Desember 2026.",
+  "akses": "Sekitar 27–30 km di selatan pusat Kota Yogyakarta lewat Jalan Parangtritis. {sampai 2026-12-31: Ada juga bus KSPN dari Malioboro lewat Terminal Giwangan (Desember 2026). | Ada bus KSPN dari Malioboro ke sini dengan tarif Rp12.000 (Harian Jogja, 28 Desember 2026).}",
+  "kabar": "Sejak 1 Juli 2026 retribusi Parangtritis–Depok dikelola Kalurahan Parangtritis. Mobil dan motor membayar di pintu-pintu masuk pantai, sedangkan pos retribusi utama (TPR) hanya melayani bus (Desember 2026). Libur Lebaran 2026 dikunjungi lebih dari 50 ribu orang. {sampai 2026-12-28: BMKG memperkirakan gelombang 1,25–2,5 meter di laut selatan DIY pada 25–28 Desember 2026.}",
   "keamanan": "Jangan berenang. Pada Februari 2026 SAR memetakan sekitar 15–20 titik arus balik (rip current) dari Parangtritis sampai Depok. Pada April 2026 seorang remaja meninggal setelah terseret arus saat berselancar. Pada 23 Desember 2026 seorang pelajar terseret arus dan berhasil diselamatkan. Ikuti rambu dan arahan petugas SAR.",
   "tips": [
    "Simpan karcis kalau mau lanjut ke Parangkusumo atau Depok",
@@ -7357,7 +7357,7 @@
   "parkir": "Motor Rp2.000, mobil Rp4.000, minibus Rp7.000, dan bus Rp10.000 di lahan milik pemda (Perda 2026). Lahan milik warga bisa berbeda. Tulisan tahun 2024 menyebut motor Rp2.000 dan mobil Rp5.000.",
   "jam": "24 jam menurut tulisan tahun 2024. Jam resminya belum pasti.",
   "akses": "Lewat Jembatan Nglinggan (Jembatan Trisik). Jembatan ini rusak sejak 2024, lalu dibangun ulang dan dibuka lagi 25 Juli 2026. Dari arah Bantul bisa lewat Jembatan Kabanaran yang dibuka November 2025.",
-  "kabar": "Pada Agustus 2026 gelombang sampai 5 meter merobohkan 3 warung dan merusak tempat pelelangan ikan, toilet, serta pos SAR. Jembatan baru sudah bisa dilewati mobil dan bus. Polisi berpatroli di sini pada 26 Desember 2026 dan melaporkan situasi aman. Ini bukan berarti lautnya aman untuk berenang.",
+  "kabar": "Pada Agustus 2026 gelombang sampai 5 meter merobohkan 3 warung dan merusak tempat pelelangan ikan, toilet, serta pos SAR. Jembatan baru sudah bisa dilewati mobil dan bus. {sampai 2027-01-05: Polisi berpatroli di sini pada 26 Desember 2026 dan melaporkan situasi aman.} {sampai 2027-01-05: Ini bukan berarti lautnya aman untuk berenang.}",
   "keamanan": "Jangan berenang. Pada Maret 2026 petugas menyebut pantai Kulon Progo curam, langsung ke palung (bagian laut yang dalam), dan punya banyak arus balik. Jauhi tepi pantai yang tergerus dan bangunan yang rusak.",
   "tips": [
    "Cek kabar gelombang sebelum berangkat",

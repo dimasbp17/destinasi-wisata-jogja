@@ -161,9 +161,9 @@
   ],
   "tiket": "Tidak ada kabar soal tiket masuk, dan pasar ini terbuka untuk umum. Contoh harga makanan: es dawet Rp5.000–7.000 dan sate kere Rp10.000–15.000 (Liputan6, September 2025).",
   "parkir": "Yang paling dekat adalah parkir Malioboro II di Jalan Pabringan (115 mobil) dan selatan Beringharjo/Ketandan (125 mobil). Cadangannya Senopati (200 mobil), Sriwedani (60), dan Beskalan (20). Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
-  "jam": "Biasanya 06.00–17.00 (Telkomsel, Desember 2024). Mojok (2022) juga menulis tutup pukul 17.00, sedangkan Republika (2018) menulis buka sampai pukul 21.00 sebagai uji coba. Datang sebelum sore supaya aman. Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.",
+  "jam": "Biasanya 06.00–17.00 (Telkomsel, Desember 2024). Mojok (2022) juga menulis tutup pukul 17.00, sedangkan Republika (2018) menulis buka sampai pukul 21.00 sebagai uji coba. Datang sebelum sore supaya aman. {sampai 2027-01-05: Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.}",
   "akses": null,
-  "kabar": "Pada 24 Desember 2026 jalan di depan pasar padat kendaraan (detik). Pada libur akhir tahun 2025/2026, lantai dua dan tiga dikunjungi sekitar 6.000 orang per hari, dan lantai satu bisa dua kali lipatnya (Metro TV, 1 Januari 2026).",
+  "kabar": "{sampai 2027-01-05: Pada 24 Desember 2026 jalan di depan pasar padat kendaraan (detik).} Pada libur akhir tahun 2025/2026, lantai dua dan tiga dikunjungi sekitar 6.000 orang per hari, dan lantai satu bisa dua kali lipatnya (Metro TV, 1 Januari 2026).",
   "keamanan": "Lorong pasar padat, jadi jaga dompet, ponsel, dan anak.",
   "tips": [
    "Datang pagi supaya lebih longgar dan makanan masih lengkap",
@@ -304,7 +304,7 @@
   "parkir": "Ada lahan parkir (detik, 2023). DPAD DIY menyebut parkir bus cukup pada hari biasa, tetapi bisa terbatas saat prosesi bulanan (tanpa tahun). Tarifnya belum pasti.",
   "jam": "Area ziarah terbuka 24 jam (DPAD DIY, tanpa tahun). Jam gedung gereja dan jadwal misa rutin belum pasti. Cek media sosial gereja sebelum datang.",
   "akses": "Sekitar 20 km di selatan pusat Kota Yogyakarta (detik, 2023).",
-  "kabar": "Masa Natal dan Tahun Baru biasanya ada misa, jadi tanyakan jadwalnya. Suara.com meliput candi dan peziarah di sini pada 25 Desember 2026. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "kabar": "{sampai 2027-01-05: Masa Natal dan Tahun Baru biasanya ada misa, jadi tanyakan jadwalnya.} Suara.com meliput candi dan peziarah di sini pada 25 Desember 2026. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Jaga ketenangan dan jangan memotret orang yang sedang berdoa. Saat misa Natal 2022, umat dilarang membawa tas punggung (detik), dan aturan seperti ini bisa berlaku lagi pada hari besar.",
   "tips": [
    "Pakai baju sopan",
@@ -627,7 +627,7 @@
   "parkir": "Tempat parkirnya luas (Visiting Jogja, Desember 2025). Tarifnya belum pasti.",
   "jam": "Perajin bekerja 08.00–17.00, dan libur pada hari libur serta acara khusus (RRI, Oktober 2025). Jam kunjungan resminya belum pasti.",
   "akses": "Bisa dicapai dengan mobil pribadi, dan jalannya cukup baik (Visiting Jogja, Desember 2025).",
-  "kabar": "Perajin bisa libur saat Tahun Baru, jadi pastikan dulu. Situs desa menunjukkan masih menerima rombongan pada akhir 2026. Belum ada kabar tutup, tetapi itu belum berarti buka.",
+  "kabar": "{sampai 2027-01-05: Perajin bisa libur saat Tahun Baru, jadi pastikan dulu.} Situs desa menunjukkan masih menerima rombongan pada akhir 2026. Belum ada kabar tutup, tetapi itu belum berarti buka.",
   "keamanan": "Lilin batik (malam) panas, jadi dampingi anak saat memakai canting dan kompor.",
   "tips": [
    "Pesan paket lewat krebet.com atau media sosial Desa Wisata Krebet",
@@ -720,7 +720,7 @@
   "parkir": "Ada area parkir (Visiting Jogja, 2020). Di peta tercatat beberapa titik parkir di bawah tangga. Tarif mobil belum pasti.",
   "jam": "Senin 10.00–13.00, Jumat 13.00–16.00, Minggu 10.00–13.00. Dibuka juga pada 1 Syawal, 8 Syawal, dan 10 Besar. Tutup sebulan penuh saat Ramadan (detik, November 2025). Visiting Jogja (2020) menulis buka setiap hari. Menurut Mojok (2022), di luar jadwal peziarah masih bisa berdoa di depan Gerbang Kamandungan, tetapi tidak masuk makam.",
   "akses": "Dari kota lewat Jalan Imogiri Timur sampai simpang Pasar Imogiri, lalu ikuti petunjuk ke makam raja (Jawa Pos, Desember 2026).",
-  "kabar": "Belum ada kepastian makam buka pada Jumat, 1 Januari 2027, jadi tanyakan dulu. Jalan menuju makam bisa lebih ramai, karena jalur Imogiri–Mangunan dianjurkan sebagai pengganti jalur Cinomati selama libur Natal dan Tahun Baru (Jawa Pos, 17 Desember 2026). Pada November 2024 muncul retakan tanah di Bukit Merak di kompleks makam (detik). Belum ada kabar perkembangannya.",
+  "kabar": "{sampai 2027-01-01: Belum ada kepastian makam buka pada Jumat, 1 Januari 2027, jadi tanyakan dulu.} {sampai 2027-01-05: Jalan menuju makam bisa lebih ramai, karena jalur Imogiri–Mangunan dianjurkan sebagai pengganti jalur Cinomati selama libur Natal dan Tahun Baru (Jawa Pos, 17 Desember 2026).} Pada November 2024 muncul retakan tanah di Bukit Merak di kompleks makam (detik). Belum ada kabar perkembangannya.",
   "keamanan": "Tangga panjang dan bisa licin saat hujan. Naik pelan dan pegang pagar. Kompleks ini pernah longsor pada 2019 dan ada retakan tanah pada 2024, jadi hindari datang saat hujan deras.",
   "tips": [
    "Pria memakai peranakan dengan kain dan penutup kepala. Wanita memakai kemben (semekan) dan kain panjang. Busana disediakan di lokasi.",
@@ -845,7 +845,7 @@
   "parkir": "Ada area parkir di depan masjid (Visiting Jogja, 2020). Daya tampung dan tarif mobil belum pasti.",
   "jam": "Bagian dalam makam paling mungkin buka Senin, Kamis, dan Jumat, karena hanya tiga hari itu yang sama di semua sumber. Tanyakan jamnya ke juru kunci dulu. Panduan iDiscover: Senin, Kamis, dan Minggu 10.00–13.00, Jumat 13.00–16.00 (tanpa tahun). Data peta: hari yang sama, tetapi mulai 09.00. DPAD DIY: Senin, Kamis, dan Jumat setelah salat Jumat (tanpa tahun). Jatim Times (2020): Senin, Selasa, Kamis, dan Jumat. Makam ditutup selama Ramadan (DPAD DIY). Halaman luar terbuka 24 jam (Jatim Times, 2020).",
   "akses": "Jalan Masjid Besar beraspal dan hanya satu lajur untuk dua arah (data peta). Gang di sekitarnya tidak boleh dilewati mobil.",
-  "kabar": "Tanyakan jadwal ke juru kunci sebelum berangkat, apalagi untuk 1 Januari 2027. Belum ada kabar tutup atau jadwal khusus libur Natal dan Tahun Baru, dan itu belum berarti makamnya buka.",
+  "kabar": "{sampai 2027-01-01: Tanyakan jadwal ke juru kunci sebelum berangkat, apalagi untuk 1 Januari 2027. | Tanyakan jadwal ke juru kunci sebelum berangkat.} {sampai 2027-01-05: Belum ada kabar tutup atau jadwal khusus libur Natal dan Tahun Baru, dan itu belum berarti makamnya buka. | Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.}",
   "keamanan": "Ini tempat ibadah dan ziarah. Bicara pelan dan ikuti arahan abdi dalem. Jangan membawa kamera ke dalam makam (DPAD DIY). Awasi anak di dekat sendang dan kolam masjid.",
   "tips": [
    "Pria memakai peranakan, kain, dan blangkon. Wanita memakai kemben dan kain panjang. Busana bisa disewa di sekretariat.",
@@ -935,11 +935,11 @@
   "catatanRute": null,
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Jalan+Malioboro%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Jalan%20Malioboro%20Kota%20Yogyakarta",
-  "peringatan": "Selama libur Natal dan Tahun Baru, mobil bisa dilarang masuk pukul 17.00–22.00. Buka tutupnya mengikuti kepadatan (detik, 20 Desember 2026).",
+  "peringatan": "{sampai 2027-01-05: Selama libur Natal dan Tahun Baru, mobil bisa dilarang masuk pukul 17.00–22.00.} {sampai 2027-01-05: Buka tutupnya mengikuti kepadatan (detik, 20 Desember 2026).}",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
   "ramah": "Trotoarnya bisa untuk jalan santai. Portal di 13 jalan sirip sempat menyulitkan pengguna kursi roda, dan Pemda DIY berjanji mengubah desainnya (detik, September 2026).",
-  "deskripsi": "Malioboro adalah jalan belanja paling terkenal di Jogja. Jalan ini berada di garis lurus antara Tugu, Keraton, dan Gunung Merapi. Di kanan kirinya ada toko batik, kerajinan, dan makanan. Saat libur akhir tahun 2026 ada panggung musik dan instalasi seni di beberapa titik.",
+  "deskripsi": "Malioboro adalah jalan belanja paling terkenal di Jogja. Jalan ini berada di garis lurus antara Tugu, Keraton, dan Gunung Merapi. Di kanan kirinya ada toko batik, kerajinan, dan makanan. {sampai 2027-01-05: Saat libur akhir tahun 2026 ada panggung musik dan instalasi seni di beberapa titik.}",
   "kelebihan": [
    "Gratis dan bisa didatangi kapan saja",
    "Banyak toko oleh-oleh dan makanan",
@@ -965,7 +965,7 @@
   "parkir": "Kantong parkir resmi dekat Malioboro: Senopati (200 mobil), selatan Beringharjo/Ketandan (125), Malioboro II di Jalan Pabringan (115), Malioboro III di eks UPN Gandekan (100), Sriwedani (60), eks Menara Kopi di Jalan Abu Bakar Ali (50), dan Beskalan (20). Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026). Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai dan sedang diubah menjadi ruang hijau (Antara, Mei 2026).",
   "jam": "Jalan umum, bisa didatangi kapan saja. Jam buka toko berbeda-beda.",
   "akses": null,
-  "kabar": "Mobil masih boleh melintas menurut polisi pada 24 Desember 2026, tetapi bisa dialihkan saat padat. Pada 20 Desember mobil dialihkan ke Jalan Pasar Kembang mulai pukul 17.00 karena car free night. Polisi bilang jalan bisa dibuka lagi kalau antrean terlalu panjang. Pada 24 Desember sekitar pukul 17.00 mobil memadati Malioboro. Untuk malam Tahun Baru 2027 tidak ada jadwal car free night, tetapi jalan bisa ditutup sewaktu-waktu kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Becak motor dan bajaj Max Ride dilarang masuk sejak libur ini. Pemerintah pernah merencanakan Malioboro khusus pejalan kaki mulai November 2026, tetapi belum ada kabar pelaksanaannya.",
+  "kabar": "{sampai 2027-01-05: Mobil masih boleh melintas menurut polisi pada 24 Desember 2026, tetapi bisa dialihkan saat padat.} {sampai 2027-01-05: Pada 20 Desember mobil dialihkan ke Jalan Pasar Kembang mulai pukul 17.00 karena car free night.} {sampai 2027-01-05: Polisi bilang jalan bisa dibuka lagi kalau antrean terlalu panjang.} {sampai 2027-01-05: Pada 24 Desember sekitar pukul 17.00 mobil memadati Malioboro.} {sampai 2027-01-01: Untuk malam Tahun Baru 2027 tidak ada jadwal car free night, tetapi jalan bisa ditutup sewaktu-waktu kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026).} {sampai 2027-01-05: Becak motor dan bajaj Max Ride dilarang masuk sejak libur ini. | Becak motor dan bajaj Max Ride dilarang masuk sejak libur akhir 2026.} Pemerintah pernah merencanakan Malioboro khusus pejalan kaki mulai November 2026, tetapi belum ada kabar pelaksanaannya.",
   "keamanan": "Sangat ramai saat libur, jadi jaga anak dan barang bawaan. Kalau tarif parkir tidak wajar, lapor ke WhatsApp Dishub 081802704212 atau polisi 110.",
   "tips": [
    "Datang pagi supaya jalan dan parkir lebih longgar",
@@ -1115,7 +1115,7 @@
    "Tanyakan apakah bahannya kulit asli dan jenis kulit apa",
    "Bandingkan harga di beberapa toko sebelum menawar",
    "Kalau memesan, tanyakan lama pengerjaan dan ongkos kirim",
-   "Hubungi toko lebih dulu saat libur Tahun Baru"
+   "{sampai 2027-01-05: Hubungi toko lebih dulu saat libur Tahun Baru | Hubungi toko lebih dulu}"
   ],
   "mobil": {
    "level": "bisa",
@@ -1201,7 +1201,7 @@
   "parkir": "Tempat parkir di masjid belum pasti. Di peta ada Parkir Wisata Kraton di selatan masjid. Parkir resmi di sekitarnya antara lain Sor Pelem di Jalan Ahmad Dahlan (50 mobil), Senopati (200 mobil), dan Ngabean (80 mobil). Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
   "jam": "Jam kunjungan wisatawan belum pasti. Hindari berkunjung saat salat berjamaah dan salat Jumat.",
   "akses": null,
-  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat. Kawasan Titik Nol di dekatnya macet saat libur dan bisa ditutup sewaktu-waktu pada malam Tahun Baru (Joglosemar, Desember 2026).",
+  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat. {sampai 2027-01-01: Kawasan Titik Nol di dekatnya macet saat libur dan bisa ditutup sewaktu-waktu pada malam Tahun Baru (Joglosemar, Desember 2026). | Kawasan Titik Nol di dekatnya macet saat libur.}",
   "keamanan": "Ini tempat ibadah, jadi jaga suara dan jangan memotret orang yang sedang salat.",
   "tips": [
    "Pakai baju sopan dan lepas alas kaki sebelum masuk serambi",
@@ -1305,7 +1305,7 @@
   "parkir": "Tempat parkir mobil dan tarifnya belum pasti. Tempat ini tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, Desember 2026).",
   "jam": "Museum: Senin–Kamis 08.00–13.00, Jumat 08.00–11.00, Sabtu–Minggu 08.00–13.00 (Visiting Jogja, 2020). Jadwal ini sudah lama, dan jadwal 2026 belum pasti.",
   "akses": null,
-  "kabar": "Belum ada kabar terbaru soal jam buka pada libur Natal dan Tahun Baru, jadi pastikan dulu sebelum berangkat. Ada upacara ganti penjaga setiap 35 hari, pada Sabtu Kliwon (Visiting Jogja, 2020).",
+  "kabar": "{sampai 2027-01-05: Belum ada kabar terbaru soal jam buka pada libur Natal dan Tahun Baru, jadi pastikan dulu sebelum berangkat. | Belum ada kabar terbaru soal jam buka, jadi pastikan dulu sebelum berangkat.} Ada upacara ganti penjaga setiap 35 hari, pada Sabtu Kliwon (Visiting Jogja, 2020).",
   "keamanan": "Ini kompleks istana, jadi ikuti arahan penjaga dan jangan masuk ke bagian yang tertutup.",
   "tips": [
    "Hubungi pengelola dulu untuk memastikan museum buka",
@@ -1516,9 +1516,9 @@
   ],
   "tiket": "Dewasa Rp15.000, anak 2–12 tahun Rp10.000. Wisatawan asing dewasa Rp25.000, anak Rp20.000 (detik, Desember 2023, mengutip Instagram Taman Sari). Harga resmi Desember 2026 belum pasti.",
   "parkir": "Tempat parkir mobil di dekat gerbang belum pasti. Cadangannya parkir resmi Ngabean di Jalan Wahid Hasyim, muat 80 mobil. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
-  "jam": "Setiap hari 09.00–15.00 (detik, 2023). Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.",
+  "jam": "Setiap hari 09.00–15.00 (detik, 2023). {sampai 2027-01-05: Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.}",
   "akses": null,
-  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat, terutama untuk 1 Januari 2027.",
+  "kabar": "{sampai 2027-01-01: Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat, terutama untuk 1 Januari 2027. | Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.}",
   "keamanan": "Awasi anak di dekat kolam dan tangga. Jangan memanjat bangunan tua.",
   "tips": [
    "Datang saat baru buka supaya tidak terlalu ramai",
@@ -1592,7 +1592,7 @@
   "catatanRute": null,
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Titik+Nol+Kilometer+Yogyakarta%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Titik%20Nol%20Kilometer%20Yogyakarta%20Kota%20Yogyakarta",
-  "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
+  "peringatan": "{sampai 2027-01-01: Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).}",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
   "ramah": "Kawasannya sangat ramai saat libur. Belum ada info soal stroller dan kursi roda.",
@@ -1619,7 +1619,7 @@
   "parkir": "Parkir resmi terdekat ada di Jalan Panembahan Senopati, muat 200 mobil. Sejak 14 Maret 2026 bus pariwisata tidak boleh masuk Senopati, tetapi mobil pribadi tetap boleh (Times Indonesia). Cadangannya Ngabean, 80 mobil. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
   "jam": "Ruang terbuka, bisa didatangi kapan saja.",
   "akses": null,
-  "kabar": "Jalan bisa ditutup sewaktu-waktu pada malam Tahun Baru 2027 kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Selama libur, arus ke Malioboro juga bisa dialihkan mulai pukul 17.00 (detik, 20 Desember 2026).",
+  "kabar": "{sampai 2027-01-01: Jalan bisa ditutup sewaktu-waktu pada malam Tahun Baru 2027 kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026).} {sampai 2027-01-05: Selama libur, arus ke Malioboro juga bisa dialihkan mulai pukul 17.00 (detik, 20 Desember 2026).}",
   "keamanan": "Menyeberanglah lewat tempat penyeberangan dan gandeng anak. Saat ramai, jaga barang bawaan.",
   "tips": [
    "Parkir di Senopati, lalu kunjungi Vredeburg dan Beringharjo sekalian",
@@ -1707,7 +1707,7 @@
   "catatanRute": null,
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Tugu+Yogyakarta+(Tugu+Pal+Putih)%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Tugu%20Yogyakarta%20(Tugu%20Pal%20Putih)%20Kota%20Yogyakarta",
-  "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
+  "peringatan": "{sampai 2027-01-01: Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).}",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
   "ramah": "Tugu berada di tengah perempatan, jadi balita harus digandeng. Belum ada info soal kursi roda.",
@@ -1731,7 +1731,7 @@
   "parkir": "Tidak ada parkir di tugu. Parkir resmi ada di Jalan Margo Utomo dekat Grand Zuri (50 mobil), eks Trio PLN di Jalan Margo Utomo (300 mobil), dan Parkiran Komando di Jalan Sudirman (60 mobil). Di peta juga ada satu parkir berbayar sekitar 160 meter di timur tugu. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
   "jam": "Berada di jalan umum, bisa dilihat kapan saja.",
   "akses": null,
-  "kabar": "Jalan bisa ditutup sewaktu-waktu pada malam Tahun Baru 2027 kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Di kawasan Tugu, penutupan bisa dimulai dari Gondolayu.",
+  "kabar": "{sampai 2027-01-01: Jalan bisa ditutup sewaktu-waktu pada malam Tahun Baru 2027 kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026).} {sampai 2027-01-01: Di kawasan Tugu, penutupan bisa dimulai dari Gondolayu.}",
   "keamanan": "Lalu lintas ramai dari empat arah. Berfoto dari trotoar, jangan berdiri di badan jalan.",
   "tips": [
    "Datang pagi buta atau larut malam supaya jalan lebih sepi",

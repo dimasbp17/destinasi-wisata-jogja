@@ -7,6 +7,7 @@ import rekreasiJson from './rekreasi.json'
 import kulinerJson from './kuliner.json'
 import olehOlehJson from './oleh-oleh.json'
 import umumJson from './umum.json'
+import { bacaMusiman } from './musiman'
 
 export type Sumber = { judul: string; url: string; tahun?: number | string | null }
 
@@ -94,18 +95,18 @@ export type Umum = {
   sumber: Sumber[]
 }
 
-export const daftarPantai = pantaiJson.map(({ kabupaten, ...p }) => ({
+export const daftarPantai = bacaMusiman(pantaiJson).map(({ kabupaten, ...p }) => ({
   ...p,
   kategori: 'pantai',
   wilayah: kabupaten,
 })) as Destinasi[]
-export const daftarCandi = candiJson.map(({ corak, ...c }) => ({ ...c, jenis: corak, kategori: 'candi' })) as Destinasi[]
-export const daftarAlam = alamJson.map((a) => ({ ...a, kategori: 'alam' })) as Destinasi[]
-export const daftarMuseum = museumJson.map((m) => ({ ...m, kategori: 'museum' })) as Destinasi[]
-export const daftarKota = kotaJson.map((k) => ({ ...k, kategori: 'kota' })) as Destinasi[]
-export const daftarRekreasi = rekreasiJson.map((r) => ({ ...r, kategori: 'rekreasi' })) as Destinasi[]
-export const daftarKuliner = kulinerJson.map((k) => ({ ...k, kategori: 'kuliner' })) as Destinasi[]
-export const daftarOlehOleh = olehOlehJson.map((o) => ({ ...o, kategori: 'oleh-oleh' })) as Destinasi[]
+export const daftarCandi = bacaMusiman(candiJson).map(({ corak, ...c }) => ({ ...c, jenis: corak, kategori: 'candi' })) as Destinasi[]
+export const daftarAlam = bacaMusiman(alamJson).map((a) => ({ ...a, kategori: 'alam' })) as Destinasi[]
+export const daftarMuseum = bacaMusiman(museumJson).map((m) => ({ ...m, kategori: 'museum' })) as Destinasi[]
+export const daftarKota = bacaMusiman(kotaJson).map((k) => ({ ...k, kategori: 'kota' })) as Destinasi[]
+export const daftarRekreasi = bacaMusiman(rekreasiJson).map((r) => ({ ...r, kategori: 'rekreasi' })) as Destinasi[]
+export const daftarKuliner = bacaMusiman(kulinerJson).map((k) => ({ ...k, kategori: 'kuliner' })) as Destinasi[]
+export const daftarOlehOleh = bacaMusiman(olehOlehJson).map((o) => ({ ...o, kategori: 'oleh-oleh' })) as Destinasi[]
 export const semuaDestinasi = [
   ...daftarPantai,
   ...daftarCandi,
@@ -116,7 +117,7 @@ export const semuaDestinasi = [
   ...daftarKuliner,
   ...daftarOlehOleh,
 ].sort((a, b) => a.pendek.localeCompare(b.pendek, 'id'))
-export const umum = umumJson as Umum
+export const umum = bacaMusiman(umumJson) as Umum
 
 /** Urut abjad dan tanpa jarak. Di komponen, pakai `useBerangkat()` supaya mengikuti titik berangkat. */
 export const perKategori: Record<Kategori, Destinasi[]> = {

@@ -10,6 +10,7 @@ import { useRencana } from '../komponen/Rencana'
 import Sampul from '../komponen/Sampul'
 import { catatDaftar } from '../komponen/daftarTerakhir'
 import { cocokAkses, levelAkses, opsiAkses } from '../data/akses'
+import { selama } from '../data/musiman'
 import { bukaHariIni, jamPasti, sekarangWib } from '../data/jam'
 import TabKategori from '../komponen/TabKategori'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
@@ -40,7 +41,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ket: 'Pantai di Kulon Progo, Bantul, dan Gunungkidul.',
     penting: [
       'Di Gunungkidul, bawa QRIS atau uang elektronik, dan uang tunai juga. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
-      'Kelok 23 (dulu Kelok 18) ditutup selama libur Natal dan Tahun Baru.',
+      selama('2027-01-05', 'Kelok 23 (dulu Kelok 18) ditutup selama libur Natal dan Tahun Baru.', 'Kelok 23 (dulu Kelok 18) ditutup saat libur akhir 2026 dan belum pasti sudah dibuka. Cek dulu sebelum lewat sana.'),
       'Jangan berenang di pantai Bantul dan Kulon Progo. Di Gunungkidul pun hampir semua pantai punya arus balik, jadi ikuti arahan petugas.',
       <Link className="tautan font-bold" to="/panduan">
         Baca tips lengkap
@@ -55,7 +56,11 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ket: 'Candi di Sleman, Klaten, dan Magelang.',
     penting: [
       'Candi Mendut tutup sampai Agustus 2027 karena pemugaran.',
-      'Borobudur buka sampai 21.00 pada 25 Desember–3 Januari. Tiket naik ke struktur candi berkuota, jadi pesan dulu.',
+      selama(
+        '2027-01-03',
+        'Borobudur buka sampai 21.00 pada 25 Desember–3 Januari. Tiket naik ke struktur candi berkuota, jadi pesan dulu.',
+        'Tiket naik ke struktur Candi Borobudur berkuota, jadi pesan dulu.',
+      ),
       'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG (pemantau Merapi) sebelum ke Candi Asu, Pendem, dan Lumbung Sengi.',
     ],
     catatan:
@@ -79,10 +84,18 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     contoh: 'wayang, pesawat, batik',
     ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten.',
     penting: [
-      'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum, terutama untuk 1 Januari 2027.',
-      'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Belum ada pengumuman resminya, jadi hubungi museumnya dulu.',
+      'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum.',
+      selama(
+        '2027-01-04',
+        'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Belum ada pengumuman resminya, jadi hubungi museumnya dulu.',
+        'Museum Affandi dikabarkan tutup sampai 4 Januari 2027. Pastikan sudah buka lagi sebelum berangkat.',
+      ),
       'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG (pemantau Merapi) sebelum ke Ullen Sentalu, Museum Gunungapi Merapi, dan Sisa Hartaku.',
-      'Kawasan Malioboro dan Keraton macet selama libur Natal dan Tahun Baru, dan jalannya bisa ditutup sewaktu-waktu pada malam Tahun Baru.',
+      selama(
+        '2027-01-05',
+        'Kawasan Malioboro dan Keraton macet selama libur Natal dan Tahun Baru, dan jalannya bisa ditutup sewaktu-waktu pada malam Tahun Baru.',
+        'Kawasan Malioboro dan Keraton macet saat libur panjang.',
+      ),
     ],
     catatan:
       'Harga untuk satu orang dewasa dari dalam negeri. Tanda ± berarti perkiraan. Walau belum ada kabar tutup, pastikan dulu sebelum berangkat.',
@@ -92,9 +105,12 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     contoh: 'batik, gerabah, malam',
     ket: 'Tugu, alun-alun, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul.',
     penting: [
-      'Selama libur Natal dan Tahun Baru, mobil bisa dilarang masuk Malioboro pukul 17.00–22.00. Pada malam Tahun Baru, jalan di sekitar Tugu dan Titik Nol bisa ditutup sewaktu-waktu.',
+      selama(
+        '2027-01-05',
+        'Selama libur Natal dan Tahun Baru, mobil bisa dilarang masuk Malioboro pukul 17.00–22.00. Pada malam Tahun Baru, jalan di sekitar Tugu dan Titik Nol bisa ditutup sewaktu-waktu.',
+      ),
       'Di sekitar Malioboro, langsung menuju kantong parkir resmi seperti Senopati, Pabringan, atau Ketandan. Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai.',
-      'Makam Imogiri hanya buka Senin, Jumat, dan Minggu, sekitar tiga jam sehari (detik, November 2025). Jadwal Makam Kotagede berbeda antarsumber, jadi tanyakan dulu.',
+      'Makam Imogiri hanya buka Senin, Jumat, dan Minggu, sekitar tiga jam sehari (detik, November 2025). Jadwal Makam Kotagede belum pasti, jadi tanyakan dulu.',
       'Masuk ke bagian dalam makam raja wajib memakai busana Jawa.',
     ],
     catatan:
@@ -105,7 +121,11 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     contoh: 'gudeg, sate, lesehan',
     ket: 'Warung dan tempat makan khas di Jogja, Kulon Progo, Gunungkidul, dan Borobudur.',
     penting: [
-      'Kebanyakan warung belum mengumumkan jam khusus libur Natal dan Tahun Baru. Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
+      selama(
+        '2027-01-05',
+        'Kebanyakan warung belum mengumumkan jam khusus libur Natal dan Tahun Baru. Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
+        'Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
+      ),
       'Banyak warung tutup saat dagangannya habis, kadang jauh sebelum jam tutup.',
       'Sebagian harga berasal dari beberapa tahun lalu. Tanyakan harga lauk sebelum mengambil atau memesan.',
       'Banyak warung punya cabang atau nama yang mirip. Cocokkan alamatnya sebelum berangkat.',
@@ -118,7 +138,10 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     contoh: 'bakpia, batik, geplak',
     ket: 'Toko bakpia, camilan khas, batik, dan suvenir di Kota Yogyakarta, Sleman, Bantul, dan Gunungkidul.',
     penting: [
-      'Penjualan bakpia di Ngampilan naik sekitar dua kali lipat selama libur Natal dan Tahun Baru (Harian Jogja, 28 Desember 2026). Siapkan waktu lebih kalau membeli menjelang pulang.',
+      selama(
+        '2027-01-05',
+        'Penjualan bakpia di Ngampilan naik sekitar dua kali lipat selama libur Natal dan Tahun Baru (Harian Jogja, 28 Desember 2026). Siapkan waktu lebih kalau membeli menjelang pulang.',
+      ),
       'Bakpia basah biasanya hanya tahan 4–5 hari. Beli di akhir perjalanan dan cek tanggal kedaluwarsanya.',
       'Banyak toko punya nama yang mirip dan beberapa cabang. Cocokkan alamatnya sebelum berangkat.',
       <>
@@ -182,6 +205,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const { titik, semua, perKategori, cari: cariTempat } = useBerangkat()
   const data = kategori ? perKategori[kategori] : semua
   const teks = isi[kategori ?? 'semua']
+  const penting = (teks.penting ?? []).filter(Boolean)
   const { kunjungan: catatan } = useRencana()
 
   // Saringan disalin ke URL agar tetap ada saat kembali dari halaman detail.
@@ -355,15 +379,15 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
           )}
         </search>
 
-        {teks.penting && (
+        {penting.length > 0 && (
           <details open={lebar} className="group mt-8 rounded-2xl bg-awas-muda px-5 py-3 lg:px-6 lg:py-4">
             <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2 text-awas [&::-webkit-details-marker]:hidden">
               <Ikon nama="awas" className="size-6" />
-              <h2 className="text-lg text-awas lg:text-xl">{teks.penting.length} hal penting sebelum berangkat</h2>
+              <h2 className="text-lg text-awas lg:text-xl">{penting.length} hal penting sebelum berangkat</h2>
               <Ikon nama="kanan" className="ml-auto size-5 rotate-90 group-open:-rotate-90" />
             </summary>
             <ul className="daftar mt-3 gap-x-12 pb-1 text-base marker:text-awas lg:grid lg:grid-cols-2">
-              {teks.penting.map((t, i) => (
+              {penting.map((t, i) => (
                 <li key={i}>{t}</li>
               ))}
             </ul>

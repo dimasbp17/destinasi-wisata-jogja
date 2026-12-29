@@ -1,6 +1,7 @@
 import TeksRapi from '../komponen/TeksRapi'
 import DaftarSumber from '../komponen/DaftarSumber'
 import { umum } from '../data'
+import { selama, teksDicek } from '../data/musiman'
 
 const bagian = [
   { id: 'rute', judul: 'Kondisi jalan dan rute', teks: umum.jjls_rute },
@@ -33,7 +34,7 @@ export default function Panduan() {
       <div className="max-w-prose">
       <title>Tips pantai | Wisata Jogja</title>
       <h1 className="text-3xl sm:text-4xl">Tips sebelum ke pantai</h1>
-      <p className="mt-3">Keadaan per 28 Desember 2026, termasuk libur Natal dan tahun baru.</p>
+      <p className="mt-3">Keadaan per {teksDicek}{selama('2027-01-05', ', termasuk libur Natal dan Tahun Baru')}.</p>
       <nav aria-label="Isi panduan" className="mt-5 rounded-2xl bg-kabut p-5">
         <ul className="daftar">
           {bagian.map((b) => (

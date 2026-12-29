@@ -675,7 +675,7 @@
   "parkir": "Mobil Rp5.000 (2023)",
   "jam": "Setiap hari 09.00–17.00 (data 2023)",
   "akses": null,
-  "kabar": "Masuk daftar rekomendasi libur Natal dan Tahun Baru dari Dinas Pariwisata (25 Desember 2026). Belum ada kabar longsor di Girimulyo pada Desember 2026. Longsor besar 18 Desember 2026 terjadi di Samigaluh, di sebelah utaranya. Pada Oktober 2025 tebing 100 meter di Sokomoyo, padukuhan yang sama dengan gua ini, longsor dan menutup jalan Girimulyo-Pengasih. Kondisi terbaru ruas itu belum pasti.",
+  "kabar": "{sampai 2027-01-05: Masuk daftar rekomendasi libur Natal dan Tahun Baru dari Dinas Pariwisata (25 Desember 2026).} Belum ada kabar longsor di Girimulyo pada Desember 2026. Longsor besar 18 Desember 2026 terjadi di Samigaluh, di sebelah utaranya. Pada Oktober 2025 tebing 100 meter di Sokomoyo, padukuhan yang sama dengan gua ini, longsor dan menutup jalan Girimulyo-Pengasih. Kondisi terbaru ruas itu belum pasti.",
   "keamanan": "Lantai dan tangga gua bisa licin dan gelap. Paket caving mencakup turunan vertikal 15 meter dan sungai bawah tanah, jadi hanya untuk yang sehat. Tanyakan batas umur dan keamanannya saat musim hujan.",
   "tips": [
    "Bawa senter karena lampu gua kadang mati",
@@ -786,7 +786,7 @@
   "parkir": "Tarif mobil belum pasti.",
   "jam": "07.00–17.00 (iTrip, 2023). Pasar kuliner hanya Sabtu dan Minggu mulai pukul 06.00 (Mei 2025).",
   "akses": "Dari Wonosari ikuti Jalan Baron ke selatan sampai simpang tiga Mulo. Sekitar 20 menit dari pusat Wonosari (iTrip, 2023).",
-  "kabar": "Belum ada kabar tutup atau jadwal khusus libur Natal dan Tahun Baru, jadi pastikan dulu sebelum berangkat. Tanyakan dulu kalau ingin susur gua atau flying fox. RRI (24 September 2026) dan Traveloka (November 2026) masih menulisnya sebagai tujuan wisata.",
+  "kabar": "{sampai 2027-01-05: Belum ada kabar tutup atau jadwal khusus libur Natal dan Tahun Baru, jadi pastikan dulu sebelum berangkat. | Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.} Tanyakan dulu kalau ingin susur gua atau flying fox. RRI (24 September 2026) dan Traveloka (November 2026) masih menulisnya sebagai tujuan wisata.",
   "keamanan": "Susur gua harus bersama pemandu dan memakai alat pengaman. Untuk susur gua, turunnya hampir 100 meter dan kegiatannya minimal 6 jam (detik, 2022). Di dasar gua ada air, jadi tanyakan kondisinya saat musim hujan. Jaga anak-anak di tepi lembah.",
   "tips": [
    "Bisa disinggahi sebelum ke pantai",
@@ -1065,7 +1065,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Grojogan%20Watu%20Purbo%20Sleman",
   "jenis": "Air terjun dan sungai",
   "tutup": null,
-  "peringatan": "Merapi Siaga, dan tempatnya di alur Kali Krasak. Jangan datang saat hujan.",
+  "peringatan": "{status: Merapi Siaga}, dan tempatnya di alur Kali Krasak. Jangan datang saat hujan.",
   "ramah": null,
   "deskripsi": "Air terjun bertingkat enam yang sebenarnya bendung penahan lahar (sabo) buatan 1975. Tiap undakannya lebar dan punya tangga, jadi bisa didekati. Tempat ini mulai ramai dikunjungi pada akhir 2019 dan dikelola warga.",
   "kelebihan": [
@@ -1486,7 +1486,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kali%20Talang%20(Kalitalang)%20Klaten",
   "jenis": "Gunung dan bukit",
   "tutup": null,
-  "peringatan": "Merapi Siaga. Pengunjung hanya boleh sampai Pos III.",
+  "peringatan": "{status: Merapi Siaga}. Pengunjung hanya boleh sampai Pos III.",
   "ramah": null,
   "deskripsi": "Tempat melihat Merapi dari dekat di Desa Balerante, di dalam kawasan Taman Nasional Gunung Merapi. Ketinggiannya sekitar 1.120 mdpl. Ada padang rumput, gardu pandang, dan jalur jalan kaki dengan beberapa pos. Wisata ini dirintis pemuda desa pada 2016.",
   "kelebihan": [
@@ -1512,7 +1512,7 @@
    "Toilet sederhana",
    "Gardu pandang"
   ],
-  "tiket": "Rp5.000 per orang (Orami 2024). Tarif hari libur kawasan taman nasional Rp15.000, wisatawan asing Rp150.000 (Maret 2026). Tarif libur Natal dan Tahun Baru 2026/2027 belum pasti.",
+  "tiket": "Rp5.000 per orang (Orami 2024). Tarif hari libur kawasan taman nasional Rp15.000, wisatawan asing Rp150.000 (Maret 2026). {sampai 2027-01-05: Tarif libur Natal dan Tahun Baru 2026/2027 belum pasti.}",
   "parkir": "Mobil Rp5.000 (2024)",
   "jam": "06.30–16.00 (detik, Maret 2026). Orami 2024 menulis 07.00–17.00.",
   "akses": "Dari parkiran sekitar 5 menit jalan kaki (2024).",
@@ -1602,7 +1602,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Lava%20Tour%20Merapi%20dan%20Bunker%20Kaliadem%20Sleman",
   "jenis": "Gunung dan bukit",
   "tutup": null,
-  "peringatan": "Merapi Siaga, dekat puncak. Cek info BPPTKG (pemantau Merapi) dulu.",
+  "peringatan": "{status: Merapi Siaga}, dekat puncak. Cek info BPPTKG (pemantau Merapi) dulu.",
   "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak: jalur akhir berbatu dan berpasir, dan jip berguncang. Ada media yang menyarankan anak minimal 10 tahun, tetapi itu bukan aturan resmi.",
   "deskripsi": "Lava tour adalah wisata naik jip menyusuri bekas terjangan erupsi Merapi di Cangkringan. Tujuan terkenalnya adalah Bunker Kaliadem, sekitar 4,5 km dari puncak Merapi. Bunker ini dibangun mulai 2001 sebagai tempat berlindung dari awan panas. Dua relawan meninggal di dalamnya saat erupsi Juni 2006, dan kini bunker menjadi tempat wisata sejarah. Rute jip juga bisa melewati Museum Sisa Hartaku, Batu Alien, dan Kali Kuning.",
   "kelebihan": [
@@ -1628,14 +1628,14 @@
    "Toko cendera mata",
    "Tempat berfoto"
   ],
-  "tiket": "Paket jip menengah Rp500.000 per jip, dan asosiasi sepakat tidak menaikkan harga pada libur Natal dan Tahun Baru (Harian Jogja, 26 Desember 2026). Kisaran 2026: pendek Rp400.000–450.000, menengah Rp500.000–600.000, panjang Rp650.000–750.000, matahari terbit Rp500.000–700.000, maksimal 4 orang dewasa. Tiket Bunker Kaliadem Rp10.000 per orang (2026). Retribusi kawasan Rp3.750 per orang dan Rp4.000/jip (Perbup 92/2024). Ojek dari Kinahrejo Rp20.000 (2026).",
+  "tiket": "{sampai 2027-01-05: Paket jip menengah Rp500.000 per jip, dan asosiasi sepakat tidak menaikkan harga pada libur Natal dan Tahun Baru (Harian Jogja, 26 Desember 2026). | Paket jip menengah Rp500.000 per jip (Harian Jogja, 26 Desember 2026).} Kisaran 2026: pendek Rp400.000–450.000, menengah Rp500.000–600.000, panjang Rp650.000–750.000, matahari terbit Rp500.000–700.000, maksimal 4 orang dewasa. Tiket Bunker Kaliadem Rp10.000 per orang (2026). Retribusi kawasan Rp3.750 per orang dan Rp4.000/jip (Perbup 92/2024). Ojek dari Kinahrejo Rp20.000 (2026).",
   "parkir": "Mobil Rp10.000 (Januari 2026)",
   "jam": "Bunker buka 06.00–17.00 (Desember 2026). Ada juga yang menulis 24 jam (Januari 2026). Jip matahari terbit mulai sekitar 04.30.",
   "akses": null,
-  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Bunker hanya sekitar 4,5 km dari puncak, jadi tanyakan ke operator apakah bunker masuk rute pada hari itu. Belum ada pengumuman penutupan bunker atau batas rute jip yang baru, tetapi bunker pernah ditutup pada Maret–April 2022 saat aktivitas Merapi naik. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Awan panas terakhir yang tercatat meluncur 1,7 km ke hulu Bebeng dan Krasak (26 Desember 2026 pukul 05.35). Sekitar 1.500 jip beroperasi pada 26 Desember 2026 dan pesanan penuh. Keramaian diperkirakan sampai 5 Januari 2027.",
+  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Bunker hanya sekitar 4,5 km dari puncak, jadi tanyakan ke operator apakah bunker masuk rute pada hari itu. Belum ada pengumuman penutupan bunker atau batas rute jip yang baru, tetapi bunker pernah ditutup pada Maret–April 2022 saat aktivitas Merapi naik. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Awan panas terakhir yang tercatat meluncur 1,7 km ke hulu Bebeng dan Krasak (26 Desember 2026 pukul 05.35). {sampai 2027-01-05: Sekitar 1.500 jip beroperasi pada 26 Desember 2026 dan pesanan penuh.} {sampai 2027-01-05: Keramaian diperkirakan sampai 5 Januari 2027.}",
   "keamanan": "Bunker dekat dengan puncak gunung yang sedang Siaga. Ikuti petugas, jangan turun ke alur Sungai Gendol, dan batalkan kalau hujan deras karena risiko lahar. Jip berguncang keras, jadi pertimbangkan dulu bagi ibu hamil, balita, dan orang dengan sakit punggung atau jantung.",
   "tips": [
-   "Pesan jip lebih awal karena pesanan penuh saat libur akhir tahun",
+   "{sampai 2027-01-05: Pesan jip lebih awal karena pesanan penuh saat libur akhir tahun | Pesan jip lebih awal saat libur}",
    "Minta rute tertulis dan tanyakan apakah bunker dibuka",
    "Bawa masker dan baju ganti",
    "Pastikan helm dan sabuk pengaman tersedia"
@@ -1751,7 +1751,7 @@
   "parkir": null,
   "jam": "Setiap hari sekitar 09.00–16.00, bisa lebih lama kalau masih ada pengunjung (Kompas, Juli 2026). Ada juga yang menulis 08.00–16.00.",
   "akses": null,
-  "kabar": "Empat wahana dihentikan demi keamanan dan sejumlah warung kosong (Harian Jogja, September 2026). Pengunjungnya tinggal sekitar 100 orang per bulan. Belum ada kabar tutup atau longsor di Kalibiru pada Desember 2026, tetapi pastikan dulu sebelum berangkat. Dinas Pariwisata mengingatkan soal longsor dan kemacetan di jalur sempit Menoreh selama libur Natal dan Tahun Baru (3 Desember 2026).",
+  "kabar": "Empat wahana dihentikan demi keamanan dan sejumlah warung kosong (Harian Jogja, September 2026). Pengunjungnya tinggal sekitar 100 orang per bulan. Belum ada kabar tutup atau longsor di Kalibiru pada Desember 2026, tetapi pastikan dulu sebelum berangkat. {sampai 2027-01-05: Dinas Pariwisata mengingatkan soal longsor dan kemacetan di jalur sempit Menoreh selama libur Natal dan Tahun Baru (3 Desember 2026).}",
   "keamanan": "Periksa kondisi tali dan pengaman sebelum naik wahana, karena pengelola pernah mengeluhkan biaya perawatan alat. Jalan menanjak, berliku, dan licin saat hujan.",
   "tips": [
    "Hubungi pengelola dahulu karena sebagian wahana tidak beroperasi",
@@ -1956,7 +1956,7 @@
    "Berjalan santai di taman dan telaga Tlogo Putri",
    "Melihat Air Terjun Tlogo Muncar",
    "Naik becak air, flying fox, atau skuter sewaan",
-   "Menonton jathilan saat libur Natal dan Tahun Baru"
+   "{sampai 2027-01-03: Menonton jathilan saat libur Natal dan Tahun Baru}"
   ],
   "fasilitas": [
    "Parkir luas",
@@ -1970,7 +1970,7 @@
   "parkir": "Mobil Rp10.000 di Tlogo Putri (2025 dan 2026). Ada juga yang memperkirakan Rp5.000 (Desember 2026).",
   "jam": "Tlogo Putri setiap hari 07.00–16.00 (2025) atau 07.00–18.00 (2026). Tlogo Muncar 08.00–16.00 (Maret 2026).",
   "akses": null,
-  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Belum ada kabar tutup, dan Kaliurang sekitar 6,8 km dari puncak (Kompas, 2022). Pendakian Merapi tetap ditutup. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Awan panas terakhir yang tercatat meluncur 1,7 km ke hulu Bebeng dan Krasak (26 Desember 2026 pukul 05.35). Pentas jathilan dijadwalkan di Tlogo Putri pada 31 Desember 2026 pukul 19.30–24.00, dan di Gardu Pandang pada 3 Januari 2027 pukul 10.00–15.30. Pada Tahun Baru 2026 antrean kendaraan ke Tlogo Putri mengular panjang.",
+  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Belum ada kabar tutup, dan Kaliurang sekitar 6,8 km dari puncak (Kompas, 2022). Pendakian Merapi tetap ditutup. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Awan panas terakhir yang tercatat meluncur 1,7 km ke hulu Bebeng dan Krasak (26 Desember 2026 pukul 05.35). {sampai 2027-01-03: Pentas jathilan dijadwalkan di Tlogo Putri pada 31 Desember 2026 pukul 19.30–24.00, dan di Gardu Pandang pada 3 Januari 2027 pukul 10.00–15.30.} Pada Tahun Baru 2026 antrean kendaraan ke Tlogo Putri mengular panjang.",
   "keamanan": "Merapi berstatus Siaga, jadi jangan masuk ke jalur pendakian atau alur Sungai Boyong. Saat hujan, jalan bisa licin dan ada risiko lahar di sungai yang berhulu di Merapi.",
   "tips": [
    "Datang pagi karena jalan ke Tlogo Putri padat saat libur",
@@ -2526,7 +2526,7 @@
   "parkir": "Mobil Rp5.000 (2026)",
   "jam": "07.00–17.00 (November 2026). Ada juga yang menulis 08.00–16.00 (2026). Belum pasti apakah buka hari Senin karena catatannya berbeda, jadi tanyakan dulu.",
   "akses": null,
-  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Belum ada pengumuman penutupan Ketep Pass, tetapi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Awan panas terakhir yang tercatat meluncur 1,7 km ke hulu Bebeng dan Krasak (26 Desember 2026 pukul 05.35). Pengelola membenahi taman, kereta gantung, bioskop, dan Menara Langit untuk libur Natal dan Tahun Baru, dengan target 2.000–2.500 pengunjung per hari (15 Desember 2026).",
+  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Belum ada pengumuman penutupan Ketep Pass, tetapi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Awan panas terakhir yang tercatat meluncur 1,7 km ke hulu Bebeng dan Krasak (26 Desember 2026 pukul 05.35). {sampai 2027-01-05: Pengelola membenahi taman, kereta gantung, bioskop, dan Menara Langit untuk libur Natal dan Tahun Baru, dengan target 2.000–2.500 pengunjung per hari (15 Desember 2026).}",
   "keamanan": "Ikuti arahan petugas, karena Merapi berstatus Siaga dan abunya bisa sampai ke sekitar gunung. Saat hujan, waspadai kabut, jalan licin, dan pohon tumbang.",
   "tips": [
    "Datang pagi agar gunung belum tertutup kabut",
@@ -2611,7 +2611,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bukit%20Klangon%20%28Wisata%20Alam%20Bukit%20Glagaharjo%29%20Sleman",
   "jenis": "Gunung dan bukit",
   "tutup": null,
-  "peringatan": "Merapi Siaga, dekat puncak. Cek info BPPTKG (pemantau Merapi) dulu.",
+  "peringatan": "{status: Merapi Siaga}, dekat puncak. Cek info BPPTKG (pemantau Merapi) dulu.",
   "ramah": "Jalur dari parkiran ke gardu pandang tidak terlalu curam dan masih bisa dilalui anak-anak dan lansia. Belum ada info soal stroller atau kursi roda.",
   "deskripsi": "Bukit Klangon berada di ketinggian sekitar 1.100–1.200 meter di lereng Merapi. Jaraknya hanya sekitar 4–5 km dari puncak, sehingga gunung terlihat sangat jelas saat cerah. Pengunjung bisa naik gardu pandang setinggi sekitar 5 meter dan berjalan di hutan konservasi. Bukit ini juga dikenal sebagai tempat berkemah dan lintasan sepeda downhill.",
   "kelebihan": [
@@ -2842,7 +2842,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Nawang%20Jagad%20Sleman",
   "jenis": "Hutan dan kebun",
   "tutup": null,
-  "peringatan": "Merapi Siaga. Cek info BPPTKG (pemantau Merapi) dulu, dan jangan masuk alur Kali Boyong.",
+  "peringatan": "{status: Merapi Siaga}. Cek info BPPTKG (pemantau Merapi) dulu, dan jangan masuk alur Kali Boyong.",
   "ramah": null,
   "deskripsi": "Tempat piknik dan berkemah di antara pepohonan Kaliurang, di sebelah Museum Ullen Sentalu. Namanya berarti memandang semesta. Ada hammock, bean bag, dan menara pandang untuk melihat Merapi saat cerah. Tempat ini dikelola kelompok warga setempat.",
   "kelebihan": [
@@ -3038,7 +3038,7 @@
   "lon": 110.34641,
   "x": 96.4,
   "y": 271.5,
-  "catatanRute": "Rute ini naik lewat tanjakan Paralayang yang curam. Tanyakan jalur yang boleh dipakai selama libur Natal dan Tahun Baru.",
+  "catatanRute": "Rute ini naik lewat tanjakan Paralayang yang curam. {sampai 2027-01-05: Tanyakan jalur yang boleh dipakai selama libur Natal dan Tahun Baru. | Tanyakan jalur yang boleh dipakai sebelum berangkat.}",
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Bukit+Paralayang+Watugupit%2C+Gunungkidul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Bukit%20Paralayang%20Watugupit%20Gunungkidul",
   "jenis": "Gunung dan bukit",
@@ -3375,7 +3375,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Plunyon%20Kalikuning%20Sleman",
   "jenis": "Air terjun dan sungai",
   "tutup": null,
-  "peringatan": "Merapi Siaga. Cek info BPPTKG (pemantau Merapi) dulu, dan jauhi sungai saat hujan.",
+  "peringatan": "{status: Merapi Siaga}. Cek info BPPTKG (pemantau Merapi) dulu, dan jauhi sungai saat hujan.",
   "ramah": null,
   "deskripsi": "Kawasan hutan pinus dan sungai di lereng selatan Merapi, dikelola Taman Nasional Gunung Merapi. Yang paling dikenal adalah Jembatan Plunyon, salah satu lokasi syuting film KKN di Desa Penari. Jalurnya sekitar 3 km dan bisa ditempuh 1–2 jam. Kawasan ini rusak oleh erupsi 2010, dan jembatannya diperbaiki pada 2018.",
   "kelebihan": [
@@ -3404,7 +3404,7 @@
    "Sewa sepeda",
    "Area berkemah"
   ],
-  "tiket": "Rp12.000 (Mojok, Juni 2026). Tarif hari libur kawasan taman nasional Rp15.000 per orang, wisatawan asing Rp150.000 (Maret 2026). Pada 2025 masih Rp5.000 hari biasa dan Rp7.500 akhir pekan, ditambah asuransi Rp2.000. Tarif libur Natal dan Tahun Baru 2026/2027 belum pasti.",
+  "tiket": "Rp12.000 (Mojok, Juni 2026). Tarif hari libur kawasan taman nasional Rp15.000 per orang, wisatawan asing Rp150.000 (Maret 2026). Pada 2025 masih Rp5.000 hari biasa dan Rp7.500 akhir pekan, ditambah asuransi Rp2.000. {sampai 2027-01-05: Tarif libur Natal dan Tahun Baru 2026/2027 belum pasti.}",
   "parkir": "Bayar terpisah; tarif mobil belum pasti",
   "jam": "08.00–16.00 (detik, Maret 2026). Antara (2025) menulis 07.00–16.00 kecuali Senin. Mojok (Juni 2026) menulis loket 07.00–15.00.",
   "akses": "Dari area parkir berjalan ke loket, lalu ke jembatan. Jalurnya tanah, kerikil, dan bebatuan.",
@@ -3522,7 +3522,7 @@
   "parkir": "Mobil Rp5.000–10.000 (2025); Rp5.000 (2023 dan 2024)",
   "jam": "07.30–22.00 setiap hari (detik 2023). Orami 2024 menulis 07.00–22.00.",
   "akses": "Dari parkiran berjalan di jalan setapak ke dalam hutan pinus (2024).",
-  "kabar": "Belum ada kabar tutup pada 2026, tetapi pastikan dulu sebelum berangkat. Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.",
+  "kabar": "Belum ada kabar tutup pada 2026, tetapi pastikan dulu sebelum berangkat. {sampai 2027-01-05: Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.}",
   "keamanan": "Hati-hati di tepi gardu pandang dan di jalan setapak yang naik turun. Pakai gigi rendah saat menanjak dan menurun, dan pastikan mobil kuat menanjak. Pada 2022 sebuah mikrobus mundur dan menabrak dua mobil di Mangunan karena tidak kuat menanjak.",
   "tips": [
    "Datang sore untuk matahari terbenam",
@@ -3630,7 +3630,7 @@
   "parkir": "Mobil Rp5.000 (2024)",
   "jam": "24 jam (detik, 2023)",
   "akses": null,
-  "kabar": "Kedua jalan ke sini sudah bisa dilalui per 20–22 Desember 2026, tetapi masih bisa licin dan longsor susulan. Pada 18 Desember 2026 longsor menutup Jalan Dekso-Samigaluh, lalu longsor susulan di jalur alternatif Pucung-Sulur (Gebang, Sidoharjo) menyeret 3 mobil wisatawan ke jurang. 2 orang meninggal. Belum ada kabar Suroloyo ditutup, tetapi pastikan dulu sebelum berangkat. Dinas Pariwisata mengingatkan soal longsor dan kemacetan di jalur sempit Menoreh selama libur Natal dan Tahun Baru (3 Desember 2026).",
+  "kabar": "Kedua jalan ke sini sudah bisa dilalui per 20–22 Desember 2026, tetapi masih bisa licin dan longsor susulan. Pada 18 Desember 2026 longsor menutup Jalan Dekso-Samigaluh, lalu longsor susulan di jalur alternatif Pucung-Sulur (Gebang, Sidoharjo) menyeret 3 mobil wisatawan ke jurang. 2 orang meninggal. Belum ada kabar Suroloyo ditutup, tetapi pastikan dulu sebelum berangkat. {sampai 2027-01-05: Dinas Pariwisata mengingatkan soal longsor dan kemacetan di jalur sempit Menoreh selama libur Natal dan Tahun Baru (3 Desember 2026).}",
   "keamanan": "Turunan Suroloyo-Kalibawang curam. Pada Juli 2026 sebuah mobil menabrak pembatas jalan di sana, lima orang luka, diduga rem blong. Jalur Samigaluh rawan longsor saat hujan. Ratusan anak tangga ke puncak bisa licin.",
   "tips": [
    "Periksa rem dan pakai gigi rendah saat turun",
@@ -4064,7 +4064,7 @@
   "parkir": "Mobil Rp5.000, bus Rp15.000 (2025)",
   "jam": "Buka setiap hari, 08.30–15.15 (detik) atau 08.00–16.00 (Kompas, 2025).",
   "akses": null,
-  "kabar": "Kolam terisi lagi dan aliran airnya kembali normal setelah kemarau panjang (Kompas, 14 Desember 2026). Pengelola bersiap menyambut libur Natal dan Tahun Baru. Belum ada kabar longsor di Girimulyo pada Desember 2026. Longsor besar 18 Desember 2026 terjadi di Samigaluh, di sebelah utaranya.",
+  "kabar": "Kolam terisi lagi dan aliran airnya kembali normal setelah kemarau panjang (Kompas, 14 Desember 2026). {sampai 2027-01-05: Pengelola bersiap menyambut libur Natal dan Tahun Baru.} Belum ada kabar longsor di Girimulyo pada Desember 2026. Longsor besar 18 Desember 2026 terjadi di Samigaluh, di sebelah utaranya.",
   "keamanan": "Segera naik ke tepi kalau hujan turun, karena air bisa naik dan keruh saat hujan deras. Pengelola pernah menutup lokasi karena itu pada 2021 dan 2022. Tangga ke kolam atas licin.",
   "tips": [
    "Datang pagi saat cuaca cerah",
@@ -4162,7 +4162,7 @@
   "parkir": "Mobil Rp5.000 (2026)",
   "jam": "Setiap hari 08.00–23.00 menurut akun pengelola (Oktober 2026). Ada juga yang menulis tutup pukul 21.00. Kantor jip tutup 17.00.",
   "akses": null,
-  "kabar": "Lokasi dan jalannya kemungkinan padat pada 31 Desember 2026, karena ada acara tahun baru Breksi Sumunar 2027 pukul 16.30–00.10. Tarif khusus malam itu belum pasti. Belum ada kabar tutup atau longsor pada Desember 2026.",
+  "kabar": "{sampai 2027-01-01: Lokasi dan jalannya kemungkinan padat pada 31 Desember 2026, karena ada acara tahun baru Breksi Sumunar 2027 pukul 16.30–00.10.} {sampai 2027-01-01: Tarif khusus malam itu belum pasti.} Belum ada kabar tutup atau longsor pada Desember 2026.",
   "keamanan": "Awasi anak-anak di tepi tebing dan hindari puncak saat ada petir. Tangga ke puncak dari batu dan bisa licin saat hujan.",
   "tips": [
    "Datang sore untuk matahari terbenam",
@@ -4272,7 +4272,7 @@
   "parkir": "Sudah termasuk tiket (Mabur, 2026). Kompas (Desember 2025) mencatat parkir mobil sekitar Rp3.000–5.000.",
   "jam": null,
   "akses": null,
-  "kabar": "Masuk lewat jalan baru, karena jalan di atas bendungan ditutup untuk umum sejak 1 September 2025. Jalan Sermo-Klepu yang rusak karena longsor sudah bisa dilalui, tetapi dinding penahan tebingnya belum dibangun (Radar Jogja, 8 Oktober 2026). Belum ada kabar longsor atau tutup pada Desember 2026, tetapi pastikan dulu sebelum berangkat. Dinas Pariwisata mengingatkan soal longsor dan kemacetan di jalur sempit Menoreh selama libur Natal dan Tahun Baru (3 Desember 2026).",
+  "kabar": "Masuk lewat jalan baru, karena jalan di atas bendungan ditutup untuk umum sejak 1 September 2025. Jalan Sermo-Klepu yang rusak karena longsor sudah bisa dilalui, tetapi dinding penahan tebingnya belum dibangun (Radar Jogja, 8 Oktober 2026). Belum ada kabar longsor atau tutup pada Desember 2026, tetapi pastikan dulu sebelum berangkat. {sampai 2027-01-05: Dinas Pariwisata mengingatkan soal longsor dan kemacetan di jalur sempit Menoreh selama libur Natal dan Tahun Baru (3 Desember 2026).}",
   "keamanan": "Pakai pelampung saat naik perahu. Tebing di jalur Sermo-Klepu belum punya dinding penahan, jadi rawan longsor saat hujan.",
   "tips": [
    "Ikuti papan jalan baru, jangan rute lama lewat atas bendungan",

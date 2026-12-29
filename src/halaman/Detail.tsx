@@ -16,6 +16,7 @@ import StatusAkses from '../komponen/StatusAkses'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { labelContoh, formatKm, sebutan, tautan, terdekatDari, urlFoto, urlLisensi, type Destinasi, type Kategori } from '../data'
 import { angkutanUmum } from '../data/akses'
+import { dataLama, teksDicek } from '../data/musiman'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import TidakAda from './TidakAda'
 
@@ -68,6 +69,11 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
               {t}
             </p>
           ),
+      )}
+      {dataLama && (
+        <p className="mt-4 max-w-prose text-redup">
+          Info di halaman ini terakhir dicek {teksDicek}. Harga, jam buka, dan kondisi jalannya bisa sudah berubah.
+        </p>
       )}
 
       <Galeri data={d} />
