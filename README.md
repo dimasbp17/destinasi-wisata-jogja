@@ -21,6 +21,12 @@ pnpm preview
 
 Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun.
 
+## Tanpa internet
+
+Setelah dibuka sekali, web tetap bisa dipakai tanpa internet: semua data tempat, rencana, dan foto yang pernah tampil. Peta, cuaca, dan jarak baru tetap butuh internet. Web juga bisa dipasang di layar utama HP lewat menu browser.
+
+Ini hanya jalan di hasil build yang dibuka lewat HTTPS atau `localhost`, jadi cobalah dengan `pnpm preview`, bukan `pnpm dev`. Kalau `sw.js` diberi cache panjang di hosting, matikan supaya versi baru cepat sampai.
+
 ## Titik berangkat
 
 Awalnya kosong, jadi daftarnya urut abjad tanpa jarak. Tekan "Cek jarak" di menu untuk mengisi koordinat atau memakai lokasi saat ini. Jarak, waktu, dan urutannya dihitung lewat server demo OSRM, jadi perlu internet. Titiknya disimpan di browser.

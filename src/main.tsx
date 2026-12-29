@@ -7,6 +7,9 @@ import { HashRouter } from 'react-router-dom'
 import App from './App'
 import { PenyediaBerangkat } from './komponen/Berangkat'
 import { PenyediaRencana } from './komponen/Rencana'
+import { daftarkanPekerja } from './pekerja/daftar'
+
+daftarkanPekerja()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

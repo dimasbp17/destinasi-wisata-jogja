@@ -66,6 +66,24 @@ export async function hitungTabel(dari: Titik, tujuan: Destinasi[]): Promise<Tab
  */
 export type Perjalanan = { kaki: [km: number, menit: number][][]; garis: Titik[][] }
 
+const tempatKaki = 'jarak-rencana'
+
+/** Jarak rencana yang terakhir dihitung, supaya jam tibanya tetap tampil tanpa internet. `id` berisi titik berangkat, jadi hanya disimpan di browser. */
+export function simpanKaki(isi: { id: string; kaki: Perjalanan['kaki'] } | null) {
+  try {
+    if (isi) localStorage.setItem(tempatKaki, JSON.stringify(isi))
+    else localStorage.removeItem(tempatKaki)
+  } catch {}
+}
+export function bacaKaki(id: string): Perjalanan['kaki'] | undefined {
+  try {
+    const isi = JSON.parse(localStorage.getItem(tempatKaki) ?? 'null')
+    return isi?.id === id && Array.isArray(isi.kaki) ? isi.kaki : undefined
+  } catch {
+    return undefined
+  }
+}
+
 /** Rute satu hari. Kalau `mulai` kosong, yang dihitung hanya dari tempat pertama sampai terakhir. */
 async function hitungHari(mulai: Titik | null, tempat: Titik[]): Promise<{ kaki: [number, number][]; garis: Titik[] }> {
   const titik = mulai ? [mulai, ...tempat, mulai] : tempat

@@ -5,7 +5,7 @@ import { levelAkses } from '../data/akses'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
 import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
 import { cekJam } from '../data/jam'
-import { hitungPerjalanan, kunci, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
+import { bacaKaki, hitungPerjalanan, kunci, simpanKaki, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
 import {
   dariTeksTautan,
   geser,
@@ -31,6 +31,7 @@ import { useRencana } from '../komponen/Rencana'
 import StatusAkses from '../komponen/StatusAkses'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { useCuaca } from '../komponen/useCuaca'
+import { useOnline } from '../komponen/useOnline'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 
 const PetaRencana = lazy<typeof Peta>(() => import('../komponen/PetaRencana').catch(() => ({ default: () => <></> })))
@@ -81,16 +82,20 @@ export default function Rencana() {
     lupakanTautan()
   }, [dariTautan])
 
+  const online = useOnline()
   const [hasil, setHasil] = useState<{ id: string; data: Perjalanan | null; galat?: string }>()
   const id = `${titik ? `${titik.lat},${titik.lon}` : ''}>${keTautan(hari)}`
   useEffect(() => {
-    if (!tempat.length) return
+    if (!tempat.length || (hasil?.id === id && hasil.data)) return
     let batal = false
     // Jeda singkat, supaya memindahkan urutan beberapa kali tidak meminta rute berkali-kali.
     const jeda = setTimeout(
       () =>
         hitungPerjalanan(titik, hari.map((h) => h.isi.map((k) => peta.get(k)!)))
-          .then((data) => ({ id, data }))
+          .then((data) => {
+            if (!batal) simpanKaki({ id, kaki: data.kaki })
+            return { id, data }
+          })
           .catch((e: Error) => ({ id, data: null, galat: e.message }))
           .then((h) => !batal && setHasil(h)),
       400,
@@ -99,8 +104,11 @@ export default function Rencana() {
       batal = true
       clearTimeout(jeda)
     }
-  }, [id])
-  const jalan = hasil?.id === id ? hasil : undefined
+    // Dihitung lagi begitu tersambung, kalau tadi gagal.
+  }, [id, online])
+  const terakhir = useMemo(() => bacaKaki(id), [id])
+  const terhitung = hasil?.id === id ? hasil : undefined
+  const jalan = !terhitung?.data && terakhir ? { id, data: { kaki: terakhir, garis: tanpaGaris }, galat: undefined } : terhitung
   const kaki = jalan?.data?.kaki
 
   const urutkan = async () => {

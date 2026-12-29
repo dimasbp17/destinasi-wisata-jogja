@@ -9,6 +9,7 @@ import TidakAda from './halaman/TidakAda'
 import Kaki from './komponen/Kaki'
 import Kepala from './komponen/Kepala'
 import PosisiGulir from './komponen/PosisiGulir'
+import StatusWeb from './komponen/StatusWeb'
 import TitikBerangkat from './komponen/TitikBerangkat'
 
 /** Halaman yang dibuka dengan foto selebar layar, jadi menunya menumpang di atas foto. */
@@ -55,6 +56,7 @@ export default function App() {
         </Routes>
       </main>
       <Kaki />
+      <StatusWeb />
     </div>
   )
 }

@@ -4,7 +4,7 @@ import type { Destinasi } from '../data'
 import type { Biaya } from '../data/biaya'
 import type { Akun } from '../data/firebase'
 import type { Kunjungan, SemuaKunjungan } from '../data/kunjungan'
-import { kunci } from '../data/osrm'
+import { kunci, simpanKaki } from '../data/osrm'
 import { bacaSimpanan, bersihkan, gabung, maksRencana, rapikan, semuaIsi, sesuaikanIsi, type Hari, type Simpanan } from '../data/rencana'
 import Ikon from './Ikon'
 import { useSimpanKunjungan } from './useSimpanKunjungan'
@@ -79,6 +79,7 @@ export function PenyediaRencana({ children }: { children: ReactNode }) {
   const uid = menghapus ? undefined : akun?.uid
   const kosongkan = () => {
     setSimpanan(bacaSimpanan(null))
+    simpanKaki(null)
     catatan.kosongkan()
   }
   /** Akunnya dihapus dari perangkat lain: yang di sini ikut dihapus, bukan dikirim ulang. */

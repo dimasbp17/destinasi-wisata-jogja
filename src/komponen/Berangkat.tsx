@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { perKategori, semuaDestinasi, type Destinasi, type Kategori } from '../data'
-import { ambilRute, hitungTabel, kunci, type Rute, type Tabel, type Titik } from '../data/osrm'
+import { ambilRute, hitungTabel, kunci, simpanKaki, type Rute, type Tabel, type Titik } from '../data/osrm'
 
 type Tersimpan = { titik: Titik; tabel: Tabel }
 
@@ -76,6 +76,7 @@ export function PenyediaBerangkat({ children }: { children: ReactNode }) {
       ganti,
       kembalikan: () => {
         simpan(null)
+        simpanKaki(null)
         setAktif(null)
       },
     }

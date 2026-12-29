@@ -33,15 +33,16 @@ export default function Privasi() {
         <p className="mt-3">
           Web ini bisa dipakai tanpa akun, tanpa iklan, dan tanpa pelacak pengunjung. Datamu tidak dijual dan tidak dipakai untuk hal lain selain yang tertulis di sini.
         </p>
-        <p className="mt-2 text-base text-redup">Berlaku sejak 28 Desember 2026.</p>
+        <p className="mt-2 text-base text-redup">Berlaku sejak 29 Desember 2026.</p>
 
         <Bagian judul="Yang disimpan di browsermu">
           <ul className="daftar mt-3">
-            <li>Titik berangkat, serta jarak ke tiap tempat.</li>
+            <li>Titik berangkat, jarak ke tiap tempat, dan jarak di rencana terakhirmu.</li>
             <li>Rencana perjalanan: tempat, tanggal, jam, lama singgah, dan pilihan biaya.</li>
             <li>Tanda sudah dikunjungi dan catatan pribadi.</li>
+            <li>Salinan halaman web dan paling banyak 300 foto yang pernah tampil, supaya bisa dibuka tanpa internet.</li>
           </ul>
-          <p className="mt-3">Data ini tetap ada sampai kamu menghapusnya. Selama belum masuk, rencana dan catatanmu tidak dikirim ke akun mana pun.</p>
+          <p className="mt-3">Data ini tetap ada sampai kamu menghapusnya. Salinan halaman dan foto bisa dihapus lewat pengaturan browser, di bagian data situs. Selama belum masuk, rencana dan catatanmu tidak dikirim ke akun mana pun.</p>
         </Bagian>
 
         <Bagian judul="Kalau masuk dengan Google">
