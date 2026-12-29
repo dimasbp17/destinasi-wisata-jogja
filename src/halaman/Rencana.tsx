@@ -1,9 +1,9 @@
 import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { tautan, urlFoto } from '../data'
-import { akar } from '../data/akar'
 import { levelAkses } from '../data/akses'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
+import { contohRencana } from '../data/contohRencana'
 import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
 import { cekJam } from '../data/jam'
 import { bacaKaki, hitungPerjalanan, kunci, simpanKaki, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
@@ -22,8 +22,10 @@ import {
   urutkanTanggal,
   type Hari,
 } from '../data/rencana'
+import { bagikan } from '../komponen/bagikan'
 import { useBerangkat } from '../komponen/Berangkat'
 import Ikon from '../komponen/Ikon'
+import KartuContoh from '../komponen/KartuContoh'
 import PerkiraanBiaya from '../komponen/PerkiraanBiaya'
 import Pilihan from '../komponen/Pilihan'
 import type Peta from '../komponen/PetaRencana'
@@ -136,15 +138,8 @@ export default function Rencana() {
     aturHari(sesuaikanIsi(tersimpan, semuaTempat))
   }
 
-  const bagikan = async () => {
-    const url = `${location.origin}${akar}rencana/?isi=${keTautan(hari)}`
-    try {
-      if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: 'Rencana jalan-jalan Jogja', url })
-      await navigator.clipboard.writeText(url)
-      setPesan('Tautannya sudah disalin.')
-    } catch (e) {
-      if ((e as Error).name !== 'AbortError') window.prompt('Salin tautan ini:', url)
-    }
+  const bagikanRencana = async () => {
+    if (await bagikan('Rencana jalan-jalan Jogja', `rencana/?isi=${keTautan(hari)}`)) setPesan('Tautannya sudah disalin.')
   }
 
   // Google Maps di browser HP hanya menerima 3 titik singgah, di desktop 9.
@@ -221,6 +216,7 @@ export default function Rencana() {
       )}
 
       {tempat.length === 0 ? (
+        <>
         <div className="mt-8 rounded-3xl bg-kabut p-6 sm:p-10">
           <h2 className="text-2xl">Belum ada tempat di rencanamu</h2>
           <p className="mt-2 max-w-prose">
@@ -231,6 +227,18 @@ export default function Rencana() {
             Cari tempat
           </Link>
         </div>
+        <section className="mt-12">
+          <h2 className="text-2xl">Atau mulai dari contoh</h2>
+          <p className="mt-2 text-redup">Tempat, urutan, dan jamnya bisa diubah setelah dipilih.</p>
+          <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {contohRencana(peta).map((c) => (
+              <li key={c.judul}>
+                <KartuContoh contoh={c} peta={peta} onPakai={() => window.scrollTo(0, 0)} />
+              </li>
+            ))}
+          </ul>
+        </section>
+        </>
       ) : (
         <div className="mt-8 grid items-start gap-8 lg:grid-cols-[1fr_26rem]">
           <section aria-label="Urutan tempat" className="min-w-0">
@@ -424,7 +432,7 @@ export default function Rencana() {
                     {label ? `Google Maps, ${label}` : 'Buka rute di Google Maps'}
                   </a>
                 ))}
-                <button type="button" className="tombol-garis" onClick={bagikan}>
+                <button type="button" className="tombol-garis" onClick={bagikanRencana}>
                   <Ikon nama="bagikan" />
                   Bagikan tautan
                 </button>

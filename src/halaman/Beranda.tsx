@@ -7,12 +7,15 @@ import Kartu from '../komponen/Kartu'
 import Pilihan from '../komponen/Pilihan'
 import Sampul from '../komponen/Sampul'
 import TabKategori from '../komponen/TabKategori'
+import KartuContoh from '../komponen/KartuContoh'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, urlLisensi, type Kategori } from '../data'
 import { teksDicek } from '../data/musiman'
 import { opsiAkses } from '../data/akses'
+import { contohRencana } from '../data/contohRencana'
+import { kunci } from '../data/osrm'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner', 'oleh-oleh']
 
@@ -54,6 +57,7 @@ export default function Beranda() {
   const terpilih = saring
     ? pilihan[saring].map((s) => cariTempat(saring, s)!)
     : [0, 1].flatMap((i) => kategori.map((k) => cariTempat(k, pilihan[k][i])!))
+  const peta = new Map(semua.map((d) => [kunci(d), d]))
   const perluCek = semua.filter((d) => d.tutup || d.peringatan)
 
   return (
@@ -159,6 +163,24 @@ export default function Beranda() {
             Lihat semua {saring ? `${perKategori[saring].length} ${sebutan[saring]}` : `${semua.length} tempat`}
           </Link>
         </div>
+      </section>
+
+      <section className="mt-24 overflow-hidden">
+        <Deret
+          label="contoh rencana"
+          kepala={
+            <>
+              <h2 className="text-3xl sm:text-4xl">Contoh rencana perjalanan</h2>
+              <p className="mt-2 max-w-prose text-redup">Pilih satu, lalu ubah tempat, urutan, dan jamnya sesukamu.</p>
+            </>
+          }
+        >
+          {contohRencana(peta).map((c) => (
+            <li key={c.judul} className="w-[84%] shrink-0 snap-start sm:w-80 lg:w-[calc((min(100%,72rem)-3rem-2.5rem)/3.3)]">
+              <KartuContoh contoh={c} peta={peta} />
+            </li>
+          ))}
+        </Deret>
       </section>
 
       <section className="mt-24 bg-linear-to-b from-white via-kabut to-kabut pb-20">
