@@ -22,7 +22,7 @@ const kosong: Simpanan = { hari: [], singgah: {}, biaya: biayaBawaan, diubah: 0 
 /** Membersihkan daftar dari luar (penyimpanan, tautan, database) supaya isinya pasti berupa kunci tempat. */
 export const bersihkan = (isi: unknown): string[] =>
   Array.isArray(isi)
-    ? [...new Set(isi.filter((k): k is string => typeof k === 'string' && /^[a-z]+\/[a-z0-9-]{1,80}$/.test(k)))].slice(0, maksRencana)
+    ? [...new Set(isi.filter((k): k is string => typeof k === 'string' && /^[a-z-]+\/[a-z0-9-]{1,80}$/.test(k)))].slice(0, maksRencana)
     : []
 
 export const semuaIsi = (hari: Hari[]) => hari.flatMap((h) => h.isi)
