@@ -6,17 +6,22 @@ import Panduan from './halaman/Panduan'
 import Privasi from './halaman/Privasi'
 import Rencana from './halaman/Rencana'
 import TidakAda from './halaman/TidakAda'
+import { useBerangkat } from './komponen/Berangkat'
 import Kaki from './komponen/Kaki'
 import Kepala from './komponen/Kepala'
 import PosisiGulir from './komponen/PosisiGulir'
 import StatusWeb from './komponen/StatusWeb'
 import TitikBerangkat from './komponen/TitikBerangkat'
+import type { Kategori } from './data'
 
-/** Halaman yang dibuka dengan foto selebar layar, jadi menunya menumpang di atas foto. */
+/** Halaman yang dibuka dengan foto, jadi menunya menumpang di atas foto. Halaman detail ditambahkan di bawah. */
 const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum', '/kota', '/rekreasi', '/kuliner', '/oleh-oleh']
 
 export default function App() {
   const { pathname } = useLocation()
+  const { cari } = useBerangkat()
+  const [, kategori, slug] = pathname.split('/')
+  const diFoto = berfoto.includes(pathname) || (berfoto.includes(`/${kategori}`) && !!cari(kategori as Kategori, slug))
   return (
     <div className="relative flex min-h-dvh flex-col">
       <PosisiGulir />
@@ -27,7 +32,7 @@ export default function App() {
       >
         Lewati ke isi
       </button>
-      <Kepala diFoto={berfoto.includes(pathname)} />
+      <Kepala diFoto={diFoto} />
       <TitikBerangkat />
       <main id="isi" tabIndex={-1} className={`flex-1 outline-none ${pathname === '/' ? '' : 'pb-20'}`}>
         <Routes>

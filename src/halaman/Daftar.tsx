@@ -180,6 +180,20 @@ const opsi = (semua: string, nilai: string[]) => [
   ...nilai.map((n) => ({ nilai: n, label: n })),
 ]
 
+/**
+ * Menandai kartu yang tampil besar di desktop. Dua tempat berurutan yang sama-sama punya foto mengisi satu baris,
+ * berselang dengan baris berisi tiga kartu biasa. Urutan daftarnya tidak berubah.
+ */
+function barisBesar(hasil: Destinasi[]) {
+  const besar: boolean[] = []
+  while (besar.length < hasil.length) {
+    const i = besar.length
+    const bisa = !besar[i - 1] && hasil[i].foto[0] && hasil[i + 1]?.foto[0]
+    besar.push(...(bisa ? [true, true] : [false, false, false]))
+  }
+  return besar
+}
+
 /** Kata pencarian yang di data ditulis dengan kata lain. */
 const padanan: Record<string, string[]> = {
   camping: ['berkemah'],
@@ -266,6 +280,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     return new Map(buka ? cocok.map((d) => [d, bukaHariIni(d, kini)]) : [])
   }, [cocok, buka])
   const hasil = useMemo(() => (buka ? cocok.filter((d) => jamHariIni.get(d)) : cocok), [cocok, buka, jamHariIni])
+  const besar = useMemo(() => barisBesar(hasil), [hasil])
   const tanpaJam = buka ? cocok.filter((d) => !d.tutup && !jamPasti(d)).length : 0
 
   const lebar = useRef(!import.meta.env.SSR && matchMedia('(min-width: 64rem)').matches).current
@@ -306,7 +321,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
       <Sampul
         foto={foto.foto}
         posisi={foto.posisi}
-        className="min-h-128 sm:min-h-136"
+        className="min-h-136 lg:min-h-[min(84svh,46rem)]"
         tindih="h-24"
         kredit={
           <Link className="underline underline-offset-3" to={tautan(asalFoto)}>
@@ -314,7 +329,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
           </Link>
         }
       >
-        <h1 className="mt-36 text-[2.6rem] text-white sm:mt-40 sm:text-6xl">{teks.judul}</h1>
+        <h1 className="max-w-4xl text-[2.75rem] leading-[1.02] font-extrabold tracking-[-0.035em] text-white sm:text-7xl lg:text-[5.5rem]">{teks.judul}</h1>
         <p className="mt-4 max-w-2xl text-lg">
           {teks.ket} {titik ? 'Diurutkan dari yang terdekat dari titik berangkatmu, dengan waktu tempuh tanpa macet.' : 'Diurutkan menurut abjad.'}
         </p>
@@ -389,9 +404,9 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             </ul>
           </details>
         )}
-        <section ref={daftar} id="hasil" tabIndex={-1} aria-label="Hasil" className="mt-8 scroll-mt-6 outline-none lg:mt-10">
+        <section ref={daftar} id="hasil" tabIndex={-1} aria-label="Hasil" className="mt-12 scroll-mt-6 outline-none lg:mt-16">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-            <p className="font-judul text-2xl font-bold" aria-live="polite">
+            <p className="font-judul text-3xl leading-tight font-extrabold tracking-[-0.03em] sm:text-5xl" aria-live="polite">
               {hasil.length} {satuan} ditemukan
             </p>
             {(hasil.length > 0 || buka) && (
@@ -442,10 +457,17 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
               <PetaHasil kategori={kategori} tampil={hasil} />
             </div>
           ) : hasil.length > 0 ? (
-            <ol className="mt-5 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-              {hasil.map((d) => (
-                <li key={d.kategori + d.slug}>
-                  <Kartu data={d} tampilKategori={!kategori} jam={jamHariIni.get(d)} />
+            <ol className="mt-8 grid gap-x-6 gap-y-8 sm:grid-cols-2 sm:gap-y-10 lg:grid-cols-6 lg:gap-y-14">
+              {hasil.map((d, i) => (
+                <li key={d.kategori + d.slug} className={besar[i] ? 'lg:col-span-3' : 'lg:col-span-2'}>
+                  <Kartu
+                    data={d}
+                    pendek
+                    besar={besar[i]}
+                    rasio={besar[i] ? 'aspect-4/3 lg:aspect-3/2' : undefined}
+                    tampilKategori={!kategori}
+                    jam={jamHariIni.get(d)}
+                  />
                 </li>
               ))}
             </ol>

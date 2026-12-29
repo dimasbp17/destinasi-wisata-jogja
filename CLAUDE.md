@@ -74,7 +74,10 @@ Saat build, `vite.config.ts` membuat satu `index.html` untuk tiap halaman dari `
 - Foto besar, tombol dan isian berbentuk pil, sudut membulat. Pakai warna dan kelas dasar dari `index.css`.
 - `aksen` untuk tombol, pilihan aktif, dan jarak. `awas` hanya untuk bahaya dan penutupan, supaya tidak tertukar dengan tombol.
 - Beranda dan halaman daftar dibuka dengan `Sampul.tsx`, dan menunya menumpang di atas foto. Kalau menambah halaman seperti ini, daftarkan rutenya di `berfoto` dalam `App.tsx`.
-- Beranda bergaya majalah perjalanan: foto besar, judul besar rata kiri, dan susunan tiap bagian berbeda. Jangan menambah motif, tepi lancip, bidang biru tua bermotif, atau ornamen lain; pemilik sudah menolaknya.
+- Halaman detail dibuka dengan `PembukaTempat.tsx`. Foto mendatar selebar minimal 1200px tampil selayar penuh; foto tegak, foto kecil, dan citra satelit hanya separuh layar di desktop. Foto sisanya muncul di sela tulisan.
+- Di halaman daftar, `barisBesar()` menyelingi baris dua kartu besar (keduanya punya foto) dengan baris tiga kartu. Urutan daftarnya tidak berubah. Di HP, tempat tanpa foto tampil sebagai baris pendek.
+- Teks putih di atas foto pembuka memakai kelas `tirai` dan `tirai-atas` dari `index.css`, supaya terbaca di foto seterang apa pun.
+- Beranda, daftar, dan detail bergaya majalah perjalanan: foto besar, judul besar rata kiri, dan susunan tiap bagian berbeda. Jangan menambah motif, tepi lancip, bidang biru tua bermotif, atau ornamen lain; pemilik sudah menolaknya.
 - `IndeksKategori.tsx` memilih foto tiap kategori menurut `slug` dan urutan fotonya, jadi cek lagi kalau foto tempat itu diganti. Teks putih di atas foto harus tetap terbaca di HP (kontras 4,5:1, judul besar 3:1).
 - Jangan menambah rating, ulasan, atau angka yang tidak ada sumbernya.
 - Menu bawah (`Kaki.tsx`) dibuka dengan `Pemandangan.tsx`: siluet dari Merapi sampai Parangtritis yang bisa diklik. Tanahnya di `y = 170`, menyambung dengan latar `tinta` di bawahnya. Di Beranda langitnya foto Parangtritis dari bagian penutup, yang menjorok ke bawah lewat margin negatif.

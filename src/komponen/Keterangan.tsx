@@ -4,7 +4,7 @@ import TeksRapi from './TeksRapi'
 export default function Keterangan({ isi }: { isi: [string, string | null][] }) {
   const kosong = isi.filter(([, teks]) => !teks).map(([label]) => label)
   return (
-    <dl className="kotak mt-4 divide-y divide-garis px-5">
+    <dl className="mt-5 divide-y divide-garis border-y border-garis">
       {isi.map(
         ([label, teks]) =>
           teks && (

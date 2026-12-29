@@ -25,7 +25,8 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
   },
   kuliner: {
     belakang: 'M0 300V236h400v64Z',
-    depan: 'M96 170h208a104 92 0 0 1-66 86v14h-76v-14a104 92 0 0 1-66-86Z M150 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M196 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M242 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z',
+    depan:
+      'M96 170h208a104 92 0 0 1-66 86v14h-76v-14a104 92 0 0 1-66-86Z M150 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M196 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z M242 150q-14-18 0-36t0-36h12q14 18 0 36t0 36Z',
   },
   'oleh-oleh': {
     belakang: 'M0 300V236h400v64Z',
@@ -37,8 +38,16 @@ const bentuk: Record<Kategori, { belakang: string; depan: string }> = {
   },
 }
 
+type Props = {
+  data: Destinasi
+  /** Untuk gambar kecil. `hp` hanya di layar kecil. */
+  ringkas?: boolean | 'hp'
+  /** Untuk pembuka halaman detail: langsung dimuat, dan labelnya di bawah supaya tidak tertutup menu. */
+  utama?: boolean
+}
+
 /** Pengganti foto: citra satelit lokasinya, atau ilustrasi kalau berkas citranya belum dibuat. */
-export default function TanpaFoto({ data: d, ringkas = false }: { data: Destinasi; ringkas?: boolean }) {
+export default function TanpaFoto({ data: d, ringkas = false, utama = false }: Props) {
   const [gagal, setGagal] = useState(false)
   if (gagal)
     return (
@@ -58,13 +67,32 @@ export default function TanpaFoto({ data: d, ringkas = false }: { data: Destinas
         alt=""
         width={640}
         height={480}
-        loading="lazy"
+        loading={utama ? 'eager' : 'lazy'}
         onError={() => setGagal(true)}
         className="absolute inset-0 size-full object-cover"
       />
       <Ikon nama="pin" className="absolute top-1/2 left-1/2 size-9 -translate-x-1/2 -translate-y-[88%] fill-aksen! text-white" />
-      <span className={`absolute rounded-full bg-tinta/70 px-2.5 py-0.5 text-sm text-white ${ringkas ? 'top-1.5 left-1.5' : 'top-3 right-3'}`}>
-        {ringkas ? 'Satelit' : 'Citra satelit 2016'}
+      <span
+        className={`absolute rounded-full bg-tinta/80 px-2.5 py-0.5 text-sm text-white ${
+          utama
+            ? 'right-3 bottom-3'
+            : ringkas === 'hp'
+              ? 'max-sm:top-1.5 max-sm:left-1.5 sm:top-3 sm:right-3'
+              : ringkas
+                ? 'top-1.5 left-1.5'
+                : 'top-3 right-3'
+        }`}
+      >
+        {ringkas === 'hp' ? (
+          <>
+            <span className="sm:hidden">Satelit</span>
+            <span className="max-sm:hidden">Citra satelit 2016</span>
+          </>
+        ) : ringkas ? (
+          'Satelit'
+        ) : (
+          'Citra satelit 2016'
+        )}
       </span>
     </span>
   )

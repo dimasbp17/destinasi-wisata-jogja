@@ -21,7 +21,7 @@ export default function PrakiraanCuaca({ data: d }: { data: Destinasi }) {
 
   return (
     <section aria-labelledby="cuaca" className="mt-10">
-      <h2 id="cuaca" className="text-2xl">
+      <h2 id="cuaca" className="text-3xl font-extrabold tracking-[-0.03em]">
         Prakiraan cuaca
       </h2>
       {cuaca ? (

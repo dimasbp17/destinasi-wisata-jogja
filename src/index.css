@@ -93,6 +93,22 @@
   .kartu-cari {
     @apply relative z-10 rounded-3xl bg-white p-4 shadow-[0_24px_60px_-24px_rgb(22_26_43/0.35)] sm:p-6;
   }
+  /* Lapisan gelap di atas foto supaya teks putih tetap terbaca di foto seterang apa pun. Teksnya mulai setelah jarak atas 8rem. */
+  .tirai {
+    @apply pt-32;
+    background-image: linear-gradient(to top, rgb(22 26 43 / 0.9), rgb(22 26 43 / 0.66) calc(100% - 8rem), transparent);
+  }
+  .tirai-atas {
+    @apply pointer-events-none absolute inset-x-0 top-0 -z-10;
+    height: calc(var(--tinggi-kepala) + 11rem);
+    background-image: linear-gradient(
+      to bottom,
+      rgb(22 26 43 / 0.68),
+      rgb(22 26 43 / 0.61) calc(var(--tinggi-kepala) * 0.7),
+      rgb(22 26 43 / 0.26) calc(var(--tinggi-kepala) + 4rem),
+      transparent
+    );
+  }
   /* Deretan yang digeser: sejajar dengan .wadah di kiri, menerus sampai tepi layar. */
   .deret {
     --tepi: max(1rem, calc(50% - 34.5rem));

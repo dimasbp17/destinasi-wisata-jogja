@@ -60,7 +60,6 @@ export default function Beranda() {
       <Sampul
         foto="sampul-candi"
         posisi="object-top"
-        bawah
         className="min-h-176 lg:min-h-[min(100svh,64rem)]"
         tindih="h-40 lg:h-28"
         kredit={
@@ -82,7 +81,7 @@ export default function Beranda() {
           </>
         }
       >
-        <h1 className="mt-48 max-w-5xl text-[clamp(2.3rem,11.2vw,2.75rem)] leading-[1.02] font-extrabold tracking-[-0.035em] text-white sm:text-7xl lg:text-[6.5rem]">
+        <h1 className="max-w-5xl text-[clamp(2.3rem,11.2vw,2.75rem)] leading-[1.02] font-extrabold tracking-[-0.035em] text-white sm:text-7xl lg:text-[6.5rem]">
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
