@@ -1,7 +1,9 @@
 // Service worker, supaya web tetap bisa dibuka tanpa sinyal.
-// VERSI dan BERKAS diisi saat build oleh `vite.config.ts`. Tidak dipakai di server pengembangan.
+// VERSI, BERKAS, dan RUTE diisi saat build oleh `vite.config.ts`. Tidak dipakai di server pengembangan.
 const VERSI = '__VERSI__'
 const BERKAS = __BERKAS__
+/** Bagian pertama alamat tiap halaman, misalnya `pantai`. */
+const RUTE = __RUTE__
 
 // Diberi awalan nama web, karena satu domain bisa dipakai beberapa web.
 const awalan = 'wisata-jogja-'
@@ -30,13 +32,21 @@ self.addEventListener('message', (e) => {
 })
 
 /** Berkas inti dari simpanan, atau dari internet lalu disimpan. */
-async function inti(permintaan, kunci = permintaan) {
+async function inti(permintaan) {
   const c = await caches.open(cacheInti)
-  const ada = await c.match(kunci, { ignoreVary: true })
+  const ada = await c.match(permintaan, { ignoreVary: true })
   if (ada) return ada
   const r = await fetch(permintaan)
-  if (r.ok) await c.put(kunci, r.clone()).catch(() => {})
+  if (r.ok) await c.put(permintaan, r.clone()).catch(() => {})
   return r
+}
+
+/** Semua halaman memakai kerangka yang sama, lalu isinya dibuat oleh JavaScript, supaya HTML dan asetnya selalu dari versi yang sama. */
+async function halaman() {
+  const r = await inti(new Request(`${akar}kerangka.html`))
+  if (!r.ok) return r
+  const teks = (await r.text()).replaceAll('/__AKAR__/', new URL(akar).pathname)
+  return new Response(teks, { headers: { 'content-type': 'text/html; charset=utf-8' } })
 }
 
 let merapikan
@@ -79,7 +89,7 @@ self.addEventListener('fetch', (e) => {
   if (request.method !== 'GET' || !request.url.startsWith(akar)) return
   const jalur = new URL(request.url).pathname.slice(new URL(akar).pathname.length)
   if (request.mode === 'navigate') {
-    if (jalur === '' || jalur === 'index.html') e.respondWith(inti(request, akar))
+    if (jalur === '' || jalur === 'index.html' || RUTE.includes(jalur.split('/')[0])) e.respondWith(halaman())
   } else if (/^(foto|satelit)\//.test(jalur)) e.respondWith(foto(e, jalur))
   else if (jalur.startsWith('assets/') || BERKAS.includes(jalur)) e.respondWith(inti(request))
 })

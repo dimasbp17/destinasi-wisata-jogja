@@ -19,7 +19,15 @@ pnpm build
 pnpm preview
 ```
 
-Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun.
+Hasilnya ada di folder `dist` dan bisa diunggah ke hosting statis mana pun. Tiap halaman punya berkas HTML sendiri, misalnya `dist/pantai/drini/index.html`, supaya bisa ditemukan mesin pencari.
+
+Sebelum diunggah, buat berkas `.env.production` berisi alamat webnya:
+
+```
+ALAMAT_WEB=https://contoh.com
+```
+
+Alamat ini dipakai untuk membuat `sitemap.xml`, `robots.txt`, alamat resmi tiap halaman, dan foto pratinjau saat tautannya dibagikan. Kalau webnya ada di subfolder, tulis lengkap dengan subfoldernya. Setelah web tayang, daftarkan `sitemap.xml` di Google Search Console.
 
 ## Tanpa internet
 

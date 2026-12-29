@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { tautan, urlFoto } from '../data'
+import { akar } from '../data/akar'
 import { levelAkses } from '../data/akses'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
 import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
@@ -136,7 +137,7 @@ export default function Rencana() {
   }
 
   const bagikan = async () => {
-    const url = `${location.href.split('#')[0]}#/rencana?isi=${keTautan(hari)}`
+    const url = `${location.origin}${akar}rencana/?isi=${keTautan(hari)}`
     try {
       if (navigator.share && matchMedia('(pointer: coarse)').matches) return await navigator.share({ title: 'Rencana jalan-jalan Jogja', url })
       await navigator.clipboard.writeText(url)

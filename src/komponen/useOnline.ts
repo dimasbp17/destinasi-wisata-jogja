@@ -9,4 +9,4 @@ const pantau = (ubah: () => void) => {
   }
 }
 
-export const useOnline = () => useSyncExternalStore(pantau, () => navigator.onLine)
+export const useOnline = () => useSyncExternalStore(pantau, () => navigator.onLine, () => true)

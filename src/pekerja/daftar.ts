@@ -1,3 +1,5 @@
+import { akar } from '../data/akar'
+
 /** Dipanggil dengan fungsi untuk memakai versi baru, setiap kali ada versi yang siap. */
 let saatBaru: ((pakai: () => void) => void) | undefined
 let pakai: (() => void) | undefined
@@ -28,7 +30,7 @@ export async function daftarkanPekerja() {
     dikendalikan = true
   })
   try {
-    const r = await sw.register('./sw.js', { updateViaCache: 'none' })
+    const r = await sw.register(`${akar}sw.js`, { updateViaCache: 'none' })
     const tawarkan = () => {
       const menunggu = r.waiting
       if (!menunggu || !sw.controller) return

@@ -7,6 +7,7 @@ import rekreasiJson from './rekreasi.json'
 import kulinerJson from './kuliner.json'
 import olehOlehJson from './oleh-oleh.json'
 import umumJson from './umum.json'
+import { akar } from './akar'
 import { bacaMusiman } from './musiman'
 
 export type Sumber = { judul: string; url: string; tahun?: number | string | null }
@@ -171,7 +172,7 @@ export const formatKm = (km: number) => `${km.toLocaleString('id-ID', { minimumF
 export const namaJarak = (d: Destinasi) => (d.km === undefined ? d.nama : `${d.nama}, ${formatKm(d.km)}`)
 
 /** Citra satelit untuk tempat yang belum punya foto. */
-export const urlSatelit = (d: Destinasi) => `./satelit/${d.kategori}-${d.slug}.webp`
+export const urlSatelit = (d: Destinasi) => `${akar}satelit/${d.kategori}-${d.slug}.webp`
 
 /** Halaman lisensi, dari teks seperti "CC BY-SA 4.0". `undefined` untuk domain publik. */
 export function urlLisensi(lisensi: string) {
@@ -180,4 +181,4 @@ export function urlLisensi(lisensi: string) {
   return jenis && `https://creativecommons.org/licenses/${jenis.toLowerCase()}/${versi}/deed.id`
 }
 
-export const urlFoto = (file: string, kecil = false) => `./foto/${file}${kecil ? '-kecil' : ''}.webp`
+export const urlFoto = (file: string, kecil = false) => `${akar}foto/${file}${kecil ? '-kecil' : ''}.webp`

@@ -17,7 +17,7 @@ import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { labelContoh, sebutan, tautan, type Destinasi, type Kategori } from '../data'
 
 /** Foto pembuka tiap halaman, diambil dari foto tempat yang disebut. */
-const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string]; posisi?: string }> = {
+export const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string]; posisi?: string }> = {
   semua: { foto: 'alam-kaliadem-1', dari: ['alam', 'kaliadem'], posisi: 'object-[50%_60%]' },
   pantai: { foto: 'sampul-pantai', dari: ['pantai', 'drini'] },
   candi: { foto: 'candi-ratu-boko-1', dari: ['candi', 'ratu-boko'] },
@@ -29,7 +29,7 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
   rekreasi: { foto: 'rekreasi-heha-sky-view-1', dari: ['rekreasi', 'heha-sky-view'] },
 }
 
-const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
+export const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
   semua: {
     judul: 'Semua tempat',
     contoh: 'Drini, senja, berkemah',
@@ -272,7 +272,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const hasil = useMemo(() => (buka ? cocok.filter((d) => jamHariIni.get(d)) : cocok), [cocok, buka, jamHariIni])
   const tanpaJam = buka ? cocok.filter((d) => !d.tutup && !jamPasti(d)).length : 0
 
-  const lebar = useRef(matchMedia('(min-width: 64rem)').matches).current
+  const lebar = useRef(!import.meta.env.SSR && matchMedia('(min-width: 64rem)').matches).current
   const diPeta = tampilan === 'peta'
   const gantiTampilan = () => {
     setTampilan(diPeta ? '' : 'peta')

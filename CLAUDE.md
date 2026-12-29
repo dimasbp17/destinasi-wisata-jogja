@@ -34,7 +34,9 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 - `src/komponen`: bagian yang dipakai ulang.
 - `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.
 
-Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting statis mana pun. Path foto juga relatif, jadi pakai `urlFoto()`.
+Rute memakai `BrowserRouter`, dan `base: './'` supaya bisa diunggah ke hosting statis mana pun, termasuk di subfolder. Alamat berkas dan tautan lengkap dibuat dari `akar` (`src/data/akar.ts`), jadi untuk foto pakai `urlFoto()`. Tautan lama yang memakai `#/` dialihkan di `main.tsx`, jangan dihapus.
+
+Saat build, `vite.config.ts` membuat satu `index.html` untuk tiap halaman dari `src/pracetak.tsx` (daftar halaman, judul, dan keterangannya), supaya terbaca mesin pencari. Karena itu komponen juga dijalankan di Node: `window`, `matchMedia`, dan `localStorage` hanya boleh dipakai di dalam efek, penangan klik, atau `try`. Leaflet dan Firebase hanya diimpor secara dinamis. `sitemap.xml`, canonical, dan foto pratinjau tautan hanya dibuat kalau `ALAMAT_WEB` diisi.
 
 ## Aturan data
 
@@ -80,9 +82,9 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 ## Menambah kategori
 
 1. Buat `src/data/<kategori>.json`, lalu daftarkan di `src/data/index.ts` (`Kategori`, `perKategori`, `namaKategori`, `sebutan`, `semuaDestinasi`).
-2. Tambahkan dua rute dan `berfoto` di `App.tsx`.
+2. Tambahkan dua rute dan `berfoto` di `App.tsx`. Halaman baru di luar kategori juga didaftarkan di `halaman` dalam `src/pracetak.tsx`.
 3. Lengkapi `Daftar.tsx` (`sampul`, `isi`), `TabKategori.tsx` (`tab`), `Ikon.tsx` (`bentuk`), `Kepala.tsx` (`menu`), `Kaki.tsx` (`kolom`), `Beranda.tsx` (`kategori`, `pilihan`), `Peta.tsx` (`bidang`), dan `TanpaFoto.tsx` (`bentuk`).
-4. Cari teks yang menyebut daftar kategori atau jumlah tempat, termasuk di `README.md` dan `index.html`.
+4. Cari teks yang menyebut daftar kategori atau jumlah tempat, termasuk di `README.md` dan `src/pracetak.tsx`.
 
 `pnpm build` akan menunjukkan sebagian besar yang terlewat, kecuali `tab`, `menu`, `kolom`, `kategori` di `Beranda.tsx`, `berfoto` dan rute di `App.tsx`, serta teks.
 
