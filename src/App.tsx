@@ -15,7 +15,7 @@ import TitikBerangkat from './komponen/TitikBerangkat'
 import type { Kategori } from './data'
 
 /** Halaman yang dibuka dengan foto, jadi menunya menumpang di atas foto. Halaman detail ditambahkan di bawah. */
-const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum', '/kota', '/rekreasi', '/kuliner', '/oleh-oleh']
+const berfoto = ['/', '/jelajah', '/pantai', '/candi', '/alam', '/museum', '/kota', '/rekreasi', '/kuliner', '/oleh-oleh', '/panduan', '/rencana']
 
 export default function App() {
   const { pathname } = useLocation()

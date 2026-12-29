@@ -3,7 +3,8 @@ import { labelContoh, urlFoto, urlLisensi, type Destinasi, type Foto } from '../
 import Ikon from './Ikon'
 import TanpaFoto from './TanpaFoto'
 
-const cukupLebar = (f: Foto) => f.lebar >= 1200 && f.lebar > f.tinggi
+/** Foto mendatar yang tidak pecah kalau dibentangkan selebar layar. */
+export const cukupLebar = (f: Foto) => f.lebar >= 1200 && f.lebar > f.tinggi
 
 /** Foto pembuka: yang pertama cukup lebar untuk selayar penuh, atau foto pertama kalau tidak ada. */
 export const fotoPembuka = (d: Destinasi): Foto | undefined => d.foto.find(cukupLebar) ?? d.foto[0]

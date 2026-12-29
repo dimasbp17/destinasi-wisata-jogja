@@ -9,13 +9,14 @@ import Keterangan from '../komponen/Keterangan'
 import KunjunganSaya from '../komponen/KunjunganSaya'
 import PetaDetail from '../komponen/PetaDetail'
 import TombolBagikan from '../komponen/TombolBagikan'
-import PembukaTempat, { altFoto, fotoPembuka, KreditFoto } from '../komponen/PembukaTempat'
+import FotoLain from '../komponen/FotoLain'
+import PembukaTempat, { fotoPembuka } from '../komponen/PembukaTempat'
 import TeksRapi from '../komponen/TeksRapi'
 import { TombolRencana } from '../komponen/Rencana'
 import PrakiraanCuaca from '../komponen/PrakiraanCuaca'
 import StatusAkses from '../komponen/StatusAkses'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
-import { formatKm, sebutan, tautan, terdekatDari, urlFoto, type Destinasi, type Foto, type Kategori } from '../data'
+import { formatKm, sebutan, tautan, terdekatDari, type Destinasi, type Kategori } from '../data'
 import { angkutanUmum } from '../data/akses'
 import { dataLama, teksDicek } from '../data/musiman'
 import { usePilihAcak } from '../komponen/usePilihAcak'
@@ -225,25 +226,6 @@ export default function Detail({ kategori }: { kategori: Kategori }) {
         </nav>
       </div>
     </article>
-  )
-}
-
-/** Foto lain di sela tulisan, dengan bentuk aslinya. */
-function FotoLain({ data: d, foto: f }: { data: Destinasi; foto: Foto }) {
-  return (
-    <figure className="mt-12">
-      <img
-        src={urlFoto(f.file)}
-        alt={altFoto(d, f)}
-        width={f.lebar}
-        height={f.tinggi}
-        loading="lazy"
-        className="max-h-140 w-full rounded-2xl object-cover"
-      />
-      <figcaption className="mt-2 text-sm text-redup">
-        <KreditFoto data={d} foto={f} />
-      </figcaption>
-    </figure>
   )
 }
 

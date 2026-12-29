@@ -22,7 +22,7 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
 
   return (
     <section aria-labelledby="biaya" className="mt-12">
-      <h2 id="biaya" className="text-2xl">
+      <h2 id="biaya" className="text-3xl font-extrabold tracking-[-0.03em]">
         Perkiraan biaya
       </h2>
       <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-5">

@@ -6,7 +6,7 @@ import { contohRencana, tiketContoh } from '../data/contohRencana'
 import { keTautan } from '../data/rencana'
 
 /** Satu contoh rencana ditampilkan besar, sisanya dipilih dari daftar judul. */
-export default function SorotanRencana({ peta }: { peta: Map<string, Destinasi> }) {
+export default function SorotanRencana({ peta, onPakai }: { peta: Map<string, Destinasi>; onPakai?: () => void }) {
   const semua = contohRencana(peta)
   // Dibuka dengan hutan pinus, karena foto Drini dan Prambanan sudah tampil di atasnya.
   const [pilih, setPilih] = useState(() => Math.max(0, semua.findIndex((x) => x.foto === 'alam/pinus-sari')))
@@ -65,6 +65,7 @@ export default function SorotanRencana({ peta }: { peta: Map<string, Destinasi> 
           </p>
           <Link
             to={`/rencana?isi=${keTautan(c.hari.map((isi) => ({ tanggal: '', jam: '', isi })))}`}
+            onClick={onPakai}
             aria-label={`Pakai rencana ini: ${c.judul}`}
             className="tombol mt-5 w-full sm:w-auto"
           >
