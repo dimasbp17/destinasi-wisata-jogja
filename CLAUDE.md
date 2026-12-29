@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Web statis untuk umum berisi daftar wisata di sekitar Jogja. Jarak baru tampil dan daftarnya diurutkan dari yang terdekat setelah pengguna mengisi titik berangkat; sebelum itu urut abjad. Dipakai untuk merencanakan perjalanan dengan mobil, motor, atau angkutan umum. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
+Web statis untuk umum berisi daftar wisata di Daerah Istimewa Yogyakarta (DIY). Jarak baru tampil dan daftarnya diurutkan dari yang terdekat setelah pengguna mengisi titik berangkat; sebelum itu urut abjad. Dipakai untuk merencanakan perjalanan dengan mobil, motor, atau angkutan umum. Teks web, nama variabel, komponen, dan komentar memakai bahasa Indonesia.
 
 ## Perintah
 
@@ -42,6 +42,7 @@ Saat build, `vite.config.ts` membuat satu `index.html` untuk tiap halaman dari `
 
 ## Aturan data
 
+- Hanya tempat di DIY: Kota Yogyakarta, Sleman, Bantul, Gunungkidul, dan Kulon Progo. Tempat di Magelang dan Klaten, termasuk Borobudur, sengaja dihapus atas permintaan pemilik.
 - Tiap JSON urut abjad menurut `pendek`. Jarak dan rute tidak disimpan di JSON, tetapi dihitung lewat OSRM di browser.
 - `pantai.json` memakai `kabupaten` (`Kulon Progo`, `Bantul`, atau `Gunungkidul`) dan `candi.json` memakai `corak`. Keduanya diubah menjadi `wilayah` dan `jenis` di `index.ts`. Pantai juga punya `kapanewon` untuk saringan kedua.
 - `x` dan `y` adalah posisi di peta SVG: `x = (lon - 110.25) * 1000`, `y = (-7.755 - lat) * 1000`.

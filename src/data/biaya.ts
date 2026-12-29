@@ -50,7 +50,6 @@ const sekawasan = [
     ...['ngrumput', 'sarangan', 'krakal', 'slili', 'sadranan', 'indrayanti', 'somandeng', 'trenggole', 'watu-lawang', 'sundak', 'ngandong'],
   ].map((s) => `pantai/${s}`),
   ['pantai/pok-tunggal', 'pantai/seruni', 'pantai/watunene'],
-  ['candi/prambanan', 'candi/lumbung', 'candi/bubrah', 'candi/sewu'],
 ]
 
 export type Tiket = { kunci: string; harga: Harga | null; /** Kunci tempat yang tiketnya sudah mencakup tempat ini. */ ikut?: string }

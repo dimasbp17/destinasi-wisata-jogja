@@ -8,8 +8,8 @@ import { keTautan } from '../data/rencana'
 /** Satu contoh rencana ditampilkan besar, sisanya dipilih dari daftar judul. */
 export default function SorotanRencana({ peta }: { peta: Map<string, Destinasi> }) {
   const semua = contohRencana(peta)
-  // Dibuka dengan Borobudur, karena foto Drini dan Prambanan sudah tampil di deretan atasnya.
-  const [pilih, setPilih] = useState(() => Math.max(0, semua.findIndex((x) => x.foto === 'candi/borobudur')))
+  // Dibuka dengan hutan pinus, karena foto Drini dan Prambanan sudah tampil di atasnya.
+  const [pilih, setPilih] = useState(() => Math.max(0, semua.findIndex((x) => x.foto === 'alam/pinus-sari')))
   const atas = useRef<HTMLDivElement>(null)
   const c = semua[pilih]
   if (!c) return null

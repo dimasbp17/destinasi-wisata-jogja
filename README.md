@@ -1,6 +1,6 @@
 # Destinasi Wisata Jogja
 
-Saat ini berisi 79 pantai di Kulon Progo, Bantul, dan Gunungkidul, 24 candi, 41 wisata alam, 18 museum, 16 wisata kota dan budaya, 13 tempat rekreasi, 17 tempat makan, dan 13 tempat oleh-oleh di sekitar Jogja. Kalau titik berangkat diisi, daftarnya diurutkan dari yang terdekat.
+Saat ini berisi 79 pantai di Kulon Progo, Bantul, dan Gunungkidul, 11 candi, 38 wisata alam, 17 museum, 16 wisata kota dan budaya, 13 tempat rekreasi, 16 tempat makan, dan 13 tempat oleh-oleh, semuanya di Daerah Istimewa Yogyakarta (DIY). Kalau titik berangkat diisi, daftarnya diurutkan dari yang terdekat.
 Dibuat dengan React, TypeScript, Tailwind CSS, dan Vite.
 
 ## Menjalankan

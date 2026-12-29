@@ -6,7 +6,7 @@ import { useBerangkat } from './Berangkat'
 /** Kategori, tempat yang fotonya dipakai, dan urutan fotonya di data. */
 const isi: [kategori: Kategori, slug: string, foto: number][] = [
   ['pantai', 'wediombo', 0],
-  ['candi', 'sewu', 1],
+  ['candi', 'ijo', 0],
   ['alam', 'goa-jomblang', 0],
   ['museum', 'wahanarata', 1],
   ['kota', 'kasongan', 0],

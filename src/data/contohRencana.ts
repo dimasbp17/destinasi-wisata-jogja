@@ -15,7 +15,7 @@ const semuaContoh: Contoh[] = [
     judul: 'Candi di sekitar Prambanan',
     ket: 'Empat candi, lalu ditutup di Tebing Breksi. Jalan ke Candi Ijo curam dan berkelok.',
     foto: 'candi/prambanan',
-    hari: [['candi/kalasan', 'candi/prambanan', 'candi/plaosan', 'candi/ijo', 'alam/tebing-breksi']],
+    hari: [['candi/sambisari', 'candi/kalasan', 'candi/prambanan', 'candi/ijo', 'alam/tebing-breksi']],
   },
   {
     judul: 'Keraton dan museum di pusat kota',
@@ -28,12 +28,6 @@ const semuaContoh: Contoh[] = [
     ket: 'Tempat-tempat di perbukitan Dlingo, dari selatan ke utara. Jalannya naik turun.',
     foto: 'alam/pinus-sari',
     hari: [['alam/kebun-buah-mangunan', 'alam/seribu-batu', 'alam/pinus-sari', 'alam/puncak-becici', 'alam/pinus-pengger']],
-  },
-  {
-    judul: 'Borobudur dan sekitarnya',
-    ket: 'Bukit Punthuk Setumbu, tiga candi, dan makan siang mangut beong. Pesan tiket naik candi lebih dulu.',
-    foto: 'candi/borobudur',
-    hari: [['alam/punthuk-setumbu', 'candi/borobudur', 'kuliner/mangut-beong-sehati', 'candi/pawon', 'candi/ngawen']],
   },
   {
     judul: 'Air terjun dan waduk Kulon Progo',
@@ -49,11 +43,11 @@ const semuaContoh: Contoh[] = [
   },
   {
     judul: 'Dua hari di Jogja',
-    ket: 'Hari pertama di sekitar Keraton, hari kedua ke Prambanan dan Ratu Boko. Jangan mulai hari Senin, karena Keraton tutup.',
+    ket: 'Hari pertama di sekitar Keraton, hari kedua ke Sambisari, Prambanan, dan Ratu Boko. Jangan mulai hari Senin, karena Keraton tutup.',
     foto: 'candi/ratu-boko',
     hari: [
       ['kuliner/gudeg-yu-djum-wijilan', 'museum/keraton', 'kota/tamansari', 'museum/vredeburg'],
-      ['candi/plaosan', 'candi/prambanan', 'candi/ratu-boko'],
+      ['candi/sambisari', 'candi/prambanan', 'candi/ratu-boko'],
     ],
   },
 ]

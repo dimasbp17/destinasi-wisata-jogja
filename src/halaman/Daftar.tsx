@@ -51,28 +51,24 @@ export const isi: Record<Kategori | 'semua', { judul: string; ket: string; conto
       'Harga tiket per orang menurut tarif resmi: Gunungkidul sejak Januari 2024, Bantul sejak Juli 2026, dan Kulon Progo menurut peraturan daerah 2026. Tanda * berarti diambil dari situs wisata karena tidak ada di daftar resmi.',
   },
   candi: {
-    judul: 'Candi di sekitar Jogja',
-    contoh: 'Plaosan, relief, senja',
-    ket: 'Candi di Sleman, Klaten, dan Magelang.',
+    judul: 'Candi di Jogja',
+    contoh: 'Prambanan, relief, senja',
+    ket: 'Candi Hindu dan Buddha, semuanya di Sleman.',
     penting: [
-      'Candi Mendut tutup sampai Agustus 2027 karena pemugaran.',
-      selama(
-        '2027-01-03',
-        'Borobudur buka sampai 21.00 pada 25 Desember–3 Januari. Tiket naik ke struktur candi berkuota, jadi pesan dulu.',
-        'Tiket naik ke struktur Candi Borobudur berkuota, jadi pesan dulu.',
-      ),
-      'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG (pemantau Merapi) sebelum ke Candi Asu, Pendem, dan Lumbung Sengi.',
+      'Jalan ke Candi Ijo curam dan berkelok tajam setelah Tebing Breksi.',
+      'Candi Kalasan mungkin masih tertutup perancah pemugaran, seperti pada foto 31 Mei 2026.',
+      'Kunjungan ke Prambanan pada hari Senin bisa dibatasi di area taman. Tanyakan dulu kalau datang hari itu.',
     ],
     catatan:
-      'Harga untuk satu orang dewasa dari dalam negeri. Tanda ± berarti dibulatkan dari tarif resmi. Tiket Prambanan sudah termasuk Candi Sewu, Lumbung, dan Bubrah.',
+      'Harga untuk satu orang dewasa dari dalam negeri. Tanda ± berarti dibulatkan dari tarif resmi. Tiket Prambanan sudah termasuk Candi Sewu, Lumbung, dan Bubrah di kompleks yang sama.',
   },
   alam: {
-    judul: 'Wisata alam di sekitar Jogja',
+    judul: 'Wisata alam di Jogja',
     contoh: 'air terjun, matahari terbit, jip',
-    ket: 'Gunung, gua, air terjun, dan hutan di DIY, Magelang, dan Klaten.',
+    ket: 'Gunung, gua, air terjun, dan hutan di Sleman, Bantul, Gunungkidul, dan Kulon Progo.',
     penting: [
       'Longsor di Samigaluh pada 18 Desember 2026 menewaskan 2 wisatawan. Jalurnya sudah dibuka lagi, tetapi tunda ke Kebun Teh Nglinggo dan Puncak Suroloyo kalau hujan deras.',
-      'Merapi berstatus Siaga per 28 Desember 2026. Bunker Kaliadem, Bukit Klangon, dan Kali Talang hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG (pemantau Merapi) dulu. Kali Talang dibatasi sampai Pos III.',
+      'Merapi berstatus Siaga per 28 Desember 2026. Bunker Kaliadem dan Bukit Klangon hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG (pemantau Merapi) dulu.',
       'Ke Mangunan, hindari Jalan Cinomati yang curam. Lewat Jalan Wonosari, pelan-pelan di km 15,5 karena jalannya menyempit akibat longsor 21 Desember 2026.',
       'Susur gua dan main di sungai bisa dihentikan mendadak saat hujan. Hubungi pengelola pada pagi hari.',
     ],
@@ -80,9 +76,9 @@ export const isi: Record<Kategori | 'semua', { judul: string; ket: string; conto
       'Harga untuk satu orang dewasa dari dalam negeri dan belum termasuk wahana, kecuali tertulis lain. Walau belum ada kabar tutup, pastikan dulu sebelum berangkat.',
   },
   museum: {
-    judul: 'Museum di sekitar Jogja',
+    judul: 'Museum di Jogja',
     contoh: 'wayang, pesawat, batik',
-    ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten.',
+    ket: 'Museum di Kota Yogyakarta, Sleman, dan Bantul.',
     penting: [
       'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum.',
       selama(
@@ -119,7 +115,7 @@ export const isi: Record<Kategori | 'semua', { judul: string; ket: string; conto
   kuliner: {
     judul: 'Kuliner',
     contoh: 'gudeg, sate, lesehan',
-    ket: 'Warung dan tempat makan khas di Jogja, Kulon Progo, Gunungkidul, dan Borobudur.',
+    ket: 'Warung dan tempat makan khas di Kota Yogyakarta, Sleman, Bantul, Kulon Progo, dan Gunungkidul.',
     penting: [
       selama(
         '2027-01-05',
@@ -346,7 +342,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
                 className="isian"
               />
             </label>
-            {kategori && (
+            {kategori && unik(data.map((d) => d.wilayah)).length > 1 && (
               <Pilihan
                 label={berkota ? 'Kabupaten/kota' : 'Kabupaten'}
                 opsi={opsi(berkota ? 'Semua wilayah' : 'Semua kabupaten', unik(data.map((d) => d.wilayah)))}

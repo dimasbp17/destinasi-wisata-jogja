@@ -22,7 +22,7 @@ const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekr
 // Dipilih karena terkenal, jalannya mudah, dan datanya lengkap.
 const pilihan: Record<Kategori, string[]> = {
   pantai: ['drini', 'depok', 'glagah', 'indrayanti'],
-  candi: ['prambanan', 'plaosan', 'sambisari', 'borobudur'],
+  candi: ['ratu-boko', 'prambanan', 'sambisari', 'kimpulan'],
   alam: ['tebing-breksi', 'kaliurang', 'pinus-pengger', 'nglanggeran'],
   museum: ['sonobudoyo', 'vredeburg', 'dirgantara', 'ullen-sentalu'],
   kota: ['tamansari', 'malioboro', 'kotagede', 'tugu-jogja'],
@@ -68,15 +68,15 @@ export default function Beranda() {
             Foto:{' '}
             <a
               className="underline underline-offset-3"
-              href="https://commons.wikimedia.org/wiki/File:Kemegahan_Candi_Plaosan.jpg"
+              href="https://commons.wikimedia.org/wiki/File:A_Good_Morning_in_Prambanan_Temple.jpg"
               target="_blank"
               rel="noreferrer"
             >
-              Candi Plaosan
+              Candi Prambanan
             </a>
-            , Yasuspade,{' '}
-            <a className="underline underline-offset-3" href={urlLisensi('CC BY-SA 4.0')} target="_blank" rel="license noreferrer">
-              CC BY-SA 4.0
+            , Aditya Prabaswara,{' '}
+            <a className="underline underline-offset-3" href={urlLisensi('CC BY 2.0')} target="_blank" rel="license noreferrer">
+              CC BY 2.0
             </a>
             , dipotong
           </>
@@ -86,7 +86,7 @@ export default function Beranda() {
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
-          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, tempat makan, dan tempat oleh-oleh di Jogja dan sekitarnya.
+          {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, tempat makan, dan tempat oleh-oleh di Daerah Istimewa Yogyakarta.
         </p>
       </Sampul>
 

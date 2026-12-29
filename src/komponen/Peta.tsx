@@ -13,22 +13,20 @@ const kota = [
   { nama: 'Panggang', x: 180, y: 265 },
   { nama: 'Wonosari', x: 352, y: 210 },
   { nama: 'Sleman', x: 105, y: -39 },
-  { nama: 'Muntilan', x: 43, y: -174 },
-  { nama: 'Magelang', x: -32, y: -279 },
   { nama: 'Gunung Merapi', x: 196, y: -214 },
 ]
 
 /** Bagian peta yang ditampilkan: kiri, atas, lebar, tinggi, dan skala tulisan. */
 const bidang: Record<Kategori | 'semua', { kotak: [number, number, number, number]; skala: number }> = {
   pantai: { kotak: [-250, -5, 860, 500], skala: 1.3 },
-  candi: { kotak: [-120, -355, 430, 445], skala: 0.85 },
+  candi: { kotak: [60, -110, 300, 210], skala: 0.5 },
   alam: { kotak: [-215, -300, 700, 610], skala: 1.2 },
   museum: { kotak: [-85, -200, 465, 370], skala: 0.85 },
   kota: { kotak: [-25, -5, 270, 205], skala: 0.5 },
   rekreasi: { kotak: [-60, -210, 560, 560], skala: 1 },
   kuliner: { kotak: [-120, -210, 620, 560], skala: 1 },
   'oleh-oleh': { kotak: [-60, -60, 520, 380], skala: 0.9 },
-  semua: { kotak: [-215, -355, 815, 830], skala: 1.4 },
+  semua: { kotak: [-260, -240, 880, 720], skala: 1.4 },
 }
 
 type Props = {

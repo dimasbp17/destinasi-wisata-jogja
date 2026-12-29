@@ -18,7 +18,6 @@ const khususMotor: Record<string, { level: LevelAkses; teks: string }> = {
   'pantai/greweng': { level: 'hati', teks: 'Bisa lebih dekat daripada mobil, karena yang bisa mendekat hanya roda dua (2025).' },
   'pantai/srakung': { level: 'hati', teks: 'Lebih disarankan daripada mobil karena jalannya sempit dan berbatu.' },
   'pantai/ngrawah': { level: 'hati', teks: 'Lebih mudah daripada mobil, meski jalurnya sempit (GNFI 2025).' },
-  'candi/asu': { level: 'belum', teks: 'iNews (2022) menulis tempat ini hanya bisa dicapai dengan motor atau jalan kaki.' },
 }
 
 /** Satu angkutan umum. `jam` berisi pasangan label dan jamnya. */
@@ -57,10 +56,7 @@ const bus: Record<string, Angkutan> = {
       ['Pulang', '09.00, 10.30, 12.00, 14.00, 15.30, 17.00'],
     ],
   },
-  'candi/borobudur': { nama: 'Bus DAMRI', naik: 'Pernah ada dari Malioboro (2025). Jadwal dan tarif 2026 belum pasti, jadi cek ke DAMRI dulu.' },
 }
-/** Bus yang masih perlu dipastikan, jadi tidak ikut saringan angkutan umum. */
-const belumPasti = ['candi/borobudur']
 
 const kunci = (d: Destinasi) => `${d.kategori}/${d.slug}`
 const meter = (m: number) => (m < 1000 ? `${m} m` : `${(m / 1000).toLocaleString('id-ID', { maximumFractionDigits: 1 })} km`)
@@ -105,7 +101,7 @@ export function angkutanUmum(d: Destinasi): { ringkas: string | null; rincian: A
     })
   if (stasiun) rincian.push({ nama: 'KRL Jogja–Solo', naik: `Turun di Stasiun ${stasiun[0]}, ± ${meter(stasiun[1])} dari sini.`, tarif: 'Rp8.000' })
   const ringkas =
-    bus[k] && !belumPasti.includes(k)
+    bus[k]
       ? 'Ada bus dari Malioboro'
       : halte
         ? `Halte ± ${meter(halte[1])}`

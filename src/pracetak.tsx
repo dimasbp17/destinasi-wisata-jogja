@@ -33,7 +33,7 @@ export const halaman: Halaman[] = [
   {
     jalur: '',
     judul: 'Wisata Jogja',
-    ket: `${semuaDestinasi.length} tempat di sekitar Jogja: pantai, candi, wisata alam, museum, budaya, rekreasi, kuliner, dan oleh-oleh, lengkap dengan jam buka dan harga tiket.`,
+    ket: `${semuaDestinasi.length} tempat di Jogja: pantai, candi, wisata alam, museum, budaya, rekreasi, kuliner, dan oleh-oleh, lengkap dengan jam buka dan harga tiket.`,
     foto: 'sampul-candi',
   },
   daftar('semua', 'jelajah'),
