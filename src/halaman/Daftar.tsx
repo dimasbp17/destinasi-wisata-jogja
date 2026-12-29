@@ -99,7 +99,7 @@ export const isi: Record<Kategori | 'semua', { judul: string; ket: string; conto
   kota: {
     judul: 'Kota dan budaya',
     contoh: 'batik, gerabah, malam',
-    ket: 'Tugu, alun-alun, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul.',
+    ket: 'Tugu, pasar, bangunan lama, desa wisata, kampung kerajinan, makam raja, dan tempat ziarah di Daerah Istimewa Yogyakarta.',
     penting: [
       selama(
         '2027-01-05',
@@ -206,9 +206,12 @@ const padanan: Record<string, string[]> = {
   mushola: ['musala'],
 }
 
+// "Goa" dan "gua" dianggap sama.
+const samakan = (teks: string) => teks.toLowerCase().replace(/\bgoa\b/g, 'gua')
+
 const cocokKata = (d: Destinasi, kata: string) => {
-  const teks = [d.nama, d.alamat, d.kapanewon, d.wilayah, d.jenis, d.deskripsi, ...d.kelebihan, ...d.aktivitas, ...d.fasilitas].join(' ').toLowerCase()
-  return [kata, ...(padanan[kata] ?? [])].some((k) => teks.includes(k))
+  const teks = [d.nama, d.alamat, d.kapanewon, d.wilayah, d.jenis, d.deskripsi, ...d.kelebihan, ...d.aktivitas, ...d.fasilitas].join(' ')
+  return [kata, ...(padanan[kata] ?? [])].some((k) => samakan(teks).includes(samakan(k)))
 }
 
 export default function Daftar({ kategori }: { kategori?: Kategori }) {

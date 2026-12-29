@@ -259,6 +259,136 @@
   ]
  },
  {
+  "slug": "brayut",
+  "pendek": "Brayut",
+  "nama": "Desa Wisata Brayut",
+  "wilayah": "Sleman",
+  "alamat": "Jalan Palagan–Brayut, Pandowoharjo, Sleman",
+  "retribusi": "Gratis",
+  "lat": -7.70149,
+  "lon": 110.37391,
+  "x": 123.9,
+  "y": -53.5,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Desa+Wisata+Brayut%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Brayut%20Sleman",
+  "jenis": "Desa wisata",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Anak bisa ikut menanam padi, memasak, dan bermain permainan tradisional. Belum ada info soal kursi roda dan stroller.",
+  "deskripsi": "Brayut adalah desa wisata pertanian dan budaya Jawa di utara Kota Yogyakarta. Pengunjung bisa belajar menanam padi, membajak sawah, membatik, dan bermain gamelan bersama warga. Rumah joglo dan limasan di sini dipakai sebagai homestay. Desa ini mulai dikembangkan untuk wisata pada 1995 (Wikipedia).",
+  "kelebihan": [
+   "Boleh datang sendiri, dan masuk desanya gratis",
+   "Ada paket belajar bertani dengan pemesanan minimal 5 tiket",
+   "Bisa menginap di rumah joglo atau limasan",
+   "Jalan menuju desa sudah beraspal"
+  ],
+  "kekurangan": [
+   "Kegiatan perlu dipesan dulu",
+   "Sebagian paket mensyaratkan minimal 20 orang",
+   "Kunjungan Sabtu dan Minggu perlu dibicarakan dulu dengan pengelola"
+  ],
+  "aktivitas": [
+   "Menanam padi dan membajak sawah",
+   "Belajar membatik",
+   "Bermain gamelan (karawitan)",
+   "Membuat kerajinan janur",
+   "Memasak makanan tradisional",
+   "Bersepeda keliling desa"
+  ],
+  "fasilitas": [
+   "Pendopo joglo",
+   "Homestay",
+   "Musala",
+   "Kamar mandi",
+   "Tempat makan tradisional",
+   "Toko cendera mata"
+  ],
+  "tiket": "Bisa datang sendiri, dan masuk desanya gratis (Tour de Jogja, Juli 2025). Yang dibayar adalah kegiatannya, dan sebaiknya dipesan dulu. Untuk keluarga kecil ada paket belajar bertani mulai Rp120.000 dengan pemesanan minimal 5 tiket (Atourin, tanpa tahun). Kegiatan budaya Rp25.000–100.000 per orang, sedangkan paket sehari mulai Rp120.000 per orang untuk minimal 20 orang (Tour de Jogja, 2025). Good News From Indonesia menulis kegiatan termurah sekitar Rp4.000 untuk permainan tradisional, dan pertunjukan jathilan sampai Rp800.000 per grup (Januari 2026).",
+  "parkir": "Belum ada info pasti soal tempat dan tarif parkir. Tanyakan titik parkirnya saat memesan kegiatan.",
+  "jam": "Senin–Jumat 08.00–17.00 adalah jam yang paling aman. Traveloka menulis setiap hari 08.00–17.00 (Februari 2026). Good News From Indonesia menulis Senin–Jumat 08.00–21.00, sedangkan Sabtu dan Minggu perlu janjian dulu (Januari 2026). Jogja Kartour menulis Minggu tutup (tanpa tahun).",
+  "akses": "Sekitar 15 km dari pusat Kota Yogyakarta, atau 30–40 menit (Traveloka, Februari 2026). Bisa dicapai dengan motor, mobil, dan bus pariwisata.",
+  "kabar": "Masih dipromosikan sebagai tujuan wisata pada awal 2026 (Traveloka dan Good News From Indonesia). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Dampingi anak saat kegiatan di sawah dan saat membatik, karena lilinnya panas.",
+  "tips": [
+   "Hubungi pengelola dulu dan sebut jumlah orangnya",
+   "Pilih Senin–Jumat kalau belum sempat janjian",
+   "Bawa baju ganti kalau ikut kegiatan sawah",
+   "Tanyakan paket untuk keluarga kecil, karena harga tiap paket berbeda"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalan menuju desa sudah beraspal rapi (Traveloka, 2026). Bus pariwisata juga bisa datang (Good News From Indonesia, 2026).",
+   "parkiran": "Belum ada info soal tempat parkir.",
+   "jalanKaki": null,
+   "singkat": "Bisa, jalan beraspal",
+   "saran": "Tanyakan titik kumpul dan tempat parkir ke pengelola sebelum berangkat."
+  },
+  "foto": [
+   {
+    "file": "kota-brayut-1",
+    "judul": "Brayut Village Tourism Board",
+    "pembuat": "Sam Hidayat",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Brayut_Village_Tourism_Board.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-brayut-2",
+    "judul": "Monumen Brayut",
+    "pembuat": "Sam Hidayat",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monumen_Brayut.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Desa Wisata Brayut, Destinasi Budaya dan Edukasi di Sleman yang Menenangkan (Traveloka)",
+    "url": "https://www.traveloka.com/id-id/explore/activities/destinasi-budaya-desa-wisata-brayut-di-sleman-ta/1005620",
+    "tahun": 2026
+   },
+   {
+    "judul": "Desa Wisata Brayut, Merasakan Pengalaman Budaya dan Bertani di Yogyakarta (Good News From Indonesia)",
+    "url": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/desa-wisata-brayut-merasakan-pengalaman-budaya-dan-bertani-di-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "7 Desa Wisata di Sleman yang Cocok untuk Liburan Keluarga di Pedesaan (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-8242753/7-desa-wisata-di-sleman-yang-cocok-untuk-liburan-keluarga-di-pedesaan/amp",
+    "tahun": 2025
+   },
+   {
+    "judul": "Desa Wisata Brayut Jogja (Tour de Jogja)",
+    "url": "https://tourdejogja.com/desa-wisata-brayut-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Dolan Desa Wisata, Edukasi Pertanian (Atourin)",
+    "url": "https://atourin.com/marketplace/experience/dolan-brayut",
+    "tahun": null
+   },
+   {
+    "judul": "Desa Wisata Brayut (Jogja Kartour)",
+    "url": "https://jogjakartour.com/desa-wisata-brayut/",
+    "tahun": null
+   },
+   {
+    "judul": "UGM Student Team Develops Culinary Tourism Innovation (UGM)",
+    "url": "https://ugm.ac.id/en/news/ugm-student-team-develops-culinary-tourism-innovation/",
+    "tahun": 2024
+   },
+   {
+    "judul": "Brayut Tourist Village (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Brayut_Tourist_Village",
+    "tahun": null
+   }
+  ]
+ },
+ {
   "slug": "gereja-ganjuran",
   "pendek": "Gereja Ganjuran",
   "nama": "Gereja dan Candi Hati Kudus Tuhan Yesus Ganjuran",
@@ -370,6 +500,135 @@
   ]
  },
  {
+  "slug": "goa-maria-tritis",
+  "pendek": "Goa Maria Tritis",
+  "nama": "Goa Maria Tritis",
+  "wilayah": "Gunungkidul",
+  "alamat": "Jalan Saptosari, Bulu, Giring, Paliyan, Gunungkidul",
+  "retribusi": "Gratis",
+  "lat": -8.08265,
+  "lon": 110.5567,
+  "x": 306.7,
+  "y": 327.6,
+  "catatanRute": "Jalan menuju tempat parkir sempit, sehingga dua mobil sulit berpapasan (Mojok, 2022). Hindari datang malam karena jalannya sulit ditemukan (iNews, 2021).",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Goa+Maria+Tritis%2C+Gunungkidul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Goa%20Maria%20Tritis%20Gunungkidul",
+  "jenis": "Ziarah Katolik",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Perlu jalan kaki di jalur berbatu, jadi kurang mudah untuk kursi roda dan stroller. Pada 2022 sedang dibangun jalur untuk peziarah lansia dan difabel (Mojok), tetapi hasilnya belum pasti. Ada mobil pengantar untuk lansia (TravelsPromo, 2026), jadi tanyakan ke petugas parkir.",
+  "deskripsi": "Tempat ziarah Katolik di dalam gua kapur alami. Air menetes dari stalaktit di langit-langitnya, dan tetesan inilah yang dalam bahasa Jawa disebut tritis. Di dalamnya ada altar, bangku panjang, patung Bunda Maria, dan patung Yesus. Gua ini mulai dipakai untuk ibadah Natal sekitar 1974–1975. Tahun peresmiannya disebut 1977 (Mojok) atau 1979 (kumparan). Pengurusnya Paroki Wonosari.",
+  "kelebihan": [
+   "Ruang doanya berada di dalam gua alami dengan stalaktit",
+   "Jalur Jalan Salib punya 14 perhentian",
+   "Tidak ada tiket masuk"
+  ],
+  "kekurangan": [
+   "Harus berjalan kaki dari tempat parkir lewat jalur berbatu",
+   "Bagian luar gua panas pada siang hari",
+   "Anak tangga batu bisa licin"
+  ],
+  "aktivitas": [
+   "Berdoa atau berziarah",
+   "Mengikuti Jalan Salib",
+   "Melihat stalaktit dan kolam penampung tetesan air"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Tempat istirahat",
+   "Altar dan bangku",
+   "Penjual lilin dan perlengkapan doa",
+   "Warung makan",
+   "Pemandu dengan bayaran sukarela"
+  ],
+  "tiket": "Tidak ada tiket masuk (Traveloka dan TravelsPromo, 2026). Ada kotak donasi untuk perawatan. Lilin doa dijual Rp8.000–10.000 per kotak (TravelsPromo, 2026). Pemandu dibayar sukarela.",
+  "parkir": "Rp2.000 untuk motor dan Rp5.000 untuk mobil (Traveloka dan TravelsPromo, 2026). Tempat parkirnya cukup luas.",
+  "jam": "Datang antara 08.00–16.00, karena jam itu sama di semua sumber. TravelsPromo menulis buka setiap hari 08.00–16.00 (2026). Traveloka menulis 24 jam (2026), begitu juga YogYES dan iNews (2021). Pijar Utomo menulis 06.00–18.00 (tanpa tahun).",
+  "akses": "Sekitar 1,5 jam berkendara dari pusat Kota Yogyakarta (Traveloka, 2026). Jaraknya ditulis 37–55 km, tergantung sumber dan rutenya. Rute utamanya lewat Patuk, Gading, Playen, Paliyan, lalu Pasar Trowono (kumparan, tanpa tahun).",
+  "kabar": "Traveloka (Oktober 2026) menulis tempat ini terbuka untuk peziarah dan pengunjung umum. Biasanya paling ramai pada Mei dan Oktober. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Hati-hati di anak tangga batu, karena bisa licin akibat tetesan air atau embun (Traveloka, 2026). Jalan setapak dekat gua melintas di pinggir jurang (Mojok, 2022), jadi awasi anak-anak.",
+  "tips": [
+   "Pengunjung yang bukan Katolik boleh datang, asal menghormati tempat ibadah",
+   "Pakai baju sopan dan bicara pelan",
+   "Kalau hanya ingin melihat-lihat, hindari Minggu siang karena ada ibadah",
+   "Datang pagi supaya tidak terlalu panas",
+   "Pakai sepatu yang tidak licin",
+   "Bawa pulang sampah sendiri"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, tetapi jalannya sempit",
+   "jalan": "Jalan menuju tempat parkir cukup layak, tetapi dua mobil sulit berpapasan (Mojok, 2022).",
+   "parkiran": "Ada tempat parkir mobil yang cukup luas (TravelsPromo, 2026).",
+   "jalanKaki": "Siapkan jalan kaki sekitar 500–700 meter, sedikit menanjak dan berbatu. YogYES (2021) menulis rute pendek 500 meter dan rute panjang 1,5 km. TravelsPromo (2026) menulis sekitar 700 meter. iNews (2021) hanya menulis sekitar 100 meter.",
+   "singkat": "Jalan sempit, lalu jalan kaki",
+   "saran": "Datang saat terang dan pelan-pelan di jalan sempit menjelang tempat parkir."
+  },
+  "foto": [
+   {
+    "file": "kota-goa-maria-tritis-1",
+    "judul": "Gua Maria Tritis Gunungkidul (5)",
+    "pembuat": "Nerissa Lyra",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gua_Maria_Tritis_Gunungkidul_(5).jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   },
+   {
+    "file": "kota-goa-maria-tritis-2",
+    "judul": "Gua Maria Tritis Gunungkidul (3)",
+    "pembuat": "Nerissa Lyra",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gua_Maria_Tritis_Gunungkidul_(3).jpg",
+    "lebar": 960,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Goa Maria Tritis (Dinas Pariwisata Gunungkidul)",
+    "url": "https://wisata.gunungkidulkab.go.id/goa-maria-tritis/",
+    "tahun": 2022
+   },
+   {
+    "judul": "Goa Maria Tritis Gunungkidul (Traveloka)",
+    "url": "https://www.traveloka.com/id-id/explore/destination/gua-maria-tritis-ta/531126",
+    "tahun": 2026
+   },
+   {
+    "judul": "Gua Maria Tritis (TravelsPromo)",
+    "url": "https://travelspromo.com/htm-wisata/gua-maria-tritis-gunung-kidul/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Misteri Nyanyian Merdu di Gua Maria Tritis (Mojok)",
+    "url": "https://mojok.co/liputan/misteri-nyanyian-merdu-di-gua-maria-tritis/amp/",
+    "tahun": 2022
+   },
+   {
+    "judul": "Gua Maria Tritis (YogYES)",
+    "url": "https://www.yogyes.com/id/yogyakarta-tourism-object/pilgrimage-sites/gua-maria-tritis/",
+    "tahun": 2021
+   },
+   {
+    "judul": "Tempat Ibadah Katolik di Yogyakarta (iNews)",
+    "url": "https://www.inews.id/regional/yogya/tempat-ibadah-katolik-di-yogyakarta",
+    "tahun": 2021
+   },
+   {
+    "judul": "Menelusuri Jalur Ziarah di Gua Maria Tritis (kumparan)",
+    "url": "https://kumparan.com/seputar-yogyakarta/gua-maria-tritis-menelusuri-jalur-ziarah-di-situs-rohani-gunungkidul-21wEUaLHtOZ",
+    "tahun": null
+   },
+   {
+    "judul": "Rute Wisata Religi Katolik di Jogja (Pijar Utomo)",
+    "url": "https://pijarutomo.com/rute-wisata-religi-katolik-di-jogja/",
+    "tahun": null
+   }
+  ]
+ },
+ {
   "slug": "kasongan",
   "pendek": "Kasongan",
   "nama": "Desa Wisata Gerabah Kasongan",
@@ -466,6 +725,273 @@
    {
     "judul": "Kasongan's Pottery Heritage at the MuseumKu Gerabah in Yogyakarta (RRI)",
     "url": "https://rri.co.id/en/art-and-culture/1317532/kasongan-s-pottery-heritage-at-the-museumku-gerabah-in-yogyakarta",
+    "tahun": 2025
+   }
+  ]
+ },
+ {
+  "slug": "ketandan",
+  "pendek": "Ketandan",
+  "nama": "Kampung Ketandan",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Kampung Ketandan, Ngupasan, Gondomanan, Kota Yogyakarta (sisi timur Jalan Malioboro, utara Pasar Beringharjo)",
+  "retribusi": "Gratis",
+  "lat": -7.79747,
+  "lon": 110.36673,
+  "x": 116.7,
+  "y": 42.5,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Kampung+Ketandan%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kampung%20Ketandan%20Kota%20Yogyakarta",
+  "jenis": "Kawasan dan landmark",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Belum ada info soal kursi roda dan stroller. Letaknya dekat Pasar Beringharjo yang padat saat libur.",
+  "deskripsi": "Ketandan adalah kampung pecinan di kawasan Malioboro. Namanya berasal dari kata tanda atau tondo, sebutan untuk petugas pemungut pajak, yang pada masa kolonial umumnya orang Tionghoa. Bangunan lamanya memadukan gaya Tionghoa, Eropa, dan Jawa, dengan toko di depan dan rumah di belakang. Sejak sekitar 1950 sebagian besar warganya berdagang emas dan perhiasan. Pekan Budaya Tionghoa Yogyakarta digelar di sini setiap tahun untuk menyambut Imlek.",
+  "kelebihan": [
+   "Dekat dengan Malioboro dan Pasar Beringharjo",
+   "Masih ada bangunan lama bergaya campuran Tionghoa, Eropa, dan Jawa",
+   "Ada perayaan budaya Tionghoa setiap tahun"
+  ],
+  "kekurangan": [
+   "Sebagian bangunan sudah berubah dari bentuk aslinya",
+   "Jalan di sekitarnya macet saat musim liburan"
+  ],
+  "aktivitas": [
+   "Berfoto di gapura Kampoeng Ketandan",
+   "Melihat rumah toko lama",
+   "Melihat deretan toko emas",
+   "Mencoba makanan seperti bakmi dan roti",
+   "Menonton Pekan Budaya Tionghoa saat musim Imlek"
+  ],
+  "fasilitas": [
+   "Toko emas dan perhiasan",
+   "Tempat makan",
+   "Tempat parkir resmi Ketandan"
+  ],
+  "tiket": "Gratis, karena ini kampung dan jalan umum.",
+  "parkir": "Tempat parkir resmi Ketandan ada di selatan Beringharjo dan muat 125 mobil (detik, 23 Desember 2026). Tarif mobil 2 jam pertama Rp5.000 menurut Kompas.com (27 Desember 2026) atau Rp6.000 di tempat khusus parkir menurut detik. Setelah itu Rp2.500 per jam. Parkir tepi jalan resmi juga ada di Jalan Suryatmajan dan Jalan Perwakilan (Kompas.com, 27 Desember 2026).",
+  "jam": "Jalan umum, bisa didatangi kapan saja. Jam buka toko dan tempat makan berbeda-beda.",
+  "akses": null,
+  "kabar": "{sampai 2027-01-05: Pada 25 Desember 2026, Jalan Mataram padat oleh mobil dari luar kota dan bus yang menuju Malioboro (iNews).} {sampai 2027-01-05: Jalan Malioboro bisa ditutup untuk kendaraan pada pukul 17.00–22.00, seperti pada 20 Desember 2026 (detik).} Pekan Budaya Tionghoa terakhir digelar pada 25 Februari–3 Maret 2026 (Metro TV). {sampai 2027-03-31: Jadwal untuk 2027 belum pasti.} Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jaga barang bawaan di tempat ramai. Minta izin dulu sebelum memotret rumah atau bagian dalam toko.",
+  "tips": [
+   "Gabungkan dengan Malioboro dan Pasar Beringharjo",
+   "Datang pagi atau siang saat libur, sebelum jalan ke Malioboro ditutup",
+   "Tanyakan dulu soal bahan makanan kalau mencari yang halal, karena ada warung yang menjual babi"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, macet saat libur",
+   "jalan": "Jalan kota beraspal di sekitar Malioboro. Macet saat libur, dan Jalan Malioboro bisa ditutup pukul 17.00–22.00.",
+   "parkiran": "Tempat parkir resmi Ketandan, 125 mobil. Cadangannya Senopati, 200 mobil.",
+   "jalanKaki": null,
+   "singkat": "Bisa, macet saat libur",
+   "saran": "Datang pagi dan langsung menuju tempat parkir Ketandan. Kalau penuh, pakai Senopati."
+  },
+  "foto": [
+   {
+    "file": "kota-ketandan-1",
+    "judul": "Kampung Ketandan Yogyakarta",
+    "pembuat": "Ivuvisual",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kampung_Ketandan_Yogyakarta.jpg",
+    "lebar": 1280,
+    "tinggi": 853
+   },
+   {
+    "file": "kota-ketandan-2",
+    "judul": "Kampoeng Ketandan gate, Yogyakarta",
+    "pembuat": "Alharomain354",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kampoeng_Ketandan_gate,_Yogyakarta.jpg",
+    "lebar": 720,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Kampung Ketandan, Warna Unik di Jantung Kota Yogyakarta (GNFI)",
+    "url": "https://ceritakawan.goodnewsfromindonesia.id/inspirasi/kampung-ketandan-warna-unik-di-jantung-kota-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "The Chinese Village of Ketandan (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/17348/the-chinese-village-of-ketandan/",
+    "tahun": 2020
+   },
+   {
+    "judul": "Sejarah Ketandan, Kawasan Pecinan Tempat Berdirinya Toko Emas Pertama di Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/budaya/d-7069569/sejarah-ketandan-kawasan-pecinan-tempat-berdirinya-toko-emas-pertama-di-jogja",
+    "tahun": 2023
+   },
+   {
+    "judul": "Pesona Kampung Ketandan, Chinatown-nya Jogja yang Unik (IDN Times)",
+    "url": "https://jogja.idntimes.com/travel/destination/pesona-kampung-ketandan-chinatown-nya-jogja-yang-unik-01-tvpbc-q9432j",
+    "tahun": null
+   },
+   {
+    "judul": "Catat Tanggalnya! PBTY XXI 2026 Siap Digelar di Kawasan Malioboro (Metro TV)",
+    "url": "https://www.metrotvnews.com/read/KdZCAOMe-catat-tanggalnya-pbty-xxi-2026-siap-digelar-di-kawasan-malioboro",
+    "tahun": 2026
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "Catat, Ini Lokasi & Tarif Parkir Resmi di Malioboro Saat Libur Nataru (Kompas.com)",
+    "url": "https://otomotif.kompas.com/read/2026/12/27/092100215/catat-ini-lokasi-tarif-parkir-resmi-di-malioboro-saat-libur-nataru?page=all",
+    "tahun": 2026
+   },
+   {
+    "judul": "Wisatawan Padati Malioboro Yogyakarta, Kendaraan Mengular di Jalan Mataram (iNews)",
+    "url": "https://www.inews.id/regional/yogya/wisatawan-padati-malioboro-yogyakarta-kendaraan-mengular-di-jalan-mataram",
+    "tahun": 2026
+   },
+   {
+    "judul": "Lalu Lintas Arah Malioboro Macet Sore Ini (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-8806363/lalu-lintas-arah-malioboro-macet-sore-ini",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "kotabaru",
+  "pendek": "Kotabaru",
+  "nama": "Kawasan Cagar Budaya Kotabaru",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Sekitar Jl. Suroto dan Jl. I Dewa Nyoman Oka, Kotabaru, Gondokusuman, Kota Yogyakarta",
+  "retribusi": "Gratis",
+  "lat": -7.78589,
+  "lon": 110.37423,
+  "x": 124.2,
+  "y": 30.9,
+  "catatanRute": "Kotabaru dan Malioboro dihubungkan Jembatan Kewek (juga disebut Jembatan Kleringan), yang baru dibangun ulang dan dibuka lagi pada 24 Desember 2026. Polisi menyebutnya masih uji coba, sedangkan Dinas Perhubungan DIY menyebutnya dibuka seterusnya (Radar Jogja, 24 Desember 2026). Ikuti petunjuk petugas karena aturannya bisa berubah.",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Kawasan+Cagar+Budaya+Kotabaru%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kawasan%20Cagar%20Budaya%20Kotabaru%20Kota%20Yogyakarta",
+  "jenis": "Kawasan dan landmark",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Taman Kotabaru punya pohon rindang, bangku, dan jalur pejalan kaki (Visiting Jogja, Desember 2025). Belum ada info soal kursi roda dan stroller.",
+  "deskripsi": "Kotabaru adalah kawasan permukiman yang dibangun untuk orang Eropa mulai 1917. Nama lamanya Nieuwe Wijk, dan perancangnya arsitek Belanda Thomas Karsten. Jalannya lebar, banyak pohon besar, dan masih ada bangunan lama seperti Gereja Santo Antonius (1926), SMA Negeri 3, dan Museum Sandi. Pada 7 Oktober 1945 pemuda Yogyakarta menyerbu markas Jepang di sini. Masjid Syuhada dibangun pada 1952, dan nama pejuang yang gugur dipakai untuk nama jalan.",
+  "kelebihan": [
+   "Bisa dijelajahi dengan jalan kaki",
+   "Banyak bangunan lama dan pohon rindang",
+   "Dekat dengan Malioboro dan Tugu Jogja"
+  ],
+  "kekurangan": [
+   "Jalannya ikut macet saat Malioboro padat",
+   "Banyak bangunan lama masih dipakai sebagai sekolah, kantor, dan tempat ibadah, jadi tidak semuanya bisa dimasuki"
+  ],
+  "aktivitas": [
+   "Jalan kaki melihat bangunan lama",
+   "Duduk santai di Taman Kotabaru",
+   "Mengunjungi Museum Sandi",
+   "Melihat Gereja Santo Antonius dan Masjid Syuhada dari luar",
+   "Mampir ke kafe di sekitar Jalan Suroto"
+  ],
+  "fasilitas": [
+   "Taman dengan bangku",
+   "Jalur pejalan kaki",
+   "Kafe dan warung kopi",
+   "Pojok baca di depan Perpustakaan Kota Yogyakarta"
+  ],
+  "tiket": "Gratis, karena ini kawasan jalan umum. Tempat di dalamnya punya aturan masing-masing.",
+  "parkir": "Parkir resmi di Kotabaru ada di eks Menara Kopi, Jalan Abu Bakar Ali, muat 50 mobil dan 20 bus. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026). Sewa lahannya tercatat sampai Desember 2026 (detik, Juni 2025), jadi {sampai 2026-12-31: cek lagi kalau berkunjung pada 2027. | pastikan dulu tempatnya masih dipakai.} Parkir liar yang menutup jalan pernah ditertibkan pada Februari 2025 (detik).",
+  "jam": "Jalan umum, bisa didatangi kapan saja. Pagi hari paling enak untuk jalan kaki (Visiting Jogja, Desember 2025). Museum, gereja, masjid, dan kafe punya jam sendiri.",
+  "akses": null,
+  "kabar": "{sampai 2027-01-05: Kotabaru ikut macet saat Malioboro padat.} {sampai 2027-01-05: Pada 20 Desember 2026 sore, antrean kendaraan ke Malioboro sampai ke Kotabaru (detik).} {sampai 2027-01-05: Pada 25 Desember 2026, kendaraan dari Kotabaru dialihkan lewat Jalan Pasar Kembang (iNews).} Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Hati-hati saat menyeberang karena jalannya ramai. Jaga ketenangan di dekat tempat ibadah dan sekolah.",
+  "tips": [
+   "Datang pagi supaya teduh dan belum macet",
+   "Mulai dari Taman Kotabaru lalu jalan ke Jalan I Dewa Nyoman Oka",
+   "Gabungkan dengan Museum Sandi, dan cek jam bukanya dulu"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa, macet saat libur",
+   "jalan": "Jalan kota beraspal dan cukup lebar. Sore hari saat libur bisa macet karena antrean ke Malioboro (detik, 20 Desember 2026).",
+   "parkiran": "Parkir resmi eks Menara Kopi di Jalan Abu Bakar Ali, 50 mobil.",
+   "jalanKaki": null,
+   "singkat": "Bisa, sore macet saat libur",
+   "saran": "Datang pagi, parkir di tempat resmi, lalu jalan kaki."
+  },
+  "foto": [
+   {
+    "file": "kota-kotabaru-1",
+    "judul": "Masjid Syuhada 2026 oleh Rahmatdenas",
+    "pembuat": "Rahmatdenas",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Masjid_Syuhada_2026_oleh_Rahmatdenas.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-kotabaru-2",
+    "judul": "St Antonius Church, Yogya (1)",
+    "pembuat": "Okkisafire",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:St_Antonius_Church,_Yogya_(1).jpg",
+    "lebar": 720,
+    "tinggi": 1280
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Explore Public Spaces Around Kotabaru Heritage: Relaxed and Pedestrian-Friendly (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/18566/explore-public-spaces-around-kotabaru-heritage-relaxed-and-pedestrian-friendly/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Kotabaru, Gondokusuman, Yogyakarta (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Kotabaru,_Gondokusuman,_Yogyakarta",
+    "tahun": null
+   },
+   {
+    "judul": "Berkunjung ke Kotabaru Yogyakarta, Pemukiman Elite Eropa pada Zaman Kompeni (GNFI)",
+    "url": "https://www.goodnewsfromindonesia.id/indonesiana/sejarah/berkunjung-ke-kotabaru-yogyakarta-pemukiman-elite-eropa-pada-zaman-kompeni",
+    "tahun": 2024
+   },
+   {
+    "judul": "Peningkatan Kesadaran terhadap Cagar Budaya di Kotabaru Melalui Kegiatan Jelajah Wisata Heritage (Universitas Gadjah Mada)",
+    "url": "https://journal.ugm.ac.id/bakti/article/view/45041/0",
+    "tahun": 2019
+   },
+   {
+    "judul": "Proyek Kelar, Jembatan Kewek Jogja Dibuka Permanen (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/jogja/2612240039/proyek-kelar-jembatan-kewek-jogja-dibuka-permanen-diharapkan-urai-kemacetan-saat-libur-nataru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kabar Baik untuk Warga Yogyakarta! Jembatan Kewek Ditargetkan Beroperasi Saat Tahun Baru (Koran Jakarta)",
+    "url": "https://koran-jakarta.com/2026-12-22/kabar-baik-untuk-warga-yogyakarta-jembatan-kewek-ditargetkan-beroperasi-saat-tahun-baru",
+    "tahun": 2026
+   },
+   {
+    "judul": "Lalu Lintas Arah Malioboro Macet Sore Ini (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-8806363/lalu-lintas-arah-malioboro-macet-sore-ini",
+    "tahun": 2026
+   },
+   {
+    "judul": "Wisatawan Padati Malioboro Yogyakarta, Kendaraan Mengular di Jalan Mataram (iNews)",
+    "url": "https://www.inews.id/regional/yogya/wisatawan-padati-malioboro-yogyakarta-kendaraan-mengular-di-jalan-mataram",
+    "tahun": 2026
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   },
+   {
+    "judul": "'Area Parkir Malioboro' Pengganti TKP Abu Bakar Ali di Kotabaru Siap Dipakai (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-7942629/area-parkir-malioboro-pengganti-tkp-abu-bakar-ali-di-kotabaru-siap-dipakai",
+    "tahun": 2025
+   },
+   {
+    "judul": "Alasan Satpol PP Jogja Tertibkan Street Coffee Kotabaru (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-7785915/alasan-satpol-pp-jogja-tertibkan-street-coffee-kotabaru",
     "tahun": 2025
    }
   ]
@@ -1266,6 +1792,228 @@
   ]
  },
  {
+  "slug": "masjid-jogokariyan",
+  "pendek": "Masjid Jogokariyan",
+  "nama": "Masjid Jogokariyan",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jalan Jogokariyan No. 36, Mantrijeron, Kota Yogyakarta",
+  "retribusi": "Belum pasti",
+  "lat": -7.82424,
+  "lon": 110.36437,
+  "x": 114.4,
+  "y": 69.2,
+  "catatanRute": "Saat Ramadan, Jalan Jogokariyan penuh stan pedagang menjelang buka puasa. Pada 2026 pasarnya mulai sekitar pukul 15.00 (Visit Jogja, situs wisata).",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Masjid+Jogokariyan%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Masjid%20Jogokariyan%20Kota%20Yogyakarta",
+  "jenis": "Makam dan masjid",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Masjid menyediakan kursi roda dan jalur masuk yang sesuai untuk difabel (Aceh Image, 2023). Ruang istirahat musafir ada di lantai 2 dan 3, dan belum ada info soal lift.",
+  "deskripsi": "Masjid kampung yang dikenal karena cara mengurus dananya. Uang infak segera disalurkan lagi ke warga, sehingga saldo kasnya dibuat nol. Pembangunannya dimulai pada 20 September 1966 dan diresmikan pada Agustus 1967. Kini bangunannya tiga lantai.",
+  "kelebihan": [
+   "Buka 24 jam",
+   "Musafir boleh beristirahat di luar area salat utama",
+   "Ada penginapan yang dikelola badan usaha masjid",
+   "Ada pasar rakyat setiap Sabtu dan Minggu"
+  ],
+  "kekurangan": [
+   "Jalan di depannya sangat ramai saat Ramadan",
+   "Penginapannya sering penuh"
+  ],
+  "aktivitas": [
+   "Salat dan mengikuti pengajian",
+   "Belajar cara masjid mengelola dana dan kegiatan warga",
+   "Belanja di pasar rakyat pada Sabtu dan Minggu",
+   "Berburu takjil di Kampoeng Ramadhan"
+  ],
+  "fasilitas": [
+   "Ruang istirahat musafir",
+   "Penginapan 11 kamar",
+   "Toilet dan tempat wudu",
+   "Kursi roda",
+   "Klinik kesehatan",
+   "Toko suvenir warga",
+   "Toko roti"
+  ],
+  "tiket": "Belum ada info soal biaya masuk, tetapi masjidnya terbuka 24 jam untuk jemaah dan musafir. Tarif penginapannya belum pasti.",
+  "parkir": "Kendaraan jemaah diparkir di depan masjid dan ada satpam (detik, 2025). Luas dan tarif parkirnya belum pasti. Saat Ramadan 2026 warga membuka parkir mobil di gang sekitar, kira-kira 200–500 meter dari lokasi (Visit Jogja, situs wisata).",
+  "jam": "Buka 24 jam setiap hari (detik dan kumparan, 2025).",
+  "akses": "Di Kampung Jogokariyan, Mantrijeron, bagian selatan Kota Yogyakarta.",
+  "kabar": "Dari Januari sampai September 2026 masjid ini menerima 228 rombongan (Good News From Indonesia, Oktober 2026). Kampoeng Ramadhan 2026 diikuti sekitar 400 pedagang, dan masjid membagikan 3.800 porsi buka puasa setiap hari (Metro TV, Februari 2026). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Ada satpam yang berjaga (detik, 2025). Saat Kampoeng Ramadhan jalannya padat, jadi jaga barang dan anak-anak.",
+  "tips": [
+   "Belum ada info aturan khusus untuk pengunjung non-Muslim, jadi tanyakan dulu ke pengurus",
+   "Pakai baju sopan dan jangan mengganggu jemaah",
+   "Jangan beristirahat di area salat utama",
+   "Rombongan yang ingin menginap sebaiknya menghubungi pengurus dulu",
+   "Saat Ramadan, datang sekitar pukul 15.30 sebelum terlalu padat"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa, tetapi parkirnya belum pasti",
+   "jalan": "Berada di tepi Jalan Jogokariyan, jalan kampung di dalam kota. Saat Ramadan jalannya penuh pedagang.",
+   "parkiran": "Kendaraan jemaah diparkir di depan masjid. Kapasitas untuk mobil belum pasti.",
+   "jalanKaki": "Dekat kalau dapat parkir di depan masjid. Saat Ramadan bisa sekitar 200–500 meter dari tempat parkir.",
+   "singkat": "Bisa, parkir belum pasti",
+   "saran": "Hindari waktu salat Jumat dan sore hari saat Ramadan supaya lebih mudah mendapat parkir."
+  },
+  "foto": [
+   {
+    "file": "kota-masjid-jogokariyan-1",
+    "judul": "Jogokariyan 1",
+    "pembuat": "JahlilMA",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jogokariyan_1.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-masjid-jogokariyan-2",
+    "judul": "Jogokariyan 3",
+    "pembuat": "JahlilMA",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jogokariyan_3.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Sejarah Masjid Jogokariyan Beserta Kegiatan dan Keunikannya (detikJogja)",
+    "url": "https://www.detik.com/jogja/berita/d-7976869/sejarah-masjid-jogokariyan-beserta-kegiatan-dan-keunikannya",
+    "tahun": 2025
+   },
+   {
+    "judul": "Menyelami Keramahan Masjid Jogokariyan untuk Musafir (kumparan)",
+    "url": "https://kumparan.com/kumparannews/lebih-dari-tempat-ibadah-menyelami-keramahan-masjid-jogokariyan-untuk-musafir-26BTv1c5erg",
+    "tahun": 2025
+   },
+   {
+    "judul": "Masjid Jogokariyan Jadi Masjid Ramah Musafir (Good News From Indonesia)",
+    "url": "https://www.goodnewsfromindonesia.id/indonesiana/ekonomi/masjid-jogokariyan-buktikan-transparansi-dana-bisa-dobrak-ekonomi-warga-sekaligus-jadi-masjid-ramah-musafir",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kampung Ramadan Jogokariyan Sediakan 3.800 Porsi Menu Berbuka (Metro TV)",
+    "url": "https://www.metrotvnews.com/read/bmRCYygx-kampung-ramadan-jogokariyan-yogyakarta-sediakan-3800-porsi-menu-berbuka-setiap-hari",
+    "tahun": 2026
+   },
+   {
+    "judul": "Kampoeng Ramadhan Jogokariyan 2026 (Visit Jogja, situs wisata)",
+    "url": "https://visit-jogja.com/kampoeng-ramadhan-jogokariyan-2026/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Lima Kunci Kemakmuran Masjid Jogokariyan (Aceh Image)",
+    "url": "https://www.acehimage.com/lima-kunci-kemakmuran-masjid-jogokariyan/index.html",
+    "tahun": 2023
+   }
+  ]
+ },
+ {
+  "slug": "masjid-plosokuning",
+  "pendek": "Masjid Plosokuning",
+  "nama": "Masjid Jami' Pathok Negoro Plosokuning",
+  "wilayah": "Sleman",
+  "alamat": "Jalan Plosokuning Raya No. 99, Minomartani, Ngaglik, Sleman",
+  "retribusi": "Belum pasti",
+  "lat": -7.73579,
+  "lon": 110.40737,
+  "x": 157.4,
+  "y": -19.2,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Masjid+Jami%27+Pathok+Negoro+Plosokuning%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Masjid%20Jami%27%20Pathok%20Negoro%20Plosokuning%20Sleman",
+  "jenis": "Makam dan masjid",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Belum ada info soal akses kursi roda. Dari serambi ke ruang dalam ada tiga anak tangga, dan dua gerbang sampingnya melewati kolam (Mojok, 2022). Jalan di bagian depan sudah disemen.",
+  "deskripsi": "Salah satu masjid pathok negoro, yaitu masjid milik Keraton Yogyakarta yang dulu menandai batas wilayahnya. Bangunannya disebut paling terjaga keasliannya di antara masjid pathok negoro. Masjid ini dikelilingi kolam yang dulu dipakai jemaah untuk membasuh kaki. Tahun berdirinya ditulis sekitar 1757–1758 (detik, 2019) atau 1750-an (Indozone, 2023). Di belakang masjid ada makam Kiai Mustofa dan keturunannya. Masjid ini menjadi cagar budaya sejak 2010.",
+  "kelebihan": [
+   "Sebagian besar bangunan lamanya masih terjaga",
+   "Kolam di sekeliling masjid masih ada",
+   "Bedug dan kentongan masih dibunyikan saat masuk waktu salat"
+  ],
+  "kekurangan": [
+   "Masjid aktif, jadi kunjungan harus menyesuaikan waktu salat",
+   "Ruang dalam hanya untuk jemaah laki-laki"
+  ],
+  "aktivitas": [
+   "Melihat bangunan kayu, mimbar lama, dan kolam",
+   "Salat berjemaah",
+   "Berziarah ke makam di belakang masjid"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Serambi",
+   "Kolam"
+  ],
+  "tiket": "Belum ada info soal biaya masuk, jadi tanyakan ke takmir (pengurus masjid) saat datang.",
+  "parkir": "Ada tempat parkir di dekat halaman masjid (Mojok, 2022). Luas dan tarifnya belum pasti.",
+  "jam": "Buka 24 jam menurut takmir (Radar Jogja, Oktober 2026). Jam khusus untuk wisatawan belum ada info, jadi datang di luar waktu salat berjemaah dan salat Jumat.",
+  "akses": "Sekitar 10 km dari Keraton Yogyakarta (Indozone, 2023). Letaknya di tengah permukiman, dan patokannya tugu lele di sebelah barat masjid (Mojok, 2022).",
+  "kabar": "Dinas Pariwisata Sleman sedang mengembangkan masjid ini sebagai tujuan wisata religi (Radar Jogja, November 2026). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Hati-hati di tepi kolam kalau membawa anak kecil. Jaga ketenangan saat ada yang salat atau berziarah.",
+  "tips": [
+   "Belum ada info aturan khusus untuk pengunjung non-Muslim, jadi minta izin ke takmir sebelum masuk",
+   "Perempuan salat di serambi, karena ruang dalam hanya untuk jemaah laki-laki (Mojok, 2022)",
+   "Pakai baju sopan dan lepas alas kaki sebelum masuk",
+   "Ada kebiasaan membasuh kaki di kolam sebelum masuk"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Berada di tepi Jalan Plosokuning Raya, di tengah permukiman. Kondisi jalan terbarunya belum pasti.",
+   "parkiran": "Ada tempat parkir di dekat halaman masjid, tetapi kapasitas untuk mobil belum pasti.",
+   "jalanKaki": "Dekat, karena tempat parkirnya di sekitar halaman masjid.",
+   "singkat": "Bisa",
+   "saran": "Hindari waktu salat Jumat dan salat Id, karena jemaah bisa memenuhi jalan di sekitar masjid."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Masjid Pathok Negoro Plosokuning Jadi Destinasi Wisata Religi (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/sleman/2610290069/jaga-tradisi-leluhur-masjid-pathok-negoro-plosokuning-jadi-destinasi-wisata-religi-penuh-sejarah",
+    "tahun": 2026
+   },
+   {
+    "judul": "Dinas Pariwisata Sleman Rintis Wisata Religi Lintas Wilayah (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/sleman/2611230004/dinas-pariwisata-sleman-rintis-wisata-religi-dengan-konsep-lintas-wilayah",
+    "tahun": 2026
+   },
+   {
+    "judul": "Malam Takbir di Plosokuning Dipusatkan di Masjid Pathok Negoro (Harian Jogja)",
+    "url": "https://jogjapolitan.harianjogja.com/read/2026/03/20/512/1249983/malam-takbir-di-plosokuning-dipusatkan-di-masjid-pathok-negoro",
+    "tahun": 2026
+   },
+   {
+    "judul": "Masjid Pathok Negoro Sulthoni Plosokuning (MTsN 10 Sleman)",
+    "url": "https://mtsn10sleman.sch.id/masjid-pathok-negoro-sulthoni-plosokuning-sejarah-arsitektur-dan-kebermanfaatannya/",
+    "tahun": 2025
+   },
+   {
+    "judul": "5 Masjid Pathok Negara di Sekitar Kota Yogyakarta (Ullen Sentalu)",
+    "url": "https://www.ullensentalu.com/kajian/march-30th-2024",
+    "tahun": 2024
+   },
+   {
+    "judul": "Sejarah Masjid Pathok Negoro Plosokuning (Indozone)",
+    "url": "https://hiling.indozone.id/news/951271971/sejarah-masjid-pathok-negoro-plosokuning-yang-punya-ikatan-dengan-keraton-yogyakarta",
+    "tahun": 2023
+   },
+   {
+    "judul": "Masjid Pathok Negara Plosokuning (Mojok)",
+    "url": "https://mojok.co/liputan/masjid-pathok-negara-plosokuning-megaproyek-keraton-jogja-di-masa-hamengkubuwono-i",
+    "tahun": 2022
+   },
+   {
+    "judul": "Sejarah Panjang Masjid Pathok Negoro (detikNews)",
+    "url": "https://news.detik.com/berita-jawa-tengah/d-4551293/sejarah-panjang-masjid-pathok-negoro-benteng-pertahanan-sultan-hb-i",
+    "tahun": 2019
+   }
+  ]
+ },
+ {
   "slug": "puro-pakualaman",
   "pendek": "Pakualaman",
   "nama": "Puro Pakualaman",
@@ -1478,6 +2226,780 @@
   ]
  },
  {
+  "slug": "pasar-ngasem",
+  "pendek": "Pasar Ngasem",
+  "nama": "Pasar Ngasem",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Polowijan No. 11, Patehan, Kraton, Kota Yogyakarta",
+  "retribusi": "Gratis",
+  "lat": -7.80845,
+  "lon": 110.36012,
+  "x": 110.1,
+  "y": 53.4,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Pasar+Ngasem%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Pasar%20Ngasem%20Kota%20Yogyakarta",
+  "jenis": "Pasar",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Pasarnya sangat padat saat libur dan akhir pekan, jadi pegang tangan anak. Belum ada info soal kursi roda dan stroller.",
+  "deskripsi": "Pasar Ngasem adalah pasar tradisional di dekat Taman Sari yang ramai didatangi untuk sarapan. Banyak warung menjual sate koyor, brongkos, gudeg, jenang, apem, dan minuman rempah. Dulu tempat ini dikenal sebagai pasar burung. Pada 2010 pedagang burung dipindahkan ke PASTY, pasar satwa dan tanaman hias. Setelah itu pasarnya ditata lagi dan diberi panggung terbuka.",
+  "kelebihan": [
+   "Banyak pilihan sarapan dan jajanan pasar",
+   "Dekat dengan Taman Sari dan Keraton",
+   "Ada panggung terbuka untuk acara seni"
+  ],
+  "kekurangan": [
+   "Sangat padat saat libur dan akhir pekan",
+   "Tempat parkir mobil tidak cukup saat ramai",
+   "Banyak makanan habis sebelum siang"
+  ],
+  "aktivitas": [
+   "Sarapan di warung dalam pasar",
+   "Mencicipi apem, carabikang, dan jenang",
+   "Minum dawet atau wedang rempah",
+   "Jalan kaki ke Taman Sari"
+  ],
+  "fasilitas": [
+   "Warung makan",
+   "Panggung terbuka",
+   "Tempat parkir di barat pasar"
+  ],
+  "tiket": "Gratis, karena ini pasar umum. Contoh harga: sate Rp10.000 per porsi dan apem sekitar Rp3.000 (JawaPos, Januari 2026), serta nasi dengan lauk dan sayur sekitar Rp16.000–20.000 (detik, Oktober 2025).",
+  "parkir": "Tempat parkir di Ngasem tidak cukup untuk banyak mobil (Dinas Perhubungan Kota Yogyakarta lewat Radar Jogja, 23 Desember 2026). Ada area parkir di barat pasar (Mojok, Juni 2026). Tarifnya pernah ditulis sekitar Rp5.000 untuk mobil dan Rp2.000 untuk motor (Liputan6, September 2025). Jangan parkir di trotoar atau badan jalan, karena petugas menertibkannya pada April, Oktober, dan November 2026. Cadangannya parkir resmi Ngabean di Jalan Wahid Hasyim, muat 80 mobil (detik, 23 Desember 2026).",
+  "jam": "Setiap hari, paling aman 06.00–14.00. JawaPos menulis 05.00–14.00 (Januari 2026) dan 05.00–16.00 (September 2025), sedangkan Liputan6 menulis 06.00–17.00 (September 2025). Jam tiap warung berbeda, dan beberapa tutup pukul 12.00–13.00 (detik, Oktober 2025). {sampai 2027-01-05: Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.}",
+  "akses": null,
+  "kabar": "{sampai 2027-01-05: Pada 25 Desember 2026 pasar penuh sesak dan jalan ke sana padat kendaraan (tvOne).} {sampai 2027-01-05: Dinas Perhubungan menyarankan parkir di tempat resmi lalu naik becak, andong, ojek online, atau Trans Jogja (Radar Jogja, 23 Desember 2026).} Pada Juni 2026 wali kota meminta pedagang tutup tiga jam setiap minggu untuk bersih-bersih (Times Indonesia). Hari dan jamnya belum pasti. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jaga dompet, ponsel, dan anak saat pasar padat.",
+  "tips": [
+   "Datang pukul 05.30–09.00 supaya menu masih lengkap",
+   "Bawa uang tunai kecil",
+   "Tanya harga dulu sebelum memesan",
+   "Lanjutkan jalan kaki ke Taman Sari setelah sarapan"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, parkir tidak cukup saat ramai",
+   "jalan": "Jalan kota beraspal di dalam kawasan Keraton. Padat saat libur dan akhir pekan.",
+   "parkiran": "Ada area parkir di barat pasar, tetapi tidak cukup saat ramai. Cadangannya Ngabean, 80 mobil.",
+   "jalanKaki": null,
+   "singkat": "Bisa, parkir cepat penuh",
+   "saran": "Datang sebelum pukul 07.00. Saat libur, parkir di Ngabean lalu naik becak atau ojek."
+  },
+  "foto": [
+   {
+    "file": "kota-pasar-ngasem-1",
+    "judul": "Patung Craki",
+    "pembuat": "Aqilla Rahmi",
+    "lisensi": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Patung_Craki.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   },
+   {
+    "file": "kota-pasar-ngasem-2",
+    "judul": "Los pasar Ngasem - Citrausada 01",
+    "pembuat": "Candramawa99",
+    "lisensi": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Los_pasar_Ngasem_-_Citrausada_01.jpg",
+    "lebar": 1280,
+    "tinggi": 853
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Viral Pasar Ngasem Yogyakarta Membludak bak Lautan Manusia di Libur Nataru 2026 (tvOne)",
+    "url": "https://www.tvonenews.com/berita/485565-viral-pasar-ngasem-yogyakarta-membludak-bak-lautan-manusia-di-libur-nataru-2026",
+    "tahun": 2026
+   },
+   {
+    "judul": "Volume Kendaraan di Kota Jogja Mulai Meningkat, Wisatawan Diimbau Tak Bawa Mobil ke Destinasi Wisata (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/jogja/2612230018/volume-kendaraan-di-kota-jogja-mulai-meningkat-wisatawan-diimbau-tak-bawa-mobil-ke-destinasi-wisata",
+    "tahun": 2026
+   },
+   {
+    "judul": "Dishub DIY Menertibkan dan Menegur Pelanggaran Parkir di Kawasan Pasar Ngasem (Dishub DIY)",
+    "url": "https://dishub.jogjaprov.go.id/bidang-pengendalian-operasional/dishub-diy-menertibkan-dan-menegur-pelanggaran-parkir-di-kawasan-pasar-ngasem-yogyakarta",
+    "tahun": 2026
+   },
+   {
+    "judul": "Polsek Kraton dan Dishub Kota Yogyakarta Tertibkan Parkir Liar di Kawasan Pasar Ngasem (Polda DIY)",
+    "url": "https://jogja.polri.go.id/yogyakarta/tribrata-news/online/detail/pastikan-kelancaran-arus-wisata--polsek-kraton-dan-dishub-kota-yogyakarta-tertibkan-parkir-liar-di-kawasan-pasar-ngasem.html",
+    "tahun": 2026
+   },
+   {
+    "judul": "Wujudkan Kawasan Tertib Lalu Lintas dan Pedestrian di Jalan Polowijan (Polresta Yogyakarta)",
+    "url": "https://www.polresjogja.com/2026/11/wujudkan-kawasan-tertib-lalu-lintas-dan.html",
+    "tahun": 2026
+   },
+   {
+    "judul": "Wali Kota Yogyakarta Minta Pedagang Luangkan Waktu Tiga Jam Tiap Pekan untuk Kerja Bakti (Times Indonesia)",
+    "url": "https://timesindonesia.co.id/peristiwa/595923/wali-kota-yogyakarta-minta-pedagang-luangkan-waktu-tiga-jam-tiap-pekan-untuk-kerja-bakti",
+    "tahun": 2026
+   },
+   {
+    "judul": "Hal-hal Jarang Dibicarakan soal Pasar Ngasem Jogja yang Kalcer (Mojok)",
+    "url": "https://mojok.co/terminal/hal-hal-jarang-dibicarakan-soal-pasar-ngasem-jogja-yang-kalcer/amp/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Rekomendasi Sarapan di Pasar Ngasem Yogyakarta 2026 (Liputan6)",
+    "url": "https://www.liputan6.com/lifestyle/read/6269952/rekomendasi-sarapan-di-pasar-ngasem-yogyakarta-2026-spot-kuliner-pagi-favorit-dekat-keraton",
+    "tahun": 2026
+   },
+   {
+    "judul": "Berburu Sarapan Murah Meriah ala Tradisional di Pasar Ngasem Jogja (JawaPos)",
+    "url": "https://www.jawapos.com/kuliner/2601030090/berburu-sarapan-murah-meriah-ala-tradisional-di-pasar-ngasem-jogja-6-spot-ini-selalu-jadi-juaranya?page=all",
+    "tahun": 2026
+   },
+   {
+    "judul": "8 Kuliner Pasar Ngasem Jogja yang Wajib Dicoba (detikJogja)",
+    "url": "https://www.detik.com/jogja/kuliner/d-8144565/8-kuliner-pasar-ngasem-jogja-yang-wajib-dicoba-ada-jajanan-hingga-sarapan",
+    "tahun": 2025
+   },
+   {
+    "judul": "Jelajahi 10 Rekomendasi Tempat Makan Enak di Pasar Ngasem Jogja (Liputan6)",
+    "url": "https://www.liputan6.com/lifestyle/read/6166190/jelajahi-10-rekomendasi-tempat-makan-enak-di-pasar-ngasem-jogja-kuliner-autentik-yang-wajib-coba",
+    "tahun": 2025
+   },
+   {
+    "judul": "5 Pasar Tradisional yang Menjadi Surga Wisata Kuliner di Jogjakarta (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2509220248/5-pasar-tradisional-yang-menjadi-surga-wisata-kuliner-di-jogjakarta",
+    "tahun": 2025
+   },
+   {
+    "judul": "Pasar Ngasem (Rumah123)",
+    "url": "https://www.rumah123.com/explore/kota-yogyakarta/pasar-ngasem/",
+    "tahun": null
+   },
+   {
+    "judul": "Kisah Pasar Ngasem Jogja, Bermula dari Pasar Burung (Mojok)",
+    "url": "https://mojok.co/terminal/kisah-pasar-ngasem-jogja-bermula-dari-pasar-burung-sampai-tujuan-sarapan-anak-skena/",
+    "tahun": 2024
+   },
+   {
+    "judul": "Catat Dab! Ini Daftar Tempat dan Tarif Parkir Sekitar Malioboro Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8811218/catat-dab-ini-daftar-tempat-dan-tarif-parkir-sekitar-malioboro-jogja",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "pentingsari",
+  "pendek": "Pentingsari",
+  "nama": "Desa Wisata Pentingsari",
+  "wilayah": "Sleman",
+  "alamat": "Pentingsari, Umbulharjo, Cangkringan, Sleman 55583",
+  "retribusi": "Gratis",
+  "lat": -7.64286,
+  "lon": 110.42958,
+  "x": 179.6,
+  "y": -112.1,
+  "catatanRute": "Jalan masuk ke desa cukup terjal (Rumah123, tanpa tahun).",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Desa+Wisata+Pentingsari%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Pentingsari%20Sleman",
+  "jenis": "Desa wisata",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Banyak kegiatan untuk anak, seperti gamelan, menanam padi, dan membuat wayang dari rumput. Belum ada info soal kursi roda, dan jalan masuknya cukup terjal.",
+  "deskripsi": "Pentingsari adalah desa di lereng Merapi tempat pengunjung ikut kegiatan warga dan menginap di rumah mereka. Kegiatannya antara lain bertani, membatik, bermain gamelan, dan menyusuri sungai. Desa ini dibuka sebagai desa wisata pada 15 April 2008. Letaknya sekitar 12 km dari puncak Merapi. Pada 2024 ada sekitar 29 ribu wisatawan yang datang (Katadata, 2025).",
+  "kelebihan": [
+   "Masuk desanya gratis",
+   "Pilihan kegiatannya banyak, dari bertani sampai gamelan",
+   "Ada sekitar 80 homestay warga",
+   "Pernah meraih penghargaan desa wisata tingkat ASEAN"
+  ],
+  "kekurangan": [
+   "Kegiatannya dijual sebagai paket, jadi kurang cocok untuk mampir tanpa pesan",
+   "Banyak paket mensyaratkan 30–40 orang",
+   "Jalan masuknya cukup terjal"
+  ],
+  "aktivitas": [
+   "Bertani dan membajak sawah",
+   "Belajar gamelan dan tari Jawa",
+   "Membatik",
+   "Membuat wayang dari rumput",
+   "Mengolah kopi dari kebun sampai cangkir",
+   "Menyusuri Sungai Kuning",
+   "Menginap di rumah warga"
+  ],
+  "fasilitas": [
+   "Homestay",
+   "Tempat parkir",
+   "Musala",
+   "Kamar mandi umum",
+   "Pusat kuliner",
+   "Area berkemah"
+  ],
+  "tiket": "Boleh masuk desa sendiri dan gratis (Jelajah Negeri, tanpa tahun), tetapi kegiatannya perlu dipesan dulu. Pengelola menyatakan desa ini menjual paket kegiatan, bukan tiket (Katadata, Agustus 2025). Situs desa menulis jumlah peserta fleksibel menurut paketnya, tanpa menyebut batas minimal (2026). Media menulis batas untuk rombongan: kegiatan mulai Rp20.000 per orang untuk minimal 40 orang, dan paket sehari mulai Rp100.000 per orang untuk minimal 30 orang (Kontan, Desember 2024). Paket menginap mulai Rp375.000 per malam (Kontan, 2024). Kelas membatik Rp45.000 per orang (Katadata, 2025). Kalau datang berdua atau sekeluarga, tanyakan dulu kegiatan yang bisa diikuti.",
+  "parkir": "Ada lahan parkir (Orami, 2024). Tarifnya Rp2.000 untuk motor dan Rp5.000 untuk mobil (Jelajah Negeri, tanpa tahun).",
+  "jam": "Jam kunjungan resminya belum pasti, karena situs desa tidak mencantumkannya. Jelajah Negeri menulis setiap hari 06.00–21.00, sedangkan Nagan Tour menulis buka 24 jam (keduanya tanpa tahun). Kegiatan mengikuti jadwal yang dipesan.",
+  "akses": "Sekitar 22,5 km dari pusat Kota Yogyakarta (Visiting Jogja, Desember 2025). Waktu tempuhnya sekitar 50–70 menit dengan mobil (Nagan Tour, tanpa tahun).",
+  "kabar": "Situs desa masih memuat tulisan baru pada 21 Desember 2026. Merapi masih Siaga (Level III) per 26 Desember 2026 (Suara.com). Desa ini sekitar 12 km dari puncak (Katadata, 2025). Sungai Kuning tidak termasuk sungai yang disebut dalam daerah bahaya saat ini. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jangan turun ke sungai saat hujan atau langit di hulu gelap, karena sungainya berhulu di Merapi. Ikuti arahan pengelola kalau status Merapi berubah.",
+  "tips": [
+   "Hubungi pengelola lewat situs desawisatapentingsari.com sebelum datang",
+   "Sebut jumlah orangnya dan tanyakan apakah ada jumlah peserta minimal",
+   "Menginap di homestay lebih cocok kalau ingin ikut kegiatan warga",
+   "Bawa baju ganti kalau ikut kegiatan sawah atau sungai"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, hati-hati",
+   "jalan": "Jalan masuk ke desa cukup terjal (Rumah123, tanpa tahun). Kondisi terbarunya belum pasti.",
+   "parkiran": "Ada lahan parkir (Orami, 2024).",
+   "jalanKaki": null,
+   "singkat": "Bisa, jalan masuk terjal",
+   "saran": "Cek rem dan pakai gigi rendah di turunan."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Situs resmi Desa Wisata Pentingsari",
+    "url": "https://desawisatapentingsari.com/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Menjejak Tradisi, Menemukan Kearifan di Desa Wisata Pentingsari (Katadata)",
+    "url": "https://katadata.co.id/amp/berita/nasional/688eaf1d88c30/menjejak-tradisi-menemukan-kearifan-di-desa-wisata-pentingsari",
+    "tahun": 2025
+   },
+   {
+    "judul": "Pentingsari Tourist Village (Visiting Jogja, Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/18580/pentingsari-tourist-village/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Belajar Gamelan, Ini Kegiatan di Desa Wisata Pentingsari Jogja (Kontan)",
+    "url": "https://momsmoney.kontan.co.id/news/belajar-gamelan-ini-kegiatan-di-destinasi-wisata-desa-wisata-pentingsari-jogja",
+    "tahun": 2024
+   },
+   {
+    "judul": "Desa Wisata Pentingsari (Orami)",
+    "url": "https://www.orami.co.id/magazine/desa-wisata-pentingsari",
+    "tahun": 2024
+   },
+   {
+    "judul": "7 Desa Wisata di Sleman yang Cocok untuk Liburan Keluarga di Pedesaan (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-8242753/7-desa-wisata-di-sleman-yang-cocok-untuk-liburan-keluarga-di-pedesaan/amp",
+    "tahun": 2025
+   },
+   {
+    "judul": "Desa Wisata Pentingsari (Jelajah Negeri)",
+    "url": "https://jelajahnegeri.com/destinasi/desa-wisata-pentingsari/",
+    "tahun": null
+   },
+   {
+    "judul": "Desa Wisata Pentingsari (Nagan Tour)",
+    "url": "https://nagantour.com/desa-wisata-pentingsari/",
+    "tahun": null
+   },
+   {
+    "judul": "Berkunjung ke Desa Wisata Pentingsari di Sleman (Rumah123)",
+    "url": "https://www.rumah123.com/explore/kab-sleman/desa-wisata-pentingsari/",
+    "tahun": null
+   },
+   {
+    "judul": "Aktivitas Gunung Merapi Masih Tinggi, Wisatawan Libur Nataru Diminta Waspada (Suara.com)",
+    "url": "https://www.suara.com/news/2026/12/26/082630/aktivitas-gunung-merapi-masih-tinggi-wisatawan-libur-nataru-diminta-waspada",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "prawirotaman",
+  "pendek": "Prawirotaman",
+  "nama": "Kampung Wisata Prawirotaman",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Prawirotaman, Brontokusuman, Mergangsan, Kota Yogyakarta",
+  "retribusi": "Gratis",
+  "lat": -7.81915,
+  "lon": 110.37063,
+  "x": 120.6,
+  "y": 64.1,
+  "catatanRute": "Jalan Prawirotaman dibuat satu arah ke timur, dari Jalan Parangtritis ke Jalan Sisingamangaraja, sejak 1 Maret 2016 (Antara, 2016). Ikuti rambu di lokasi karena aturannya bisa berubah.",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Kampung+Wisata+Prawirotaman%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Kampung%20Wisata%20Prawirotaman%20Kota%20Yogyakarta",
+  "jenis": "Kawasan dan landmark",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Pasar Prawirotaman punya lift dan eskalator sampai lantai 4 (detik, 2023). Ada bar yang hanya untuk usia 21 tahun ke atas. Belum ada info soal kursi roda dan stroller di sepanjang jalannya.",
+  "deskripsi": "Prawirotaman adalah kawasan penginapan, kafe, dan galeri di selatan pusat kota. Dulu ini tempat tinggal prajurit Keraton Yogyakarta, dan namanya diambil dari pasukan Prawiratama. Pada 1960-an sampai 1970-an kampung ini dikenal sebagai kampung batik. Setelah usaha batik meredup, kawasan ini berubah menjadi pusat penginapan. Karena banyak wisatawan asing menginap di sini, orang menyebutnya kampung bule.",
+  "kelebihan": [
+   "Banyak pilihan kafe, restoran, dan penginapan dalam satu kawasan",
+   "Ada mural di gang-gang kecil",
+   "Bisa melihat matahari terbenam dari lantai atas Pasar Prawirotaman"
+  ],
+  "kekurangan": [
+   "Jalannya hanya selebar sekitar enam meter",
+   "Tempat makan yang terkenal sering antre pada akhir pekan dan musim liburan"
+  ],
+  "aktivitas": [
+   "Mencoba kafe, gelato, dan restoran",
+   "Melihat mural di gang antara Jalan Prawirotaman 1 dan 2",
+   "Naik ke lantai atas Pasar Prawirotaman pada sore hari",
+   "Mencari suvenir dan kerajinan",
+   "Melihat pameran seni di sekitar Jalan Tirtodipuran"
+  ],
+  "fasilitas": [
+   "Penginapan",
+   "Kafe dan restoran",
+   "Toko suvenir",
+   "Lift, eskalator, toilet, dan parkir bawah tanah di Pasar Prawirotaman"
+  ],
+  "tiket": "Gratis, karena ini kawasan jalan umum. Masuk Pasar Prawirotaman juga tidak pakai tiket (Liputan6, November 2025). Contoh harga: gelato Rp20.000–40.000 dan wedang tahu Rp15.000 (CNN Indonesia, November 2026).",
+  "parkir": "Pasar Prawirotaman di Jalan Parangtritis No. 103 punya parkir bawah tanah (detik, 2023). Tarif dan daya tampungnya belum pasti. Tarif resmi mobil di tepi jalan Rp5.000 untuk 2 jam pertama lalu Rp2.500 per jam di kawasan 1, dan Rp2.000 di kawasan 2 dan 3 (detik, 22 Desember 2026). Belum pasti Jalan Prawirotaman masuk kawasan yang mana, jadi minta karcisnya.",
+  "jam": "Jalan umum, bisa didatangi kapan saja. Jam tiap tempat berbeda, dan banyak kafe tutup sekitar pukul 22.00–23.00 (CNN Indonesia, November 2026). Jam Pasar Prawirotaman belum pasti: JawaPos (September 2025) menulis 05.00–20.00, sedangkan Liputan6 (November 2025) menulis 08.00–21.00. Menurut detik (2023), pedagang pasar biasanya tutup pukul 12.00 dan tempat makan di lantai atas sampai pukul 21.00.",
+  "akses": null,
+  "kabar": "CNN Indonesia (22 November 2026) masih menulis kawasan ini ramai dengan kafe, bar, dan penginapan. {sampai 2027-01-05: Belum ada kabar pengalihan jalan khusus di Prawirotaman untuk libur akhir tahun ini.} Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jalannya sempit dan dipakai bersama kendaraan, jadi hati-hati saat berjalan kaki.",
+  "tips": [
+   "Datang sore supaya bisa melihat matahari terbenam dari lantai atas pasar",
+   "Datang ke tempat sarapan yang terkenal sebelum pukul 10.00 supaya tidak lama antre",
+   "Cek jam buka tempat yang dituju karena berbeda-beda"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, jalannya sempit dan satu arah",
+   "jalan": "Jalan kota selebar sekitar enam meter, satu arah ke timur dari Jalan Parangtritis (Antara, 2016).",
+   "parkiran": "Ada parkir bawah tanah di Pasar Prawirotaman (detik, 2023). Daya tampungnya belum pasti.",
+   "jalanKaki": null,
+   "singkat": "Bisa, jalan sempit satu arah",
+   "saran": "Coba parkir di Pasar Prawirotaman dulu, lalu jalan kaki ke kafe atau toko."
+  },
+  "foto": [
+   {
+    "file": "kota-prawirotaman-1",
+    "judul": "Jalan Prawirotaman",
+    "pembuat": "Christophe95",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jalan_Prawirotaman.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-prawirotaman-2",
+    "judul": "Tempo Gelato Prawirotaman",
+    "pembuat": "Xenovilius",
+    "lisensi": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tempo_Gelato_Prawirotaman.jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Terpikat Rayuan Prawirotaman (CNN Indonesia)",
+    "url": "https://www.cnnindonesia.com/gaya-hidup/20261120185726-269-1429648/terpikat-rayuan-prawirotaman",
+    "tahun": 2026
+   },
+   {
+    "judul": "Exploring Prawirotaman: An Urban Tourism Paradise in the Heart of Yogyakarta (Visiting Jogja)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/18530/exploring-prawirotaman-an-urban-tourism-paradise-in-the-heart-of-yogyakarta/",
+    "tahun": 2025
+   },
+   {
+    "judul": "Prawirotaman, Kampung Prajurit Keraton Jogja yang Menjelma Jadi Surganya Para Turis (Mojok)",
+    "url": "https://mojok.co/kilas/prawirotaman-kampung-prajurit-keraton-yang-jadi-kampung-turis/",
+    "tahun": 2023
+   },
+   {
+    "judul": "5 Rekomendasi Kuliner Enak di Pasar Prawirotaman Jogja (Liputan6)",
+    "url": "https://www.liputan6.com/lifestyle/read/6204731/5-rekomendasi-kuliner-enak-di-pasar-prawirotaman-jogja-tempat-nongkrong-hits-tengah-kota",
+    "tahun": 2025
+   },
+   {
+    "judul": "5 Pasar Tradisional yang Menjadi Surga Wisata Kuliner di Jogjakarta (JawaPos)",
+    "url": "https://www.jawapos.com/travelling/2509220248/5-pasar-tradisional-yang-menjadi-surga-wisata-kuliner-di-jogjakarta",
+    "tahun": 2025
+   },
+   {
+    "judul": "Pasar Prawirotaman, Pasar Sejak 1943, Punya Rooftop buat Nongkrong (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-6976101/pasar-prawirotaman-pasar-sejak-1943-punya-rooftop-buat-nongkrong",
+    "tahun": 2023
+   },
+   {
+    "judul": "Penerapan jalan searah beban Jalan Parangtritis berkurang (Antara)",
+    "url": "https://jogja.antaranews.com/berita/337890/penerapan-jalan-searah-beban-jalan-parangtritis-berkurang",
+    "tahun": 2016
+   },
+   {
+    "judul": "Daftar Tarif Parkir Jogja 2026 Resmi untuk Motor, Mobil, dan Bus, Berapa? (detikJogja)",
+    "url": "https://www.detik.com/jogja/bisnis/d-8807258/daftar-tarif-parkir-jogja-2026-resmi-untuk-motor-mobil-dan-bus-berapa",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "pulesari",
+  "pendek": "Pulesari",
+  "nama": "Desa Wisata Pulesari",
+  "wilayah": "Sleman",
+  "alamat": "Pulesari, Wonokerto, Turi, Sleman",
+  "retribusi": "Rp5.000",
+  "lat": -7.6241,
+  "lon": 110.3728,
+  "x": 122.8,
+  "y": -130.9,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Desa+Wisata+Pulesari%2C+Sleman",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Pulesari%20Sleman",
+  "jenis": "Desa wisata",
+  "tutup": null,
+  "peringatan": "{status: Merapi Siaga}, dan susur sungainya di Sungai Bedog. Tanyakan dulu ke pengelola, dan jangan turun saat hujan.",
+  "ramah": "Cocok untuk anak yang suka main air dan kebun. Belum ada info soal kursi roda dan stroller, dan jalur sungainya tidak cocok untuk keduanya.",
+  "deskripsi": "Pulesari dikenal dengan susur Sungai Bedog dan kebun salak pondoh. Di jalur sungainya ada rintangan seperti jembatan goyang, titian bambu, dan jaring laba-laba. Pengunjung juga bisa memetik salak, membatik, dan belajar gamelan. Desa wisata di lereng Merapi ini diresmikan pada 9 November 2012.",
+  "kelebihan": [
+   "Boleh datang perorangan dengan tiket masuk Rp5.000",
+   "Susur sungai dan kebun salak ada di satu desa",
+   "Jalan menuju desa sudah beraspal",
+   "Banyak homestay warga"
+  ],
+  "kekurangan": [
+   "Paket susur sungai umumnya untuk minimal 20 orang",
+   "Susur sungai bergantung pada cuaca dan debit air",
+   "Lebih ramai pada akhir pekan"
+  ],
+  "aktivitas": [
+   "Susur Sungai Bedog",
+   "Memetik dan mengolah salak pondoh",
+   "Belajar membatik dan gamelan",
+   "Menangkap ikan",
+   "Melihat goa di sekitar desa",
+   "Menginap di rumah warga"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet dan kamar mandi",
+   "Musala",
+   "Warung makan",
+   "Pendopo",
+   "Homestay"
+  ],
+  "tiket": "Bisa datang sendiri tanpa rombongan dengan tiket masuk Rp5.000 per orang (Travelspromo, Mei 2026). Tiket itu belum termasuk permainan atau outbound (Good News From Indonesia, 2024). Paket kegiatan Rp55.000–105.000 per orang, dengan minimal 20–25 orang (Kontan, Desember 2024). Paket menginap Rp185.000 per orang untuk minimal 20 orang (Kontan, 2024). Harga susur sungai untuk perorangan belum pasti, jadi tanyakan dulu ke pengelola.",
+  "parkir": "Rp2.000 untuk motor dan Rp5.000 untuk mobil (Travelspromo, Mei 2026).",
+  "jam": "Datanglah pukul 07.30–17.30. Travelspromo menulis Senin–Jumat 07.00–18.00 (Mei 2026), sedangkan Kabar Jawa menulis sekitar 07.30–17.30 (tanpa tahun). Sabtu dan Minggu ditulis buka 24 jam di keduanya, tetapi jam kegiatannya mengikuti pemesanan.",
+  "akses": "Sekitar 21 km dari Malioboro, atau 40–45 menit (Telkomsel, Mei 2025). Lewat Jalan Magelang, belok di pertigaan Jalan Turi, lalu ikuti papan \"Dewi Pule\".",
+  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026 (Suara.com). Bahaya guguran lava dan awan panas di Sungai Bedog sampai 7 km dari puncak, sedangkan Pulesari sekitar 12 km dari puncak menurut perkiraan di peta. BPBD Sleman meminta pengelola wisata di lereng Merapi lebih waspada. Belum pasti susur sungai dibuka selama Merapi Siaga. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Sungai Bedog berhulu di Merapi, jadi segera naik kalau hujan, langit di hulu gelap, atau air mulai keruh. Banjir dan lahar bisa datang tiba-tiba walaupun di desa cerah. Turun ke sungai hanya bersama pemandu.",
+  "tips": [
+   "Tanyakan ke pengelola apakah susur sungai dibuka untuk perorangan pada hari itu",
+   "Cek prakiraan cuaca di Turi dan di lereng Merapi sebelum berangkat",
+   "Bawa baju ganti dan sandal yang tidak licin",
+   "Pilih hari biasa kalau ingin lebih sepi"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalannya sudah beraspal (Telkomsel, 2025).",
+   "parkiran": "Ada lahan parkir, Rp5.000 untuk mobil (Travelspromo, 2026).",
+   "jalanKaki": null,
+   "singkat": "Bisa, jalan beraspal",
+   "saran": "Ikuti papan \"Dewi Pule\" dari Jalan Turi."
+  },
+  "foto": [],
+  "sumber": [
+   {
+    "judul": "Desa Wisata Pulesari, Tiket, Wahana, dan Aktivitas (Travelspromo)",
+    "url": "https://travelspromo.com/htm-wisata/desa-wisata-pulesari-sleman/",
+    "tahun": 2026
+   },
+   {
+    "judul": "Desa Wisata Pulesari: Surga Alam dan Budaya di Jogja (Telkomsel)",
+    "url": "https://www.telkomsel.com/en/jelajah/jelajah-nusantara/desa-wisata-pulesari-surga-alam-dan-budaya-di-jogja-yang-wajib-kamu-kunjungi",
+    "tahun": 2025
+   },
+   {
+    "judul": "7 Desa Wisata di Sleman yang Cocok untuk Liburan Keluarga di Pedesaan (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-8242753/7-desa-wisata-di-sleman-yang-cocok-untuk-liburan-keluarga-di-pedesaan/amp",
+    "tahun": 2025
+   },
+   {
+    "judul": "Susur Sungai, Ini Informasi Desa Wisata Pulesari Jogja: Tiket dan Aktivitas Seru (Kontan)",
+    "url": "https://momsmoney.kontan.co.id/news/susur-sungai-ini-informasi-desa-wisata-pulesari-jogja-tiket-aktivitas-seru",
+    "tahun": 2024
+   },
+   {
+    "judul": "Desa Wisata Pulesari (Good News From Indonesia)",
+    "url": "https://ceritakawan.goodnewsfromindonesia.id/wisata/desa-wisata-pulesari",
+    "tahun": 2024
+   },
+   {
+    "judul": "Dari Susur Sungai hingga Petik Salak, Desa Wisata Pulesari Sleman (Kabar Jawa)",
+    "url": "https://kabarjawa.com/kawruh-jawa/dari-susur-sungai-hingga-petik-salak-desa-wisata-pulesari-sleman-tawarkan-sensasi-liburan-seru-di-lereng-merapi",
+    "tahun": null
+   },
+   {
+    "judul": "Desa Wisata Pulesari Sajikan Pesona Alam Lereng Merapi (Antara)",
+    "url": "https://jogja.antaranews.com/berita/357713/desa-wisata-pulesari-sajikan-pesona-alam-lereng-merapi",
+    "tahun": 2018
+   },
+   {
+    "judul": "Aktivitas Gunung Merapi Masih Tinggi, Wisatawan Libur Nataru Diminta Waspada (Suara.com)",
+    "url": "https://www.suara.com/news/2026/12/26/082630/aktivitas-gunung-merapi-masih-tinggi-wisatawan-libur-nataru-diminta-waspada",
+    "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "sendangsono",
+  "pendek": "Sendangsono",
+  "nama": "Gua Maria Sendangsono",
+  "wilayah": "Kulon Progo",
+  "alamat": "Semagung, Banjaroyo, Kalibawang, Kulon Progo",
+  "retribusi": "Gratis",
+  "lat": -7.668,
+  "lon": 110.22552,
+  "x": -24.5,
+  "y": -87.0,
+  "catatanRute": "Cek kabar longsor dulu kalau berangkat saat musim hujan. Pada 16 Februari 2026 ada 30 titik longsor di Kalibawang, termasuk Banjaroyo (RRI). Jalan utama ke Sendangsono juga pernah tertutup longsor pada Oktober 2022 (IDN Times). Jalannya menanjak, berkelok, dan sempit.",
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Gua+Maria+Sendangsono%2C+Kulon+Progo",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Gua%20Maria%20Sendangsono%20Kulon%20Progo",
+  "jenis": "Ziarah Katolik",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Dari tempat parkir perlu jalan kaki menanjak sekitar 100 meter (Mojok, 2022), jadi siapkan waktu untuk lansia. Belum ada info soal jalur kursi roda dan stroller.",
+  "deskripsi": "Tempat ziarah Katolik di Perbukitan Menoreh, dengan gua Maria dan mata air di bawah pohon sono. Pada 14 Desember 1904, Romo Van Lith membaptis 171 warga dengan air dari sendang ini. Tempat ini diresmikan sebagai tujuan ziarah pada 8 Desember 1929. Kompleksnya dirancang Y.B. Mangunwijaya dan mendapat penghargaan Ikatan Arsitek Indonesia pada 1991. Pengelolanya Paroki Santa Maria Lourdes Promasan.",
+  "kelebihan": [
+   "Teduh dan tenang di antara pohon besar",
+   "Kompleksnya karya arsitek Y.B. Mangunwijaya",
+   "Tidak ada tiket masuk",
+   "Terbuka untuk pengunjung dari semua agama"
+  ],
+  "kekurangan": [
+   "Jalan menuju ke sini menanjak, berkelok, dan sempit",
+   "Sangat ramai pada Mei, Oktober, dan menjelang Paskah serta Natal",
+   "Jalan di dalam kompleks bisa licin setelah hujan"
+  ],
+  "aktivitas": [
+   "Berdoa di depan gua Maria",
+   "Mengikuti Jalan Salib rute pendek atau panjang",
+   "Melihat bangunan rancangan Y.B. Mangunwijaya",
+   "Mengambil air sendang"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Kapel",
+   "Pendopo dan tempat duduk",
+   "Keran air sendang",
+   "Kios lilin dan benda rohani",
+   "Warung makan",
+   "Penginapan sederhana di sekitar kompleks"
+  ],
+  "tiket": "Tidak ada tiket masuk (Tour de Jogja, 2025). Ada kotak persembahan sukarela untuk perawatan.",
+  "parkir": "Rp10.000 untuk mobil dan Rp2.000 untuk motor (IDN Times, 2022). Tarif terbarunya belum pasti. Tempat parkirnya cukup untuk mobil dan bus wisata (Wisata Jogja Trip, tanpa tahun).",
+  "jam": "Datang antara 09.00–16.00, karena jam itu sama di semua sumber. IDN Times menulis buka 24 jam (2022). Tour de Jogja menulis setiap hari 06.00–18.00 (2025). Pijar Utomo menulis sekitar 09.00–16.00 untuk kunjungan umum (tanpa tahun). Misa mingguan di sini Minggu pukul 11.00 (Mojok, 2022).",
+  "akses": "Sekitar 29 km dari pusat Kota Yogyakarta, atau 50–60 menit berkendara (IDN Times, 2022). Detik (2024) menulis sekitar 45 km. Rutenya lewat Jalan Godean, Sentolo, lalu Kalibawang.",
+  "kabar": "Wartawan Patadaily berdoa di sini pada 28 Oktober 2026 dan menulis tempatnya buka setiap hari. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Datang saat terang, karena jalannya berkelok (IDN Times, 2022). Pakai sepatu yang tidak licin, terutama setelah hujan.",
+  "tips": [
+   "Pengunjung yang bukan Katolik boleh datang",
+   "Pakai baju sopan dan bicara pelan",
+   "Matikan nada dering ponsel",
+   "Jangan memotret orang yang sedang berdoa dari dekat",
+   "Kalau hanya ingin melihat-lihat, hindari jam misa Minggu pukul 11.00",
+   "Bawa botol sendiri untuk air sendang, paling banyak dua botol per orang (IDN Times, 2022)",
+   "Siapkan uang tunai untuk parkir dan kios"
+  ],
+  "mobil": {
+   "level": "hati",
+   "status": "Bisa, tetapi menanjak dan berkelok",
+   "jalan": "Jalannya menanjak, berkelok, dan lebih sempit menjelang kompleks (Indonesia.travel, tanpa tahun). Sebagian jalan rusak, tetapi mobil masih bisa lewat (Mojok, 2022).",
+   "parkiran": "Ada tempat parkir untuk mobil dan bus.",
+   "jalanKaki": "Sekitar 100 meter menanjak dari tempat parkir ke gua (Mojok, 2022).",
+   "singkat": "Menanjak dan berkelok",
+   "saran": "Datang pagi dan periksa rem serta kabar longsor sebelum berangkat, terutama saat musim hujan."
+  },
+  "foto": [
+   {
+    "file": "kota-sendangsono-1",
+    "judul": "Gua Maria Sendangsono (6)",
+    "pembuat": "Hazelnutlatte66",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gua_Maria_Sendangsono_(6).jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   },
+   {
+    "file": "kota-sendangsono-2",
+    "judul": "Gua Maria Sendangsono (15)",
+    "pembuat": "Hazelnutlatte66",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gua_Maria_Sendangsono_(15).jpg",
+    "lebar": 1280,
+    "tinggi": 853
+   },
+   {
+    "file": "kota-sendangsono-3",
+    "judul": "Gua Maria Sendangsono (22)",
+    "pembuat": "Hazelnutlatte66",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gua_Maria_Sendangsono_(22).jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Gua Maria Sendangsono (Indonesia.travel)",
+    "url": "https://www.indonesia.travel/id-id/travel-ideas/pilgrimage/gua-maria-sendangsono/",
+    "tahun": null
+   },
+   {
+    "judul": "Jangan Lupa ke Goa Maria Sendangsono (Patadaily)",
+    "url": "https://patadaily.id/pages/traveling-ke-yogyakarta-jangan-lupa-ke-goa-maria-sendangsono",
+    "tahun": 2026
+   },
+   {
+    "judul": "Bencana di Kulon Progo pada 16 Februari 2026 (RRI)",
+    "url": "https://rri.co.id/yogyakarta/regional/2194189/faq.html",
+    "tahun": 2026
+   },
+   {
+    "judul": "Gua Maria Sendangsono Jogja (Tour de Jogja)",
+    "url": "https://tourdejogja.com/gua-maria-sendangsono-jogja/",
+    "tahun": 2025
+   },
+   {
+    "judul": "6 Gua Maria di Jogja (detikJogja)",
+    "url": "https://www.detik.com/jogja/plesir/d-7349273/6-gua-maria-di-jogja-tempat-wisata-religi-yang-punya-pemandangan-indah",
+    "tahun": 2024
+   },
+   {
+    "judul": "Gua Maria Sendangsono: Sejarah, Rute dan Tips Berkunjung (IDN Times)",
+    "url": "https://jogja.idntimes.com/travel/destination/dyar-ayu/gua-maria-sendangsono-sejarah-rute-dan-tips-berkunjung-c1c2",
+    "tahun": 2022
+   },
+   {
+    "judul": "Tanah Longsor Kulon Progo Sempat Tutup Jalur Sendangsono (IDN Times)",
+    "url": "https://jogja.idntimes.com/news/jogja/tanah-longsor-kulon-progo-sempat-tutup-jalur-masuk-sendangsono-c1c2-01-nzlq7-nj8f2f",
+    "tahun": 2022
+   },
+   {
+    "judul": "Gua Maria Sendangsono, Tempat Ziarah Umat Katolik (Mojok)",
+    "url": "https://mojok.co/liputan/gua-maria-sendangsono-lokasi-keramat-yang-jadi-tempat-ziarah-umat-katolik/",
+    "tahun": 2022
+   },
+   {
+    "judul": "Gua Maria Sendangsono: Ziarah, Sejarah, dan Budaya (Wisata Jogja Trip)",
+    "url": "https://wisatajogjatrip.com/artikel-gua-maria-sendangsono-ziarah-sejarah-dan-budaya-di-jogja-115",
+    "tahun": null
+   },
+   {
+    "judul": "Rute Wisata Religi Katolik di Jogja (Pijar Utomo)",
+    "url": "https://pijarutomo.com/rute-wisata-religi-katolik-di-jogja/",
+    "tahun": null
+   }
+  ]
+ },
+ {
+  "slug": "situs-warungboto",
+  "pendek": "Situs Warungboto",
+  "nama": "Situs Warungboto (Pesanggrahan Rejawinangun)",
+  "wilayah": "Kota Yogyakarta",
+  "alamat": "Jl. Veteran No. 77, Warungboto, Umbulharjo, Kota Yogyakarta",
+  "retribusi": "Gratis",
+  "lat": -7.81035,
+  "lon": 110.39322,
+  "x": 143.2,
+  "y": 55.3,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Situs+Warungboto+%28Pesanggrahan+Rejawinangun%29%2C+Kota+Yogyakarta",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Situs%20Warungboto%20%28Pesanggrahan%20Rejawinangun%29%20Kota%20Yogyakarta",
+  "jenis": "Bangunan dan situs bersejarah",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Ada tangga di dalam bangunan. Awasi anak di dekat kolam dan bagian yang tinggi. Belum ada info soal kursi roda dan stroller.",
+  "deskripsi": "Situs Warungboto adalah bekas tempat istirahat dan pemandian keluarga Keraton Yogyakarta. Pembangunannya dimulai pada 1785 oleh putra mahkota yang kemudian menjadi Sultan Hamengku Buwono II. Ada dua kolam, satu bundar dan satu persegi panjang, tetapi mata airnya sudah tidak mengalir. Bangunannya rusak akibat gempa 2006, lalu dipugar sampai 2016. Tempat ini mulai ramai setelah dipakai foto pranikah Kahiyang Ayu pada 2017.",
+  "kelebihan": [
+   "Masuk gratis",
+   "Bentuk bangunannya mirip Taman Sari",
+   "Bisa melihat kolam dari bagian atas bangunan"
+  ],
+  "kekurangan": [
+   "Kolamnya kering karena mata airnya sudah tidak mengalir",
+   "Foto pranikah dan drone harus minta izin dulu"
+  ],
+  "aktivitas": [
+   "Melihat dua kolam pemandian tua",
+   "Berfoto di lorong dan jendela melengkung",
+   "Naik ke bagian atas bangunan"
+  ],
+  "fasilitas": [
+   "Tempat parkir yang dikelola warga"
+  ],
+  "tiket": "Gratis (RRI, Maret 2025; Jogja Terkini, Oktober 2026). Ada kotak sumbangan sukarela untuk perawatan (detik, Juni 2024).",
+  "parkir": "Parkir dikelola warga sekitar (detik, Juni 2024). Tarifnya berbeda-beda: mobil sekitar Rp5.000 dan motor Rp2.000 (Telkomsel, September 2025), atau mobil Rp5.000–10.000 dan motor Rp3.000 (Jogja Terkini, Oktober 2026). Daya tampungnya belum pasti.",
+  "jam": "Paling aman Senin–Jumat 08.00–16.00 atau Sabtu 08.00–12.30, bukan tanggal merah. Jam tepatnya belum pasti. Setiap hari 08.00–17.00 (RRI, Maret 2025; Jogja Terkini, Oktober 2026). Setiap hari 07.00–17.00 (Telkomsel, September 2025). Senin–Jumat 07.30–16.00 dan Sabtu 07.30–12.30, tutup Minggu dan hari libur nasional (detik, Juni 2024).",
+  "akses": null,
+  "kabar": "{sampai 2027-01-01: Bisa jadi tutup pada 1 Januari 2027, karena detik (Juni 2024) menulis situs ini tutup pada hari libur nasional. | Bisa jadi tutup pada hari Minggu dan hari libur nasional (detik, Juni 2024).} Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jangan naik ke bagian yang diberi tanda larangan. Hati-hati di tangga dan tepi bangunan karena ada bagian yang tinggi.",
+  "tips": [
+   "Datang pagi atau sekitar pukul 15.00 supaya tidak terlalu panas",
+   "Bawa uang kecil untuk parkir dan sumbangan",
+   "Untuk foto pranikah, penelitian, atau drone, ajukan izin ke Balai Pelestarian Kebudayaan Wilayah X paling lambat tiga hari sebelumnya",
+   "Bisa digabung dengan Gembira Loka"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa, daya tampung parkir belum pasti",
+   "jalan": "Letaknya di Jalan Veteran dan mudah dicapai dengan mobil (RRI, Maret 2025).",
+   "parkiran": "Parkir dikelola warga, mobil sekitar Rp5.000–10.000. Daya tampungnya belum pasti.",
+   "jalanKaki": null,
+   "singkat": "Bisa, parkir dikelola warga",
+   "saran": "Datang pagi pada hari kerja, dan tanyakan tempat parkir ke warga di depan situs."
+  },
+  "foto": [
+   {
+    "file": "kota-situs-warungboto-1",
+    "judul": "Situs Warungboto (2)",
+    "pembuat": "Fandy Aprianto Rohman",
+    "lisensi": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Situs_Warungboto_(2).jpg",
+    "lebar": 1280,
+    "tinggi": 720
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Situs Warungboto, A Testament to Yogyakarta's Rich History (RRI)",
+    "url": "https://rri.co.id/en/tourism/1421675/situs-warungboto-a-testament-to-yogyakarta-s-rich-history",
+    "tahun": 2025
+   },
+   {
+    "judul": "10 Wisata Jogja Murah dan Gratis untuk Liburan Hemat (Jogja Terkini)",
+    "url": "https://www.jogjaterkini.id/2026/10/10-wisata-jogja-murah-dan-gratis-untuk-liburan-hemat-ada-pantai-hingga-air-terjun.html",
+    "tahun": 2026
+   },
+   {
+    "judul": "Situs Warungboto: Panduan Lengkap Destinasi Penuh Sejarah (Telkomsel)",
+    "url": "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/situs-warungboto-panduan-lengkap-destinasi-penuh-sejarah",
+    "tahun": 2025
+   },
+   {
+    "judul": "Cuma Bayar Parkir, Situs Warungboto Sungguh Instagramable (detikTravel)",
+    "url": "https://travel.detik.com/domestic-destination/d-7391201/cuma-bayar-parkir-situs-warungboto-sungguh-instagramable",
+    "tahun": 2024
+   },
+   {
+    "judul": "Situs Warungboto, Kolam Pemandian Raja Jogja (Mojok)",
+    "url": "https://mojok.co/kilas/memori/situs-warungboto-kolam-pemandian-raja-jogja/",
+    "tahun": 2023
+   },
+   {
+    "judul": "Situs Warungboto (Wikipedia bahasa Indonesia)",
+    "url": "https://id.wikipedia.org/wiki/Situs_Warungboto",
+    "tahun": null
+   },
+   {
+    "judul": "Situs Warungboto (Rumah123)",
+    "url": "https://www.rumah123.com/explore/kota-yogyakarta/situs-warungboto/",
+    "tahun": null
+   }
+  ]
+ },
+ {
   "slug": "tamansari",
   "pendek": "Tamansari",
   "nama": "Taman Sari Yogyakarta",
@@ -1575,6 +3097,125 @@
     "judul": "Peta dan rute jalan kaki OpenStreetMap",
     "url": "https://www.openstreetmap.org/#map=16/-7.8014/110.3648",
     "tahun": 2026
+   }
+  ]
+ },
+ {
+  "slug": "tembi",
+  "pendek": "Tembi",
+  "nama": "Desa Wisata Tembi dan Tembi Rumah Budaya",
+  "wilayah": "Bantul",
+  "alamat": "Jalan Parangtritis km 8,4, Tembi, Timbulharjo, Sewon, Bantul 55186",
+  "retribusi": "Gratis",
+  "lat": -7.86982,
+  "lon": 110.3564,
+  "x": 106.4,
+  "y": 114.8,
+  "catatanRute": null,
+  "maps": "https://www.google.com/maps/dir/?api=1&destination=Desa+Wisata+Tembi+dan+Tembi+Rumah+Budaya%2C+Bantul",
+  "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Desa%20Wisata%20Tembi%20dan%20Tembi%20Rumah%20Budaya%20Bantul",
+  "jenis": "Desa wisata",
+  "tutup": null,
+  "peringatan": null,
+  "ramah": "Halaman wisata Pemkab Bantul menandai tempat ini ramah anak. Belum ada info soal kursi roda dan stroller.",
+  "deskripsi": "Kalau datang sendiri, tujuan utamanya adalah Tembi Rumah Budaya, tempat budaya Jawa yang punya museum, ruang pamer, dan penginapan. Museumnya diresmikan pada 1999, dengan koleksi seperti keris, gamelan, batik, serta alat dapur dan pertanian. Di sekelilingnya ada Desa Wisata Tembi, tempat belajar membatik, membuat keramik, dan mengolah tempe. Kelas di desa lebih cocok untuk rombongan. Tembi termasuk kawasan kerajinan Gabusan–Manding–Tembi yang diresmikan pada 2007.",
+  "kelebihan": [
+   "Bisa datang sendiri, dan masuk desanya gratis",
+   "Museum, sawah, dan rumah limasan ada di satu dusun",
+   "Dekat dari kota, sekitar 20 menit",
+   "Bisa menginap di homestay bergaya Jawa"
+  ],
+  "kekurangan": [
+   "Paket kegiatan utama mensyaratkan minimal 25 orang",
+   "Kelas membatik dan keramik perlu dipesan dulu"
+  ],
+  "aktivitas": [
+   "Melihat koleksi budaya Jawa di museum",
+   "Membatik kain atau topeng kayu",
+   "Membuat atau mewarnai keramik",
+   "Membuat tempe dan kue sagon",
+   "Keliling desa dengan sepeda onthel atau dokar"
+  ],
+  "fasilitas": [
+   "Tempat parkir",
+   "Toilet",
+   "Tempat ibadah",
+   "Tempat makan",
+   "Ruang pertemuan",
+   "Homestay"
+  ],
+  "tiket": "Bisa datang sendiri, dan masuk desanya gratis (Traveloka, November 2026). Tiket museumnya belum pasti, jadi tanyakan sebelum masuk. Paket kegiatan utama perlu dipesan dan mensyaratkan minimal 25 orang (Pemkab Bantul, tanpa tahun). Membatik kain Rp40.000 dan mewarnai keramik Rp25.000 per orang menurut Pemkab Bantul dan Traveloka. Membuat keramik Rp45.000 menurut Pemkab Bantul, tetapi Rp30.000 menurut Traveloka. Kalau hanya berdua atau sekeluarga, tanyakan dulu kelas yang bisa diikuti.",
+  "parkir": "Ada area parkir. Tarifnya Rp5.000 untuk motor dan Rp10.000 untuk mobil (Traveloka, November 2026).",
+  "jam": "Museum paling aman didatangi Senin–Jumat 09.00–16.00 (Dinas Pariwisata DIY, 2020; NU Online, 2024). Halaman Pemkab Bantul menulis dua jam berbeda: setiap hari 08.00–16.00, dan Sabtu–Minggu 09.00–15.00 (tanpa tahun). Area desanya terbuka 24 jam, terutama untuk tamu yang menginap (NU Online, 2024).",
+  "akses": "Sekitar 9 km dari pusat Kota Yogyakarta, atau 20–23 menit (Traveloka, November 2026). Ambil arah Parangtritis, lewati gerbang ISI, lalu cari gapura Desa Wisata Tembi di kanan jalan.",
+  "kabar": "Festival Bersemi Tembi dijadwalkan di dusun ini pada 4 April 2026 (IDN Times). Belum ada kabar khusus tentang museumnya pada 2026, jadi hubungi pengelola dulu. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Awasi anak saat ikut membatik, karena lilinnya panas.",
+  "tips": [
+   "Datang Senin–Jumat kalau ingin melihat museum",
+   "Pastikan museumnya buka sebelum berangkat",
+   "Pesan kelas membatik atau keramik jauh hari",
+   "Bisa digabung dengan Pasar Seni Gabusan dan sentra kulit Manding"
+  ],
+  "mobil": {
+   "level": "bisa",
+   "status": "Bisa",
+   "jalan": "Jalannya sudah baik dan bisa dilalui mobil (NU Online, 2024).",
+   "parkiran": "Ada area parkir, Rp10.000 untuk mobil (Traveloka, 2026).",
+   "jalanKaki": null,
+   "singkat": "Bisa, ada parkir",
+   "saran": "Arahkan ke Tembi Rumah Budaya, lalu lanjut berkeliling desa."
+  },
+  "foto": [
+   {
+    "file": "kota-tembi-1",
+    "judul": "Tembi Rumah Budaya",
+    "pembuat": "JV06Nofi Andari",
+    "lisensi": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tembi_Rumah_Budaya.jpg",
+    "lebar": 1280,
+    "tinggi": 960
+   }
+  ],
+  "sumber": [
+   {
+    "judul": "Desa Wisata Tembi, Indahnya Alam Pedesaan dan Nuansa Nostalgia (Traveloka)",
+    "url": "https://www.traveloka.com/id-id/explore/destination/desa-wisata-tembi-bantul/1010180",
+    "tahun": 2026
+   },
+   {
+    "judul": "Desa Wisata Tembi (Jelajah Bantul, Pemkab Bantul)",
+    "url": "https://jelajahbantul.bantulkab.go.id/listings/dewi-tembi",
+    "tahun": null
+   },
+   {
+    "judul": "Museum Budaya Tembi (Jelajah Bantul, Pemkab Bantul)",
+    "url": "https://jelajahbantul.bantulkab.go.id/listings/museum-tembi",
+    "tahun": null
+   },
+   {
+    "judul": "Tembi Tourism Village (Visiting Jogja, Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/17501/tembi-tourism-village/",
+    "tahun": 2020
+   },
+   {
+    "judul": "Tembi Cultural House Museum (Visiting Jogja, Dinas Pariwisata DIY)",
+    "url": "https://visitingjogja.jogjaprov.go.id/en/17726/tembi-cultural-house-museum/",
+    "tahun": 2020
+   },
+   {
+    "judul": "Menikmati Budaya Jawa di Desa Wisata Tembi (NU Online)",
+    "url": "https://desa.nu/2024/08/19/menikmati-budaya-jawa-di-desa-wisata-tembi-dari-membatik-hingga-sensasi-membajak-sawah/",
+    "tahun": 2024
+   },
+   {
+    "judul": "Agenda Wisata Jogja April 2026 (IDN Times)",
+    "url": "https://jogja.idntimes.com/travel/destination/agenda-wisata-jogja-april-2026-00-w513j-qblzlz",
+    "tahun": 2026
+   },
+   {
+    "judul": "Museum Rumah Budaya Jawa Tembi (Kemuseum)",
+    "url": "https://kemuseum.or.id/museum/2023/01/30/museum-rumah-budaya-jawa-tembi/",
+    "tahun": 2023
    }
   ]
  },

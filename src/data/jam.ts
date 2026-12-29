@@ -59,6 +59,21 @@ const daftarJam: Record<string, Jam> = {
   'museum/wahanarata': { aman: 'sel-min 09.00-15.00', longgar: 'sel-min 08.00-15.00' },
   'museum/wayang-kekayon': { aman: 'sen-jum 09.30-14.00; sab 09.30-12.00', longgar: 'sen-jum 08.30-14.00; sab 08.30-12.00', libur: 'tutup' },
 
+  'museum/dewantara-kirti-griya': {
+    aman: 'sen-kam,sab 08.00-13.00; jum 08.00-11.00',
+    longgar: 'sen-kam 08.00-14.00; jum 08.00-11.00; sab 08.00-13.00',
+    libur: 'tutup',
+  },
+  // Jamnya mengikuti pameran, jadi hanya pasti selama Pipilaka Calling.
+  'museum/jogja-national-museum': {
+    aman: selama('2027-01-31', '10.00-22.00') || undefined,
+    longgar: selama('2027-01-31', '10.00-22.00', '09.00-22.00'),
+    masuk: selama('2027-01-31', '21.15') || undefined,
+    libur: 'ragu',
+  },
+  'museum/sasmitaloka-sudirman': { aman: 'sel-jum 08.00-15.00', longgar: 'sen-jum 08.00-17.00; sab,min 08.00-15.00', libur: 'tutup' },
+  'museum/tani-jawa': { aman: 'sen-sab 08.00-14.30', longgar: '08.00-15.00', libur: 'tutup' },
+
   'kota/alun-alun-kidul': { aman: selalu },
   'kota/pasar-beringharjo': { aman: '06.00-17.00', longgar: '06.00-21.00' },
   'kota/gereja-ganjuran': { aman: selalu },
@@ -73,6 +88,18 @@ const daftarJam: Record<string, Jam> = {
   'kota/panggung-krapyak': { aman: selalu },
   'kota/tamansari': { aman: '09.00-15.00' },
   'kota/titik-nol': { aman: selalu },
+  'kota/brayut': { aman: 'sen-jum 08.00-17.00', longgar: '08.00-21.00' },
+  'kota/goa-maria-tritis': { aman: '08.00-16.00', longgar: selalu },
+  'kota/ketandan': { aman: selalu },
+  'kota/kotabaru': { aman: selalu },
+  'kota/masjid-jogokariyan': { aman: selalu },
+  'kota/masjid-plosokuning': { aman: selalu },
+  'kota/pasar-ngasem': { aman: '06.00-14.00', longgar: '05.00-17.00' },
+  'kota/prawirotaman': { aman: selalu },
+  'kota/pulesari': { aman: '07.30-17.30', longgar: 'sen-jum 07.00-18.00; sab,min 00.00-24.00' },
+  'kota/sendangsono': { aman: '09.00-16.00', longgar: selalu },
+  'kota/situs-warungboto': { aman: 'sen-jum 08.00-16.00; sab 08.00-12.30', longgar: '07.00-17.00', libur: 'ragu' },
+  'kota/tembi': { aman: 'sen-jum 09.00-16.00', longgar: '08.00-16.00' },
   'kota/tugu-jogja': { aman: selalu },
 
   'rekreasi/bhumi-merapi': { aman: '09.00-17.00' },
