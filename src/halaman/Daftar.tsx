@@ -161,11 +161,22 @@ const opsi = (semua: string, nilai: string[]) => [
   ...nilai.map((n) => ({ nilai: n, label: n })),
 ]
 
-const cocokKata = (d: Destinasi, kata: string) =>
-  [d.nama, d.alamat, d.kapanewon, d.wilayah, d.jenis, d.deskripsi, ...d.kelebihan, ...d.aktivitas, ...d.fasilitas]
-    .join(' ')
-    .toLowerCase()
-    .includes(kata)
+/** Kata pencarian yang di data ditulis dengan kata lain. */
+const padanan: Record<string, string[]> = {
+  camping: ['berkemah'],
+  kemping: ['berkemah'],
+  sunrise: ['matahari terbit'],
+  sunset: ['matahari terbenam', 'senja'],
+  senja: ['matahari terbenam'],
+  'matahari terbenam': ['senja'],
+  jeep: ['jip'],
+  mushola: ['musala'],
+}
+
+const cocokKata = (d: Destinasi, kata: string) => {
+  const teks = [d.nama, d.alamat, d.kapanewon, d.wilayah, d.jenis, d.deskripsi, ...d.kelebihan, ...d.aktivitas, ...d.fasilitas].join(' ').toLowerCase()
+  return [kata, ...(padanan[kata] ?? [])].some((k) => teks.includes(k))
+}
 
 export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const { titik, semua, perKategori, cari: cariTempat } = useBerangkat()
