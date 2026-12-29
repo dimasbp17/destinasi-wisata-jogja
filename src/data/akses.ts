@@ -117,9 +117,9 @@ export function angkutanUmum(d: Destinasi): { ringkas: string | null; rincian: A
 
 export const labelAkses: Record<LevelAkses, string> = {
   bisa: 'Mobil dan motor bisa',
-  hati: 'Mobil dan motor, hati-hati',
+  hati: 'Mobil dan motor bisa, hati-hati',
   motor: 'Motor bisa, mobil tidak',
-  tidak: 'Kendaraan tidak sampai lokasi',
+  tidak: 'Kendaraan tidak bisa sampai',
   belum: 'Akses belum jelas',
 }
 

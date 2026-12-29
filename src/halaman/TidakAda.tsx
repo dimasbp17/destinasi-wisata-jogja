@@ -8,7 +8,7 @@ export default function TidakAda() {
       <p className="mt-3">
         Alamatnya mungkin salah.{' '}
         <Link className="tautan" to="/jelajah">
-          Lihat semua destinasi
+          Lihat semua tempat
         </Link>
       </p>
     </div>

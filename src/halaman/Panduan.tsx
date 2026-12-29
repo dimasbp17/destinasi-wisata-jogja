@@ -1,3 +1,4 @@
+import TeksRapi from '../komponen/TeksRapi'
 import DaftarSumber from '../komponen/DaftarSumber'
 import { umum } from '../data'
 
@@ -12,27 +13,19 @@ const bagian = [
   {
     id: 'jarak',
     judul: 'Cara membaca jarak dan waktu',
-    teks: 'Jarak dihitung dengan OSRM di atas data OpenStreetMap, dari titik berangkat yang kamu isi. Selama titiknya belum diisi, daftarnya urut abjad dan jaraknya tidak ditampilkan. Selisih di bawah 1 km antarpantai jangan dianggap pasti. Waktu tempuh adalah hitungan untuk mobil tanpa macet; sumber wisata umumnya menyebut 1,5–2,5 jam dari Yogyakarta, dan lebih lama saat libur.',
+    teks: 'Jarak dan waktu dihitung dari titik berangkatmu, untuk mobil tanpa macet. Selama titiknya belum diisi, jaraknya tidak tampil dan daftarnya urut abjad. Dari Kota Jogja ke pantai umumnya 1,5–2,5 jam, dan lebih lama saat libur. Selisih di bawah 1 km antarpantai jangan dianggap pasti. Hitungannya memakai OSRM dan peta OpenStreetMap.',
   },
   {
     id: 'akses',
     judul: 'Cara membaca akses',
-    teks: 'Status akses adalah penilaian dari gabungan sumber, bukan keterangan resmi. Tanda (peta) berarti jarak garis lurus menurut OpenStreetMap yang belum dicek di lapangan. Kalau tertulis dekat jalan (peta), yang diukur adalah jarak ke jalan mobil, bukan ke parkiran. Akses motor umumnya disimpulkan dari jalan yang sama dengan mobil, kecuali kalau sumbernya menyebut lain. Angkutan umum memakai letak halte dan stasiun di OpenStreetMap, ditambah berita jadwal bus.',
+    teks: 'Status akses kami nilai dari beberapa sumber, jadi bukan keterangan resmi. Tulisan "di peta" berarti jaraknya diukur di peta dan belum dicek langsung. Kalau yang tertulis jarak ke jalan mobil, parkirannya bisa lebih jauh. Akses motor kami anggap sama dengan mobil, kecuali ada sumber yang menulis lain. Letak halte dan stasiun diambil dari OpenStreetMap, dan jadwal bus dari berita.',
   },
   {
     id: 'cakupan',
     judul: 'Pantai yang belum dimuat',
-    teks: 'Masih ada pantai kecil yang belum dimuat karena letak persisnya atau sumbernya belum cukup jelas. Di Gunungkidul misalnya Grigak, Nungguran, Kepek, Ngluwen, Peyuyon, Buron, dan Kajar. Di Bantul misalnya Tanggul Tirto, Pelangi, dan Dewaruci. Di Kulon Progo misalnya Imorenggo dan Garongan.',
+    teks: 'Sebagian pantai kecil belum dimuat karena letaknya atau sumbernya belum jelas. Di Gunungkidul misalnya Grigak, Nungguran, Kepek, Ngluwen, Peyuyon, Buron, dan Kajar. Di Bantul misalnya Tanggul Tirto, Pelangi, dan Dewaruci. Di Kulon Progo misalnya Imorenggo dan Garongan.',
   },
 ]
-
-/** Memecah teks panjang menjadi paragraf pendek, tiga kalimat tiap paragraf. */
-function paragraf(teks: string) {
-  const kalimat = teks.split(/(?<=[a-z)\d]{2}[.])\s+(?=[A-Z])/)
-  const hasil: string[] = []
-  for (let i = 0; i < kalimat.length; i += 3) hasil.push(kalimat.slice(i, i + 3).join(' '))
-  return hasil
-}
 
 export default function Panduan() {
   return (
@@ -59,11 +52,9 @@ export default function Panduan() {
       {bagian.map((b) => (
         <section key={b.id} id={b.id} className="mt-10 scroll-mt-4">
           <h2 className="text-2xl">{b.judul}</h2>
-          {paragraf(b.teks).map((t) => (
-            <p key={t} className="mt-3">
-              {t}
-            </p>
-          ))}
+          <div className="mt-3">
+            <TeksRapi teks={b.teks} utama batas={99} />
+          </div>
         </section>
       ))}
       <p className="mt-8">

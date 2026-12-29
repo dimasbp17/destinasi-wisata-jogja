@@ -16,16 +16,16 @@
   "jenis": "Kawasan dan landmark",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Lapangannya luas untuk anak bermain. Odong-odong bisa dinaiki bersama sampai enam orang. Soal kursi roda belum ditemukan sumbernya.",
+  "ramah": "Lapangannya luas untuk anak bermain. Odong-odong bisa dinaiki bersama sampai enam orang. Belum ada info soal kursi roda.",
   "deskripsi": "Alun-Alun Kidul adalah lapangan di belakang Keraton Yogyakarta. Di tengahnya ada dua pohon beringin besar. Pengunjung biasa bermain masangin, yaitu berjalan melewati celah kedua beringin dengan mata tertutup. Malam hari lebih ramai karena ada odong-odong dan sepeda dengan lampu warna-warni.",
   "kelebihan": [
    "Gratis",
-   "Cocok untuk keluarga pada sore dan malam",
+   "Banyak kegiatan keluarga pada sore dan malam",
    "Banyak jajanan"
   ],
   "kekurangan": [
    "Siang hari tidak banyak kegiatan",
-   "Tarif parkir dan odong-odong tidak pasti",
+   "Tarif parkir dan odong-odong tidak pasti, jadi perlu ditanyakan dulu",
    "Ramai pada malam hari"
   ],
   "aktivitas": [
@@ -38,23 +38,23 @@
    "Sewa odong-odong dan sepeda tandem",
    "Pedagang makanan"
   ],
-  "tiket": "Gratis, cukup membayar parkir kalau membawa kendaraan (CNN Indonesia, Maret 2026). Tarif odong-odong 2026 tidak ditemukan. Pada 2017 pernah ada keluhan tarif Rp150.000, dan saat itu belum ada tarif baku (Liputan6).",
-  "parkir": "Ada parkir berbayar, tetapi lokasi, daya tampung, dan tarif resminya tidak ditemukan. Alun-Alun Kidul juga tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, 23 Desember 2026). Patokannya, tarif resmi mobil di tepi jalan kota mulai Rp5.000 untuk 2 jam pertama di kawasan I; kawasan lain bisa lebih murah (detik, 22 Desember 2026).",
+  "tiket": "Gratis, cukup membayar parkir kalau membawa kendaraan (CNN Indonesia, Maret 2026). Tarif odong-odong 2026 belum pasti, jadi tanyakan sebelum naik. Pada 2017 pernah ada keluhan tarif Rp150.000, dan saat itu belum ada tarif baku (Liputan6).",
+  "parkir": "Ada parkir berbayar, tetapi lokasi, daya tampung, dan tarif resminya belum pasti. Alun-Alun Kidul juga tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, 23 Desember 2026). Sebagai patokan, tarif resmi mobil di tepi jalan kota paling mahal mulai Rp5.000 untuk 2 jam pertama (detik, 22 Desember 2026).",
   "jam": "Lapangan terbuka, bisa didatangi kapan saja. Paling ramai sore sampai malam.",
   "akses": null,
-  "kabar": "Pada September 2026 pemilik food truck mengeluhkan pungutan parkir Rp1 juta per hari dari juru parkir di sini. Keraton menyatakan itu bukan pungutan resmi, dan Gubernur DIY meminta kasusnya diselesaikan (Antara dan Mojok). Kabar khusus Nataru 2026/2027 tidak ditemukan.",
+  "kabar": "Tanyakan tarif parkir sebelum setuju. Pada September 2026 pemilik food truck mengeluhkan pungutan parkir Rp1 juta per hari dari juru parkir di sini. Keraton menyatakan itu bukan pungutan resmi, dan Gubernur DIY meminta kasusnya diselesaikan (Antara dan Mojok).",
   "keamanan": "Saat bermain masangin, minta satu orang menemani supaya tidak menabrak. Awasi anak karena banyak odong-odong lewat pada malam hari.",
   "tips": [
-   "Datang sore supaya sempat bermain masangin sebelum ramai.",
-   "Tanya harga odong-odong dan parkir sebelum setuju.",
-   "Bisa digabung dengan Tamansari, sekitar 700 meter jalan kaki."
+   "Datang sore supaya sempat bermain masangin sebelum ramai",
+   "Tanya harga odong-odong dan parkir sebelum setuju",
+   "Bisa digabung dengan Taman Sari, sekitar 700 meter jalan kaki"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, tarif parkir belum pasti",
    "jalan": "Jalan kota beraspal. Malam hari ramai odong-odong yang mengitari alun-alun.",
    "parkiran": "Ada parkir berbayar, tetapi titik dan tarif resminya belum jelas.",
-   "jalanKaki": "Jarak dari tempat parkir belum ditemukan sumbernya.",
+   "jalanKaki": null,
    "singkat": "Bisa, tanya tarif parkir dulu",
    "saran": "Datang sore, dan pastikan tarif parkir sebelum meninggalkan mobil."
   },
@@ -138,16 +138,15 @@
   "jenis": "Pasar",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal lift, stroller, dan kursi roda. Pasarnya bertingkat dan sangat ramai saat libur.",
+  "ramah": "Pasarnya bertingkat dan sangat ramai saat libur. Belum ada info soal lift, stroller, dan kursi roda.",
   "deskripsi": "Beringharjo adalah pasar tertua di Jogja dan letaknya di kawasan Malioboro. Tempat ini sudah dipakai berdagang sejak 1758, dan bangunan tetapnya berdiri pada 1925. Lantai satu penuh penjual batik. Ada juga jajanan, rempah, bahan jamu, barang antik, dan barang bekas.",
   "kelebihan": [
-   "Pilihan batik sangat banyak dan bisa ditawar",
+   "Banyak pilihan batik dan bisa ditawar",
    "Banyak makanan khas",
    "Dekat dengan Malioboro dan Vredeburg"
   ],
   "kekurangan": [
    "Sangat padat saat libur",
-   "Jam tutup berbeda di tiap sumber",
    "Mobil harus parkir di luar pasar"
   ],
   "aktivitas": [
@@ -160,24 +159,24 @@
    "Pedagang makanan",
    "Parkir resmi di dekat pasar"
   ],
-  "tiket": "Tidak ada tiket masuk yang disebut sumber. Contoh harga makanan: es dawet Rp5.000-Rp7.000 dan sate kere Rp10.000-Rp15.000 (Liputan6, September 2025).",
-  "parkir": "Yang paling dekat adalah parkir Malioboro II di Jalan Pabringan (115 mobil) dan selatan Beringharjo/Ketandan (125 mobil). Cadangannya Senopati (200 mobil), Sriwedani (60), dan Beskalan (20). Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Biasanya 06.00-17.00 (Telkomsel, Desember 2024). Mojok (2022) juga menulis tutup pukul 17.00, sedangkan Republika (2018) menulis buka sampai pukul 21.00 sebagai uji coba. Jam resmi Desember 2026 tidak ditemukan, jadi datang sebelum sore.",
+  "tiket": "Tidak ada kabar soal tiket masuk, dan pasar ini terbuka untuk umum. Contoh harga makanan: es dawet Rp5.000–7.000 dan sate kere Rp10.000–15.000 (Liputan6, September 2025).",
+  "parkir": "Yang paling dekat adalah parkir Malioboro II di Jalan Pabringan (115 mobil) dan selatan Beringharjo/Ketandan (125 mobil). Cadangannya Senopati (200 mobil), Sriwedani (60), dan Beskalan (20). Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
+  "jam": "Biasanya 06.00–17.00 (Telkomsel, Desember 2024). Mojok (2022) juga menulis tutup pukul 17.00, sedangkan Republika (2018) menulis buka sampai pukul 21.00 sebagai uji coba. Datang sebelum sore supaya aman. Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.",
   "akses": null,
-  "kabar": "Pada libur Nataru 2025/2026, lantai dua dan tiga dikunjungi sekitar 6.000 orang per hari, dan lantai satu bisa dua kali lipatnya (Metro TV, 1 Januari 2026). Pada 24 Desember 2026 jalan di depan pasar padat kendaraan (detik). Jam khusus Nataru 2026/2027 tidak ditemukan.",
+  "kabar": "Pada 24 Desember 2026 jalan di depan pasar padat kendaraan (detik). Pada libur akhir tahun 2025/2026, lantai dua dan tiga dikunjungi sekitar 6.000 orang per hari, dan lantai satu bisa dua kali lipatnya (Metro TV, 1 Januari 2026).",
   "keamanan": "Lorong pasar padat, jadi jaga dompet, ponsel, dan anak.",
   "tips": [
-   "Datang pagi supaya lebih longgar dan makanan masih lengkap.",
-   "Tawar harga dengan sopan.",
-   "Bawa uang tunai kecil.",
-   "Tentukan titik kumpul kalau datang ramai-ramai."
+   "Datang pagi supaya lebih longgar dan makanan masih lengkap",
+   "Tawar harga dengan sopan",
+   "Bawa uang tunai kecil",
+   "Tentukan titik kumpul kalau datang ramai-ramai"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa, macet saat libur",
    "jalan": "Jalan kota beraspal. Sekitar Malioboro macet saat libur, dan akses lewat Malioboro bisa ditutup mulai pukul 17.00.",
    "parkiran": "Parkir Malioboro II (115 mobil) dan Ketandan (125 mobil) dekat dengan pasar.",
-   "jalanKaki": "Dari parkir Ketandan sekitar 400 meter. Dari Senopati sekitar 550 meter (hitungan rute OpenStreetMap).",
+   "jalanKaki": "Dari parkir Ketandan sekitar 400 meter. Dari Senopati sekitar 550 meter (hitungan rute di peta).",
    "singkat": "Parkir di Pabringan atau Ketandan",
    "saran": "Datang pagi dan langsung menuju Pabringan atau Ketandan. Kalau penuh, pakai Senopati."
   },
@@ -276,7 +275,7 @@
   "jenis": "Bangunan dan situs bersejarah",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Suasananya teduh dan tenang. Kemudahan untuk kursi roda dan stroller belum ditemukan sumbernya.",
+  "ramah": "Halamannya teduh dan tenang. Belum ada info soal kursi roda dan stroller.",
   "deskripsi": "Gereja Katolik ini berdiri sejak 1924 dan didirikan keluarga Schmutzer, pemilik pabrik gula. Di halamannya ada candi bergaya Hindu-Buddha-Jawa yang mulai dibangun pada 1927. Di dalam candi ada patung Yesus berbusana raja Jawa. Gereja lama hancur akibat gempa 2006, lalu dibangun lagi dengan gaya joglo. Ibadah di sini juga memakai bahasa Jawa dan gamelan.",
   "kelebihan": [
    "Perpaduan budaya Jawa dan Katolik yang jarang ada",
@@ -284,7 +283,6 @@
    "Ada tempat parkir, toilet, dan toko suvenir"
   ],
   "kekurangan": [
-   "Jam kunjungan wisata dan jadwal misa rutin tidak ditemukan",
    "Tempat ibadah aktif, jadi kunjungan harus menyesuaikan misa",
    "Parkir bisa penuh saat prosesi bulanan"
   ],
@@ -302,24 +300,24 @@
    "Toko suvenir",
    "Sekretariat gereja"
   ],
-  "tiket": "Harga tiket tidak ditemukan. Sumber yang dibuka tidak menyebut adanya biaya masuk.",
-  "parkir": "Ada lahan parkir (detik, 2023). DPAD DIY menyebut parkir bus cukup pada hari biasa, tetapi bisa terbatas saat prosesi bulanan (tanpa tahun). Tarifnya tidak ditemukan.",
-  "jam": "Area ziarah disebut terbuka 24 jam (DPAD DIY, tanpa tahun). Jam gedung gereja dan jadwal misa rutin tidak ditemukan. Cek media sosial gereja sebelum datang.",
+  "tiket": "Belum ada info soal biaya masuk, jadi tanyakan ke petugas saat datang.",
+  "parkir": "Ada lahan parkir (detik, 2023). DPAD DIY menyebut parkir bus cukup pada hari biasa, tetapi bisa terbatas saat prosesi bulanan (tanpa tahun). Tarifnya belum pasti.",
+  "jam": "Area ziarah terbuka 24 jam (DPAD DIY, tanpa tahun). Jam gedung gereja dan jadwal misa rutin belum pasti. Cek media sosial gereja sebelum datang.",
   "akses": "Sekitar 20 km di selatan pusat Kota Yogyakarta (detik, 2023).",
-  "kabar": "Suara.com meliput candi dan peziarah di sini pada 25 Desember 2026. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Masa Natal dan Tahun Baru biasanya ada misa, jadi tanyakan jadwalnya.",
+  "kabar": "Masa Natal dan Tahun Baru biasanya ada misa, jadi tanyakan jadwalnya. Suara.com meliput candi dan peziarah di sini pada 25 Desember 2026. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Jaga ketenangan dan jangan memotret orang yang sedang berdoa. Saat misa Natal 2022, umat dilarang membawa tas punggung (detik), dan aturan seperti ini bisa berlaku lagi pada hari besar.",
   "tips": [
-   "Pakai baju sopan.",
-   "Hindari jam misa kalau hanya ingin melihat-lihat.",
-   "Minta izin ke petugas sebelum memotret di dalam gereja.",
-   "Ikuti arahan petugas parkir saat ada acara besar."
+   "Pakai baju sopan",
+   "Hindari jam misa kalau hanya ingin melihat-lihat",
+   "Minta izin ke petugas sebelum memotret di dalam gereja",
+   "Ikuti arahan petugas parkir saat ada acara besar"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Bisa dicapai dengan kendaraan sampai kompleks gereja. Kondisi jalan terbaru tidak ditemukan.",
+   "jalan": "Bisa dicapai dengan kendaraan sampai kompleks gereja. Kondisi jalan terbarunya belum pasti.",
    "parkiran": "Ada lahan parkir, dan bus juga bisa parkir pada hari biasa.",
-   "jalanKaki": "Parkir berada di lingkungan gereja. Jarak pastinya tidak ditemukan.",
+   "jalanKaki": "Parkirnya di lingkungan gereja. Jarak pastinya belum ada info.",
    "singkat": "Bisa",
    "saran": "Hindari jam misa dan hari prosesi supaya mudah mendapat parkir."
   },
@@ -388,7 +386,7 @@
   "jenis": "Kampung kerajinan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak karena bisa mencoba membuat gerabah. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
+  "ramah": "Anak bisa mencoba membuat gerabah. Belum ada info soal kursi roda.",
   "deskripsi": "Kasongan adalah pusat kerajinan gerabah di Bantul. Galeri berjajar di sepanjang jalan utama desa. Barangnya antara lain guci, pot, patung, hiasan dinding, dan suvenir. Sekitar 1971, seniman Sapto Hudoyo membina perajin sehingga desainnya makin beragam. Pengunjung bisa melihat proses pembuatan, penjemuran, pembakaran, dan pengecatan.",
   "kelebihan": [
    "Tidak ada tiket masuk",
@@ -397,9 +395,8 @@
    "Ada jasa kirim untuk barang besar"
   ],
   "kekurangan": [
-   "Harga kelas membuat gerabah tidak ditemukan",
-   "Tarif parkir belum jelas",
-   "Gerabah mudah pecah di perjalanan"
+   "Gerabah mudah pecah di perjalanan",
+   "Barang besar perlu dikirim atau ruang bagasi yang cukup"
   ],
   "aktivitas": [
    "Belanja pot, guci, dan hiasan rumah",
@@ -414,17 +411,17 @@
    "Tempat makan",
    "Penginapan dan homestay"
   ],
-  "tiket": "Tidak ada tiket masuk, hanya biaya parkir (indonesia.travel, tanpa tahun). Harga kelas gerabah tidak ditemukan. Kendi kecil mulai sekitar Rp40.000 dan bisa ditawar (indonesia.travel, tanpa tahun).",
-  "parkir": "Tersedia tempat parkir (indonesia.travel, tanpa tahun). Tarif mobil tidak ditemukan.",
-  "jam": "Setiap hari 09.00-21.00 menurut indonesia.travel (tanpa tahun). Jam tiap galeri bisa berbeda, jadi datang pagi sampai sore lebih aman.",
+  "tiket": "Tidak ada tiket masuk, hanya biaya parkir (indonesia.travel, tanpa tahun). Harga kelas gerabah belum pasti, jadi tanyakan dulu. Kendi kecil mulai sekitar Rp40.000 dan bisa ditawar (indonesia.travel, tanpa tahun).",
+  "parkir": "Ada tempat parkir (indonesia.travel, tanpa tahun). Tarif mobil belum pasti.",
+  "jam": "Setiap hari 09.00–21.00 menurut indonesia.travel (tanpa tahun). Jam tiap galeri bisa berbeda, jadi datang pagi sampai sore lebih aman.",
   "akses": "Dari simpang Dongkelan di ring road selatan, ambil Jalan Bantul lalu ikuti petunjuk ke Kasongan. Ada gapura di jalan masuk.",
-  "kabar": "Tulisan Februari 2026 (Good News From Indonesia) masih menyebut wisata belajar gerabah berjalan. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka.",
-  "keamanan": "Jalan desa juga dipakai kendaraan umum, jadi hati-hati saat menyeberang antar galeri. Awasi anak di dekat barang pecah belah dan tungku.",
+  "kabar": "Wisata belajar gerabah masih berjalan menurut tulisan Februari 2026 (Good News From Indonesia). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jalan desa juga dilewati kendaraan, jadi hati-hati saat menyeberang antargaleri. Awasi anak di dekat barang pecah belah dan tungku.",
   "tips": [
-   "Tanyakan harga kelas sebelum mulai.",
-   "Bandingkan harga di beberapa galeri dan jangan ragu menawar.",
-   "Minta barang dibungkus rapat untuk dibawa di mobil.",
-   "Bawa baju ganti untuk anak yang ikut membuat gerabah."
+   "Tanyakan harga kelas sebelum mulai",
+   "Bandingkan harga di beberapa galeri dan jangan ragu menawar",
+   "Minta barang dibungkus rapat untuk dibawa di mobil",
+   "Bawa baju ganti untuk anak yang ikut membuat gerabah"
   ],
   "mobil": {
    "level": "bisa",
@@ -490,7 +487,7 @@
   "jenis": "Kampung kerajinan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Menyusuri lorong berarti banyak berjalan kaki. Kemudahan untuk kursi roda dan stroller belum ditemukan sumbernya.",
+  "ramah": "Menyusuri lorong berarti banyak berjalan kaki. Belum ada info soal kursi roda dan stroller.",
   "deskripsi": "Kotagede adalah kota tua bekas pusat Kerajaan Mataram Islam. Sekarang kawasan ini terkenal dengan kerajinan perak. Toko dan bengkelnya banyak berada di Jalan Kemasan dan Jalan Mondorakan. Di Kampung Alun-alun ada Between Two Gates, deretan rumah tua berhadapan yang dipisahkan jalan kecil seperti lorong. Pasar Legi di tengah kawasan paling ramai pada hari pasaran Legi.",
   "kelebihan": [
    "Bisa mencoba membuat perhiasan perak sendiri",
@@ -499,9 +496,9 @@
    "Bebas berjalan-jalan tanpa tiket kawasan"
   ],
   "kekurangan": [
-   "Tempat parkir mobil di sekitar pasar belum jelas",
    "Banyak gang tidak bisa dilewati mobil",
-   "Harga perak naik tajam pada 2026"
+   "Harga bahan baku perak naik pada 2026",
+   "Harus banyak berjalan kaki"
   ],
   "aktivitas": [
    "Melihat dan belanja kerajinan perak",
@@ -518,25 +515,25 @@
    "ATM",
    "Area parkir di Kampung Wisata Purbayan (detik, 2023)"
   ],
-  "tiket": "Berjalan-jalan di kawasan disebut bebas setiap saat, tanpa harga tiket kawasan (detik, 2023). Kelas perak di HS Silver Rp300.000 per orang, sekitar 2 jam (RRI, Januari 2025). Paket Kampung Wisata Purbayan: Mataram Trail mulai Rp75.000, melihat pembuatan perak Rp125.000, tur sepeda Rp199.000 (detik, November 2023). Harga terbaru perlu ditanyakan.",
-  "parkir": "detik (2023) menyebut Kampung Wisata Purbayan punya area parkir yang luas. Tempat parkir khusus mobil di sekitar Pasar Legi dan tarifnya tidak ditemukan.",
-  "jam": "Kampungnya terbuka 24 jam (detik, 2023). Pasar Legi buka hampir 24 jam (Museum Sonobudoyo). Silver Studio 76: Selasa-Rabu 09.00-17.00, Kamis-Senin 09.00-19.00 (IDN Times, 23 Desember 2026). Kelas HS Silver mulai 09.30 dan 13.00 (RRI, 2025). Jam toko lain bisa berbeda.",
+  "tiket": "Berjalan-jalan di kawasan ini bebas setiap saat, tanpa tiket kawasan (detik, 2023). Kelas perak di HS Silver Rp300.000 per orang, sekitar 2 jam (RRI, Januari 2025). Paket Kampung Wisata Purbayan: Mataram Trail mulai Rp75.000, melihat pembuatan perak Rp125.000, tur sepeda Rp199.000 (detik, November 2023). Tanyakan harga terbarunya.",
+  "parkir": "Kampung Wisata Purbayan punya area parkir yang luas (detik, 2023). Tempat parkir mobil di sekitar Pasar Legi dan tarifnya belum pasti.",
+  "jam": "Kampungnya terbuka 24 jam (detik, 2023). Pasar Legi buka hampir 24 jam (Museum Sonobudoyo). Silver Studio 76: Selasa–Rabu 09.00–17.00, Kamis–Senin 09.00–19.00 (IDN Times, 23 Desember 2026). Kelas HS Silver mulai 09.30 dan 13.00 (RRI, 2025). Jam toko lain bisa berbeda.",
   "akses": "Jalan Mondorakan dan Jalan Kemasan bisa dilewati mobil. Lorong dan gang di dalam kampung hanya untuk pejalan kaki dan motor.",
-  "kabar": "Pada April 2026 perajin perak mengeluhkan pesanan ekspor yang turun dan harga bahan baku yang naik (ANTARA). Harga barang bisa lebih mahal dari tulisan lama. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka.",
+  "kabar": "Harga perak bisa lebih mahal dari tulisan lama. Pada April 2026 perajin mengeluhkan pesanan ekspor yang turun dan harga bahan baku yang naik (Antara). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Lorong adalah halaman rumah warga. Minta izin sebelum memotret orang atau masuk halaman. Beri jalan untuk motor yang lewat.",
   "tips": [
-   "Pesan dulu kalau ingin ikut kelas perak.",
-   "Tanyakan kadar perak dan minta nota saat membeli.",
-   "Parkir sekali, lalu jalan kaki ke pasar, lorong, dan masjid.",
-   "Datang pagi untuk mencari jajanan pasar.",
-   "Gabungkan dengan Masjid Gedhe Mataram yang sekitar 100 meter dari pasar."
+   "Pesan dulu kalau ingin ikut kelas perak",
+   "Tanyakan kadar perak dan minta nota saat membeli",
+   "Parkir sekali, lalu jalan kaki ke pasar, lorong, dan masjid",
+   "Datang pagi untuk mencari jajanan pasar",
+   "Gabungkan dengan Masjid Gedhe Mataram yang sekitar 100 meter dari pasar"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa sampai jalan utama",
-   "jalan": "Jalan utama kawasan bisa dilewati mobil. Beberapa gang di dekat masjid tertutup untuk mobil (OpenStreetMap).",
+   "jalan": "Jalan utama kawasan bisa dilewati mobil. Beberapa gang di dekat masjid tertutup untuk mobil (data peta).",
    "parkiran": "Ada area parkir di Kampung Wisata Purbayan (detik, 2023). Parkir mobil di sekitar pasar belum jelas.",
-   "jalanKaki": "Lorong hanya bisa dijelajahi dengan jalan kaki. Masjid dan makam sekitar 100 meter dari Pasar Legi.",
+   "jalanKaki": "Lorong tidak bisa dilewati mobil, jadi jelajahi dengan jalan kaki. Masjid dan makam sekitar 100 meter dari Pasar Legi.",
    "singkat": "Bisa, lorong jalan kaki",
    "saran": "Jangan masuk ke gang. Tanyakan tempat parkir ke toko perak atau pengelola kampung wisata yang akan dikunjungi."
   },
@@ -601,8 +598,8 @@
   "jenis": "Kampung kerajinan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak karena ada kelas membatik kayu dan permainan tradisional. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Krebet terkenal dengan batik yang dibuat di atas kayu, bukan kain. Hasilnya antara lain topeng, wayang, gantungan kunci, dan hiasan rumah. Kerajinan kayu di sini berkembang sejak 1970-an. Pada 2024 desa ini masuk 50 besar Anugerah Desa Wisata Indonesia dan juara pertama untuk kategori kelembagaan dan SDM.",
+  "ramah": "Anak bisa ikut kelas membatik kayu dan permainan tradisional. Belum ada info soal kursi roda.",
+  "deskripsi": "Krebet terkenal dengan batik yang dibuat di atas kayu, bukan kain. Hasilnya antara lain topeng, wayang, gantungan kunci, dan hiasan rumah. Kerajinan kayu di sini berkembang sejak 1970-an. Pada 2024 desa ini masuk 50 besar Anugerah Desa Wisata Indonesia, dan juara pertama untuk kategori kelembagaan dan sumber daya manusia.",
   "kelebihan": [
    "Bisa membatik topeng kayu dan membawa pulang hasilnya",
    "Tempat parkirnya luas",
@@ -610,8 +607,7 @@
   ],
   "kekurangan": [
    "Lebih baik memesan dulu",
-   "Rincian harga paket terbaru tidak tertulis di situs",
-   "Perajin libur pada hari libur dan acara tertentu"
+   "Perajin tidak bekerja pada hari libur dan saat ada acara tertentu"
   ],
   "aktivitas": [
    "Membatik topeng, wayang, atau gantungan kunci kayu",
@@ -627,24 +623,24 @@
    "Homestay",
    "Warung makan"
   ],
-  "tiket": "Tiket masuk kawasan tidak ditemukan. Paket wisata Rp20.000 sampai Rp1,5 juta, dan kerajinan mulai Rp3.500 (RRI, Oktober 2025). Kelas membatik Rp30.000-Rp85.000 menurut ukuran kayu, sudah termasuk alat dan camilan (Merdeka, Agustus 2024).",
-  "parkir": "Ada tempat parkir luas (Visiting Jogja, Desember 2025). Tarifnya tidak ditemukan.",
-  "jam": "Perajin bekerja 08.00-17.00, dan libur pada hari libur serta acara khusus (RRI, Oktober 2025). Jam kunjungan resmi tidak ditemukan.",
+  "tiket": "Paket wisata Rp20.000 sampai Rp1,5 juta, dan kerajinan mulai Rp3.500 (RRI, Oktober 2025). Kelas membatik Rp30.000–85.000 menurut ukuran kayu, sudah termasuk alat dan camilan (Merdeka, Agustus 2024). Belum ada info soal tiket masuk kawasan. Tanyakan rincian paket terbaru karena tidak tertulis di situs desa.",
+  "parkir": "Tempat parkirnya luas (Visiting Jogja, Desember 2025). Tarifnya belum pasti.",
+  "jam": "Perajin bekerja 08.00–17.00, dan libur pada hari libur serta acara khusus (RRI, Oktober 2025). Jam kunjungan resminya belum pasti.",
   "akses": "Bisa dicapai dengan mobil pribadi, dan jalannya cukup baik (Visiting Jogja, Desember 2025).",
-  "kabar": "Situs desa menunjukkan masih menerima rombongan pada akhir 2026. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Perajin bisa libur saat Tahun Baru, jadi pastikan dulu.",
-  "keamanan": "Malam atau lilin batik panas. Dampingi anak saat memakai canting dan kompor.",
+  "kabar": "Perajin bisa libur saat Tahun Baru, jadi pastikan dulu. Situs desa menunjukkan masih menerima rombongan pada akhir 2026. Belum ada kabar tutup, tetapi itu belum berarti buka.",
+  "keamanan": "Lilin batik (malam) panas, jadi dampingi anak saat memakai canting dan kompor.",
   "tips": [
-   "Pesan paket lewat krebet.com atau media sosial Desa Wisata Krebet.",
-   "Tanyakan jumlah peserta minimal kalau datang sekeluarga.",
-   "Pakai baju yang boleh kena lilin dan pewarna.",
-   "Bisa digabung dengan Curug Pulosari."
+   "Pesan paket lewat krebet.com atau media sosial Desa Wisata Krebet",
+   "Tanyakan jumlah peserta minimal kalau datang sekeluarga",
+   "Pakai baju yang boleh kena lilin dan pewarna",
+   "Bisa digabung dengan Curug Pulosari"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": "Jalan menuju desa cukup baik (Visiting Jogja, 2025).",
    "parkiran": "Tempat parkir luas (Visiting Jogja, 2025).",
-   "jalanKaki": "Jarak dari parkir ke bengkel tidak ditemukan.",
+   "jalanKaki": null,
    "singkat": "Bisa, parkir luas",
    "saran": "Arahkan ke sekretariat desa wisata, lalu tanyakan bengkel yang buka."
   },
@@ -709,7 +705,7 @@
   "aktivitas": [
    "Berziarah ke makam Sultan Agung dan raja-raja Mataram",
    "Menaiki tangga tua menuju gapura",
-   "Melihat masjid tua di kaki makam",
+   "Melihat masjid tua di dekat tangga",
    "Mencoba wedang uwuh di warung sekitar terminal Imogiri"
   ],
   "fasilitas": [
@@ -720,25 +716,25 @@
    "Masjid",
    "Warung makan"
   ],
-  "tiket": "Harga tiket resmi tidak ditemukan. Visiting Jogja (2020) menulis masuk gratis, cukup mengisi buku tamu dan memberi sumbangan sukarela. Mojok (2022) menulis sewa busana sekitar Rp20.000 dan infak seikhlasnya. Pada 2024 ada peziarah yang mengaku rombongannya diminta sekitar Rp700.000, belum termasuk sewa busana (Mojok, Mei 2024). Tanyakan biayanya sebelum masuk.",
-  "parkir": "Ada area parkir (Visiting Jogja, 2020). OpenStreetMap mencatat beberapa titik parkir di bawah tangga. Tarif mobil tidak ditemukan.",
-  "jam": "Senin 10.00-13.00, Jumat 13.00-16.00, Minggu 10.00-13.00. Dibuka juga pada 1 Syawal, 8 Syawal, dan 10 Besar. Tutup sebulan penuh saat Ramadan (detik, November 2025). Visiting Jogja (2020) menulis buka setiap hari. Menurut Mojok (2022), di luar jadwal peziarah masih bisa berdoa di depan Gerbang Kamandungan, tetapi tidak masuk makam.",
-  "akses": "Dari kota lewat Jalan Imogiri Timur sampai simpang Pasar Imogiri, lalu ikuti petunjuk ke makam raja (JawaPos, Desember 2026).",
-  "kabar": "Jalur Imogiri-Mangunan dianjurkan sebagai pengganti jalur Cinomati selama Nataru 2026/2027 (JawaPos, 17 Desember 2026), jadi jalan menuju makam bisa lebih ramai. Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Tanggal 1 Januari 2027 jatuh pada hari Jumat, tetapi belum ada kepastian makam buka. Pada November 2024 ditemukan retakan tanah di Bukit Merak di kompleks makam (detik). Perkembangannya belum ditemukan.",
+  "tiket": "Harga resminya belum pasti, jadi tanyakan biayanya sebelum masuk. Visiting Jogja (2020) menulis masuk gratis, cukup mengisi buku tamu dan memberi sumbangan sukarela. Mojok (2022) menulis sewa busana sekitar Rp20.000 dan infak seikhlasnya. Pada 2024 ada peziarah yang mengaku rombongannya diminta sekitar Rp700.000, belum termasuk sewa busana (Mojok, Mei 2024).",
+  "parkir": "Ada area parkir (Visiting Jogja, 2020). Di peta tercatat beberapa titik parkir di bawah tangga. Tarif mobil belum pasti.",
+  "jam": "Senin 10.00–13.00, Jumat 13.00–16.00, Minggu 10.00–13.00. Dibuka juga pada 1 Syawal, 8 Syawal, dan 10 Besar. Tutup sebulan penuh saat Ramadan (detik, November 2025). Visiting Jogja (2020) menulis buka setiap hari. Menurut Mojok (2022), di luar jadwal peziarah masih bisa berdoa di depan Gerbang Kamandungan, tetapi tidak masuk makam.",
+  "akses": "Dari kota lewat Jalan Imogiri Timur sampai simpang Pasar Imogiri, lalu ikuti petunjuk ke makam raja (Jawa Pos, Desember 2026).",
+  "kabar": "Belum ada kepastian makam buka pada Jumat, 1 Januari 2027, jadi tanyakan dulu. Jalan menuju makam bisa lebih ramai, karena jalur Imogiri–Mangunan dianjurkan sebagai pengganti jalur Cinomati selama libur Natal dan Tahun Baru (Jawa Pos, 17 Desember 2026). Pada November 2024 muncul retakan tanah di Bukit Merak di kompleks makam (detik). Belum ada kabar perkembangannya.",
   "keamanan": "Tangga panjang dan bisa licin saat hujan. Naik pelan dan pegang pagar. Kompleks ini pernah longsor pada 2019 dan ada retakan tanah pada 2024, jadi hindari datang saat hujan deras.",
   "tips": [
    "Pria memakai peranakan dengan kain dan penutup kepala. Wanita memakai kemben (semekan) dan kain panjang. Busana disediakan di lokasi.",
    "Lepas alas kaki di area makam. Jangan membawa kamera dan perhiasan emas ke dalam (Visiting Jogja, 2020).",
-   "Matikan ponsel dan jangan membunyikan musik (detik, 2025).",
-   "Datang tepat saat buka karena waktunya hanya sekitar tiga jam.",
-   "Tanyakan semua biaya di awal dan siapkan uang tunai kecil."
+   "Matikan ponsel dan jangan membunyikan musik (detik, 2025)",
+   "Datang tepat saat buka karena waktunya hanya sekitar tiga jam",
+   "Tanyakan semua biaya di awal dan siapkan uang tunai kecil"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": "Bisa dicapai dengan mobil pribadi atau bus lewat Imogiri (Visiting Jogja, 2020). Jalur ini juga dipakai ke arah Mangunan.",
    "parkiran": "Ada area parkir di bawah tangga. Daya tampung dan tarifnya belum jelas.",
-   "jalanKaki": "Dari titik parkir di OpenStreetMap ke tangga kira-kira 200 meter, lalu naik ratusan anak tangga. Dari terminal Imogiri sekitar 250 meter ke tangga.",
+   "jalanKaki": "Dari tempat parkir ke tangga kira-kira 200 meter menurut peta, lalu naik ratusan anak tangga. Dari terminal Imogiri sekitar 250 meter ke tangga.",
    "singkat": "Bisa, lalu naik tangga",
    "saran": "Parkir di area bawah dekat tangga. Berangkat lebih awal kalau datang saat libur."
   },
@@ -822,8 +818,8 @@
   "jenis": "Makam dan masjid",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Kemudahan untuk kursi roda dan stroller belum ditemukan sumbernya. Aturan pakaian untuk anak juga belum jelas.",
-  "deskripsi": "Kompleks ini berisi masjid dan makam pendiri Kerajaan Mataram Islam, termasuk Panembahan Senopati. Masjidnya dibangun pada abad ke-16 dan beratap tumpang tiga. Gapuranya mirip pura, tanda perpaduan budaya. Masjid pernah terbakar pada 1919 dan selesai diperbaiki pada 1923. Di sekitar makam ada sendang atau mata air tua. Satu panduan wisata menyebut ada 627 makam di sini.",
+  "ramah": "Belum ada info soal kursi roda, stroller, dan aturan pakaian untuk anak.",
+  "deskripsi": "Kompleks ini berisi masjid dan makam pendiri Kerajaan Mataram Islam, termasuk Panembahan Senopati. Masjidnya dibangun pada abad ke-16 dan beratap tumpang tiga. Gapuranya mirip pura. Masjid pernah terbakar pada 1919 dan selesai diperbaiki pada 1923. Di sekitar makam ada sendang atau mata air tua.",
   "kelebihan": [
    "Masjid, gapura tua, makam, dan sendang ada di satu kompleks",
    "Dekat Pasar Legi Kotagede, sekitar 100 meter",
@@ -831,7 +827,7 @@
   ],
   "kekurangan": [
    "Bagian dalam makam tidak buka setiap hari",
-   "Jadwal dan biaya sewa pakaian berbeda antar sumber",
+   "Masuk makam harus memakai busana Jawa",
    "Jalan masuknya hanya satu lajur"
   ],
   "aktivitas": [
@@ -845,25 +841,25 @@
    "Sewa busana Jawa di kantor sekretariat makam",
    "Masjid"
   ],
-  "tiket": "Harga tiket resmi tidak ditemukan. Sewa busana Jawa untuk peziarah Rp40.000 per orang, sedangkan yang hanya berkeliling di luar makam tidak ditarik biaya (Jatim Times, Agustus 2020). Harga terbaru belum pasti.",
-  "parkir": "Ada area parkir di depan masjid (Visiting Jogja, 2020). Daya tampung dan tarif mobil tidak ditemukan.",
-  "jam": "Jadwal bagian dalam makam berbeda antar sumber. Panduan iDiscover: Senin, Kamis, dan Minggu 10.00-13.00, Jumat 13.00-16.00 (tanpa tahun). OpenStreetMap: hari yang sama, tetapi mulai 09.00. DPAD DIY: Senin, Kamis, dan Jumat setelah salat Jumat (tanpa tahun). Jatim Times (2020): Senin, Selasa, Kamis, dan Jumat. Hari yang sama di semua sumber hanya Senin, Kamis, dan Jumat. Makam ditutup selama Ramadan (DPAD DIY). Halaman luar disebut terbuka 24 jam (Jatim Times, 2020).",
-  "akses": "Di data OpenStreetMap, Jalan Masjid Besar beraspal dan hanya satu lajur untuk dua arah. Gang di sekitarnya tidak boleh dilewati mobil.",
-  "kabar": "Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka. Tanyakan jadwal ke juru kunci sebelum berangkat, apalagi untuk 1 Januari 2027.",
+  "tiket": "Sewa busana Jawa untuk peziarah Rp40.000 per orang, sedangkan yang hanya berkeliling di luar makam tidak ditarik biaya (Jatim Times, Agustus 2020). Harga terbaru dan tiket resminya belum pasti.",
+  "parkir": "Ada area parkir di depan masjid (Visiting Jogja, 2020). Daya tampung dan tarif mobil belum pasti.",
+  "jam": "Bagian dalam makam paling mungkin buka Senin, Kamis, dan Jumat, karena hanya tiga hari itu yang sama di semua sumber. Tanyakan jamnya ke juru kunci dulu. Panduan iDiscover: Senin, Kamis, dan Minggu 10.00–13.00, Jumat 13.00–16.00 (tanpa tahun). Data peta: hari yang sama, tetapi mulai 09.00. DPAD DIY: Senin, Kamis, dan Jumat setelah salat Jumat (tanpa tahun). Jatim Times (2020): Senin, Selasa, Kamis, dan Jumat. Makam ditutup selama Ramadan (DPAD DIY). Halaman luar terbuka 24 jam (Jatim Times, 2020).",
+  "akses": "Jalan Masjid Besar beraspal dan hanya satu lajur untuk dua arah (data peta). Gang di sekitarnya tidak boleh dilewati mobil.",
+  "kabar": "Tanyakan jadwal ke juru kunci sebelum berangkat, apalagi untuk 1 Januari 2027. Belum ada kabar tutup atau jadwal khusus libur Natal dan Tahun Baru, dan itu belum berarti makamnya buka.",
   "keamanan": "Ini tempat ibadah dan ziarah. Bicara pelan dan ikuti arahan abdi dalem. Jangan membawa kamera ke dalam makam (DPAD DIY). Awasi anak di dekat sendang dan kolam masjid.",
   "tips": [
    "Pria memakai peranakan, kain, dan blangkon. Wanita memakai kemben dan kain panjang. Busana bisa disewa di sekretariat.",
    "DPAD DIY juga menyebut pria bisa hanya memakai kain panjang tanpa baju. Tanyakan aturan yang berlaku saat datang.",
-   "Kalau ingin masuk makam, datang hari Senin, Kamis, atau Jumat siang supaya peluang bukanya lebih besar.",
-   "Hindari waktu salat Jumat kalau hanya ingin melihat masjid.",
-   "Siapkan uang tunai untuk sewa busana."
+   "Kalau ingin masuk makam, datang hari Senin, Kamis, atau Jumat siang supaya peluang bukanya lebih besar",
+   "Hindari waktu salat Jumat kalau hanya ingin melihat masjid",
+   "Siapkan uang tunai untuk sewa busana"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, jalan masuk sempit",
-   "jalan": "Jalan Masjid Besar beraspal, tetapi hanya satu lajur dan dipakai dua arah (OpenStreetMap).",
+   "jalan": "Jalan Masjid Besar beraspal, tetapi hanya satu lajur dan dipakai dua arah (data peta).",
    "parkiran": "Ada area parkir di depan masjid. Daya tampung mobil belum jelas.",
-   "jalanKaki": "Dekat, karena parkir berada di depan kompleks. Jarak pastinya tidak ditemukan. Pasar Legi sekitar 100 meter dari makam.",
+   "jalanKaki": "Dekat, karena parkirnya di depan kompleks. Pasar Legi sekitar 100 meter dari makam.",
    "singkat": "Bisa, jalannya sempit",
    "saran": "Masuk pelan dan siap bergantian dengan mobil dari arah lain. Kalau penuh, cari parkir di sekitar jalan utama lalu jalan kaki."
   },
@@ -939,7 +935,7 @@
   "catatanRute": null,
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Jalan+Malioboro%2C+Kota+Yogyakarta",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Jalan%20Malioboro%20Kota%20Yogyakarta",
-  "peringatan": "Selama Nataru, mobil bisa dilarang masuk pukul 17.00-22.00. Buka tutupnya mengikuti kepadatan (detik, 20 Desember 2026).",
+  "peringatan": "Selama libur Natal dan Tahun Baru, mobil bisa dilarang masuk pukul 17.00–22.00. Buka tutupnya mengikuti kepadatan (detik, 20 Desember 2026).",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
   "ramah": "Trotoarnya bisa untuk jalan santai. Portal di 13 jalan sirip sempat menyulitkan pengguna kursi roda, dan Pemda DIY berjanji mengubah desainnya (detik, September 2026).",
@@ -966,23 +962,23 @@
    "Kantong parkir resmi di sekitar kawasan"
   ],
   "tiket": "Gratis (CNN Indonesia, Maret 2026).",
-  "parkir": "Kantong parkir resmi dekat Malioboro: Senopati (200 mobil), selatan Beringharjo/Ketandan (125), Malioboro II di Jalan Pabringan (115), Malioboro III di eks UPN Gandekan (100), Sriwedani (60), eks Menara Kopi di Jalan Abu Bakar Ali (50), dan Beskalan (20). Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026). Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai dan sedang diubah menjadi ruang hijau (Antara, Mei 2026).",
+  "parkir": "Kantong parkir resmi dekat Malioboro: Senopati (200 mobil), selatan Beringharjo/Ketandan (125), Malioboro II di Jalan Pabringan (115), Malioboro III di eks UPN Gandekan (100), Sriwedani (60), eks Menara Kopi di Jalan Abu Bakar Ali (50), dan Beskalan (20). Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026). Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai dan sedang diubah menjadi ruang hijau (Antara, Mei 2026).",
   "jam": "Jalan umum, bisa didatangi kapan saja. Jam buka toko berbeda-beda.",
   "akses": null,
-  "kabar": "Pada 20 Desember 2026 mobil dialihkan ke Jalan Pasar Kembang mulai pukul 17.00 karena car free night. Polisi bilang jalan bisa dibuka lagi kalau antrean terlalu panjang. Pada 24 Desember sekitar pukul 17.00, mobil justru memadati Malioboro. Becak motor dan bajaj Max Ride dilarang masuk sejak libur ini. Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Pemerintah pernah merencanakan Malioboro khusus pejalan kaki mulai November 2026, tetapi kabar pelaksanaannya tidak ditemukan. Pada 24 Desember polisi menyebut kendaraan masih boleh melintas.",
+  "kabar": "Mobil masih boleh melintas menurut polisi pada 24 Desember 2026, tetapi bisa dialihkan saat padat. Pada 20 Desember mobil dialihkan ke Jalan Pasar Kembang mulai pukul 17.00 karena car free night. Polisi bilang jalan bisa dibuka lagi kalau antrean terlalu panjang. Pada 24 Desember sekitar pukul 17.00 mobil memadati Malioboro. Untuk malam Tahun Baru 2027 tidak ada jadwal car free night, tetapi jalan bisa ditutup sewaktu-waktu kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Becak motor dan bajaj Max Ride dilarang masuk sejak libur ini. Pemerintah pernah merencanakan Malioboro khusus pejalan kaki mulai November 2026, tetapi belum ada kabar pelaksanaannya.",
   "keamanan": "Sangat ramai saat libur, jadi jaga anak dan barang bawaan. Kalau tarif parkir tidak wajar, lapor ke WhatsApp Dishub 081802704212 atau polisi 110.",
   "tips": [
-   "Datang pagi supaya jalan dan parkir lebih longgar.",
-   "Parkir di Senopati atau Ketandan, lalu jalan kaki.",
-   "Tanya tarif parkir dulu dan minta karcis.",
-   "Hindari membawa mobil ke sini setelah pukul 17.00 selama libur."
+   "Datang pagi supaya jalan dan parkir lebih longgar",
+   "Parkir di Senopati atau Ketandan, lalu jalan kaki",
+   "Tanya tarif parkir dulu dan minta karcis",
+   "Hindari membawa mobil ke sini setelah pukul 17.00 selama libur"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, macet dan ada buka tutup",
-   "jalan": "Jalan kota beraspal. Macet selama libur, dan akses mobil bisa ditutup pukul 17.00-22.00.",
+   "jalan": "Jalan kota beraspal. Macet selama libur, dan akses mobil bisa ditutup pukul 17.00–22.00.",
    "parkiran": "Tidak perlu parkir di Malioboro. Pakai kantong resmi seperti Senopati, Pabringan, atau Ketandan.",
-   "jalanKaki": "Dari parkir Ketandan sekitar 900 meter ke ujung utara Malioboro. Dari Senopati sekitar 1,3 km (hitungan rute OpenStreetMap).",
+   "jalanKaki": "Dari parkir Ketandan sekitar 900 meter ke ujung utara Malioboro. Dari Senopati sekitar 1,3 km (hitungan rute di peta).",
    "singkat": "Macet, sore bisa ditutup",
    "saran": "Datang pagi dan langsung menuju kantong parkir, jangan mencari parkir di Jalan Malioboro."
   },
@@ -1091,7 +1087,7 @@
   "jenis": "Kampung kerajinan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Kemudahan untuk kursi roda dan stroller belum ditemukan sumbernya.",
+  "ramah": "Belum ada info soal kursi roda dan stroller.",
   "deskripsi": "Manding adalah sentra kerajinan kulit di Bantul yang sudah ada sejak 1947. Deretan tokonya berada di Jalan Dr. Wahidin Sudirohusodo. Barangnya antara lain jaket, sepatu, tas, topi, dan pernak-pernik kulit. Banyak perajin juga menerima pesanan.",
   "kelebihan": [
    "Banyak toko kulit di satu jalan",
@@ -1099,8 +1095,6 @@
    "Harga umumnya bisa ditawar"
   ],
   "kekurangan": [
-   "Jam buka toko tidak ditemukan",
-   "Tempat parkir mobil belum jelas",
    "Lebih cocok untuk belanja daripada jalan-jalan"
   ],
   "aktivitas": [
@@ -1109,27 +1103,26 @@
    "Melihat ruang pamer perajin"
   ],
   "fasilitas": [
-   "Toko dan ruang pamer kulit",
-   "Sentra industri yang dikelola UPTD Ndalem Kulit Jogja"
+   "Toko dan ruang pamer kulit"
   ],
-  "tiket": "Tidak ditemukan adanya tiket masuk, karena ini deretan toko di jalan umum. Harga barang terbaru tidak ditemukan.",
-  "parkir": "Belum pasti. Sumber tentang tempat parkir dan tarif mobil tidak ditemukan.",
-  "jam": "Belum pasti. Jam buka toko tidak ditemukan. Hubungi toko yang dituju sebelum berangkat.",
+  "tiket": "Belum ada kabar soal tiket masuk, karena ini deretan toko di jalan umum. Harga barang terbaru belum pasti.",
+  "parkir": null,
+  "jam": "Belum pasti. Hubungi toko yang dituju sebelum berangkat.",
   "akses": "Dari kota lewat Jalan Parangtritis sampai sekitar km 11,5, lalu masuk ke arah Manding. Ada gapura penanda kawasan (MerahPutih, 2016).",
-  "kabar": "Pada April 2025 sentra ini dikelola UPTD Ndalem Kulit Jogja setelah direvitalisasi dengan dana 2024, dan ada 42 usaha yang bergabung (Metro TV). Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka.",
+  "kabar": "Sentra ini sudah direvitalisasi dan dikelola UPTD Ndalem Kulit Jogja, dengan 42 usaha yang bergabung (Metro TV, April 2025). Dananya dari tahun 2024. Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Toko berada di tepi jalan umum. Hati-hati saat menyeberang dan keluar dari parkir.",
   "tips": [
-   "Tanyakan apakah bahannya kulit asli dan jenis kulit apa.",
-   "Bandingkan harga di beberapa toko sebelum menawar.",
-   "Kalau memesan, tanyakan lama pengerjaan dan ongkos kirim.",
-   "Hubungi toko lebih dulu saat libur Tahun Baru."
+   "Tanyakan apakah bahannya kulit asli dan jenis kulit apa",
+   "Bandingkan harga di beberapa toko sebelum menawar",
+   "Kalau memesan, tanyakan lama pengerjaan dan ongkos kirim",
+   "Hubungi toko lebih dulu saat libur Tahun Baru"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan Dr. Wahidin Sudirohusodo beraspal dan dua lajur (OpenStreetMap).",
-   "parkiran": "Belum jelas. Tidak ada sumber yang menyebut parkir mobil.",
-   "jalanKaki": "Toko berada di tepi jalan. Jarak dari tempat parkir belum diketahui.",
+   "jalan": "Jalan Dr. Wahidin Sudirohusodo beraspal dan dua lajur (data peta).",
+   "parkiran": null,
+   "jalanKaki": "Toko berada di tepi jalan. Jarak dari tempat parkir belum pasti.",
    "singkat": "Bisa, parkir belum jelas",
    "saran": "Tanyakan tempat parkir ke toko yang dituju."
   },
@@ -1184,7 +1177,7 @@
   "jenis": "Makam dan masjid",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Halaman depannya luas.",
+  "ramah": "Halaman depannya luas. Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Masjid Gedhe Kauman adalah masjid utama Kesultanan Yogyakarta. Masjid ini dibangun pada 29 Mei 1773 oleh Sultan Hamengku Buwono I bersama Kyai Faqih Ibrahim Diponingrat, dengan arsitek Kyai Wiryokusumo. Atapnya bersusun tiga khas Jawa dan tidak punya menara. Di halamannya ada dua pagongan, tempat gamelan saat Sekaten.",
   "kelebihan": [
    "Bangunan Jawa kuno yang masih dipakai",
@@ -1192,8 +1185,8 @@
    "Bisa sekalian salat"
   ],
   "kekurangan": [
-   "Aturan kunjungan wisatawan belum ditemukan",
-   "Parkir mobil di masjid belum jelas"
+   "Kunjungan harus menyesuaikan waktu salat",
+   "Kawasan sekitarnya macet saat libur"
   ],
   "aktivitas": [
    "Salat",
@@ -1204,23 +1197,23 @@
    "Serambi",
    "Tempat wudu"
   ],
-  "tiket": "Tidak ditemukan sumber yang menyebut tiket masuk. Belum pasti apakah wisatawan diminta mengisi donasi.",
-  "parkir": "Parkir mobil di masjid tidak ditemukan sumbernya. OpenStreetMap mencatat Parkir Wisata Kraton di selatan masjid. Parkir resmi di sekitarnya antara lain Sor Pelem di Jalan Ahmad Dahlan (50 mobil), Senopati (200 mobil), dan Ngabean (80 mobil). Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Belum pasti. Jam kunjungan wisatawan tidak ditemukan. Hindari berkunjung saat salat berjamaah dan salat Jumat.",
+  "tiket": "Belum ada info soal tiket masuk atau donasi untuk wisatawan.",
+  "parkir": "Tempat parkir di masjid belum pasti. Di peta ada Parkir Wisata Kraton di selatan masjid. Parkir resmi di sekitarnya antara lain Sor Pelem di Jalan Ahmad Dahlan (50 mobil), Senopati (200 mobil), dan Ngabean (80 mobil). Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
+  "jam": "Jam kunjungan wisatawan belum pasti. Hindari berkunjung saat salat berjamaah dan salat Jumat.",
   "akses": null,
-  "kabar": "Tidak ditemukan kabar penutupan atau renovasi terbaru, tetapi itu bukan jaminan. Kawasan Titik Nol di dekatnya macet saat libur dan bisa ditutup sewaktu-waktu pada malam Tahun Baru (Joglosemar, Desember 2026).",
+  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat. Kawasan Titik Nol di dekatnya macet saat libur dan bisa ditutup sewaktu-waktu pada malam Tahun Baru (Joglosemar, Desember 2026).",
   "keamanan": "Ini tempat ibadah, jadi jaga suara dan jangan memotret orang yang sedang salat.",
   "tips": [
-   "Pakai baju sopan dan lepas alas kaki sebelum masuk serambi.",
-   "Minta izin pengurus sebelum masuk ke ruang salat untuk melihat-lihat.",
-   "Gabungkan dengan Keraton atau Museum Sonobudoyo."
+   "Pakai baju sopan dan lepas alas kaki sebelum masuk serambi",
+   "Minta izin pengurus sebelum masuk ke ruang salat untuk melihat-lihat",
+   "Gabungkan dengan Keraton atau Museum Sonobudoyo"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, parkir belum pasti",
    "jalan": "Jalan kota beraspal. Sekitar Titik Nol dan Alun-Alun Utara padat saat libur.",
    "parkiran": "Parkir di masjid belum jelas. Pakai Parkir Wisata Kraton atau Senopati.",
-   "jalanKaki": "Dari Parkir Wisata Kraton sekitar 400 meter, dari Senopati sekitar 850 meter, dan dari Ngabean sekitar 1 km (hitungan rute OpenStreetMap).",
+   "jalanKaki": "Dari Parkir Wisata Kraton sekitar 400 meter, dari Senopati sekitar 850 meter, dan dari Ngabean sekitar 1 km (hitungan rute di peta).",
    "singkat": "Parkir di dekat Keraton",
    "saran": "Parkir sekali di dekat Keraton, lalu jalan kaki ke masjid dan tempat lain di sekitarnya."
   },
@@ -1289,7 +1282,7 @@
   "jenis": "Bangunan dan situs bersejarah",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda.",
+  "ramah": "Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Puro Pakualaman adalah istana Kadipaten Pakualaman. Istana ini lebih kecil dari Keraton Yogyakarta dan menghadap ke selatan. Di depannya ada lapangan kecil bernama Alun-Alun Sewandanan. Di bagian timur kompleks ada museum dengan tiga ruang berisi singgasana, keris, senjata, pakaian kebesaran, dan kereta kuda.",
   "kelebihan": [
    "Ada museum kecil di dalam kompleks",
@@ -1297,9 +1290,8 @@
    "Letaknya di luar pusat keramaian Malioboro"
   ],
   "kekurangan": [
-   "Jam buka dan tiket terbaru tidak ditemukan",
    "Museum tutup siang menurut jadwal lama",
-   "Parkir mobil belum jelas"
+   "Tidak semua bagian istana boleh dimasuki"
   ],
   "aktivitas": [
    "Melihat koleksi museum",
@@ -1309,23 +1301,23 @@
   "fasilitas": [
    "Museum"
   ],
-  "tiket": "Belum pasti. Harga tiket atau aturan donasi tidak ditemukan.",
-  "parkir": "Tidak ditemukan sumber tentang tempat parkir mobil, daya tampung, atau tarifnya. Tempat ini tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, Desember 2026).",
-  "jam": "Museum: Senin-Kamis 08.00-13.00, Jumat 08.00-11.00, Sabtu-Minggu 08.00-13.00 (Visiting Jogja, 2020). Jadwal ini sudah lama, dan jadwal 2026 tidak ditemukan.",
+  "tiket": "Belum pasti, termasuk soal donasi. Tanyakan ke pengelola dulu.",
+  "parkir": "Tempat parkir mobil dan tarifnya belum pasti. Tempat ini tidak ada dalam daftar parkir resmi sekitar Malioboro (detik, Desember 2026).",
+  "jam": "Museum: Senin–Kamis 08.00–13.00, Jumat 08.00–11.00, Sabtu–Minggu 08.00–13.00 (Visiting Jogja, 2020). Jadwal ini sudah lama, dan jadwal 2026 belum pasti.",
   "akses": null,
-  "kabar": "Tidak ditemukan kabar terbaru soal jam buka, renovasi, atau libur akhir tahun 2026. Pastikan dulu sebelum berangkat. Visiting Jogja (2020) menulis ada upacara ganti penjaga setiap 35 hari, pada Sabtu Kliwon.",
+  "kabar": "Belum ada kabar terbaru soal jam buka pada libur Natal dan Tahun Baru, jadi pastikan dulu sebelum berangkat. Ada upacara ganti penjaga setiap 35 hari, pada Sabtu Kliwon (Visiting Jogja, 2020).",
   "keamanan": "Ini kompleks istana, jadi ikuti arahan penjaga dan jangan masuk ke bagian yang tertutup.",
   "tips": [
-   "Hubungi pengelola dulu untuk memastikan museum buka.",
-   "Datang pagi karena museum tutup siang.",
-   "Pakai baju sopan."
+   "Hubungi pengelola dulu untuk memastikan museum buka",
+   "Datang pagi karena museum tutup siang",
+   "Pakai baju sopan"
   ],
   "mobil": {
    "level": "belum",
    "status": "Belum pasti",
    "jalan": "Berada di tepi Jalan Sultan Agung, jalan kota beraspal.",
-   "parkiran": "Belum ditemukan sumber soal parkir mobil di istana atau di Alun-Alun Sewandanan.",
-   "jalanKaki": "Belum pasti. Dari parkir resmi Senopati sekitar 1,2 km (hitungan rute OpenStreetMap).",
+   "parkiran": null,
+   "jalanKaki": "Dari parkir resmi Senopati sekitar 1,2 km (hitungan rute di peta).",
    "singkat": "Parkir belum pasti",
    "saran": "Tanyakan tempat parkir ke penjaga saat tiba. Cadangannya parkir Senopati, lalu naik becak atau ojek."
   },
@@ -1394,17 +1386,16 @@
   "jenis": "Bangunan dan situs bersejarah",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Bisa dilihat dari jalan tanpa naik tangga. Kemudahan untuk kursi roda belum ditemukan sumbernya.",
-  "deskripsi": "Panggung Krapyak adalah bangunan tua berbentuk kotak yang berdiri di tengah jalan. Dulu dipakai raja untuk beristirahat dan mengintai rusa saat berburu, sehingga juga disebut Kandang Menjangan. Bangunan ini peninggalan Sultan Hamengkubuwana I. Dokumen Bantul menyebut tahun 1782, sedangkan sumber lain menyebut 1760. Letaknya satu garis lurus dengan Keraton dan Tugu, yang disebut Sumbu Filosofi.",
+  "ramah": "Bisa dilihat dari jalan tanpa naik tangga. Belum ada info soal kursi roda.",
+  "deskripsi": "Panggung Krapyak adalah bangunan tua berbentuk kotak yang berdiri di tengah jalan. Dulu dipakai raja untuk beristirahat dan mengintai rusa saat berburu, sehingga juga disebut Kandang Menjangan. Bangunan ini peninggalan Sultan Hamengku Buwono I. Dinas Kebudayaan Bantul menyebut tahun 1782, tetapi ada juga yang menulis 1760. Letaknya satu garis dengan Keraton dan Tugu, yang disebut Sumbu Filosofi.",
   "kelebihan": [
-   "Tidak ada retribusi",
+   "Tidak ada retribusi (2016)",
    "Bentuk bangunannya unik dan mudah difoto dari luar",
    "Dekat Alun-Alun Kidul dan Keraton"
   ],
   "kekurangan": [
-   "Belum jelas apakah pengunjung boleh masuk",
-   "Tempat parkir mobil tidak ditemukan sumbernya",
-   "Kunjungannya singkat"
+   "Hanya bagian luarnya yang pasti bisa dilihat",
+   "Berada di tengah jalan yang dikelilingi lalu lintas"
   ],
   "aktivitas": [
    "Memotret bangunan dari luar",
@@ -1413,23 +1404,23 @@
   "fasilitas": [
    "Papan informasi (terlihat di foto 2019)"
   ],
-  "tiket": "Tidak ada retribusi (MerahPutih, 2016). Sumber yang lebih baru tidak ditemukan.",
-  "parkir": "Belum pasti. Tidak ditemukan sumber tentang tempat parkir mobil.",
-  "jam": "Bagian luar bisa dilihat dari jalan umum. Jam masuk ke dalam bangunan tidak ditemukan. Foto 2016 dan 2019 di Wikimedia Commons menunjukkan pintu dan jendelanya berjeruji besi.",
-  "akses": "Dari Alun-Alun Kidul ke selatan lewat Plengkung Gading dan Jalan DI Panjaitan. Jaraknya disebut sekitar 1 km dari Keraton (detik, 2023) atau 3 km dari Alun-Alun Kidul (MerahPutih, 2016).",
-  "kabar": "Tidak ditemukan pengumuman khusus libur Nataru 2026/2027. Tidak menemukan kabar penutupan bukan berarti pasti buka.",
+  "tiket": "Tidak ada retribusi (MerahPutih, 2016). Belum ada info yang lebih baru.",
+  "parkir": null,
+  "jam": "Bagian luar bisa dilihat dari jalan umum. Belum pasti apakah pengunjung boleh masuk ke dalam. Foto 2016 dan 2019 di Wikimedia Commons menunjukkan pintu dan jendelanya berjeruji besi.",
+  "akses": "Dari Alun-Alun Kidul ke selatan lewat Plengkung Gading dan Jalan DI Panjaitan. Jaraknya sekitar 1,8 km kalau diukur lurus di peta, jadi cukup jauh untuk jalan kaki.",
+  "kabar": "Belum ada kabar khusus tentang bangunan ini pada 2026, jadi pastikan dulu sebelum berangkat.",
   "keamanan": "Bangunan berada di tengah jalan dan kendaraan lewat di sekelilingnya. Pegang tangan anak dan jangan memotret dari badan jalan.",
   "tips": [
-   "Cukup luangkan waktu sebentar untuk melihat dan memotret.",
-   "Jangan memanjat atau mencoret bangunan, karena ini cagar budaya.",
-   "Gabungkan dengan Keraton atau Alun-Alun Kidul."
+   "Cukup luangkan waktu sebentar untuk melihat dan memotret",
+   "Jangan memanjat atau mencoret bangunan, karena ini cagar budaya",
+   "Gabungkan dengan Keraton atau Alun-Alun Kidul"
   ],
   "mobil": {
    "level": "belum",
    "status": "Bisa lewat, parkir belum jelas",
    "jalan": "Bangunan berada di tengah jalan umum dan dikelilingi lalu lintas.",
-   "parkiran": "Tidak ditemukan sumber tentang parkir mobil.",
-   "jalanKaki": "Belum diketahui karena tempat parkirnya belum jelas.",
+   "parkiran": null,
+   "jalanKaki": null,
    "singkat": "Parkir belum jelas",
    "saran": "Jangan berhenti di sekeliling bangunan. Tanyakan tempat parkir ke warga setempat."
   },
@@ -1503,17 +1494,15 @@
   "jenis": "Bangunan dan situs bersejarah",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Di dalam kompleks ada tangga dan lorong bawah tanah, jadi siapkan gendongan untuk balita.",
-  "deskripsi": "Taman Sari adalah bekas taman istana Keraton Yogyakarta. Taman ini dibangun pada masa Sultan Hamengku Buwono I, tahun 1758-1765. Bagian yang terkenal adalah kolam pemandian Umbul Pasiraman dan Sumur Gumuling, masjid bawah tanah yang bentuknya melingkar. Dulu luasnya lebih dari 12 hektare, tetapi yang masih bisa dilihat sekarang hanya sebagian.",
+  "ramah": "Di dalam kompleks ada tangga dan lorong bawah tanah, jadi siapkan gendongan untuk balita. Belum ada info soal stroller dan kursi roda.",
+  "deskripsi": "Taman Sari adalah bekas taman istana Keraton Yogyakarta. Taman ini dibangun pada masa Sultan Hamengku Buwono I, tahun 1758–1765. Bagian yang terkenal adalah kolam pemandian Umbul Pasiraman dan Sumur Gumuling, masjid bawah tanah yang bentuknya melingkar. Dulu luasnya lebih dari 12 hektare, tetapi yang masih bisa dilihat sekarang hanya sebagian.",
   "kelebihan": [
-   "Bangunannya unik, ada kolam dan masjid bawah tanah",
-   "Tiketnya murah",
+   "Ada kolam pemandian dan masjid bawah tanah",
    "Dekat dengan Keraton dan Alun-Alun Kidul"
   ],
   "kekurangan": [
    "Tutup sore, sekitar pukul 15.00",
-   "Parkir mobil dan tarifnya belum jelas",
-   "Kantong parkir resmi terdekat yang tercatat cukup jauh untuk jalan kaki"
+   "Parkir resmi Ngabean sekitar 1,6 km dari gerbang"
   ],
   "aktivitas": [
    "Melihat kolam pemandian Umbul Pasiraman",
@@ -1525,24 +1514,24 @@
    "Loket tiket",
    "Paket foto berbayar"
   ],
-  "tiket": "Dewasa Rp15.000, anak 2-12 tahun Rp10.000. Wisatawan asing dewasa Rp25.000, anak Rp20.000 (detik, Desember 2023, mengutip Instagram Taman Sari). Harga resmi Desember 2026 tidak ditemukan.",
-  "parkir": "Lokasi dan daya tampung parkir mobil di dekat gerbang tidak ditemukan sumber resminya. Cadangannya parkir resmi Ngabean di Jalan Wahid Hasyim, muat 80 mobil. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
-  "jam": "Setiap hari 09.00-15.00 (detik, 2023). Jam khusus Nataru 2026/2027 tidak ditemukan.",
+  "tiket": "Dewasa Rp15.000, anak 2–12 tahun Rp10.000. Wisatawan asing dewasa Rp25.000, anak Rp20.000 (detik, Desember 2023, mengutip Instagram Taman Sari). Harga resmi Desember 2026 belum pasti.",
+  "parkir": "Tempat parkir mobil di dekat gerbang belum pasti. Cadangannya parkir resmi Ngabean di Jalan Wahid Hasyim, muat 80 mobil. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
+  "jam": "Setiap hari 09.00–15.00 (detik, 2023). Jam saat libur Natal dan Tahun Baru bisa berbeda, jadi tanyakan dulu.",
   "akses": null,
-  "kabar": "Tidak ditemukan kabar penutupan atau renovasi, tetapi itu bukan jaminan buka. Tidak ditemukan pengumuman untuk 1 Januari 2027.",
+  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat, terutama untuk 1 Januari 2027.",
   "keamanan": "Awasi anak di dekat kolam dan tangga. Jangan memanjat bangunan tua.",
   "tips": [
-   "Datang saat baru buka supaya tidak terlalu ramai.",
-   "Siapkan uang tunai pas.",
-   "Cek akun Instagram Taman Sari untuk jam dan harga terbaru.",
-   "Bisa digabung dengan Alun-Alun Kidul, sekitar 700 meter jalan kaki."
+   "Datang saat baru buka supaya tidak terlalu ramai",
+   "Siapkan uang tunai pas",
+   "Cek akun Instagram Taman Sari untuk jam dan harga terbaru",
+   "Bisa digabung dengan Alun-Alun Kidul, sekitar 700 meter jalan kaki"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, parkir belum pasti",
-   "jalan": "Jalan kota beraspal. Lebar jalan di sekitar gerbang belum ditemukan sumbernya.",
+   "jalan": "Jalan kota beraspal. Lebar jalan di sekitar gerbang belum pasti.",
    "parkiran": "Parkir dekat gerbang belum jelas. Cadangannya Ngabean, 80 mobil.",
-   "jalanKaki": "Dari parkir Ngabean sekitar 1,6 km ke gerbang (hitungan rute OpenStreetMap).",
+   "jalanKaki": "Dari parkir Ngabean sekitar 1,6 km ke gerbang (hitungan rute di peta).",
    "singkat": "Bisa, parkir belum pasti",
    "saran": "Datang sebelum pukul 09.00. Kalau penuh, parkir di Ngabean lalu naik becak atau ojek."
   },
@@ -1606,7 +1595,7 @@
   "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
-  "ramah": "Belum ditemukan sumber khusus soal stroller dan kursi roda. Kawasannya sangat ramai saat libur.",
+  "ramah": "Kawasannya sangat ramai saat libur. Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Titik Nol adalah persimpangan di ujung selatan kawasan Malioboro. Di sekelilingnya ada bangunan lama seperti Kantor Pos, Bank Indonesia, dan gedung BNI 1946. Dari sini dekat ke Benteng Vredeburg, Museum Sonobudoyo, Pasar Beringharjo, dan Alun-Alun Utara.",
   "kelebihan": [
    "Gratis",
@@ -1626,23 +1615,23 @@
   "fasilitas": [
    "Parkir resmi Senopati di dekatnya"
   ],
-  "tiket": "Ruang terbuka di persimpangan jalan, tidak ditemukan sumber yang menyebut tiket masuk.",
-  "parkir": "Parkir resmi terdekat ada di Jalan Panembahan Senopati, muat 200 mobil. Sejak 14 Maret 2026 bus pariwisata tidak boleh masuk Senopati, tetapi mobil pribadi tetap boleh (Times Indonesia). Cadangannya Ngabean, 80 mobil. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "tiket": "Gratis, karena ini ruang terbuka di persimpangan jalan.",
+  "parkir": "Parkir resmi terdekat ada di Jalan Panembahan Senopati, muat 200 mobil. Sejak 14 Maret 2026 bus pariwisata tidak boleh masuk Senopati, tetapi mobil pribadi tetap boleh (Times Indonesia). Cadangannya Ngabean, 80 mobil. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
   "jam": "Ruang terbuka, bisa didatangi kapan saja.",
   "akses": null,
-  "kabar": "Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Polisi menyebut Titik Nol dan Tugu sebagai pusat keramaian. Selama libur, arus ke Malioboro juga bisa dialihkan mulai pukul 17.00 (detik, 20 Desember 2026).",
-  "keamanan": "Menyeberang lewat tempat penyeberangan dan gandeng anak. Saat ramai, jaga barang bawaan.",
+  "kabar": "Jalan bisa ditutup sewaktu-waktu pada malam Tahun Baru 2027 kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Selama libur, arus ke Malioboro juga bisa dialihkan mulai pukul 17.00 (detik, 20 Desember 2026).",
+  "keamanan": "Menyeberanglah lewat tempat penyeberangan dan gandeng anak. Saat ramai, jaga barang bawaan.",
   "tips": [
-   "Parkir di Senopati, lalu kunjungi Vredeburg dan Beringharjo sekalian.",
-   "Datang pagi supaya lebih sepi.",
-   "Pada malam Tahun Baru, tinggalkan mobil di penginapan."
+   "Parkir di Senopati, lalu kunjungi Vredeburg dan Beringharjo sekalian",
+   "Datang pagi supaya lebih sepi",
+   "Pada malam Tahun Baru, tinggalkan mobil di penginapan"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa, macet saat libur",
    "jalan": "Jalan kota beraspal. Padat saat libur dan bisa ditutup pada malam Tahun Baru.",
    "parkiran": "Parkir resmi Senopati, 200 mobil. Cadangannya Ngabean, 80 mobil.",
-   "jalanKaki": "Dari parkir Senopati sekitar 300 meter. Dari Ngabean sekitar 1,1 km (hitungan rute OpenStreetMap).",
+   "jalanKaki": "Dari parkir Senopati sekitar 300 meter. Dari Ngabean sekitar 1,1 km (hitungan rute di peta).",
    "singkat": "Parkir di Senopati, macet saat libur",
    "saran": "Langsung menuju parkir Senopati dan datang pagi."
   },
@@ -1721,7 +1710,7 @@
   "peringatan": "Malam Tahun Baru jalan bisa ditutup sewaktu-waktu mengikuti kepadatan (Joglosemar, Desember 2026).",
   "jenis": "Kawasan dan landmark",
   "tutup": null,
-  "ramah": "Belum ditemukan sumber soal kursi roda. Tugu berada di tengah perempatan, jadi balita harus digandeng.",
+  "ramah": "Tugu berada di tengah perempatan, jadi balita harus digandeng. Belum ada info soal kursi roda.",
   "deskripsi": "Tugu Jogja adalah lambang Kota Yogyakarta. Letaknya di tengah perempatan, di garis lurus antara Keraton dan Gunung Merapi. Tugu pertama dibangun tahun 1755 dan bernama Tugu Golong Gilig. Tugu itu roboh karena gempa 10 Juni 1867, lalu diganti dengan bentuk yang sekarang.",
   "kelebihan": [
    "Gratis",
@@ -1730,7 +1719,7 @@
   ],
   "kekurangan": [
    "Berada di tengah perempatan yang ramai",
-   "Tidak ada tempat parkir khusus pengunjung yang jelas",
+   "Tidak ada parkir di tugu",
    "Menjadi titik kumpul saat malam Tahun Baru"
   ],
   "aktivitas": [
@@ -1738,23 +1727,23 @@
    "Jalan kaki malam di sekitar tugu"
   ],
   "fasilitas": [],
-  "tiket": "Tugu berada di ruang jalan umum, tidak ditemukan sumber yang menyebut tiket masuk.",
-  "parkir": "Dalam daftar parkir resmi ada Jalan Margo Utomo dekat Grand Zuri (50 mobil), eks Trio PLN di Jalan Margo Utomo (300 mobil), dan Parkiran Komando di Jalan Sudirman (60 mobil). OpenStreetMap juga mencatat satu parkir berbayar sekitar 160 meter di timur tugu. Tarif resmi mobil di tempat khusus parkir (TKP) Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000. Di tepi jalan Rp5.000 untuk 2 jam pertama, lalu Rp2.500 per jam (detik, 23 Desember 2026).",
+  "tiket": "Gratis, karena tugu berada di ruang jalan umum.",
+  "parkir": "Tidak ada parkir di tugu. Parkir resmi ada di Jalan Margo Utomo dekat Grand Zuri (50 mobil), eks Trio PLN di Jalan Margo Utomo (300 mobil), dan Parkiran Komando di Jalan Sudirman (60 mobil). Di peta juga ada satu parkir berbayar sekitar 160 meter di timur tugu. Tarif resmi mobil Rp6.000 di tempat khusus parkir atau Rp5.000 di tepi jalan untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam di tempat khusus parkir Rp20.000 (detik, 23 Desember 2026).",
   "jam": "Berada di jalan umum, bisa dilihat kapan saja.",
   "akses": null,
-  "kabar": "Untuk malam Tahun Baru 2027, polisi tidak menjadwalkan car free night di Malioboro, tetapi jalan bisa ditutup sewaktu-waktu bila Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Di kawasan Tugu, penutupan bisa dimulai dari Gondolayu.",
+  "kabar": "Jalan bisa ditutup sewaktu-waktu pada malam Tahun Baru 2027 kalau Titik Nol dan Tugu penuh (Metro TV dan Joglosemar, Desember 2026). Di kawasan Tugu, penutupan bisa dimulai dari Gondolayu.",
   "keamanan": "Lalu lintas ramai dari empat arah. Berfoto dari trotoar, jangan berdiri di badan jalan.",
   "tips": [
-   "Datang pagi buta atau larut malam supaya jalan lebih sepi.",
-   "Jangan berhenti di perempatan untuk menurunkan penumpang.",
-   "Bisa dilanjutkan ke Malioboro, tetapi jaraknya cukup jauh untuk jalan kaki dengan anak kecil."
+   "Datang pagi buta atau larut malam supaya jalan lebih sepi",
+   "Jangan berhenti di perempatan untuk menurunkan penumpang",
+   "Bisa dilanjutkan ke Malioboro, tetapi jaraknya cukup jauh untuk jalan kaki dengan anak kecil"
   ],
   "mobil": {
    "level": "hati",
-   "status": "Bisa, parkir agak jauh",
+   "status": "Bisa, tidak ada parkir di tugu",
    "jalan": "Jalan kota beraspal dan ramai. Bisa ditutup pada malam Tahun Baru.",
    "parkiran": "Tidak ada parkir di tugu. Pakai parkir resmi di Jalan Margo Utomo atau Jalan Sudirman.",
-   "jalanKaki": "Parkir berbayar terdekat di OpenStreetMap sekitar 160 meter garis lurus. Jarak dari parkir resmi belum ditemukan.",
+   "jalanKaki": "Parkir berbayar terdekat di peta sekitar 160 meter dari tugu. Jarak dari parkir resmi belum pasti.",
    "singkat": "Parkir di jalan sekitar tugu",
    "saran": "Parkir dulu di Margo Utomo atau Sudirman, lalu jalan kaki ke tugu."
   },

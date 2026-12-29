@@ -30,8 +30,8 @@ const sampul: Record<Kategori | 'semua', { foto: string; dari: [Kategori, string
 
 const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: string; penting?: ReactNode[]; catatan?: string }> = {
   semua: {
-    judul: 'Semua destinasi',
-    contoh: 'Drini, senja, camping',
+    judul: 'Semua tempat',
+    contoh: 'Drini, senja, berkemah',
     ket: 'Pantai, candi, wisata alam, museum, wisata kota dan budaya, tempat rekreasi, tempat makan, serta tempat oleh-oleh.',
   },
   pantai: {
@@ -39,15 +39,15 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     contoh: 'Drini, snorkeling, gazebo',
     ket: 'Pantai di Kulon Progo, Bantul, dan Gunungkidul.',
     penting: [
-      'Di Gunungkidul, bawa QRIS atau e-money. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
-      'Kelok 23 (dulu Kelok 18) ditutup selama Nataru.',
+      'Di Gunungkidul, bawa QRIS atau uang elektronik, dan uang tunai juga. Tujuh pos retribusi sudah nontunai, sebagian masih uji coba.',
+      'Kelok 23 (dulu Kelok 18) ditutup selama libur Natal dan Tahun Baru.',
       'Jangan berenang di pantai Bantul dan Kulon Progo. Di Gunungkidul pun hampir semua pantai punya arus balik, jadi ikuti arahan petugas.',
       <Link className="tautan font-bold" to="/panduan">
         Baca tips lengkap
       </Link>,
     ],
     catatan:
-      'Retribusi per orang menurut tarif resmi: Gunungkidul sejak Januari 2024, Bantul sejak Juli 2026, dan Kulon Progo menurut Perda 2026. Tanda * berarti diambil dari situs wisata karena tidak ada di daftar resmi.',
+      'Harga tiket per orang menurut tarif resmi: Gunungkidul sejak Januari 2024, Bantul sejak Juli 2026, dan Kulon Progo menurut peraturan daerah 2026. Tanda * berarti diambil dari situs wisata karena tidak ada di daftar resmi.',
   },
   candi: {
     judul: 'Candi di sekitar Jogja',
@@ -56,23 +56,23 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     penting: [
       'Candi Mendut tutup sampai Agustus 2027 karena pemugaran.',
       'Borobudur buka sampai 21.00 pada 25 Desember–3 Januari. Tiket naik ke struktur candi berkuota, jadi pesan dulu.',
-      'Merapi berstatus Siaga per 24 Desember 2026. Cek info BPPTKG sebelum ke Candi Asu, Pendem, dan Lumbung Sengi.',
+      'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG (pemantau Merapi) sebelum ke Candi Asu, Pendem, dan Lumbung Sengi.',
     ],
     catatan:
-      'Harga untuk satu orang dewasa domestik. Tanda ± berarti dibulatkan dari tarif resmi. Tiket Prambanan sudah termasuk Candi Sewu, Lumbung, dan Bubrah.',
+      'Harga untuk satu orang dewasa dari dalam negeri. Tanda ± berarti dibulatkan dari tarif resmi. Tiket Prambanan sudah termasuk Candi Sewu, Lumbung, dan Bubrah.',
   },
   alam: {
     judul: 'Wisata alam di sekitar Jogja',
-    contoh: 'air terjun, sunrise, jip',
+    contoh: 'air terjun, matahari terbit, jip',
     ket: 'Gunung, gua, air terjun, dan hutan di DIY, Magelang, dan Klaten.',
     penting: [
       'Longsor di Samigaluh pada 18 Desember 2026 menewaskan 2 wisatawan. Jalurnya sudah dibuka lagi, tetapi tunda ke Kebun Teh Nglinggo dan Puncak Suroloyo kalau hujan deras.',
-      'Merapi berstatus Siaga per 26 Desember 2026. Bunker Kaliadem, Bukit Klangon, dan Kali Talang hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG dulu. Kali Talang dibatasi sampai Pos III.',
+      'Merapi berstatus Siaga per 28 Desember 2026. Bunker Kaliadem, Bukit Klangon, dan Kali Talang hanya sekitar 4–5 km dari puncak, jadi cek info BPPTKG (pemantau Merapi) dulu. Kali Talang dibatasi sampai Pos III.',
       'Ke Mangunan, hindari Jalan Cinomati yang curam. Lewat Jalan Wonosari, pelan-pelan di km 15,5 karena jalannya menyempit akibat longsor 21 Desember 2026.',
       'Susur gua dan main di sungai bisa dihentikan mendadak saat hujan. Hubungi pengelola pada pagi hari.',
     ],
     catatan:
-      'Harga untuk satu orang dewasa domestik dan belum termasuk wahana, kecuali tertulis lain. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
+      'Harga untuk satu orang dewasa dari dalam negeri dan belum termasuk wahana, kecuali tertulis lain. Walau belum ada kabar tutup, pastikan dulu sebelum berangkat.',
   },
   museum: {
     judul: 'Museum di sekitar Jogja',
@@ -80,32 +80,32 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     ket: 'Museum di Kota Yogyakarta, Sleman, Bantul, dan Klaten.',
     penting: [
       'Banyak museum tutup hari Senin, dan sebagian juga tutup hari Minggu atau tanggal merah. Cek jam buka di halaman tiap museum, terutama untuk 1 Januari 2027.',
-      'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Pengumuman resminya tidak ditemukan.',
-      'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG sebelum ke Ullen Sentalu, Museum Gunungapi Merapi, dan Sisa Hartaku.',
-      'Kawasan Malioboro dan Keraton macet selama libur Nataru, dan jalannya bisa ditutup sewaktu-waktu pada malam Tahun Baru.',
+      'Museum Affandi dikabarkan tutup sementara sampai 4 Januari 2027 (Popmama, 6 Desember 2026). Belum ada pengumuman resminya, jadi hubungi museumnya dulu.',
+      'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG (pemantau Merapi) sebelum ke Ullen Sentalu, Museum Gunungapi Merapi, dan Sisa Hartaku.',
+      'Kawasan Malioboro dan Keraton macet selama libur Natal dan Tahun Baru, dan jalannya bisa ditutup sewaktu-waktu pada malam Tahun Baru.',
     ],
     catatan:
-      'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. Tidak adanya kabar penutupan bukan jaminan museumnya buka.',
+      'Harga untuk satu orang dewasa dari dalam negeri. Tanda ± berarti perkiraan. Walau belum ada kabar tutup, pastikan dulu sebelum berangkat.',
   },
   kota: {
     judul: 'Kota dan budaya',
     contoh: 'batik, gerabah, malam',
-    ket: 'Landmark, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul.',
+    ket: 'Tugu, alun-alun, pasar, bangunan lama, makam raja, dan kampung kerajinan di Kota Yogyakarta dan Bantul.',
     penting: [
-      'Selama Nataru, mobil bisa dilarang masuk Malioboro pukul 17.00–22.00. Pada malam Tahun Baru, jalan di sekitar Tugu dan Titik Nol bisa ditutup sewaktu-waktu.',
+      'Selama libur Natal dan Tahun Baru, mobil bisa dilarang masuk Malioboro pukul 17.00–22.00. Pada malam Tahun Baru, jalan di sekitar Tugu dan Titik Nol bisa ditutup sewaktu-waktu.',
       'Di sekitar Malioboro, langsung menuju kantong parkir resmi seperti Senopati, Pabringan, atau Ketandan. Taman Parkir Abu Bakar Ali yang lama sudah tidak dipakai.',
-      'Makam Imogiri hanya buka Senin, Jumat, dan Minggu, sekitar tiga jam sehari (detik, November 2025). Jadwal Makam Kotagede berbeda antar sumber, jadi tanyakan dulu.',
+      'Makam Imogiri hanya buka Senin, Jumat, dan Minggu, sekitar tiga jam sehari (detik, November 2025). Jadwal Makam Kotagede berbeda antarsumber, jadi tanyakan dulu.',
       'Masuk ke bagian dalam makam raja wajib memakai busana Jawa.',
     ],
     catatan:
-      'Harga untuk satu orang dewasa domestik. Tanda ± berarti perkiraan. "Gratis" berarti tidak ada tiket kawasan, sedangkan parkir, kelas, dan paket tetap berbayar. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
+      'Harga untuk satu orang dewasa dari dalam negeri. Tanda ± berarti perkiraan. "Gratis" berarti tidak ada tiket kawasan, sedangkan parkir, kelas, dan paket tetap berbayar. Walau belum ada kabar tutup, pastikan dulu sebelum berangkat.',
   },
   kuliner: {
     judul: 'Kuliner',
     contoh: 'gudeg, sate, lesehan',
     ket: 'Warung dan tempat makan khas di Jogja, Kulon Progo, Gunungkidul, dan Borobudur.',
     penting: [
-      'Jam khusus libur Natal dan Tahun Baru umumnya tidak ditemukan. Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
+      'Kebanyakan warung belum mengumumkan jam khusus libur Natal dan Tahun Baru. Telepon atau cek akun warungnya dulu, apalagi kalau jauh.',
       'Banyak warung tutup saat dagangannya habis, kadang jauh sebelum jam tutup.',
       'Sebagian harga berasal dari beberapa tahun lalu. Tanyakan harga lauk sebelum mengambil atau memesan.',
       'Banyak warung punya cabang atau nama yang mirip. Cocokkan alamatnya sebelum berangkat.',
@@ -118,7 +118,7 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
     contoh: 'bakpia, batik, geplak',
     ket: 'Toko bakpia, camilan khas, batik, dan suvenir di Kota Yogyakarta, Sleman, Bantul, dan Gunungkidul.',
     penting: [
-      'Penjualan bakpia di Ngampilan naik sekitar dua kali lipat selama libur Nataru (Harian Jogja, 28 Desember 2026). Siapkan waktu lebih kalau membeli menjelang pulang.',
+      'Penjualan bakpia di Ngampilan naik sekitar dua kali lipat selama libur Natal dan Tahun Baru (Harian Jogja, 28 Desember 2026). Siapkan waktu lebih kalau membeli menjelang pulang.',
       'Bakpia basah biasanya hanya tahan 4–5 hari. Beli di akhir perjalanan dan cek tanggal kedaluwarsanya.',
       'Banyak toko punya nama yang mirip dan beberapa cabang. Cocokkan alamatnya sebelum berangkat.',
       <>
@@ -148,10 +148,10 @@ const isi: Record<Kategori | 'semua', { judul: string; ket: string; contoh: stri
       'Harga dan jam buka sering berubah saat libur sekolah dan Tahun Baru. Cek akun resmi tempatnya sebelum berangkat.',
       'Jalan Wonosari km 15,5 di Piyungan menyempit karena longsor 21 Desember 2026. Jalur ini dipakai ke Bukit Bintang dan HeHa Sky View.',
       'Tanjakan Paralayang menuju Obelix Sea View curam, dan pernah ada mobil yang tidak kuat menanjak.',
-      'Merapi berstatus Siaga per 27 Desember 2026. Cek info BPPTKG sebelum ke The Lost World Castle, Suraloka, dan Bhumi Merapi.',
+      'Merapi berstatus Siaga per 28 Desember 2026. Cek info BPPTKG (pemantau Merapi) sebelum ke The Lost World Castle, Suraloka, dan Bhumi Merapi.',
     ],
     catatan:
-      'Harga untuk satu orang dan belum termasuk wahana, kecuali tertulis lain. Tanda ± berarti perkiraan. Tidak adanya kabar penutupan bukan jaminan tempatnya buka.',
+      'Harga untuk satu orang dan belum termasuk wahana, kecuali tertulis lain. Tanda ± berarti perkiraan. Walau belum ada kabar tutup, pastikan dulu sebelum berangkat.',
   },
 }
 
@@ -266,7 +266,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   }
 
   const jumlahSudah = data.filter((d) => catatan[kunci(d)]?.sudah).length
-  const satuan = kategori ? sebutan[kategori] : 'destinasi'
+  const satuan = kategori ? sebutan[kategori] : 'tempat'
   const foto = sampul[kategori ?? 'semua']
   const asalFoto = cariTempat(...foto.dari)!
   const daftar = useRef<HTMLElement>(null)

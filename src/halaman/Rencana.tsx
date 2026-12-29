@@ -181,7 +181,7 @@ export default function Rencana() {
       <title>Rencana perjalanan | Wisata Jogja</title>
       <h1 className="text-4xl sm:text-5xl">Rencana perjalanan</h1>
       <p className="mt-3 text-redup">
-        {titik ? 'Berangkat dan pulang ke titik berangkatmu.' : 'Yang dihitung baru jarak antartempat. Isi titik berangkat supaya pergi dan pulangnya ikut dihitung.'}{' '}
+        {titik ? 'Berangkat dan pulang ke titik berangkatmu.' : 'Baru jarak antartempat yang dihitung. Isi titik berangkat supaya pergi dan pulangnya ikut dihitung.'}{' '}
         <button type="button" className="tautan cursor-pointer" onClick={bukaTitikBerangkat}>
           {titik ? 'Ganti' : 'Isi'} titik berangkat
         </button>

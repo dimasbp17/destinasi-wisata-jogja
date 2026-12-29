@@ -20,7 +20,7 @@ function Kalimat({ teks }: { teks: string }) {
 function Poin({ teks }: { teks: string }) {
   const daftar = daftarDalam(teks)
   return (
-    <li className={/tidak ditemukan|belum pasti|belum ditemukan/i.test(teks) ? 'text-redup' : ''}>
+    <li className={/tidak ditemukan|belum (pasti|ditemukan|ada info|ada kabar|ada keterangan|diketahui)/i.test(teks) ? 'text-redup' : ''}>
       {daftar ? (
         <>
           <Kalimat teks={daftar.pembuka} />

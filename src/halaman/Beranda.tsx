@@ -29,8 +29,8 @@ const pilihan: Record<Kategori, string[]> = {
 
 const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
   { ikon: 'pin', judul: 'Jarak dari tempatmu', ket: 'Isi titik berangkat untuk melihat jarak, waktu tanpa macet, dan jalurnya di peta.' },
-  { ikon: 'mobil', judul: 'Cara ke sana', ket: 'Naik mobil, motor, atau angkutan umum, lengkap dengan kondisi jalan dan parkirannya.' },
-  { ikon: 'kabar', judul: 'Biaya dan kabar', ket: 'Tiket, parkir, jam buka, dan penutupan, lengkap dengan sumber dan tahunnya.' },
+  { ikon: 'mobil', judul: 'Cara ke sana', ket: 'Naik mobil, motor, atau angkutan umum, dengan kondisi jalan dan parkirannya.' },
+  { ikon: 'kabar', judul: 'Biaya dan kabar', ket: 'Tiket, parkir, jam buka, dan penutupan. Sumber dan tahunnya ikut ditulis.' },
 ]
 
 const ajakan: [Kategori, string, string][] = [

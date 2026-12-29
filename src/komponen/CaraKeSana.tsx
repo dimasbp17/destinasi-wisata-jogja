@@ -49,7 +49,7 @@ export default function CaraKeSana({ data: d }: { data: Destinasi }) {
         </ul>
         {sumber.length > 0 && (
           <p className="mt-3 border-t border-garis pt-3 text-sm text-redup">
-            {rincian.some((r) => !r.nama.startsWith('Bus')) && 'Jarak halte dan stasiun garis lurus, dari OpenStreetMap. '}Jadwal bisa berubah saat libur. Sumber:{' '}
+            {rincian.some((r) => !r.nama.startsWith('Bus')) && 'Jarak halte dan stasiun diukur lurus di peta OpenStreetMap, jadi jalan kakinya bisa lebih jauh. '}Jadwal bisa berubah saat libur. Sumber:{' '}
             {sumber.map((s, i) => (
               <span key={s.url}>
                 {i > 0 && ', '}

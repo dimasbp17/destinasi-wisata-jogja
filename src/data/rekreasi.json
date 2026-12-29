@@ -16,7 +16,7 @@
   "jenis": "Kebun binatang dan satwa",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak karena bisa memberi makan satwa. Ringkasan Wanderlog menyebutnya ramah kursi roda, tetapi rinciannya tidak ada.",
+  "ramah": "Anak bisa memberi makan satwa. Wanderlog mencantumkan tempat ini ramah kursi roda, tetapi tanpa rincian.",
   "deskripsi": "Bhumi Merapi adalah tempat wisata keluarga di Jalan Kaliurang Km 20. Anak bisa memberi makan kambing, kelinci, dan rusa, serta belajar memerah susu kambing etawa. Ada juga kebun sayur, taman air, dan bangunan bergaya Santorini dan Swiss untuk berfoto.",
   "kelebihan": [
    "Banyak kegiatan dengan satwa",
@@ -42,23 +42,23 @@
    "Gazebo",
    "Taman air"
   ],
-  "tiket": "Sekitar Rp30.000 per orang (RRI, September 2026). GNFI (Desember 2025) dan Telkomsel (Maret 2025) menulis Rp35.000 untuk semua hari. Pengunjung dengan tinggi mulai 100 cm perlu tiket (Orami, 2024). Pakan satwa Rp5.000 dan berkuda Rp20.000 (Telkomsel, 2025). Tiket taman air dan harga Nataru 2026/2027 tidak ditemukan.",
+  "tiket": "Sekitar Rp30.000 per orang (RRI, September 2026). GNFI (Desember 2025) dan Telkomsel (Maret 2025) menulis Rp35.000 untuk semua hari. Pengunjung dengan tinggi mulai 100 cm perlu tiket (Orami, 2024). Pakan satwa Rp5.000 dan berkuda Rp20.000 (Telkomsel, 2025). Tiket taman air dan harga saat libur Natal dan Tahun Baru belum pasti.",
   "parkir": "Ada area parkir. Seorang pengunjung menulis parkirnya luas dengan tarif Rp10.000 (Wanderlog, 2023). Tarif terbaru belum pasti.",
-  "jam": "Setiap hari 09.00–17.00 WIB (GNFI, Desember 2025). Jam khusus libur Nataru tidak ditemukan.",
+  "jam": "Setiap hari 09.00–17.00 (GNFI, Desember 2025). Jam saat libur akhir tahun bisa berbeda, jadi tanyakan dulu.",
   "akses": "Lewat Jalan Kaliurang ke utara sampai Km 20, dekat Kantor Desa Hargobinangun. Pintunya sekitar 50 meter dari jalan raya (ulasan Wanderlog, 2025).",
-  "kabar": "Masih diberitakan sebagai tempat wisata keluarga oleh RRI pada 4 September 2026. Per 26 Desember 2026 Merapi masih Siaga (Level III). Potensi bahaya menurut BPPTKG: Sungai Boyong sampai 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Pada 18-24 Desember 2026 tercatat 15 awan panas dengan jarak terjauh 2,5 km, lalu satu lagi pada 26 Desember sejauh 1,7 km. Tempat ini sekitar 11 km dari puncak (perkiraan garis lurus dari koordinat peta). Tidak ditemukan kabar penutupan.",
-  "keamanan": "Merapi berstatus Siaga, jadi cek info BPPTKG sebelum berangkat. Awasi anak saat memberi makan satwa dan berkuda, lalu cuci tangan.",
+  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Tempat ini sekitar 11 km dari puncak (perkiraan jarak lurus di peta). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. BPPTKG mencatat 15 awan panas pada 18–24 Desember 2026, paling jauh 2,5 km, lalu satu lagi pada 26 Desember sejauh 1,7 km. RRI masih memberitakannya sebagai tempat wisata keluarga pada 4 September 2026.",
+  "keamanan": "Merapi berstatus Siaga, jadi cek info BPPTKG (pemantau Merapi) sebelum berangkat. Awasi anak saat memberi makan satwa dan berkuda, lalu cuci tangan.",
   "tips": [
-   "Datang sekitar pukul 09.00 pada hari kerja supaya tidak ramai.",
-   "Siapkan uang tunai untuk parkir dan pakan satwa.",
-   "Gabungkan dengan tempat lain di Kaliurang."
+   "Datang sekitar pukul 09.00 pada hari kerja supaya tidak ramai",
+   "Siapkan uang tunai untuk parkir dan pakan satwa",
+   "Gabungkan dengan tempat lain di Kaliurang"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan beraspal sampai Km 20 (GNFI, 2025) dan menanjak pelan. Ruas Jalan Kaliurang–Pasar Pakem rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
+   "jalan": "Jalan beraspal sampai Km 20 (GNFI, 2025) dan menanjak pelan. Ruas Jalan Kaliurang–Pasar Pakem rawan macet saat libur akhir tahun (Dishub Sleman, 10 Desember 2026).",
    "parkiran": "Ada area parkir di lokasi. Tarif terbaru belum pasti.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya.",
+   "jalanKaki": null,
    "singkat": "Jalan aspal, parkir di lokasi",
    "saran": "Berangkat pagi supaya tidak terjebak macet di sekitar Pasar Pakem."
   },
@@ -116,7 +116,7 @@
   "pendek": "Bukit Bintang",
   "nama": "Bukit Bintang Patuk",
   "wilayah": "Gunungkidul",
-  "alamat": "Tepi Jalan Jogja-Wonosari, perbatasan Piyungan (Bantul) dan Patuk (Gunungkidul)",
+  "alamat": "Tepi Jalan Jogja–Wonosari, perbatasan Piyungan (Bantul) dan Patuk (Gunungkidul)",
   "retribusi": "Gratis",
   "lat": -7.84608,
   "lon": 110.4797,
@@ -128,8 +128,8 @@
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
   "peringatan": "Jalan Wonosari km 15,5 menyempit karena longsor 21 Desember 2026.",
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Tempatnya di tepi jalan raya yang ramai, jadi anak kecil perlu selalu digandeng.",
-  "deskripsi": "Bukit Bintang adalah deretan warung, kafe, dan resto di tepi Jalan Jogja-Wonosari. Dari sini Kota Jogja terlihat dari ketinggian. Orang biasanya datang sore sampai malam untuk makan sambil melihat lampu kota.",
+  "ramah": "Tempatnya di tepi jalan raya yang ramai, jadi anak kecil perlu selalu digandeng. Belum ada info soal stroller dan kursi roda.",
+  "deskripsi": "Bukit Bintang adalah deretan warung, kafe, dan resto di tepi Jalan Jogja–Wonosari. Dari sini Kota Jogja terlihat dari ketinggian. Orang biasanya datang sore sampai malam untuk makan sambil melihat lampu kota.",
   "kelebihan": [
    "Tidak ada tiket masuk",
    "Pemandangan lampu kota",
@@ -150,17 +150,17 @@
    "Parkir",
    "Toilet"
   ],
-  "tiket": "Gratis; cukup membayar parkir dan makanan (Harga Campur, Desember 2026; Telkomsel, Desember 2024).",
-  "parkir": "Mobil Rp5.000 (Telkomsel, Desember 2024). Harga Campur menulis kisaran Rp2.000-10.000 untuk kendaraan pribadi (Desember 2026).",
-  "jam": "Kawasannya terbuka 24 jam (Harga Campur, Desember 2026). Jam tiap warung berbeda.",
+  "tiket": "Gratis, cukup membayar parkir dan makanan (situs Harga Campur, Desember 2026, dan Telkomsel, Desember 2024).",
+  "parkir": "Mobil Rp5.000 (Telkomsel, Desember 2024). Situs Harga Campur menulis kisaran Rp2.000–10.000 untuk kendaraan pribadi (Desember 2026).",
+  "jam": "Kawasannya terbuka 24 jam (situs Harga Campur, Desember 2026). Jam tiap warung berbeda.",
   "akses": "Lurus lewat Jalan Wonosari ke arah timur, melewati Piyungan lalu naik.",
-  "kabar": "Pada 21 Desember 2026 tepi Jalan Jogja-Wonosari km 15,5 (Bokong Semar, Piyungan) longsor sepanjang sekitar 15 meter. Badan jalan menyempit 1-1,5 meter, tetapi arus masih lancar per 22 Desember. Perbaikan permanen belum ada tanggalnya (Harian Jogja, ANTARA). Jalur Piyungan-Bukit Bintang termasuk titik rawan macet Nataru (Radar Jogja, 23 Desember 2026). Pada malam Tahun Baru 2023 polisi melarang parkir dan berjualan di tepi jalan sini; aturan untuk tahun ini belum ditemukan. Soal izin: pada November 2022 Pemkab Bantul menyebut tidak ada bangunan yang berizin di kawasan ini di wilayah Bantul. Kabar izin terbaru tidak ditemukan.",
+  "kabar": "Jalan Jogja–Wonosari menyempit di km 15,5 (Bokong Semar, Piyungan) karena longsor sekitar 15 meter pada 21 Desember 2026. Badan jalan menyempit 1–1,5 meter, tetapi arus masih lancar per 22 Desember. Belum ada tanggal perbaikan permanennya (Harian Jogja, Antara). Jalur Piyungan–Bukit Bintang rawan macet saat libur Natal dan Tahun Baru (Radar Jogja, 23 Desember 2026). Pada malam Tahun Baru 2023 polisi melarang parkir dan berjualan di tepi jalan ini, dan aturan tahun ini belum pasti. Pada November 2022 Pemkab Bantul menyebut tidak ada bangunan di kawasan ini yang berizin di wilayah Bantul. Belum ada kabar izin yang lebih baru.",
   "keamanan": "Tebing di Bukit Bintang pernah longsor pada akhir Oktober 2022. BPBD Bantul menyebut kawasan ini zona merah longsor (Harian Jogja, 2022). Jangan duduk lama di bangunan tepi tebing saat hujan deras. Jangan menyeberang sembarangan karena lalu lintasnya ramai.",
   "tips": [
-   "Pilih warung yang punya parkir sendiri, jangan berhenti di bahu jalan.",
-   "Hindari datang saat hujan deras.",
-   "Tanyakan harga sebelum memesan makanan.",
-   "Bisa digabung dengan HeHa Sky View."
+   "Pilih warung yang punya parkir sendiri, jangan berhenti di bahu jalan",
+   "Hindari datang saat hujan deras",
+   "Tanyakan harga sebelum memesan makanan",
+   "Bisa digabung dengan HeHa Sky View"
   ],
   "mobil": {
    "level": "hati",
@@ -169,7 +169,7 @@
    "parkiran": "Parkir di warung atau kafe. Bahu jalan bukan tempat parkir yang aman.",
    "jalanKaki": "Dekat kalau parkir di warung tujuan.",
    "singkat": "Jalan utama, sering macet",
-   "saran": "Tentukan warung tujuan sebelum berangkat, dan masuk parkirannya dengan lampu sein dari jauh."
+   "saran": "Tentukan warung tujuan sebelum berangkat. Nyalakan lampu sein dari jauh sebelum masuk parkirannya."
   },
   "foto": [
    {
@@ -247,7 +247,7 @@
   "jenis": "Kebun binatang dan satwa",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak. Ada kereta keliling, jalur berjalan otomatis (travelator), dan ruang laktasi (Metro TV, 2026). Stroller disewakan Rp20.000 untuk anak 1–3 tahun dengan berat maksimal 15 kg, dengan jaminan KTP (situs resmi, dibuka Desember 2026). Info kursi roda tidak ditemukan.",
+  "ramah": "Ada kereta keliling, jalur berjalan otomatis (travelator), dan ruang laktasi (Metro TV, 2026). Stroller disewakan Rp20.000 untuk anak 1–3 tahun dengan berat maksimal 15 kg, dengan jaminan KTP (situs resmi, dibuka Desember 2026). Belum ada info soal kursi roda.",
   "deskripsi": "Gembira Loka adalah kebun binatang di tengah Kota Yogyakarta. Ada gajah, satwa pemangsa di Zona Cakar, burung, reptil, dan kebun binatang sentuh. Tiketnya sudah termasuk kereta keliling, kapal katamaran, dan pertunjukan edukasi satwa.",
   "kelebihan": [
    "Kereta keliling dan kapal sudah termasuk tiket (2026)",
@@ -273,23 +273,25 @@
    "Toko suvenir",
    "Pusat informasi"
   ],
-  "tiket": "Sejak 30 Maret 2026: Senin–Jumat Rp70.000; Sabtu, Minggu, dan libur nasional Rp85.000 (Metro TV, 2026). Anak dengan tinggi di bawah 90 cm gratis. Lansia madya juga disebut gratis, tetapi batas umurnya tidak ditemukan. Harga khusus libur Nataru 2026/2027 tidak ditemukan.",
-  "parkir": "Parkir Gembira Loka di Jalan Kebun Raya menampung 100 mobil dan 25 bus (detikJogja, 23 Desember 2026). Tarif khusus di sini belum pasti. Tarif resmi kota untuk mobil Rp5.000 sampai Rp6.000 di awal, lalu Rp2.500 per jam; angkanya berbeda di dua artikel detikJogja Desember 2026.",
-  "jam": "Setiap hari 08.00–16.00 WIB, termasuk libur nasional (situs resmi, dibuka 28 Desember 2026).",
+  "tiket": "Senin–Jumat Rp70.000, dan Rp85.000 pada Sabtu, Minggu, serta libur nasional. Tarif ini berlaku sejak 30 Maret 2026 (Metro TV, 2026). Anak dengan tinggi di bawah 90 cm gratis. Sebagian lansia juga gratis, tetapi batas umurnya belum pasti. Harga khusus libur Natal dan Tahun Baru belum pasti.",
+  "parkir": "Parkir Gembira Loka di Jalan Kebun Raya menampung 100 mobil dan 25 bus (detikJogja, 23 Desember 2026). Tarif di sini belum pasti. Sebagai patokan, tarif resmi kota untuk mobil mulai Rp5.000 atau Rp6.000, lalu Rp2.500 per jam (detikJogja, Desember 2026).",
+  "jam": "Setiap hari 08.00–16.00, termasuk libur nasional (situs resmi, dibuka 28 Desember 2026).",
   "akses": "Hari kerja hanya Pintu A di Jalan Kebun Raya yang dibuka. Akhir pekan Pintu A dan Pintu B di Jalan Veteran dibuka (situs resmi, 2026).",
-  "kabar": "Ada Zona Cakar yang baru, dengan singa, hiena, dan rubah merah (Metro TV, 2026). Tidak ditemukan kabar penutupan atau jadwal khusus Nataru, tetapi itu bukan jaminan.",
+  "kabar": "Ada Zona Cakar yang baru, dengan singa, hiena, dan rubah merah (Metro TV, 2026). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Awasi anak di dekat kandang dan air, dan jangan memberi makan satwa tanpa izin petugas.",
   "tips": [
-   "Datang saat buka supaya tidak terburu-buru dan lebih mudah parkir.",
-   "Presentasi mamalia pukul 11.00, burung pukul 13.00. Saat akhir pekan dan libur ada tambahan pukul 14.00 dan 10.00. Jadwal bisa berubah.",
-   "Pada hari kerja, arahkan peta ke Jalan Kebun Raya, bukan Jalan Veteran."
+   "Datang saat buka supaya tidak terburu-buru dan lebih mudah parkir",
+   "Presentasi mamalia pukul 11.00, dengan tambahan pukul 14.00 saat akhir pekan dan libur",
+   "Presentasi burung pukul 13.00, dengan tambahan pukul 10.00 saat akhir pekan dan libur",
+   "Cek lagi jadwal presentasi saat tiba karena bisa berubah",
+   "Pada hari kerja, arahkan peta ke Jalan Kebun Raya, bukan Jalan Veteran"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": "Jalan kota beraspal. Bisa padat saat libur.",
    "parkiran": "Ada parkir untuk 100 mobil di Jalan Kebun Raya (detikJogja, 2026).",
-   "jalanKaki": "Parkirnya sekitar 100 meter dari pintu utama (peta OpenStreetMap). Di dalam perlu banyak berjalan, tetapi ada kereta keliling.",
+   "jalanKaki": "Parkirnya sekitar 100 meter dari pintu utama (menurut peta). Di dalam perlu banyak berjalan, tetapi ada kereta keliling.",
    "singkat": "Parkir di depan kebun binatang",
    "saran": "Datang pagi, karena 100 tempat parkir bisa penuh saat libur."
   },
@@ -363,7 +365,7 @@
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "YogYES (2022) menilai kurang cocok untuk anak kecil dan orang tua karena banyak berjalan di jalur naik turun. Sumber soal kursi roda belum ditemukan.",
+  "ramah": "Kurang cocok untuk anak kecil dan orang tua karena banyak berjalan di jalur naik turun (YogYES, 2022). Belum ada info soal kursi roda.",
   "deskripsi": "HeHa Ocean View berada di atas tebing pantai selatan di Panggang. Pengunjung datang untuk melihat laut dan matahari terbenam, berfoto, dan makan. Ada banyak spot foto berbayar, kios makanan, dan penginapan di atas tebing.",
   "kelebihan": [
    "Pemandangan laut lepas dari atas tebing",
@@ -389,21 +391,21 @@
    "Toko suvenir",
    "Penginapan"
   ],
-  "tiket": "Harga berbeda antar sumber. Rp20.000 per orang setiap hari (detik, November 2023; Travelspromo, Juni 2024) atau Rp30.000 (Pantai Ngedan, April 2024). Harga resmi 2026 belum ditemukan. Spot foto Rp10.000-30.000 per orang (detik, 2023).",
-  "parkir": "Mobil Rp5.000 dan parkir VIP dekat lobi Rp50.000 (YogYES, 2022; Travelspromo, 2024). Harga Campur menulis mobil Rp10.000 (2026).",
-  "jam": "Senin-Jumat 09.00-21.00; Sabtu, Minggu, dan hari libur 08.00-21.00 (detik, 2023; Travelspromo, 2024). Traveloka menulis 10.00-18.00 (2026), jadi cek dulu sebelum datang malam.",
+  "tiket": "Rp20.000 per orang setiap hari (detik, November 2023, dan Travelspromo, Juni 2024) atau Rp30.000 (situs Pantai Ngedan, April 2024). Harga resmi 2026 belum pasti. Spot foto Rp10.000–30.000 per orang (detik, 2023).",
+  "parkir": "Mobil Rp5.000 dan parkir VIP dekat lobi Rp50.000 (YogYES, 2022, dan Travelspromo, 2024). Situs Harga Campur menulis mobil Rp10.000 (2026).",
+  "jam": "Senin–Jumat 09.00–21.00. Sabtu, Minggu, dan hari libur 08.00–21.00 (detik, 2023, dan Travelspromo, 2024). Traveloka menulis 10.00–18.00 (2026), jadi cek dulu sebelum datang malam.",
   "akses": "Lewat Jalan Imogiri Barat, Siluk, Panggang, lalu Jalan Panggang-Wonosari. Setelah itu masuk jalan sempit sekitar 9 km (YogYES, 2022; detik, 2023).",
-  "kabar": "Masih dikunjungi: polisi memasukkannya ke 14 tempat wisata yang dipantau pada 27-28 Desember 2026 (CNN Indonesia). Pada Februari 2021 Pemkab Gunungkidul menyebut izinnya belum lengkap, padahal sudah buka. Kelanjutan izinnya tidak ditemukan. Tidak ditemukan kabar longsor atau penutupan pada 2025-2026, tetapi itu bukan jaminan.",
+  "kabar": "Belum ada kabar longsor atau tutup pada 2025–2026, tetapi pastikan dulu sebelum berangkat. Polisi memantau 14 tempat wisata pada 27–28 Desember 2026, termasuk tempat ini (CNN Indonesia). Pada Februari 2021 Pemkab Gunungkidul menyebut izinnya belum lengkap, padahal sudah buka. Belum ada kabar kelanjutan izinnya.",
   "keamanan": "Tempatnya di tepi tebing laut. Tetap di belakang pagar, awasi anak, dan hati-hati saat angin kencang atau hujan.",
   "tips": [
-   "Berangkat pagi atau siang supaya tidak bertemu banyak mobil di jalan sempit.",
-   "Siapkan uang kecil untuk warga yang mengatur lalu lintas (YogYES, 2022).",
-   "Pakai alas kaki yang nyaman."
+   "Berangkat pagi atau siang supaya tidak bertemu banyak mobil di jalan sempit",
+   "Siapkan uang kecil untuk warga yang mengatur lalu lintas (YogYES, 2022)",
+   "Pakai alas kaki yang nyaman"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, jalan sempit",
-   "jalan": "Jalur Siluk-Panggang menanjak dan berkelok. Sekitar 9 km terakhir sempit dan sulit untuk dua mobil berpapasan (YogYES, 2022). Bus sedang dan besar tidak bisa masuk (Pantai Ngedan, 2024).",
+   "jalan": "Jalur Siluk–Panggang menanjak dan berkelok. Sekitar 9 km terakhir sempit dan sulit untuk dua mobil berpapasan (YogYES, 2022). Bus sedang dan besar tidak bisa masuk (situs Pantai Ngedan, 2024).",
    "parkiran": "Ada parkir mobil biasa, dan VIP yang lebih dekat ke lobi.",
    "jalanKaki": "Dari parkiran ke lobi sekitar 200 meter, dengan mobil antar gratis (YogYES, 2022). Di dalam masih banyak berjalan.",
    "singkat": "9 km terakhir sempit",
@@ -470,7 +472,7 @@
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
   "peringatan": "Jalan Wonosari km 15,5 menyempit karena longsor 21 Desember 2026.",
-  "ramah": "Detik (2023) menyebut ada jalur kursi roda. OpenStreetMap mencatat toilet restonya hanya sebagian ramah kursi roda. Anak mulai 2 tahun membayar penuh (Bicara Network, Maret 2026).",
+  "ramah": "Ada jalur kursi roda (detik, 2023). Toilet restonya hanya sebagian ramah kursi roda (data peta). Anak mulai 2 tahun membayar penuh (Bicara Network, Maret 2026).",
   "deskripsi": "HeHa Sky View adalah tempat makan dan berfoto di perbukitan Patuk. Dari sini terlihat Kota Jogja, dan Gunung Merapi saat cerah. Banyak orang datang sore untuk melihat matahari terbenam, lalu tinggal sampai lampu kota menyala. Ada resto empat lantai, deretan kios makanan, dan beberapa spot foto berbayar.",
   "kelebihan": [
    "Pemandangan kota dari sore sampai malam",
@@ -494,23 +496,23 @@
    "Toilet",
    "Toko suvenir"
   ],
-  "tiket": "Rp30.000 per orang pada Senin-Jumat dan Rp35.000 pada Sabtu, Minggu, dan libur nasional (Tribun Travel, November 2026). Saat libur Lebaran Maret 2026 tarifnya Rp40.000, jadi tarif Nataru bisa berbeda. Spot foto dibayar terpisah, misalnya Sky Glass Rp30.000 dan Sky Balloon Rp20.000 (Bicara Network, Maret 2026). Acara malam Tahun Baru 31 Desember 2026 Rp150.000 (detik, Desember 2026).",
-  "parkir": "Mobil Rp5.000 dan parkir VIP Rp20.000 (detik, November 2023). Tarif 2026 tidak ditemukan.",
-  "jam": "Senin-Jumat 10.00-21.00; Sabtu, Minggu, dan hari libur 08.00-21.00 (detik, 2023). Traveloka juga menulis 10.00-21.00 (2026). Acara malam Tahun Baru 31 Desember 2026 pukul 19.00-23.59.",
+  "tiket": "Rp30.000 per orang pada Senin–Jumat dan Rp35.000 pada Sabtu, Minggu, dan libur nasional (Tribun Travel, November 2026). Tarif saat libur Natal dan Tahun Baru bisa berbeda, karena saat libur Lebaran Maret 2026 menjadi Rp40.000. Spot foto dibayar terpisah, misalnya Sky Glass Rp30.000 dan Sky Balloon Rp20.000 (Bicara Network, Maret 2026). Acara malam Tahun Baru 31 Desember 2026 Rp150.000 (detik, Desember 2026).",
+  "parkir": "Mobil Rp5.000 dan parkir VIP Rp20.000 (detik, November 2023). Tarif 2026 belum pasti.",
+  "jam": "Senin–Jumat 10.00–21.00. Sabtu, Minggu, dan hari libur 08.00–21.00 (detik, 2023). Traveloka juga menulis 10.00–21.00 (2026). Acara malam Tahun Baru 31 Desember 2026 pukul 19.00–23.59.",
   "akses": "Lewat Jalan Wonosari ke arah Piyungan dan Patuk, lalu masuk Jalan Dlingo-Patuk.",
-  "kabar": "Masih dikunjungi: polisi memasukkannya ke 14 tempat wisata yang dipantau pada 27-28 Desember 2026 (CNN Indonesia). Pada 21 Desember 2026 tepi Jalan Jogja-Wonosari km 15,5 (Bokong Semar, Piyungan) longsor sepanjang sekitar 15 meter. Badan jalan menyempit 1-1,5 meter, tetapi arus masih lancar per 22 Desember. Perbaikan permanen belum ada tanggalnya (Harian Jogja, ANTARA). Jalur Piyungan-Bukit Bintang termasuk titik rawan macet Nataru (Radar Jogja, 23 Desember 2026). Tidak ditemukan kabar longsor atau sengketa izin di tempatnya sendiri.",
+  "kabar": "Jalan Jogja–Wonosari menyempit di km 15,5 (Bokong Semar, Piyungan) karena longsor sekitar 15 meter pada 21 Desember 2026. Badan jalan menyempit 1–1,5 meter, tetapi arus masih lancar per 22 Desember. Belum ada tanggal perbaikan permanennya (Harian Jogja, Antara). Jalur Piyungan–Bukit Bintang rawan macet saat libur akhir tahun (Radar Jogja, 23 Desember 2026). Polisi memantau 14 tempat wisata pada 27–28 Desember 2026, termasuk tempat ini (CNN Indonesia). Belum ada kabar longsor atau sengketa izin di tempat ini sendiri.",
   "keamanan": "Hati-hati di pertigaan Jalan Dlingo, Patuk. Pada 22 Desember 2026 sebuah mobil menabrak empat kios di sana dan satu orang meninggal (Radar Jogja). Jaga anak di tepi tebing dan spot foto yang tinggi.",
   "tips": [
-   "Datang sebelum sore supaya tidak terjebak macet.",
-   "Cek harga libur di Instagram @hehaskyview.",
-   "Kalau tidak ikut acara, hindari malam Tahun Baru."
+   "Datang sebelum sore supaya tidak terjebak macet",
+   "Cek harga libur di Instagram @hehaskyview",
+   "Kalau tidak ikut acara, hindari malam Tahun Baru"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa, awas longsor di jalan",
-   "jalan": "Jalan utama Jogja-Wonosari menanjak dan berkelok setelah Piyungan. Di km 15,5 jalannya menyempit karena longsor (Desember 2026).",
+   "jalan": "Jalan utama Jogja–Wonosari menanjak dan berkelok setelah Piyungan. Di km 15,5 jalannya menyempit karena longsor (Desember 2026).",
    "parkiran": "Ada parkir mobil biasa dan VIP (detik, 2023).",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya. OpenStreetMap mencatat area parkir sekitar 150 meter dari tempatnya.",
+   "jalanKaki": "Jaraknya belum pasti. Di peta ada area parkir sekitar 150 meter dari tempatnya.",
    "singkat": "Jalan utama, menanjak",
    "saran": "Pakai gigi rendah saat turun ke Piyungan, dan jangan berhenti di dekat titik longsor."
   },
@@ -590,7 +592,7 @@
   "jenis": "Taman bermain dan wahana",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak, dengan wahana anak, keluarga, dan wahana menantang. Info stroller dan kursi roda tidak ditemukan.",
+  "ramah": "Ada wahana untuk anak, keluarga, dan yang suka tantangan. Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Kids Fun adalah taman bermain keluarga di Jalan Wonosari Km 10. Satu tiket berlaku untuk 29 wahana, termasuk roller coaster kecil, komidi putar, dan kereta. Di tempat yang sama ada kolam renang Aqua Splash dan sirkuit Yogya Gokart, dengan tiket terpisah.",
   "kelebihan": [
    "Satu tiket untuk 29 wahana (Desember 2026)",
@@ -599,14 +601,13 @@
   ],
   "kekurangan": [
    "Tiketnya cukup mahal untuk satu keluarga",
-   "Gokart dan kolam renang dibayar terpisah",
-   "Tarif parkir belum jelas"
+   "Gokart dan kolam renang dibayar terpisah"
   ],
   "aktivitas": [
    "Mencoba 29 wahana",
    "Berenang di Aqua Splash",
    "Naik gokart",
-   "Menonton drama musikal dan pertunjukan dinosaurus"
+   "Menonton drama musikal dan pertunjukan dinosaurus (sampai 3 Januari 2027)"
   ],
   "fasilitas": [
    "Restoran dan kios makanan",
@@ -614,23 +615,23 @@
    "Kolam renang",
    "Sirkuit gokart"
   ],
-  "tiket": "Daftar harga di situs resmi (gambar diunggah 15 Desember 2026): taman bermain Rp130.000, kolam Aqua Splash Rp30.000, dan paket keduanya Rp155.000. Anak usia 2 tahun ke atas atau tinggi minimal 85 cm perlu tiket. Teks di halaman yang sama masih menulis Rp100.000, Rp24.000, dan Rp120.000, kemungkinan harga di luar libur. Gokart 8 menit mulai Rp99.000 (2026).",
-  "parkir": "Tarif dan kapasitas parkir mobil tidak ditemukan sumbernya.",
-  "jam": "Taman bermain Senin–Jumat 10.00–17.00 WIB; akhir pekan dan libur nasional 09.00–17.00. Aqua Splash setiap hari 08.00–17.00 (situs resmi, 2026). Traveloka mencantumkan 09.00–18.00 untuk 19 Desember 2026–3 Januari 2027.",
-  "akses": "Di tepi kawasan Jalan Wonosari Km 10, jalan utama menuju Gunungkidul.",
-  "kabar": "Buka selama libur Nataru dengan acara khusus 19 Desember 2026–3 Januari 2027: pertunjukan dinosaurus pukul 12.00 dan drama musikal pukul 14.00. Tidak ada wahana yang tercatat sedang diperbaiki di situs resmi (dibuka 28 Desember 2026).",
-  "keamanan": "Ikuti batas tinggi dan umur di tiap wahana. Sopir gokart jenis Talon minimal 6 tahun dengan tinggi 120 cm. Dampingi anak di kolam renang.",
+  "tiket": "Taman bermain Rp130.000, kolam Aqua Splash Rp30.000, dan paket keduanya Rp155.000 (daftar harga di situs resmi, 15 Desember 2026). Halaman yang sama juga menulis Rp100.000, Rp24.000, dan Rp120.000, kemungkinan harga di luar libur, jadi tanyakan dulu. Anak usia 2 tahun ke atas atau tinggi minimal 85 cm perlu tiket. Gokart 8 menit mulai Rp99.000 (2026).",
+  "parkir": null,
+  "jam": "Taman bermain Senin–Jumat 10.00–17.00, akhir pekan dan libur nasional 09.00–17.00. Aqua Splash setiap hari 08.00–17.00 (situs resmi, 2026). Traveloka menulis 09.00–18.00 untuk 19 Desember 2026–3 Januari 2027.",
+  "akses": "Di Jalan Wonosari Km 10, jalan utama menuju Gunungkidul.",
+  "kabar": "Buka selama libur Natal dan Tahun Baru, dengan acara khusus 19 Desember 2026–3 Januari 2027. Pertunjukan dinosaurus pukul 12.00 dan drama musikal pukul 14.00. Tidak ada wahana yang tercatat sedang diperbaiki (situs resmi, dibuka 28 Desember 2026).",
+  "keamanan": "Ikuti batas tinggi dan umur di tiap wahana. Untuk mengemudikan gokart tipe Talon, umur minimal 6 tahun dan tinggi 120 cm. Dampingi anak di kolam renang.",
   "tips": [
-   "Datang saat buka supaya sempat mencoba banyak wahana.",
-   "Bawa baju renang kalau mau ke Aqua Splash, karena wajib dipakai.",
-   "Pilih cabang di Jalan Wonosari, bukan Kids Fun di Galeria Mall."
+   "Datang saat buka supaya sempat mencoba banyak wahana",
+   "Bawa baju renang kalau mau ke Aqua Splash, karena wajib dipakai",
+   "Pilih cabang di Jalan Wonosari, bukan Kids Fun di Galeria Mall"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan Wonosari beraspal dan lebar sekitar 8 meter (OpenStreetMap). Ini jalan utama ke Gunungkidul, jadi bisa padat saat libur.",
-   "parkiran": "Tarif dan kapasitas belum ditemukan sumbernya.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan sumbernya.",
+   "jalan": "Jalan Wonosari beraspal dan lebarnya sekitar 8 meter (data peta). Ini jalan utama ke Gunungkidul, jadi bisa padat saat libur.",
+   "parkiran": null,
+   "jalanKaki": null,
    "singkat": "Di Jalan Wonosari Km 10",
    "saran": "Berangkat pagi sebelum Jalan Wonosari ramai oleh wisatawan ke Gunungkidul."
   },
@@ -689,7 +690,7 @@
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=The%20Lost%20World%20Castle%20Sleman",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
-  "peringatan": "Merapi Siaga, dan kastel ini di kawasan rawan bencana. Cek info BPPTKG dulu.",
+  "peringatan": "Merapi Siaga, dan kastel ini di kawasan rawan bencana. Cek info BPPTKG (pemantau Merapi) dulu.",
   "ramah": "Area bawah cukup datar, tetapi menara dan lantai atas bertangga curam. Stroller perlu diangkat di beberapa tempat (24travel, April 2026).",
   "deskripsi": "The Lost World Castle adalah tempat berfoto berbentuk benteng batu di Dusun Petung, lereng selatan Merapi. Dusun ini terdampak erupsi 2010. Di dalamnya ada tiruan bangunan terkenal seperti Tembok Besar Cina dan Colosseum. Puncak Merapi terlihat dekat saat cerah.",
   "kelebihan": [
@@ -699,7 +700,7 @@
   ],
   "kekurangan": [
    "Berada di kawasan rawan bencana Merapi",
-   "Status izin bangunannya tidak jelas",
+   "Status izin bangunannya belum jelas",
    "Wahana dan sewa kostum bayar lagi"
   ],
   "aktivitas": [
@@ -714,26 +715,26 @@
    "Musala",
    "Warung"
   ],
-  "tiket": "Sumber berbeda. Dewasa Rp25.000 pada hari kerja dan Rp35.000 pada akhir pekan; anak 3-12 tahun Rp20.000 dan Rp25.000 (24travel, April 2026). Wisata Happy (Desember 2026) menulis Rp30.000, sama dengan detik (2023). Wahana Rp10.000-25.000 dan sewa kostum sekitar Rp25.000.",
+  "tiket": "Dewasa Rp25.000 pada hari kerja dan Rp35.000 pada akhir pekan, sedangkan anak 3–12 tahun Rp20.000 dan Rp25.000 (24travel, April 2026). Wisata Happy (Desember 2026) menulis Rp30.000, sama dengan detik (2023). Wahana Rp10.000–25.000 dan sewa kostum sekitar Rp25.000.",
   "parkir": "Mobil Rp5.000 pada hari kerja dan Rp10.000 pada akhir pekan (24travel, April 2026). Wisata Happy menulis Rp10.000 (Desember 2026).",
-  "jam": "Setiap hari, tetapi jamnya berbeda antar sumber: 07.00-18.00 (Wisata Happy, Desember 2026), 08.00-17.00 (24travel, April 2026), dan 07.30-18.00 (detik, 2023). Paling aman datang pukul 08.00-16.00.",
+  "jam": "Datang pukul 08.00–16.00, karena rentang ini masuk jam buka di semua sumber. Setiap hari 07.00–18.00 (Wisata Happy, Desember 2026), 08.00–17.00 (24travel, April 2026), atau 07.30–18.00 (detik, 2023).",
   "akses": null,
-  "kabar": "Per 27 Desember 2026 Merapi masih Siaga (Level III). Potensi bahaya guguran lava dan awan panas: Sungai Boyong maksimal 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak (Joglosemar). Pada 19-21 Desember tercatat 14 awan panas, terjauh 2,5 km. Jarak kastel ke puncak sekitar 6 km (Kompas, 2017) atau 7 km menurut hitungan koordinat. Soal izin: pada 2017 Pemkab Sleman menyatakan bangunan ini tanpa izin dan melanggar aturan KRB III, lalu kastel ditutup sementara. Pada 2018 masih disebut ilegal. Sekarang tetap dikunjungi, tetapi tidak ditemukan sumber bahwa izinnya sudah terbit. Tidak ditemukan kabar penutupan pada Desember 2026.",
-  "keamanan": "Ikuti arahan petugas dan jauhi alur sungai yang berhulu di Merapi, terutama saat hujan karena risiko lahar. Segera turun bila ada peringatan atau hujan abu. Hati-hati di tangga menara yang curam.",
+  "kabar": "Merapi masih Siaga (Level III) per 27 Desember 2026 (Joglosemar). Kastel ini sekitar 6 km dari puncak (Kompas, 2017) atau 7 km menurut hitungan peta. Belum ada kabar tutup pada Desember 2026, tetapi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Pada 19–21 Desember tercatat 14 awan panas, paling jauh 2,5 km. Izin bangunannya belum jelas. Pada 2017 Pemkab Sleman menyatakan bangunan ini tanpa izin dan melanggar aturan kawasan rawan bencana (KRB) III, lalu kastel ditutup sementara. Pada 2018 masih disebut ilegal. Sekarang tetap dikunjungi, tetapi belum ada kabar bahwa izinnya sudah terbit.",
+  "keamanan": "Ikuti arahan petugas dan jauhi alur sungai yang berhulu di Merapi, terutama saat hujan karena risiko lahar. Segera turun kalau ada peringatan atau hujan abu. Hati-hati di tangga menara yang curam.",
   "tips": [
-   "Datang pagi; Merapi paling jelas pukul 08.00-10.00 (detik, 2023).",
-   "Cek status Merapi di kanal BPPTKG pada hari berangkat.",
-   "Bawa masker untuk berjaga dari abu.",
-   "Simpan jalur turun ke arah selatan."
+   "Datang pagi, karena Merapi paling jelas pukul 08.00–10.00 (detik, 2023)",
+   "Cek status Merapi di kanal BPPTKG pada hari berangkat",
+   "Bawa masker untuk berjaga dari abu",
+   "Simpan rute turun ke arah selatan di ponsel"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, cek Merapi dulu",
    "jalan": "Umumnya baik dan beraspal, dengan tikungan dan tanjakan pegunungan (24travel, April 2026). Sebuah blog tahun 2022 menulis sekitar 1 km terakhir belum diaspal.",
    "parkiran": "Parkir di depan gerbang. Bisa penuh saat musim ramai (24travel, April 2026).",
-   "jalanKaki": "Sekitar 2-3 menit dari parkiran ke gerbang (24travel, April 2026).",
+   "jalanKaki": "Sekitar 2–3 menit dari parkiran ke gerbang (24travel, April 2026).",
    "singkat": "Bisa, menanjak",
-   "saran": "Parkir menghadap keluar supaya mudah pergi bila ada peringatan."
+   "saran": "Parkir menghadap keluar supaya mudah pergi kalau ada peringatan."
   },
   "foto": [],
   "sumber": [
@@ -806,7 +807,7 @@
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda. Anak mulai 3 tahun perlu tiket (Tribun Travel, Desember 2025).",
+  "ramah": "Anak mulai 3 tahun perlu tiket (Tribun Travel, Desember 2025). Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Obelix Hills berada di perbukitan Prambanan, searah dengan Tebing Breksi dan Candi Ijo. Tempat ini dikenal dengan batu-batu besar, spot foto, dan pemandangan matahari terbenam. Ada resto, area duduk berbantal, dan pertunjukan tari pada tanggal tertentu.",
   "kelebihan": [
    "Pemandangan luas ke arah matahari terbenam",
@@ -831,23 +832,23 @@
    "Toilet",
    "Toko suvenir"
   ],
-  "tiket": "Rp25.000 pada hari kerja dan Rp30.000 pada akhir pekan serta libur nasional (Tribun Travel, Februari 2026). Tarif libur Nataru tahun lalu Rp30.000 (Tribun Travel, Desember 2025). Sumber lain lebih murah: Rp20.000/25.000 (Headline, Juni 2026) dan Rp15.000/20.000 (Travelspromo, Mei 2026). Tarif Nataru 2026/2027 belum ditemukan. Wahana Rp10.000-50.000.",
-  "parkir": "Mobil sekitar Rp5.000 (Travelspromo, Mei 2026, menulis Rp3.000-5.000 untuk motor dan mobil).",
-  "jam": "Sumber berbeda. Senin-Jumat 10.00-21.00, Sabtu, Minggu, dan libur 07.00-21.00 (Headline, Juni 2026). Travelspromo menulis tutup 22.00 (Mei 2026). Saat Nataru tahun lalu tertulis tutup 19.00 (Tribun Travel, Desember 2025).",
-  "akses": "Lewat Jalan Jogja-Solo, belok ke Jalan Prambanan-Piyungan, lalu naik ke arah Tebing Breksi dan Candi Ijo (Popbela, 2024).",
-  "kabar": "Ada jadwal pertunjukan tari sampai 31 Desember 2026, termasuk 28, 29, dan 30 Desember (About Semarang, Desember 2026). Simpang Prambanan-Kalasan termasuk titik rawan macet Nataru (Radar Jogja, 23 Desember 2026). Tidak ditemukan kabar longsor, sengketa izin, atau penutupan pada 2025-2026, tetapi itu bukan jaminan.",
+  "tiket": "Rp25.000 pada hari kerja dan Rp30.000 pada akhir pekan serta libur nasional (Tribun Travel, Februari 2026). Tarif libur Natal dan Tahun Baru kali ini belum pasti, dan tahun lalu Rp30.000 (Tribun Travel, Desember 2025). Ada juga yang menulis lebih murah: mulai Rp20.000 sampai Rp25.000 (Headline, Juni 2026) atau Rp15.000 sampai Rp20.000 (Travelspromo, Mei 2026). Wahana Rp10.000–50.000.",
+  "parkir": "Mobil sekitar Rp5.000. Travelspromo menulis Rp3.000–5.000 untuk motor dan mobil (Mei 2026).",
+  "jam": "Senin–Jumat 10.00–21.00, serta Sabtu, Minggu, dan libur 07.00–21.00 (Headline, Juni 2026). Travelspromo menulis tutup 22.00 (Mei 2026). Saat libur akhir tahun lalu tertulis tutup 19.00 (Tribun Travel, Desember 2025).",
+  "akses": "Lewat Jalan Jogja–Solo, belok ke Jalan Prambanan–Piyungan, lalu naik ke arah Tebing Breksi dan Candi Ijo (Popbela, 2024).",
+  "kabar": "Ada jadwal pertunjukan tari sampai 31 Desember 2026, termasuk 28, 29, dan 30 Desember (About Semarang, Desember 2026). Simpang Prambanan–Kalasan rawan macet saat libur akhir tahun (Radar Jogja, 23 Desember 2026). Belum ada kabar longsor, sengketa izin, atau tutup pada 2025–2026, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Banyak batu dan tepi tebing, jadi awasi anak dan hati-hati saat licin. Jalan pulang menurun curam, dan pada malam hari perlu lebih pelan.",
   "tips": [
-   "Cek jam tutup di Instagram @obelixhills sebelum datang sore.",
-   "Mampir ke Tebing Breksi atau Candi Ijo lebih dulu.",
-   "Periksa rem mobil sebelum naik."
+   "Cek jam tutup di Instagram @obelixhills sebelum datang sore",
+   "Mampir ke Tebing Breksi atau Candi Ijo lebih dulu",
+   "Periksa rem mobil sebelum naik"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, tanjakan sempit",
    "jalan": "Beraspal, dengan tanjakan, turunan curam, dan tikungan yang relatif sempit (Headline, Juni 2026).",
    "parkiran": "Parkir mobil luas. Bus parkir di bawah, lalu penumpangnya naik mobil antar (Headline, Juni 2026).",
-   "jalanKaki": "Jarak dari parkiran belum ditemukan sumbernya.",
+   "jalanKaki": null,
    "singkat": "Menanjak, sempit, berkelok",
    "saran": "Pakai gigi rendah saat naik dan turun. Datang sebelum sore supaya jarang berpapasan."
   },
@@ -906,13 +907,13 @@
   "lon": 110.34195,
   "x": 91.9,
   "y": 266.8,
-  "catatanRute": "Rute ini naik lewat tanjakan Paralayang yang curam. Tanyakan jalur yang boleh dipakai selama Nataru.",
+  "catatanRute": "Jalan ke sini naik lewat tanjakan Paralayang yang curam. Tanyakan jalur yang boleh dipakai selama libur Natal dan Tahun Baru.",
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Obelix+Sea+View%2C+Gunungkidul",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Obelix%20Sea%20View%20Gunungkidul",
   "jenis": "Spot foto dan pemandangan",
   "tutup": null,
   "peringatan": "Tanjakan Paralayang curam. Ada mobil yang tidak kuat menanjak.",
-  "ramah": "Belum ditemukan sumber soal stroller dan kursi roda.",
+  "ramah": "Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Obelix Sea View berada di atas bukit di perbatasan Gunungkidul dan Bantul, dekat Parangtritis. Dari sini terlihat pantai selatan dan matahari terbenam. Ada area makan, kolam renang, spot foto, dan panggung pertunjukan tari.",
   "kelebihan": [
    "Pemandangan Pantai Parangtritis dan laut dari atas",
@@ -939,23 +940,23 @@
    "Toilet",
    "Toko suvenir"
   ],
-  "tiket": "Rp30.000 pada Senin-Kamis dan Rp50.000 pada Jumat-Minggu serta libur nasional (Tribun Travel, April 2026; Paket Wisata Jogja, Oktober 2026). Kolam renang Rp30.000 dan ayunan Rp30.000-50.000 (detik, Juli 2025). Retribusi kawasan di luar tiket: Rp8.000 (Paket Wisata Jogja, 2026), sedangkan Harian Jogja (2024) menulis TPR Parangtritis Rp15.000 dan TPR Paralayang Rp10.000. Acara 31 Desember 2026 mulai Rp100.000, belum termasuk tiket masuk (detik, Desember 2026).",
+  "tiket": "Rp30.000 pada Senin–Kamis dan Rp50.000 pada Jumat–Minggu serta libur nasional (Tribun Travel, April 2026, dan Paket Wisata Jogja, Oktober 2026). Kolam renang Rp30.000 dan ayunan Rp30.000–50.000 (detik, Juli 2025). Retribusi kawasan dibayar terpisah, Rp8.000 (Paket Wisata Jogja, 2026). Harian Jogja (2024) menulis Rp15.000 di pos retribusi (TPR) Parangtritis dan Rp10.000 di pos retribusi Paralayang. Acara 31 Desember 2026 mulai Rp100.000, belum termasuk tiket masuk (detik, Desember 2026).",
   "parkir": "Mobil Rp10.000 (Paket Wisata Jogja, Oktober 2026) atau Rp5.000 (detik, Juli 2025).",
-  "jam": "Senin-Kamis 09.00-21.00; Jumat-Minggu dan libur nasional 08.00-22.00 (Paket Wisata Jogja, Oktober 2026).",
-  "akses": "Lewat Jalan Parangtritis sampai kawasan pantai, lalu naik lewat Jalan Paralayang. Pada libur Nataru 2025/2026 Dishub Gunungkidul meminta wisatawan memakai JJLS, bukan tanjakan Paralayang. Kelok 23, jalan penghubung Bantul-Gunungkidul, masih ditutup selama Nataru 2026/2027 (Radar Jogja, 23 Desember 2026), jadi tanyakan jalur yang boleh dipakai. Titik di peta ini bisa meleset beberapa ratus meter.",
-  "kabar": "Masih buka: ada bus KSPN dari Malioboro ke sini dengan tarif Rp12.000 (Harian Jogja, 28 Desember 2026), dan ada acara malam Tahun Baru mulai pukul 20.00 (detik, 26 Desember 2026). Imbauan Dishub untuk Nataru 2026/2027 tidak ditemukan. Tidak ditemukan kabar longsor atau sengketa izin, tetapi itu bukan jaminan.",
+  "jam": "Senin–Kamis 09.00–21.00, serta Jumat–Minggu dan libur nasional 08.00–22.00 (Paket Wisata Jogja, Oktober 2026).",
+  "akses": "Lewat Jalan Parangtritis sampai kawasan pantai, lalu naik lewat Jalan Paralayang yang curam. Tanyakan jalur yang boleh dipakai sebelum berangkat. Pada libur akhir tahun 2025/2026 Dishub Gunungkidul meminta wisatawan memakai jalur lintas selatan (JJLS), bukan tanjakan Paralayang. Kelok 23, jalan penghubung Bantul–Gunungkidul, masih ditutup selama libur akhir tahun ini (Radar Jogja, 23 Desember 2026). Titik di peta ini bisa meleset beberapa ratus meter.",
+  "kabar": "Ada acara malam Tahun Baru mulai pukul 20.00 (detik, 26 Desember 2026). Ada juga bus KSPN dari Malioboro ke sini dengan tarif Rp12.000 (Harian Jogja, 28 Desember 2026). Belum ada kabar longsor atau sengketa izin, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Kompas (Desember 2025) menulis tanjakannya curam dan beberapa kali terjadi kecelakaan karena kendaraan tidak kuat menanjak. Turunannya juga tajam. Jaga anak di tepi tebing.",
   "tips": [
-   "Naik bus KSPN dari Malioboro kalau tidak yakin dengan tanjakannya.",
-   "Pilih Senin-Kamis di luar libur nasional karena lebih murah.",
-   "Siapkan uang untuk retribusi kawasan."
+   "Naik bus KSPN dari Malioboro kalau tidak yakin dengan tanjakannya",
+   "Pilih Senin–Kamis di luar libur nasional karena lebih murah",
+   "Siapkan uang untuk retribusi kawasan"
   ],
   "mobil": {
    "level": "hati",
    "status": "Hati-hati, tanjakan curam",
    "jalan": "Jalan Paralayang menanjak curam dan berkelok. Dishub Gunungkidul menyebutnya ekstrem dan berbahaya bagi yang belum hafal medan (Kabar Handayani, Desember 2025).",
    "parkiran": "Mobil yang kuat menanjak bisa parkir di atas. Kalau ragu, parkir di bawah (Lalamove, Desember 2025).",
-   "jalanKaki": "Jarak dari parkiran belum ditemukan. Ada mobil antar; Paket Wisata Jogja (Oktober 2026) menulis sewanya Rp250.000 per mobil atau ojek Rp20.000.",
+   "jalanKaki": "Jaraknya belum pasti, tetapi ada mobil antar. Paket Wisata Jogja (Oktober 2026) menulis sewanya Rp250.000 per mobil atau ojek Rp20.000.",
    "singkat": "Tanjakan Paralayang curam",
    "saran": "Kalau mobil penuh, mesinnya kecil, atau belum hafal medan, parkir di bawah dan naik kendaraan antar."
   },
@@ -1045,8 +1046,8 @@
   "jenis": "Taman bermain dan wahana",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Ada wahana untuk anak kecil dan kolam anak. Anak wajib didampingi orang dewasa. Info stroller dan kursi roda tidak ditemukan.",
-  "deskripsi": "SKE City Park, dulu dikenal sebagai Sindu Kusuma Edupark, adalah taman hiburan keluarga di Sinduadi. Ciri khasnya bianglala besar bernama Cakra Manggilingan. Ada juga taman air kecil dan wahana permainan. Beberapa pengunjung menulis bahwa sebagian wahananya kurang terawat.",
+  "ramah": "Ada wahana untuk anak kecil dan kolam anak. Anak wajib didampingi orang dewasa. Belum ada info soal stroller dan kursi roda.",
+  "deskripsi": "SKE City Park, dulu dikenal sebagai Sindu Kusuma Edupark, adalah taman hiburan keluarga di Sinduadi. Ciri khasnya bianglala besar bernama Cakra Manggilingan. Ada juga taman air kecil dan wahana permainan. Ada keluhan pengunjung bahwa sebagian wahananya kurang terawat (ulasan 2025 dan 2026).",
   "kelebihan": [
    "Ada bianglala dan taman air dalam satu tempat",
    "Parkir mobil tersedia",
@@ -1072,23 +1073,23 @@
    "Pos kesehatan",
    "Area parkir"
   ],
-  "tiket": "Menurut situs resminya (dibuka 28 Desember 2026): tiket terusan Rp100.000, tiket promo Rp55.000, dan tiket taman air Rp35.000. Anak di bawah 80 cm gratis. Tanggal harga itu tidak tertulis, jadi tanyakan dulu. Harga khusus Nataru tidak ditemukan.",
-  "parkir": "Ada parkir mobil dan motor berbayar yang dijaga petugas (situs resmi, 2026). Tarifnya tidak disebutkan.",
-  "jam": "Selasa–Minggu 08.30–17.00 WIB, taman air mulai 09.00. Senin tutup, kecuali Senin libur nasional (situs resmi, dibuka 28 Desember 2026). Traveloka menulis jam yang sedikit berbeda.",
+  "tiket": "Tiket terusan Rp100.000, tiket promo Rp55.000, dan tiket taman air Rp35.000 (situs resmi, dibuka 28 Desember 2026). Tanggal harga itu tidak tertulis, jadi tanyakan dulu, termasuk harga saat libur Natal dan Tahun Baru. Anak di bawah 80 cm gratis.",
+  "parkir": "Ada parkir mobil dan motor berbayar yang dijaga petugas (situs resmi, 2026). Tarifnya belum pasti.",
+  "jam": "Selasa–Minggu 08.30–17.00, taman air mulai 09.00. Senin tutup, kecuali Senin libur nasional (situs resmi, dibuka 28 Desember 2026).",
   "akses": "Di Jalan Jambon, sebelah barat Jalan Magelang.",
-  "kabar": "Situs resminya masih menawarkan tiket dan ada ulasan pengunjung bertanggal 29 Juni 2026. Namun tiket di Traveloka tertulis habis, dan tidak ditemukan berita Desember 2026 tentang tempat ini. Hubungi pengelola di 0881-0100-89990 sebelum berangkat.",
+  "kabar": "Hubungi pengelola di 0881 0100 89990 sebelum berangkat, karena belum pasti tempat ini buka. Situs resminya masih menawarkan tiket dan ada ulasan pengunjung bertanggal 29 Juni 2026. Namun tiket di Traveloka tertulis habis, dan belum ada berita Desember 2026 tentang tempat ini.",
   "keamanan": "Tanyakan wahana mana yang sedang beroperasi, dan jangan naik kalau pengamannya terlihat rusak. Seorang pengunjung menulis banyak bagian yang rusak (Wanderlog, Juni 2026). Dampingi anak di kolam.",
   "tips": [
-   "Telepon dulu untuk memastikan buka dan wahana mana yang jalan.",
-   "Jangan datang hari Senin, kecuali libur nasional.",
-   "Lihat kondisi wahana dulu sebelum membeli tiket terusan."
+   "Telepon dulu untuk memastikan buka dan wahana mana yang jalan",
+   "Jangan datang hari Senin, kecuali libur nasional",
+   "Lihat kondisi wahana dulu sebelum membeli tiket terusan"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan kota beraspal dan datar. Simpang Monjali di sekitar ring road utara rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
+   "jalan": "Jalan kota beraspal dan datar. Simpang Monjali di sekitar ring road utara rawan macet saat libur akhir tahun (Dishub Sleman, 10 Desember 2026).",
    "parkiran": "Ada parkir berbayar khusus pengunjung. Tarif belum pasti.",
-   "jalanKaki": "Dekat. Parkiran berada di samping taman (peta OpenStreetMap).",
+   "jalanKaki": "Dekat. Parkirannya di samping taman (menurut peta).",
    "singkat": "Parkir di lokasi",
    "saran": "Mudah dicapai dengan mobil, tetapi pastikan dulu tempatnya buka."
   },
@@ -1138,7 +1139,7 @@
   "jenis": "Kebun binatang dan satwa",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak kecil karena bisa memberi makan satwa. Jalan kaki dari parkiran menanjak dan harus menyeberang jalan (Mojok, 2024), jadi agak berat untuk stroller dan lansia.",
+  "ramah": "Anak bisa memberi makan satwa. Jalan kaki dari parkiran menanjak dan harus menyeberang jalan (Mojok, 2024), jadi agak berat untuk stroller dan lansia.",
   "deskripsi": "Suraloka adalah kebun binatang kecil di kawasan Kaliurang. Pengunjung bisa melihat dari dekat dan memberi makan beberapa satwa, seperti kelinci dan kura-kura sulcata. Ada juga alpaka, kapibara, berang-berang, burung, dan reptil. Permainan anaknya sebagian besar dibayar terpisah.",
   "kelebihan": [
    "Bisa berinteraksi dengan satwa",
@@ -1162,23 +1163,23 @@
    "Ruang bermain dalam ruangan",
    "Taman kelinci"
   ],
-  "tiket": "Hari kerja Rp30.000 dan akhir pekan Rp35.000 (Telkomsel, Februari 2025). Rumah123 menulis Rp30.000 untuk semua hari. Paket dengan permainan Rp50.000, Rp100.000, dan Rp150.000. Contoh wahana satuan: taman kelinci Rp20.000, flying fox Rp30.000, kuda poni Rp50.000. Traveloka (Desember 2026) menjual tiket per zona, jadi pembagian tiketnya mungkin sudah berubah. Harga Nataru 2026/2027 tidak ditemukan.",
+  "tiket": "Hari kerja Rp30.000 dan akhir pekan Rp35.000 (Telkomsel, Februari 2025). Rumah123 menulis Rp30.000 untuk semua hari. Paket dengan permainan Rp50.000, Rp100.000, dan Rp150.000. Contoh wahana satuan: taman kelinci Rp20.000, flying fox Rp30.000, kuda poni Rp50.000. Traveloka (Desember 2026) menjual tiket per zona, jadi pembagian tiketnya mungkin sudah berubah. Harga saat libur Natal dan Tahun Baru belum pasti.",
   "parkir": "Parkirannya luas dan memakai gerbang otomatis, tetapi terpisah di seberang jalan sebelum kebun binatang (Mojok, Desember 2024). Tarif belum pasti.",
-  "jam": "Setiap hari 09.00–17.00 WIB, penukaran tiket terakhir 16.30 (Traveloka, dibuka Desember 2026).",
+  "jam": "Setiap hari 09.00–17.00, penukaran tiket terakhir 16.30 (Traveloka, dibuka Desember 2026).",
   "akses": "Lewat Jalan Kaliurang ke utara, lalu ke Jalan Boyong. Tidak ada angkutan umum yang lewat (Mojok, 2024).",
-  "kabar": "Per 26 Desember 2026 Merapi masih Siaga (Level III). Potensi bahaya menurut BPPTKG: Sungai Boyong sampai 5 km; Bedog, Krasak, dan Bebeng 7 km; Woro 3 km; Gendol 5 km; lontaran letusan eksplosif radius 3 km dari puncak. Pada 18-24 Desember 2026 tercatat 15 awan panas dengan jarak terjauh 2,5 km, lalu satu lagi pada 26 Desember sejauh 1,7 km. Suraloka sekitar 8 km dari puncak (perkiraan garis lurus dari koordinat peta). Tiketnya masih dijual di Traveloka pada Desember 2026. Tidak ditemukan kabar penutupan maupun jadwal khusus Nataru.",
-  "keamanan": "Merapi berstatus Siaga, jadi cek info BPPTKG dan jangan turun ke alur Sungai Boyong. Beri makan satwa hanya sesuai arahan petugas, lalu cuci tangan. Hati-hati saat menyeberang dari parkiran.",
+  "kabar": "Merapi masih Siaga (Level III) per 26 Desember 2026. Suraloka sekitar 8 km dari puncak (perkiraan jarak lurus di peta). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat. Tiketnya masih dijual di Traveloka pada Desember 2026. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. BPPTKG mencatat 15 awan panas pada 18–24 Desember 2026, paling jauh 2,5 km, lalu satu lagi pada 26 Desember sejauh 1,7 km.",
+  "keamanan": "Merapi berstatus Siaga, jadi cek info BPPTKG (pemantau Merapi) dan jangan turun ke alur Sungai Boyong. Beri makan satwa hanya sesuai arahan petugas, lalu cuci tangan. Hati-hati saat menyeberang dari parkiran.",
   "tips": [
-   "Datang pagi sebelum ramai.",
-   "Tentukan dulu wahana yang diinginkan, lalu bandingkan paket dengan harga satuan.",
-   "Jangan membawa makanan dan minuman dari luar (aturan di Traveloka, 2026)."
+   "Datang pagi sebelum ramai",
+   "Tentukan dulu wahana yang diinginkan, lalu bandingkan paket dengan harga satuan",
+   "Jangan membawa makanan dan minuman dari luar (aturan di Traveloka, 2026)"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan Kaliurang dan Jalan Boyong beraspal, menanjak ke arah Kaliurang. Ruas Jalan Kaliurang–Pasar Pakem rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
+   "jalan": "Jalan Kaliurang dan Jalan Boyong beraspal, menanjak ke arah Kaliurang. Ruas Jalan Kaliurang–Pasar Pakem rawan macet saat libur akhir tahun (Dishub Sleman, 10 Desember 2026).",
    "parkiran": "Luas dengan gerbang otomatis (Mojok, 2024). Tarif belum pasti.",
-   "jalanKaki": "Dari parkiran harus menyeberang jalan lalu menanjak. Jaraknya tidak disebut sumber.",
+   "jalanKaki": "Dari parkiran harus menyeberang jalan lalu menanjak. Jaraknya belum pasti.",
    "singkat": "Parkir terpisah, jalan menanjak",
    "saran": "Turunkan anak kecil dan lansia di dekat pintu masuk dulu kalau petugas mengizinkan, lalu parkir."
   },
@@ -1243,7 +1244,7 @@
   "jenis": "Taman bermain dan wahana",
   "tutup": null,
   "peringatan": null,
-  "ramah": "Cocok untuk anak. Zona PAUD dan Lalu Lintas khusus anak 3–6 tahun. Info stroller dan kursi roda tidak ditemukan.",
+  "ramah": "Zona PAUD dan Lalu Lintas khusus anak 3–6 tahun. Belum ada info soal stroller dan kursi roda.",
   "deskripsi": "Taman Pintar adalah tempat bermain sambil belajar sains di dekat Titik Nol. Pusatnya Gedung Oval-Kotak yang berisi alat peraga sains dan teknologi. Di luar ada area bermain, planetarium, dan tempat membatik atau membuat gerabah. Tiketnya dibeli per wahana.",
   "kelebihan": [
    "Masuk area gratis, bayar per wahana",
@@ -1267,23 +1268,23 @@
    "Kampung Kerajinan",
    "Pembayaran QRIS Tap (Desember 2026)"
   ],
-  "tiket": "Daftar harga resmi 2026: Oval-Kotak anak Rp14.000, dewasa Rp24.000. Dino Adventure Rp20.000/Rp25.000, Teater 4D Rp15.000/Rp20.000, dan Hand On Science Rp12.000; ketiganya wajib membeli tiket Oval-Kotak dulu. Planetarium Rp25.000, PAUD Rp5.000, kapal mini Rp8.000, Lalu Lintas Rp15.000. Kreasi batik Rp20.000, gerabah Rp15.000, lukis gerabah Rp17.000, lukis kaos Rp48.000. Masuk area luar tidak dipungut biaya (CNN Indonesia, 2025). Harga khusus Nataru tidak ditemukan.",
-  "parkir": "Parkir terdekat adalah Senopati di Jalan Panembahan Senopati, menampung 200 mobil (detikJogja, 23 Desember 2026). Tarif resmi mobil di tempat khusus parkir Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam; lebih dari 8 jam Rp20.000.",
-  "jam": "08.30–16.00 WIB menurut Antara dan sumber wisata. Halaman resmi yang dibuka 28 Desember 2026 tidak menulis jam, jadi jam libur Nataru dan hari tutupnya belum pasti.",
+  "tiket": "Masuk area luar gratis, lalu bayar per wahana (CNN Indonesia, 2025). Harga resmi 2026: Oval-Kotak anak Rp14.000, dewasa Rp24.000. Dino Adventure Rp20.000 atau Rp25.000, Teater 4D Rp15.000 atau Rp20.000, dan Hand On Science Rp12.000. Ketiganya wajib membeli tiket Oval-Kotak dulu. Planetarium Rp25.000, PAUD Rp5.000, kapal mini Rp8.000, Lalu Lintas Rp15.000. Kreasi batik Rp20.000, gerabah Rp15.000, lukis gerabah Rp17.000, lukis kaos Rp48.000. Harga saat libur Natal dan Tahun Baru belum pasti.",
+  "parkir": "Parkir terdekat adalah Senopati di Jalan Panembahan Senopati, menampung 200 mobil (detikJogja, 23 Desember 2026). Tarif resmi mobil di tempat khusus parkir Rp6.000 untuk 2 jam pertama, lalu Rp2.500 per jam. Lebih dari 8 jam Rp20.000.",
+  "jam": "08.30–16.00 menurut Antara. Halaman resmi yang dibuka 28 Desember 2026 tidak menulis jam, jadi jam saat libur akhir tahun dan hari tutupnya belum pasti.",
   "akses": "Di Jalan Panembahan Senopati, sebelah timur Titik Nol dan Benteng Vredeburg.",
-  "kabar": "Pengelola menyiapkan zona baru di Gedung Oval-Kotak dan pembaruan area bermain untuk libur akhir 2026 (RRI, 30 Juli 2026). Belum ditemukan kabar apakah sudah selesai. Pada libur sekolah 27 Juni–12 Juli 2026 pengunjungnya rata-rata 5.687 orang per hari.",
+  "kabar": "Pengelola menyiapkan zona baru di Gedung Oval-Kotak dan pembaruan area bermain untuk libur akhir 2026 (RRI, 30 Juli 2026). Belum ada kabar apakah sudah selesai. Pada libur sekolah 27 Juni–12 Juli 2026 pengunjungnya rata-rata 5.687 orang per hari.",
   "keamanan": "Awasi anak karena tempat ini ramai saat libur. Kapal mini dibatasi beban 80 kg dan wahana Lalu Lintas 30 kg (2026).",
   "tips": [
-   "Beli tiket Oval-Kotak dulu kalau ingin ke Dino Adventure, Teater 4D, atau Hand On Science.",
-   "Tiket hanya berlaku satu hari dan tidak bisa dikembalikan.",
-   "Tanya jam buka lewat WhatsApp resmi 0857-2973-9999 sebelum berangkat."
+   "Beli tiket Oval-Kotak dulu kalau ingin ke Dino Adventure, Teater 4D, atau Hand On Science",
+   "Tiket hanya berlaku satu hari dan tidak bisa dikembalikan",
+   "Tanya jam buka lewat WhatsApp resmi 0857-2973-9999 sebelum berangkat"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, sering padat",
    "jalan": "Jalan kota beraspal. Sekitar Titik Nol dan Malioboro padat saat libur.",
    "parkiran": "Parkir Senopati untuk 200 mobil (detikJogja, 2026).",
-   "jalanKaki": "Parkir Senopati berada di dekat Taman Pintar, sekitar 100 meter (peta OpenStreetMap).",
+   "jalanKaki": "Parkir Senopati berada di dekat Taman Pintar, sekitar 100 meter (menurut peta).",
    "singkat": "Parkir di Senopati",
    "saran": "Datang pagi dan parkir sekali di Senopati, lalu jalan kaki ke tempat lain di sekitarnya."
   },
@@ -1390,24 +1391,24 @@
    "Ruang menyusui",
    "Area parkir"
   ],
-  "tiket": "Musim libur 21 Desember 2026–17 Januari 2027 Rp80.000 per orang lewat Waysata, agen yang ditautkan situs resminya. Di luar musim libur Rp50.000 pada hari kerja dan Rp60.000 pada akhir pekan. Semuanya termasuk wahana air, tetapi tidak termasuk museum air. CNN Indonesia (Maret 2026) menulis mulai Rp125.000, jadi harga di loket bisa berbeda. Anak di bawah 2 tahun gratis (Traveloka, 2026).",
+  "tiket": "Rp80.000 per orang pada musim libur 21 Desember 2026–17 Januari 2027, lewat Waysata, agen yang ditautkan situs resminya. Di luar musim libur Rp50.000 pada hari kerja dan Rp60.000 pada akhir pekan. Semuanya termasuk wahana air, tetapi tidak termasuk museum air. CNN Indonesia (Maret 2026) menulis mulai Rp125.000, jadi harga di loket bisa berbeda. Anak di bawah 2 tahun gratis (Traveloka, 2026).",
   "parkir": "Muat 400 mobil, 30 bus, dan 1.000 motor (Telkomsel, 2024). Tarifnya belum pasti.",
-  "jam": "Setiap hari 09.00–16.00 WIB (CNN Indonesia, Maret 2026, dan Traveloka). Waysata menulis 09.00–15.00 WIB; Traveloka menyebut penukaran tiket terakhir pukul 15.00.",
+  "jam": "Setiap hari 09.00–16.00 (CNN Indonesia, Maret 2026, dan Traveloka). Waysata menulis 09.00–15.00, dan Traveloka menyebut penukaran tiket terakhir pukul 15.00.",
   "akses": "Di sebelah utara Stadion Maguwoharjo.",
-  "kabar": "Tiket musim libur dijual sampai 17 Januari 2027 (Waysata, Desember 2026), jadi tempat ini masih beroperasi. Tidak ditemukan kabar penutupan.",
-  "keamanan": "Dampingi anak terus di kolam. Perhatikan batas tinggi badan di tiap seluncuran dan ikuti arahan penjaga. Keluar dari kolam bila ada petir.",
+  "kabar": "Masih beroperasi, karena tiket musim libur dijual sampai 17 Januari 2027 (Waysata, Desember 2026). Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
+  "keamanan": "Dampingi anak terus di kolam. Perhatikan batas tinggi badan di tiap seluncuran dan ikuti arahan penjaga. Keluar dari kolam kalau ada petir.",
   "tips": [
-   "Bawa baju renang dan baju ganti.",
-   "Datang sebelum pukul 15.00 karena loket bisa sudah tutup.",
+   "Bawa baju renang dan baju ganti",
+   "Datang sebelum pukul 15.00 karena loket bisa sudah tutup",
    "Bandingkan harga daring dengan loket sebelum membeli. Tiket daring tidak bisa dibatalkan.",
-   "Cari \"Waterboom Jogja\" di peta kalau \"Jogja Bay\" tidak muncul."
+   "Cari \"Waterboom Jogja\" di peta kalau \"Jogja Bay\" tidak muncul"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan beraspal di kawasan stadion. Simpang Tiga Maguwo di Jalan Solo rawan macet saat Nataru (Dishub Sleman, 10 Desember 2026).",
+   "jalan": "Jalan beraspal di kawasan stadion. Simpang Tiga Maguwo di Jalan Solo rawan macet saat libur Natal dan Tahun Baru (Dishub Sleman, 10 Desember 2026).",
    "parkiran": "Luas, disebut muat 400 mobil (Telkomsel, 2024). Tarif belum pasti.",
-   "jalanKaki": "Dekat. Tempat parkir berada di sebelah taman air (peta OpenStreetMap).",
+   "jalanKaki": "Dekat. Tempat parkirnya di sebelah taman air (menurut peta).",
    "singkat": "Parkir luas di lokasi",
    "saran": "Datang saat buka, dan hindari hari ada pertandingan di Stadion Maguwoharjo karena jalan sekitarnya bisa padat."
   },

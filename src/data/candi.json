@@ -25,8 +25,7 @@
   ],
   "kekurangan": [
    "Atap candi sudah hilang",
-   "Di lereng Merapi yang berstatus Siaga",
-   "Info parkir dan fasilitas tidak ada"
+   "Di lereng Merapi yang berstatus Siaga"
   ],
   "aktivitas": [
    "Melihat relief flora dan burung",
@@ -38,8 +37,8 @@
   "parkir": null,
   "jam": null,
   "akses": null,
-  "kabar": "Merapi masih Siaga (Level III) per 18-24 Desember 2026: 15 awan panas guguran, terjauh 2,5 km. Sungai yang disebut dalam rekomendasi bahaya (berita 21-23 Desember 2026): Boyong 5 km, Bedog-Krasak-Bebeng 7 km, Woro 3 km, Gendol 5 km, serta lontaran radius 3 km dari puncak. Sengi tidak disebut di berita itu dan tidak ditemukan berita penutupan candi, tetapi keadaan bisa berubah. Pada 3 Maret 2026 banjir lahar Kali Senowo melanda beberapa desa di Kecamatan Dukun dan sekitarnya serta merusak 4 jembatan.",
-  "keamanan": "Berada di lereng barat Merapi yang berstatus Siaga. Cek info BPPTKG sebelum berangkat, jauhi alur sungai saat hujan karena bahaya lahar, dan batalkan bila ada peringatan baru. Hati-hati dengan sumur terbuka di dalam candi, terutama bila membawa anak.",
+  "kabar": "Merapi masih Siaga (Level III) per 18–24 Desember 2026. Berita rekomendasi bahaya 21–23 Desember 2026 tidak menyebut Sengi, lokasi candi ini, tetapi keadaan bisa berubah. Belum ada berita candi ini ditutup, jadi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Pada 18–24 Desember tercatat 15 awan panas guguran, terjauh 2,5 km. Pada 3 Maret 2026 banjir lahar Kali Senowo melanda beberapa desa di Kecamatan Dukun dan sekitarnya serta merusak 4 jembatan.",
+  "keamanan": "Berada di lereng barat Merapi yang berstatus Siaga. Cek info BPPTKG (pemantau Merapi) sebelum berangkat, jauhi alur sungai saat hujan karena bahaya lahar, dan batalkan kalau ada peringatan baru. Hati-hati dengan sumur terbuka di dalam candi, terutama kalau membawa anak.",
   "tips": [
    "Kunjungi bersama Candi Lumbung dan Pendem dalam satu perjalanan",
    "Cek status Merapi dan cuaca di kanal resmi BPPTKG pada hari berangkat",
@@ -48,9 +47,9 @@
   "mobil": {
    "level": "belum",
    "status": "Belum jelas",
-   "jalan": "Sumber berbeda: iNews (2022) menulis hanya bisa dicapai dengan motor atau jalan kaki, blog 2010 menulis dekat dari jalan aspal",
-   "parkiran": null,
-   "jalanKaki": "Dekat dari jalan aspal menurut blog 2010; jarak pasti tidak ditemukan",
+   "jalan": "Belum pasti bisa sampai candi dengan mobil. iNews (2022) menulis hanya bisa dicapai dengan motor atau jalan kaki, sedangkan blog 2010 menulis dekat dari jalan aspal.",
+   "parkiran": "Belum ada info tempat parkir dan fasilitas.",
+   "jalanKaki": "Jaraknya belum pasti. Blog 2010 menulis dekat dari jalan aspal.",
    "singkat": "Akses mobil belum pasti",
    "saran": null
   },
@@ -118,7 +117,7 @@
   "nama": "Candi Banyunibo",
   "wilayah": "Sleman",
   "alamat": "Dusun Cepit, Bokoharjo, Prambanan, Sleman",
-  "retribusi": "±Rp10.000",
+  "retribusi": "± Rp10.000",
   "lat": -7.77799,
   "lon": 110.49404,
   "x": 244,
@@ -130,7 +129,7 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Banyunibo adalah candi Buddha yang berdiri menyendiri di lembah perbukitan, tidak jauh dari Ratu Boko. Namanya berarti air yang jatuh atau menetes dalam bahasa Jawa. Candi induknya menghadap barat dengan puncak berbentuk stupa, dikelilingi enam candi perwara berbentuk stupa. Di dalamnya ada relief Dewi Hariti yang dikelilingi anak-anak dan relief Vaisravana.",
+  "deskripsi": "Banyunibo adalah candi Buddha yang berdiri menyendiri di lembah perbukitan, tidak jauh dari Ratu Boko. Namanya berarti air yang jatuh atau menetes dalam bahasa Jawa. Candi induknya menghadap barat dengan puncak berbentuk stupa, dikelilingi enam candi perwara (candi pendamping) yang juga berbentuk stupa. Di dalamnya ada relief Dewi Hariti yang dikelilingi anak-anak dan relief Vaisravana.",
   "kelebihan": [
    "Suasana sepi dan asri",
    "Relief Hariti yang menarik dilihat",
@@ -138,8 +137,7 @@
   ],
   "kekurangan": [
    "Jalan masuk agak sempit",
-   "Fasilitas sederhana",
-   "Jam buka berbeda-beda antarsumber"
+   "Fasilitas sederhana"
   ],
   "aktivitas": [
    "Melihat relief Hariti dan Vaisravana",
@@ -151,22 +149,22 @@
    "Area parkir",
    "Toilet (jumlah terbatas)"
   ],
-  "tiket": "Tarif resmi 2026 (Perbup Sleman 119/2025): umum Rp9.750, pelajar Rp3.750 per orang. Tiket terusan umum: 3 candi Rp19.750, 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Artikel GNFI (Juni 2026) masih menulis Rp5.000.",
-  "parkir": "Mobil Rp5.000 (detik dan IDN Times, 2023). Tarif parkir resmi Sleman pada hari libur, Desember 2026: mobil Rp5.000.",
-  "jam": "Setiap hari 06.00-17.00 WIB (detik, 2023); IDN Times menulis 07.00-18.00 WIB (2024). Jam resmi 2026 tidak ditemukan.",
+  "tiket": "Tarif resmi 2026: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan umum untuk 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Tiket terusan umum untuk 3 candi Rp19.750, dan tanyakan di loket candi mana saja yang termasuk. Artikel GNFI (Juni 2026) masih menulis Rp5.000.",
+  "parkir": "Mobil Rp5.000 (detik dan IDN Times, 2023), sama dengan tarif resmi Sleman pada hari libur (Desember 2026). Selama libur Natal dan Tahun Baru, tarif yang tidak wajar bisa dilaporkan ke Dishub Sleman (16 Desember 2026).",
+  "jam": "Setiap hari 06.00–17.00 (detik, 2023). IDN Times (2024) menulis 07.00–18.00. Jam resmi 2026 belum pasti.",
   "akses": null,
-  "kabar": "Dishub Sleman (16 Desember 2026) memantau tarif parkir selama libur Nataru dan meminta pungutan yang tidak wajar dilaporkan. Tidak ditemukan kabar khusus Banyunibo akhir 2026.",
+  "kabar": "Belum ada kabar khusus tentang candi ini pada akhir 2026, jadi pastikan dulu sebelum berangkat.",
   "keamanan": "Jalan masuk melewati persawahan, agak sempit dan sebagian menanjak; hati-hati saat hujan. Jangan memanjat bangunan candi.",
   "tips": [
-   "Datang sore untuk cahaya yang bagus.",
-   "Bawa minum sendiri.",
-   "Gabungkan dengan Ratu Boko dan Candi Barong."
+   "Datang sore untuk cahaya yang bagus",
+   "Bawa minum sendiri",
+   "Gabungkan dengan Ratu Boko dan Candi Barong"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, hati-hati",
-   "jalan": "Cukup baik, tetapi agak sempit di antara sawah dan menanjak di beberapa titik (sumber blog, tahun tidak jelas).",
-   "parkiran": "Ada, disebut cukup luas di beberapa panduan; ukuran pastinya tidak ditemukan.",
+   "jalan": "Cukup baik, tetapi agak sempit di antara sawah dan menanjak di beberapa titik (blog, tahun tidak jelas).",
+   "parkiran": "Ada, dan beberapa panduan menyebutnya cukup luas. Ukuran pastinya belum ada info.",
    "jalanKaki": null,
    "singkat": "Jalan sempit di antara sawah",
    "saran": null
@@ -230,7 +228,7 @@
   "nama": "Candi Barong",
   "wilayah": "Sleman",
   "alamat": "Dusun Candisari, Sambirejo, Prambanan, Sleman",
-  "retribusi": "±Rp10.000",
+  "retribusi": "± Rp10.000",
   "lat": -7.77552,
   "lon": 110.49704,
   "x": 247,
@@ -239,12 +237,12 @@
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Candi+Barong%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Candi%20Barong%20Sleman",
   "corak": "Hindu",
-  "abad": "Abad ke-9-10",
+  "abad": "Abad ke-9–10",
   "tutup": null,
   "ramah": "Candi utama ada di teras teratas yang dicapai lewat tangga, jadi sulit untuk stroller dan orang dengan keterbatasan gerak.",
   "deskripsi": "Candi Barong adalah candi Hindu di atas bukit, di tenggara Ratu Boko. Namanya diambil dari hiasan kala di dinding candi yang mirip barong atau singa. Kompleksnya berupa tiga teras berundak, dengan dua candi utama di teras teratas dan gapura kecil di ujung tangga. Candi ini dikaitkan dengan pemujaan Dewa Wisnu dan Dewi Sri. Saat ditemukan bangunannya sudah runtuh, lalu dipugar sampai selesai pada 1992.",
   "kelebihan": [
-   "Tenang dan cocok untuk menikmati senja",
+   "Suasananya tenang",
    "Dua candi utama di teras tinggi, bagus difoto",
    "Dekat Ratu Boko dan Banyunibo"
   ],
@@ -255,7 +253,7 @@
   ],
   "aktivitas": [
    "Berfoto di gapura kecil dan dua candi utama",
-   "Menikmati senja dari atas bukit",
+   "Menikmati pemandangan sore dari atas bukit",
    "Bersantai di halaman rumput",
    "Menggabungkan kunjungan ke Ratu Boko dan Banyunibo"
   ],
@@ -265,23 +263,24 @@
    "Gazebo",
    "Beberapa warung"
   ],
-  "tiket": "Tarif resmi 2026 (Perbup Sleman 119/2025): umum Rp9.750, pelajar Rp3.750 per orang. Tiket terusan umum: 3 candi Rp19.750, 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Sumber lain: Rp6.000 (IDN Times, 2025) dan Rp5.000 (Travelspromo, 2026).",
-  "parkir": "Tarif parkir resmi Sleman pada hari libur, Desember 2026: mobil Rp5.000. Tarif khusus dari pengelola candi tidak ditemukan.",
-  "jam": "Setiap hari 08.00-17.00 WIB (detik, 2024); Travelspromo (2026) menulis 08.00-18.00 WIB.",
+  "tiket": "Tarif resmi 2026: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan umum untuk 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Tiket terusan umum untuk 3 candi Rp19.750, dan tanyakan di loket candi mana saja yang termasuk. IDN Times (2025) menulis Rp6.000 dan Travelspromo (2026) menulis Rp5.000.",
+  "parkir": "Mobil Rp5.000 menurut tarif resmi Sleman pada hari libur (Desember 2026). Tarif dari pengelola candi belum pasti. Selama libur Natal dan Tahun Baru, tarif yang tidak wajar bisa dilaporkan ke Dishub Sleman (16 Desember 2026).",
+  "jam": "Setiap hari 08.00–17.00 (detik, 2024). Travelspromo (2026) menulis 08.00–18.00.",
   "akses": null,
-  "kabar": "Dishub Sleman (16 Desember 2026) memantau tarif parkir selama libur Nataru dan meminta pungutan yang tidak wajar dilaporkan. Tidak ditemukan kabar khusus Candi Barong akhir 2026.",
+  "kabar": "Belum ada kabar khusus tentang candi ini pada akhir 2026, jadi pastikan dulu sebelum berangkat.",
   "keamanan": "Teras teratas dicapai lewat tangga dan hampir tidak ada tempat berteduh di area candi. Jalan menuju lokasi sempit dan naik turun.",
   "tips": [
-   "Datang pagi atau sore karena halamannya terbuka.",
-   "Bawa payung atau topi.",
-   "Gabungkan dengan Banyunibo atau Ratu Boko, sekitar 2 km dari sini."
+   "Datang pagi atau sore karena halamannya terbuka",
+   "Kalau ingin menunggu matahari terbenam, tanyakan dulu ke petugas karena jam tutupnya 17.00 atau 18.00",
+   "Bawa payung atau topi",
+   "Gabungkan dengan Banyunibo atau Ratu Boko, sekitar 2 km dari sini"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, hati-hati",
-   "jalan": "Sedikit menanjak tetapi mudah dilalui (Visiting Jogja, 2020). Catatan 2017 menyebut aspal sempit, tikungan tajam, dan sebagian makadam; kondisi 2026 tidak ditemukan.",
-   "parkiran": "Ada area parkir; ukurannya tidak ditemukan.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan; di dalam kompleks naik tangga sampai teras ketiga.",
+   "jalan": "Sempit dan naik turun, jadi pelan-pelan dan hati-hati saat berpapasan. Catatan 2017 menyebut tikungan tajam dan sebagian makadam, sedangkan Visiting Jogja (2020) menulis sedikit menanjak tetapi mudah dilalui. Kondisi 2026 belum pasti.",
+   "parkiran": "Ada area parkir, ukurannya belum pasti.",
+   "jalanKaki": "Jarak dari parkiran belum pasti. Di dalam kompleks naik tangga sampai teras ketiga.",
    "singkat": "Jalan sempit, naik turun",
    "saran": null
   },
@@ -360,22 +359,22 @@
   "corak": "Buddha",
   "abad": "Abad ke-8 sampai ke-9",
   "tutup": null,
-  "ramah": "Kawasan cukup terbantu: ada kendaraan listrik, kursi roda pinjaman gratis, dan layanan prioritas untuk lansia, ibu hamil, dan penyandang disabilitas (Januari 2026). Stroller tidak boleh dibawa naik struktur; anak di bawah 12 tahun harus didampingi.",
+  "ramah": "Ada kendaraan listrik, kursi roda pinjaman gratis, dan layanan prioritas untuk lansia, ibu hamil, dan penyandang disabilitas (Januari 2026). Stroller tidak boleh dibawa naik struktur candi. Anak di bawah 12 tahun harus didampingi.",
   "deskripsi": "Candi Buddha terbesar di dunia, peninggalan Dinasti Syailendra, dan Warisan Dunia UNESCO sejak 1991. Bangunannya berupa teras bertingkat dengan panel relief cerita dan stupa berlubang di bagian atas. Pengunjung bisa memilih hanya sampai pelataran atau naik ke struktur candi bersama pemandu. Kampung Seni Borobudur menjadi pintu masuk, tempat parkir, dan loket.",
   "kelebihan": [
    "Candi Buddha terbesar dan Warisan Dunia UNESCO",
    "Fasilitas lengkap, ada kursi roda dan kendaraan listrik",
-   "Buka sampai malam selama Nataru"
+   "Buka sampai malam selama libur Natal dan Tahun Baru"
   ],
   "kekurangan": [
-   "Sangat ramai saat libur Nataru",
+   "Sangat ramai saat libur akhir tahun",
    "Tiket naik struktur mahal dan kuotanya terbatas",
    "Dari parkiran ke candi cukup jauh"
   ],
   "aktivitas": [
    "Naik ke struktur candi bersama pemandu",
    "Melihat relief dan stupa",
-   "Menikmati instalasi cahaya Praba Carita saat Nataru",
+   "Menikmati instalasi cahaya Praba Carita saat libur akhir tahun",
    "Berkeliling Kampung Seni Borobudur"
   ],
   "fasilitas": [
@@ -385,24 +384,24 @@
    "Ambulans dan layanan prioritas",
    "Pemandu"
   ],
-  "tiket": "KAWASAN/PELATARAN (tidak boleh naik), domestik: Rp50.000 hari biasa dan Rp65.000 libur nasional/tanggal merah (detik, 24 Desember 2026); tarif Rp65.000 tampaknya juga berlaku akhir pekan (promo InJourney, Juni 2026). Anak 3-10 tahun Rp25.000 (Desember 2025; tarif anak 2026 belum ditemukan), di bawah 3 tahun gratis. NAIK STRUKTUR, domestik: sekitar Rp150.000 di Traveloka (dilihat Desember 2026); berita Desember 2025 masih menulis dewasa Rp120.000 dan anak Rp75.000. Kuota naik 1.200 orang per hari, 150 orang per sesi. Tiket malam Nataru sama dengan tiket kunjungan biasa.",
-  "parkir": "Mobil Rp10.000-Rp20.000 (Juni 2025); tarif 2026 tidak ditemukan",
-  "jam": "Taman setiap hari 07.30-17.00; pelataran sekitar 08.30-15.30, Senin tertulis 07.30-16.30 (Traveloka, dilihat 2026). Naik struktur 8 sesi, 08.30-17.00, sekitar 1,5 jam per sesi. Naik candi pada hari Senin dibuka sejak uji coba Juli 2025, tetapi sebagian halaman tiket masih menulis Senin tutup. Nataru: buka sampai 21.00.",
+  "tiket": "Tiket pelataran (tidak naik candi) untuk wisatawan domestik Rp50.000 pada hari biasa dan Rp65.000 pada libur nasional (detik, 24 Desember 2026). Tarif Rp65.000 tampaknya juga berlaku pada akhir pekan (promo InJourney, Juni 2026). Anak 3–10 tahun Rp25.000 (Desember 2025), tetapi tarif anak 2026 belum pasti. Anak di bawah 3 tahun gratis. Tiket naik struktur candi untuk domestik sekitar Rp150.000 (Traveloka, dilihat Desember 2026). Berita Desember 2025 masih menulis dewasa Rp120.000 dan anak Rp75.000. Kuota naik 1.200 orang per hari, 150 orang per sesi. Tiket malam selama libur akhir tahun sama dengan tiket kunjungan biasa.",
+  "parkir": "Mobil Rp10.000–20.000 (Juni 2025). Tarif 2026 belum pasti.",
+  "jam": "Selama 25 Desember 2026–3 Januari 2027 buka sampai 21.00. Pada hari biasa taman buka setiap hari 07.30–17.00. Pelataran buka sekitar 08.30–15.30, sedangkan hari Senin tertulis 07.30–16.30 (Traveloka, dilihat 2026). Naik struktur candi dibagi 8 sesi antara 08.30 dan 17.00, sekitar 1,5 jam per sesi. Hari Senin bisa naik sejak uji coba Juli 2025, tetapi sebagian halaman tiket masih menulis Senin tutup.",
   "akses": null,
-  "kabar": "Nataru, 25 Desember 2026-3 Januari 2027: buka sampai pukul 21.00, masuk malam 17.30-20.30, dengan wisata cahaya Praba Carita (berita lain menulis 18.00-21.00). Pengelola memperkirakan 87.000 pengunjung selama 24 Desember-2 Januari, puncaknya 26 Desember. Disiapkan parkir tambahan dan titik antar baru di Parkir H. Malam tahun baru ada Srawung Borobudur di Kampung Seni, gratis. Tidak ditemukan aturan kuota khusus Nataru.",
+  "kabar": "Selama libur Natal dan Tahun Baru, 25 Desember 2026–3 Januari 2027, buka sampai pukul 21.00. Masuk malam pukul 17.30–20.30, dengan wisata cahaya Praba Carita (berita lain menulis 18.00–21.00). Pengelola memperkirakan 87.000 pengunjung selama 24 Desember–2 Januari, puncaknya 26 Desember. Ada parkir tambahan dan titik antar baru di Parkir H. Pada malam Tahun Baru ada Srawung Borobudur di Kampung Seni, gratis. Belum ada info kuota khusus untuk libur ini.",
   "keamanan": "Naik struktur wajib memakai sandal upanat yang disediakan (boleh dibawa pulang) dan mengikuti jalur pemandu. Dilarang menyentuh atau bersandar pada relief dan stupa, makan, merokok, serta membawa drone. Pakai baju sopan yang menutup bahu dan lutut, dan siapkan topi serta air minum.",
   "tips": [
    "Pesan tiket naik struktur secara daring lebih dulu, kuotanya terbatas",
    "Untuk hari Senin, pastikan sesi naik struktur tersedia sebelum berangkat",
-   "Datang pagi; parkir cepat penuh pukul 08.00-10.00 saat liburan",
+   "Datang pagi; parkir cepat penuh pukul 08.00–10.00 saat liburan",
    "Bawa kartu identitas asli yang sesuai dengan tiket"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": null,
-   "parkiran": "Kampung Seni Borobudur di Kujon, parkir resmi untuk mobil dan bus; ada parkir tambahan saat Nataru",
-   "jalanKaki": "Kendaraan listrik mengantar sekitar 1 km dari Kujon ke gerbang utama (gratis menurut berita 2024-2025), lalu berjalan kaki ke pelataran. Naik struktur harus lewat tangga.",
+   "parkiran": "Kampung Seni Borobudur di Kujon, parkir resmi untuk mobil dan bus; ada parkir tambahan saat libur akhir tahun",
+   "jalanKaki": "Kendaraan listrik mengantar sekitar 1 km dari Kujon ke gerbang utama (gratis menurut berita 2024–2025), lalu berjalan kaki ke pelataran. Naik struktur harus lewat tangga.",
    "singkat": "Parkir di Kampung Seni",
    "saran": "Arahkan mobil ke Kampung Seni Borobudur di Kujon, karena parkir dan loketnya di sana. Link rute di halaman ini sudah mengarah ke sana, sedangkan jaraknya dihitung sampai dekat candi."
   },
@@ -482,7 +481,7 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi Buddha di antara Candi Lumbung dan Candi Sewu. Namanya berarti rusak atau berantakan dalam bahasa Jawa, karena dulu ditemukan hanya berupa tumpukan batu setinggi sekitar 2 meter. Candi ini dipugar pada 2011-2017 dan kini berdiri utuh dengan atap berhias deretan stupa. Ukurannya sekitar 12 x 12 meter dan menghadap ke timur. Para ahli menduga candi ini penjaga sisi selatan kompleks Sewu.",
+  "deskripsi": "Candi Buddha di antara Candi Lumbung dan Candi Sewu. Namanya berarti rusak atau berantakan dalam bahasa Jawa, karena dulu ditemukan hanya berupa tumpukan batu setinggi sekitar 2 meter. Candi ini dipugar pada 2011–2017 dan kini berdiri utuh dengan atap berhias deretan stupa. Ukurannya sekitar 12 x 12 meter dan menghadap ke timur. Para ahli menduga candi ini penjaga sisi selatan kompleks Sewu.",
   "kelebihan": [
    "Bangunan utuh setelah dipugar",
    "Sudah termasuk tiket Prambanan",
@@ -501,25 +500,25 @@
    "Parkiran mobil",
    "Museum Prambanan",
    "Kursi roda dan ramp di kawasan",
-   "Kendaraan listrik keliling"
+   "Kendaraan listrik keliling (tidak berhenti di candi ini)"
   ],
-  "tiket": "Satu tiket dengan Candi Prambanan (sudah termasuk Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan). Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3-10 tahun menurut Traveloka. ",
+  "tiket": "Satu tiket dengan Candi Prambanan (sudah termasuk Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan). Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3–10 tahun menurut Traveloka. ",
   "parkir": "Rp10.000 per mobil, tarif tetap sampai kawasan tutup (Auto2000, 2025). Bisa berubah saat libur atau acara besar.",
-  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutup berbeda antarsumber: 17.00 (Traveloka) atau 17.30 (blog perjalanan).",
+  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutupnya 17.00 (Traveloka) atau 17.30 (blog perjalanan).",
   "akses": null,
-  "kabar": "Pemugaran selesai pada 14 Desember 2017; tidak ditemukan kabar pemugaran baru. Agenda libur di kawasan: Pasar Medang 27-31 Desember 2026 dan konser Swara Prambanan 31 Desember 2026.",
+  "kabar": "Agenda libur di kawasan Prambanan: Pasar Medang 27–31 Desember 2026 dan konser Swara Prambanan 31 Desember 2026. Pemugaran candi ini selesai pada 14 Desember 2017.",
   "keamanan": "Jalur menuju candi panas pada siang hari. Patuhi rambu dan jangan memanjat bangunan.",
   "tips": [
    "Gabungkan dengan Lumbung dan Sewu dalam satu jalur jalan kaki",
-   "Kendaraan keliling hanya lewat, jadi berjalanlah bila ingin singgah",
+   "Kendaraan keliling hanya lewat, jadi berjalanlah kalau ingin singgah",
    "Berangkat pagi supaya tidak kepanasan"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": null,
-   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja-Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
-   "jalanKaki": "Urutan jalan kaki dari pintu keluar Candi Prambanan: Lumbung (sekitar 300 m), Bubrah (sekitar 300 m lagi), Sewu (sekitar 500 m lagi), lalu kembali ke arah pintu keluar. Dari pintu keluar Prambanan ke Bubrah sekitar 600 m. Kendaraan listrik keliling (Tayo) dan golf cart berangkat dari dekat pintu keluar Prambanan, hanya berhenti sekitar 5-10 menit di Sewu dan tidak berhenti di Lumbung serta Bubrah.",
+   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja–Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
+   "jalanKaki": "Sekitar 600 m dari pintu keluar Candi Prambanan, melewati Candi Lumbung di tengah jalan (sekitar 300 m). Candi Sewu sekitar 500 m lagi dari sini. Kendaraan listrik keliling (Tayo) dan golf cart tidak berhenti di sini, hanya di Sewu sekitar 5–10 menit.",
    "singkat": "Parkir di Prambanan",
    "saran": "Parkir di Candi Prambanan, lalu lanjut di dalam kawasan. Link rute di halaman ini mengarah ke Candi Prambanan."
   },
@@ -577,7 +576,7 @@
   "nama": "Candi Gebang",
   "wilayah": "Sleman",
   "alamat": "Dusun Gebang, Wedomartani, Ngemplak, Sleman",
-  "retribusi": "±Rp10.000",
+  "retribusi": "± Rp10.000",
   "lat": -7.7515,
   "lon": 110.41615,
   "x": 166.2,
@@ -589,16 +588,15 @@
   "abad": "Abad ke-8",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi Gebang adalah candi Hindu kecil yang berdiri sendiri di tengah taman rumput. Candi ini ditemukan berawal dari arca Ganesha yang dijumpai warga pada 1936, lalu digali dan dipugar pada masa Belanda. Bangunannya berukuran 5,25 x 5,25 meter dengan tinggi 7,75 meter, dan kakinya polos tanpa relief. Arca Ganesha duduk di atas yoni di relung sisi barat, sedangkan pintu candi menghadap timur.",
+  "deskripsi": "Candi Gebang adalah candi Hindu kecil yang berdiri sendiri di tengah taman rumput. Pada 1936 warga menemukan arca Ganesha di sini, lalu candinya digali dan dipugar pada masa Belanda. Bangunannya berukuran 5,25 x 5,25 meter dengan tinggi 7,75 meter, dan kakinya polos tanpa relief. Arca Ganesha duduk di atas yoni di relung sisi barat, sedangkan pintu candi menghadap timur.",
   "kelebihan": [
    "Tenang, dengan taman yang terawat",
-   "Dekat kota, sekitar 10-11 km dari pusat Jogja",
-   "Cocok untuk kunjungan singkat"
+   "Dekat kota, sekitar 10–11 km dari pusat Jogja"
   ],
   "kekurangan": [
    "Hanya satu candi kecil",
    "Papan petunjuk sedikit",
-   "Toilet dikeluhkan dalam beberapa ulasan"
+   "Toilet disebut kurang bersih atau rusak dalam beberapa ulasan"
   ],
   "aktivitas": [
    "Melihat arca Ganesha di relung barat",
@@ -612,22 +610,22 @@
    "Taman dan bangku",
    "Warung"
   ],
-  "tiket": "Tarif resmi 2026 (Perbup Sleman 119/2025): umum Rp9.750, pelajar Rp3.750 per orang. Tiket terusan umum: 3 candi Rp19.750, 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Travelspromo (diperbarui Mei 2026) menulis Rp5.000; detik (2024) menulis dewasa Rp2.000 dan anak Rp1.000.",
-  "parkir": "Mobil Rp5.000 (Travelspromo, 2026).",
-  "jam": "Setiap hari 07.00-17.00 WIB (Travelspromo, 2026) atau 08.00-17.30 WIB (detik, 2024).",
+  "tiket": "Tarif resmi 2026: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan umum untuk 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Tiket terusan umum untuk 3 candi Rp19.750, dan tanyakan di loket candi mana saja yang termasuk. Travelspromo (diperbarui Mei 2026) menulis Rp5.000. Tulisan detik (2024) menyebut dewasa Rp2.000 dan anak Rp1.000.",
+  "parkir": "Mobil Rp5.000 (Travelspromo, 2026). Selama libur Natal dan Tahun Baru, tarif yang tidak wajar bisa dilaporkan ke Dishub Sleman (16 Desember 2026).",
+  "jam": "Setiap hari 07.00–17.00 (Travelspromo, 2026) atau 08.00–17.30 (detik, 2024).",
   "akses": null,
-  "kabar": "Dishub Sleman (16 Desember 2026) memantau tarif parkir selama libur Nataru dan meminta pungutan yang tidak wajar dilaporkan. Tidak ditemukan kabar khusus Candi Gebang akhir 2026.",
-  "keamanan": "Jalan masuk dan papan petunjuknya terbatas, jadi perlahan saat mendekati lokasi. Beberapa ulasan menyebut toilet kurang bersih atau rusak.",
+  "kabar": "Belum ada kabar khusus tentang candi ini pada akhir 2026, jadi pastikan dulu sebelum berangkat.",
+  "keamanan": "Pelan-pelan saat mendekati lokasi karena jalan masuk dan papan petunjuknya terbatas.",
   "tips": [
-   "Datang pagi saat udara masih segar.",
-   "Pakai peta digital karena papan petunjuk sedikit.",
-   "Gabungkan dengan Embung Tambakboyo."
+   "Datang pagi saat udara masih segar",
+   "Pakai peta digital karena papan petunjuk sedikit",
+   "Gabungkan dengan Embung Tambakboyo"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, hati-hati",
-   "jalan": "Direktori lama menyebut jalan masuk sempit dan berbatu; kondisi 2026 tidak ditemukan.",
-   "parkiran": "Sumber berbeda: luas (Travelspromo, 2026) atau terbatas (ulasan pengunjung).",
+   "jalan": "Jalan masuknya sempit dan berbatu menurut direktori lama. Kondisi 2026 belum pasti.",
+   "parkiran": "Ada, tetapi luasnya belum pasti. Travelspromo (2026) menulis luas, sedangkan ulasan pengunjung menyebut terbatas.",
    "jalanKaki": null,
    "singkat": "Jalan masuk kecil, pelan-pelan",
    "saran": null
@@ -696,7 +694,7 @@
   "nama": "Candi Ijo",
   "wilayah": "Sleman",
   "alamat": "Jl. Candi Ijo, Nglengkong, Sambirejo, Prambanan, Sleman",
-  "retribusi": "±Rp15.000",
+  "retribusi": "± Rp15.000",
   "lat": -7.7838,
   "lon": 110.51174,
   "x": 261.7,
@@ -705,13 +703,12 @@
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Candi+Ijo%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Candi%20Ijo%20Sleman",
   "corak": "Hindu",
-  "abad": "Abad ke-9-10",
+  "abad": "Abad ke-9–10",
   "tutup": null,
   "ramah": "Halaman berundak dan bertangga, jadi menyulitkan stroller dan orang dengan keterbatasan gerak. Awasi balita di tepi teras.",
-  "deskripsi": "Candi Ijo sering disebut candi dengan letak tertinggi di Yogyakarta, sekitar 410 mdpl di bukit Gumuk Ijo. Candi Hindu aliran Siwa ini diperkirakan dibangun pada abad ke-9 sampai awal abad ke-10, masa Mataram Kuno. Halamannya berupa teras berundak mengikuti lereng, dengan candi induk menghadap barat dan beberapa candi perwara di teras teratas. Saat cerah, sawah, kota, sampai garis pantai selatan terlihat dari sini.",
+  "deskripsi": "Candi Ijo sering disebut candi dengan letak tertinggi di Yogyakarta, sekitar 410 meter di atas permukaan laut di bukit Gumuk Ijo. Candi Hindu aliran Siwa ini diperkirakan dibangun pada abad ke-9 sampai awal abad ke-10, masa Mataram Kuno. Halamannya berupa teras berundak mengikuti lereng, dengan candi induk menghadap barat dan beberapa candi perwara (candi pendamping) di teras teratas. Saat cerah, sawah, kota, sampai garis pantai selatan terlihat dari sini.",
   "kelebihan": [
-   "Pemandangan luas dari sekitar 410 mdpl",
-   "Tempat menikmati senja yang populer",
+   "Pemandangan luas dari ketinggian sekitar 410 meter",
    "Dekat Tebing Breksi, mudah digabung"
   ],
   "kekurangan": [
@@ -720,7 +717,7 @@
    "Jalur Breksi berpotensi ramai saat libur"
   ],
   "aktivitas": [
-   "Menikmati matahari terbenam",
+   "Menikmati pemandangan sore",
    "Melihat candi induk dan candi perwara",
    "Memotret pemandangan kota dan sawah dari teras",
    "Mampir ke Tebing Breksi, sekitar 1 km dari sini"
@@ -733,24 +730,25 @@
    "Pos satpam dan loket",
    "Papan informasi"
   ],
-  "tiket": "Tarif resmi 2026 (Perbup Sleman 119/2025): umum Rp14.750, pelajar Rp4.750 per orang; RRI (Juli 2026) menulis Rp15.000. Tiket terusan umum: 3 candi Rp19.750, 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Sebagian situs wisata masih menulis tarif lama Rp5.000-Rp7.500.",
-  "parkir": "Mobil Rp5.000 (24travel, April 2026) atau Rp5.000-Rp10.000 (Happytour, Agustus 2026). Tarif parkir resmi Sleman pada hari libur, Desember 2026: mobil Rp5.000.",
-  "jam": "Setiap hari 08.00-17.00 WIB (RRI, Juli 2026). Sumber lain tahun 2026 menulis 06.00-17.00 atau 06.00-17.30 WIB.",
+  "tiket": "Tarif resmi 2026: umum Rp14.750, pelajar Rp4.750 per orang (Peraturan Bupati Sleman 119/2025). RRI (Juli 2026) menulis Rp15.000. Tiket terusan umum untuk 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Tiket terusan umum untuk 3 candi Rp19.750, dan tanyakan di loket candi mana saja yang termasuk. Sebagian situs wisata masih menulis tarif lama Rp5.000–7.500.",
+  "parkir": "Mobil Rp5.000 (24travel, April 2026), sama dengan tarif resmi Sleman pada hari libur (Desember 2026). Happytour (Agustus 2026) menulis Rp5.000–10.000. Selama libur Natal dan Tahun Baru, tarif yang tidak wajar bisa dilaporkan ke Dishub Sleman (16 Desember 2026).",
+  "jam": "Setiap hari 08.00–17.00 (RRI, Juli 2026). Ada juga yang menulis 06.00–17.00 atau 06.00–17.30 (2026).",
   "akses": null,
-  "kabar": "Dishub Sleman (16 Desember 2026) memantau tarif parkir selama libur Nataru dan meminta pungutan yang tidak wajar dilaporkan. Tidak ditemukan kabar penutupan Candi Ijo.",
+  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Jalan Candi Ijo sangat curam: KNKT (2021) mencatat kemiringan maksimal 35 persen sepanjang 1,83 km dan menyarankan larangan truk setelah kecelakaan maut. Tepi teras teratas tidak berpagar penuh dan tangga licin saat hujan.",
   "tips": [
-   "Periksa rem, ban, dan mesin sebelum naik.",
-   "Pakai gigi rendah saat naik dan turun.",
-   "Datang sore agar tidak terlalu panas.",
-   "Turun sebelum gelap dan hindari saat hujan deras."
+   "Periksa rem, ban, dan mesin sebelum naik",
+   "Pakai gigi rendah saat naik dan turun",
+   "Datang sore agar tidak terlalu panas",
+   "Candi tutup 17.00 atau 17.30, jadi tanyakan ke petugas kalau ingin menunggu matahari terbenam",
+   "Turun sebelum gelap dan hindari saat hujan deras"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, hati-hati",
-   "jalan": "Beraspal, tetapi curam dan berkelok tajam sekitar 1,5 km setelah Tebing Breksi. Pada Nataru 2025 pengelola Breksi menyiagakan tim ganjal ban.",
+   "jalan": "Beraspal, tetapi curam dan berkelok tajam setelah Tebing Breksi. Pada libur Natal dan Tahun Baru 2025 pengelola Breksi menyiagakan tim ganjal ban.",
    "parkiran": "Beraspal, sekitar 20 mobil menurut 24travel (2026).",
-   "jalanKaki": "Sumber berbeda: ada yang menulis parkir tepat di dekat pelataran, ada yang menulis sekitar 200 anak tangga curam. Teras candi sendiri berundak.",
+   "jalanKaki": "Belum pasti seberapa jauh. Ada yang menulis parkir tepat di dekat pelataran, ada juga yang menulis sekitar 200 anak tangga curam. Teras candi sendiri berundak.",
    "singkat": "Tanjakan curam, gigi rendah",
    "saran": null
   },
@@ -830,15 +828,15 @@
   "abad": "Abad ke-8",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi ini disebut sebagai candi Buddha tertua di Yogyakarta. Prasasti Kalasan tahun 778 mencatat pembangunannya untuk memuja Dewi Tara pada masa Rakai Panangkaran. Dindingnya pernah dilapisi bajralepa, plester pelindung yang sebagian jejaknya masih terlihat. Candi pernah dipugar pada 1927-1929 dan 1939-1940, tetapi belum pernah dipugar total. Umat Buddha masih memakainya untuk beribadah.",
+  "deskripsi": "Candi ini disebut sebagai candi Buddha tertua di Yogyakarta. Prasasti Kalasan tahun 778 mencatat pembangunannya untuk memuja Dewi Tara pada masa Rakai Panangkaran. Dindingnya pernah dilapisi bajralepa, plester pelindung yang sebagian jejaknya masih terlihat. Candi pernah dipugar pada 1927–1929 dan 1939–1940, tetapi belum pernah dipugar total. Umat Buddha masih memakainya untuk beribadah.",
   "kelebihan": [
    "Disebut candi Buddha tertua di Yogyakarta",
-   "Dekat Jalan Raya Jogja-Solo",
-   "Tiket murah dan ada tiket terusan"
+   "Dekat Jalan Raya Jogja–Solo",
+   "Ada tiket terusan"
   ],
   "kekurangan": [
    "Belum pernah dipugar total",
-   "Jam buka resmi tidak ditemukan"
+   "Mungkin masih terhalang perancah pemugaran"
   ],
   "aktivitas": [
    "Mengamati ukiran dan sisa lapisan bajralepa",
@@ -848,21 +846,21 @@
   "fasilitas": [
    "Parkiran mobil dan motor"
   ],
-  "tiket": "Tarif resmi Perbup Sleman No. 119 Tahun 2025: umum Rp9.750, pelajar Rp3.750. Tiket terusan 3 candi Rp19.750 (pelajar Rp9.750), terusan 8 candi Rp39.750 (pelajar Rp19.750). detikJogja (November 2025) menulis Rp5.000 per orang.",
+  "tiket": "Tarif resmi: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan untuk 8 candi Rp39.750 (pelajar Rp19.750). Tiket terusan untuk 3 candi Rp19.750 (pelajar Rp9.750), dan tanyakan di loket candi mana saja yang termasuk. detikJogja (November 2025) menulis Rp5.000 per orang.",
   "parkir": "Rp10.000 per mobil (detikJogja, November 2025)",
-  "jam": null,
+  "jam": "Jam buka resmi belum pasti.",
   "akses": null,
-  "kabar": "Kabar resmi terbaru tidak ditemukan. Foto di Wikimedia Commons bertanggal 31 Mei 2026 memperlihatkan candi dikelilingi perancah pemugaran, jadi pemandangannya mungkin masih terhalang.",
-  "keamanan": "Pada 2022 pengunjung belum boleh masuk ke dalam bangunan; aturan terbarunya tidak ditemukan. Candi masih dipakai beribadah, jadi jaga sopan santun.",
+  "kabar": "Pemandangannya mungkin masih terhalang, karena foto di Wikimedia Commons bertanggal 31 Mei 2026 memperlihatkan candi dikelilingi perancah pemugaran. Belum ada kabar resmi terbaru, jadi pastikan dulu sebelum berangkat.",
+  "keamanan": "Jaga sopan santun karena candi masih dipakai beribadah. Pada 2022 pengunjung belum boleh masuk ke dalam bangunan, dan aturan terbarunya belum pasti.",
   "tips": [
-   "Tanyakan tiket terusan 3 candi bila lanjut ke Candi Sari dan Sambisari",
-   "Datang pagi atau siang karena jam buka resmi tidak ditemukan"
+   "Tanyakan tiket terusan 3 candi kalau lanjut ke Candi Sari dan Sambisari",
+   "Datang pagi atau siang karena jam tutupnya belum pasti"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Tidak jauh dari Jalan Raya Jogja-Solo. Selama Nataru ada pengaturan lalu lintas di sekitar Pasar Kalasan dan Gerbang Tol Purwomartani.",
-   "parkiran": "Ada parkir mobil berbayar; letak dan ukurannya tidak ditemukan",
+   "jalan": "Tidak jauh dari Jalan Raya Jogja–Solo. Selama libur Natal dan Tahun Baru ada pengaturan lalu lintas di sekitar Pasar Kalasan dan Gerbang Tol Purwomartani.",
+   "parkiran": "Ada parkir mobil berbayar. Letak dan ukurannya belum pasti.",
    "jalanKaki": null,
    "singkat": "Ada parkir, dekat jalan raya",
    "saran": null
@@ -930,19 +928,17 @@
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Candi+Kedulan%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Candi%20Kedulan%20Sleman",
   "corak": "Hindu",
-  "abad": "Abad ke-8-9",
+  "abad": "Abad ke-8–9",
   "tutup": null,
-  "ramah": "Area sekitar candi datar, tetapi permukaannya tanah dan rumput yang bisa becek. Letak candi di bawah permukaan tanah; keterangan soal tangga turun tidak ditemukan.",
-  "deskripsi": "Candi Kedulan adalah candi Hindu yang letaknya di bawah permukaan tanah karena pernah tertimbun lahar Merapi setebal sekitar 8 meter. Penambang pasir menemukannya pada 24 September 1993. Lokasinya sempat tergenang air sampai dipakai warga untuk memancing, dan pemugarannya memakan waktu sekitar 25 tahun. Candi induk menghadap timur dengan lingga-yoni di biliknya, berhadapan dengan tiga candi perwara. Candi induk selesai dipugar pada 2018, disusul candi perwara pada 2019.",
+  "ramah": "Area sekitar candi datar, tetapi permukaannya tanah dan rumput yang bisa becek. Candinya berada di bawah permukaan tanah, dan belum ada info soal tangga turunnya.",
+  "deskripsi": "Candi Kedulan adalah candi Hindu yang letaknya di bawah permukaan tanah karena pernah tertimbun lahar Merapi setebal sekitar 8 meter. Penambang pasir menemukannya pada 24 September 1993. Lokasinya sempat tergenang air sampai dipakai warga untuk memancing, dan pemugarannya memakan waktu sekitar 25 tahun. Candi induk menghadap timur dengan lingga-yoni di biliknya, berhadapan dengan tiga candi perwara (candi pendamping). Candi induk selesai dipugar pada 2018, disusul candi perwara pada 2019.",
   "kelebihan": [
    "Sepi dan belum banyak dikenal",
-   "Kisah penemuan dan pemugaran yang menarik",
-   "Tiket murah, bahkan ada sumber menulis gratis"
+   "Kisah penemuan dan pemugaran yang menarik"
   ],
   "kekurangan": [
    "Parkiran mobil sangat kecil",
-   "Fasilitas sederhana, tanpa warung tetap",
-   "Informasi tiket belum pasti"
+   "Fasilitas sederhana, tanpa warung tetap"
   ],
   "aktivitas": [
    "Melihat candi induk dan tiga candi perwara",
@@ -954,24 +950,24 @@
    "Toilet sederhana",
    "Musala kecil"
   ],
-  "tiket": "Sumber berbeda. Tarif resmi 2026 (Perbup Sleman 119/2025): umum Rp9.750, pelajar Rp3.750 per orang. Tiket terusan umum: 3 candi Rp19.750, 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Namun 24travel (April 2026) menulis masih gratis, sama seperti Harian Jogja (2022).",
-  "parkir": "Mobil sekitar Rp5.000-Rp10.000 (24travel, April 2026). Tarif parkir resmi Sleman pada hari libur, Desember 2026: mobil Rp5.000.",
-  "jam": "Setiap hari 06.00-17.00 WIB menurut 24travel (April 2026); jam resmi tidak ditemukan.",
+  "tiket": "Tarif resmi 2026: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan umum untuk 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Tiket terusan umum untuk 3 candi Rp19.750, dan tanyakan di loket candi mana saja yang termasuk. Ada juga yang menulis gratis: 24travel (April 2026) dan Harian Jogja (2022).",
+  "parkir": "Mobil sekitar Rp5.000–10.000 (24travel, April 2026). Tarif resmi Sleman pada hari libur Rp5.000 (Desember 2026). Selama libur Natal dan Tahun Baru, tarif yang tidak wajar bisa dilaporkan ke Dishub Sleman (16 Desember 2026).",
+  "jam": "Setiap hari 06.00–17.00 (24travel, April 2026). Jam resmi belum pasti.",
   "akses": null,
-  "kabar": "Dishub Sleman (16 Desember 2026) memantau tarif parkir selama libur Nataru dan meminta pungutan yang tidak wajar dilaporkan. Tidak ditemukan kabar khusus Kedulan akhir 2026.",
+  "kabar": "Belum ada kabar khusus tentang candi ini pada akhir 2026, jadi pastikan dulu sebelum berangkat.",
   "keamanan": "Area terbuka dan panas pada siang hari, sedangkan tanahnya bisa becek saat musim hujan. Jangan memanjat candi dan awasi anak.",
   "tips": [
-   "Datang pagi sekitar 07.00-09.00.",
-   "Bawa minum sendiri karena tidak ada warung tetap.",
-   "Siapkan uang tunai sekitar Rp10.000 per orang."
+   "Datang pagi sekitar 07.00–09.00",
+   "Bawa minum sendiri karena tidak ada warung tetap",
+   "Siapkan uang tunai sekitar Rp10.000 per orang"
   ],
   "mobil": {
    "level": "hati",
    "status": "Bisa, hati-hati",
    "jalan": "Beraspal dan baik, tetapi relatif sempit melewati persawahan (2026).",
-   "parkiran": "Tanah lapang tidak beraspal, sekitar 3-5 mobil (2026).",
-   "jalanKaki": "Jarak tidak ditemukan; area sekitar disebut datar, berupa tanah dan rumput.",
-   "singkat": "Parkir hanya 3-5 mobil",
+   "parkiran": "Tanah lapang tidak beraspal, sekitar 3–5 mobil (2026).",
+   "jalanKaki": "Jarak dari parkiran belum pasti. Area sekitar candi datar, berupa tanah dan rumput.",
+   "singkat": "Parkir hanya 3–5 mobil",
    "saran": null
   },
   "foto": [
@@ -1042,13 +1038,13 @@
   "maps": "https://www.google.com/maps/dir/?api=1&destination=Candi+Kimpulan+UII%2C+Sleman",
   "fotoMaps": "https://www.google.com/maps/search/?api=1&query=Candi%20Kimpulan%20Sleman",
   "corak": "Hindu",
-  "abad": "Abad ke-9-10",
+  "abad": "Abad ke-9–10",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi Kimpulan, disebut juga Pustakasala, berada di halaman Perpustakaan Universitas Islam Indonesia. Candi Hindu ini ditemukan tidak sengaja pada 11 Desember 2009 saat penggalian fondasi perpustakaan. Gedung perpustakaan lalu dibangun melengkung mengelilinginya. Bangunannya kecil dan terbuka tanpa dinding dan atap batu, terdiri dari candi induk dengan lingga-yoni dan arca Ganesha serta candi perwara dengan arca Nandi. Di dalam gedung ada museum yang menyimpan temuan penggalian.",
+  "deskripsi": "Candi Kimpulan, disebut juga Pustakasala, berada di halaman Perpustakaan Universitas Islam Indonesia. Candi Hindu ini ditemukan tidak sengaja pada 11 Desember 2009 saat penggalian fondasi perpustakaan. Gedung perpustakaan lalu dibangun melengkung mengelilinginya. Bangunannya kecil dan terbuka tanpa dinding dan atap batu, terdiri dari candi induk dengan lingga-yoni dan arca Ganesha serta candi perwara (candi pendamping) dengan arca Nandi. Di dalam gedung ada museum yang menyimpan temuan penggalian.",
   "kelebihan": [
    "Gratis",
-   "Candi unik di tengah perpustakaan kampus",
+   "Candi berada di halaman perpustakaan kampus",
    "Ada museum temuan penggalian"
   ],
   "kekurangan": [
@@ -1067,14 +1063,14 @@
   ],
   "tiket": "Gratis, cukup mengisi formulir atau buku tamu (detik, 2023; YogYES, tarif 2018).",
   "parkir": null,
-  "jam": "Sumber berbeda: Senin-Sabtu 08.00-16.00 WIB (YogYES) atau setiap hari 08.00-16.00 WIB (detik, 2023). Laman UII menyebut hari dan jam kerja.",
+  "jam": "Paling aman Senin–Jumat 08.00–16.00, karena laman UII menyebut hari dan jam kerja. YogYES menulis Senin–Sabtu dan detik (2023) menulis setiap hari, dengan jam yang sama. Laman Perpustakaan UII menyebut tutup pada hari Minggu dan hari libur.",
   "akses": null,
-  "kabar": "Jadwal libur akhir tahun 2026 di UII tidak ditemukan. Laman Perpustakaan UII menyebut tutup pada hari Minggu dan hari libur, jadi hubungi UII dulu sebelum datang.",
+  "kabar": "Perpustakaan UII tutup pada hari Minggu dan hari libur menurut lamannya. Jadwal libur akhir tahun 2026 belum pasti, jadi hubungi UII dulu sebelum datang.",
   "keamanan": "Lokasinya di lingkungan kampus Islam yang aktif, jadi berpakaian sopan dan jaga ketenangan. Jangan menginjak atau memanjat batu candi.",
   "tips": [
-   "Datang pada hari dan jam kerja.",
-   "Lapor ke petugas dan isi buku tamu.",
-   "Hubungi UII dulu bila datang saat libur atau berombongan."
+   "Datang pada hari dan jam kerja",
+   "Lapor ke petugas dan isi buku tamu",
+   "Hubungi UII dulu kalau datang saat libur atau berombongan"
   ],
   "mobil": {
    "level": "bisa",
@@ -1151,7 +1147,7 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Kompleks candi Buddha kecil di antara Candi Prambanan dan Candi Bubrah. Ada satu candi induk yang dikelilingi 16 candi perwara, sehingga jumlahnya 17 bangunan. Candi induknya bersudut 20 dan menghadap ke timur. Banyak batunya hilang sehingga bangunannya tidak lagi lengkap. Candi ini diperkirakan berasal dari masa Mataram Kuno.",
+  "deskripsi": "Kompleks candi Buddha kecil di antara Candi Prambanan dan Candi Bubrah. Ada satu candi induk yang dikelilingi 16 candi perwara (candi pendamping), sehingga jumlahnya 17 bangunan. Candi induknya bersudut 20 dan menghadap ke timur. Banyak batunya hilang sehingga bangunannya tidak lagi lengkap. Candi ini diperkirakan berasal dari masa Mataram Kuno.",
   "kelebihan": [
    "Paling dekat dari Prambanan, sekitar 300 m",
    "Sudah termasuk tiket Prambanan",
@@ -1170,13 +1166,13 @@
    "Parkiran mobil",
    "Museum Prambanan",
    "Kursi roda dan ramp di kawasan",
-   "Kendaraan listrik keliling"
+   "Kendaraan listrik keliling (tidak berhenti di candi ini)"
   ],
-  "tiket": "Satu tiket dengan Candi Prambanan (sudah termasuk Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan). Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3-10 tahun menurut Traveloka. ",
+  "tiket": "Satu tiket dengan Candi Prambanan (sudah termasuk Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan). Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3–10 tahun menurut Traveloka. ",
   "parkir": "Rp10.000 per mobil, tarif tetap sampai kawasan tutup (Auto2000, 2025). Bisa berubah saat libur atau acara besar.",
-  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutup berbeda antarsumber: 17.00 (Traveloka) atau 17.30 (blog perjalanan).",
+  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutupnya 17.00 (Traveloka) atau 17.30 (blog perjalanan).",
   "akses": null,
-  "kabar": "Agenda libur di kawasan: Pasar Medang 27-31 Desember 2026 dan konser Swara Prambanan 31 Desember 2026.",
+  "kabar": "Agenda libur di kawasan: Pasar Medang 27–31 Desember 2026 dan konser Swara Prambanan 31 Desember 2026.",
   "keamanan": "Bangunannya sudah tidak utuh, jadi jangan memanjat atau menggeser batu. Jalur dari Prambanan panas pada siang hari.",
   "tips": [
    "Kunjungi setelah Prambanan karena ini candi pertama di jalur menuju Sewu",
@@ -1187,8 +1183,8 @@
    "level": "bisa",
    "status": "Bisa",
    "jalan": null,
-   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja-Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
-   "jalanKaki": "Urutan jalan kaki dari pintu keluar Candi Prambanan: Lumbung (sekitar 300 m), Bubrah (sekitar 300 m lagi), Sewu (sekitar 500 m lagi), lalu kembali ke arah pintu keluar. Kendaraan listrik keliling (Tayo) dan golf cart berangkat dari dekat pintu keluar Prambanan, hanya berhenti sekitar 5-10 menit di Sewu dan tidak berhenti di Lumbung serta Bubrah.",
+   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja–Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
+   "jalanKaki": "Sekitar 300 m dari pintu keluar Candi Prambanan. Dari sini Candi Bubrah sekitar 300 m lagi, lalu Candi Sewu sekitar 500 m sesudahnya. Kendaraan listrik keliling (Tayo) dan golf cart tidak berhenti di sini, hanya di Sewu sekitar 5–10 menit.",
    "singkat": "Parkir di Prambanan",
    "saran": "Parkir di Candi Prambanan, lalu lanjut di dalam kawasan. Link rute di halaman ini mengarah ke Candi Prambanan."
   },
@@ -1258,15 +1254,14 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi ini unik karena pernah dipindahkan dua kali. Dulu letaknya di tepi Sungai Pabelan, lalu dipindah ke Tlatar setelah erupsi Merapi 2010 karena terancam lahar. Pada 2023-2024 candi dikembalikan ke Desa Sengi, di tanah desa dekat Candi Asu, dan selesai pada Oktober 2024. Sekitar 75 persen batunya asli. Wikipedia menggolongkannya sebagai candi Hindu, sedangkan Popbela menulis Buddha.",
+  "deskripsi": "Candi ini pernah dipindahkan dua kali. Dulu letaknya di tepi Sungai Pabelan, lalu dipindah ke Tlatar setelah erupsi Merapi 2010 karena terancam lahar. Pada 2023–2024 candi dikembalikan ke Desa Sengi, di tanah desa dekat Candi Asu, dan selesai pada Oktober 2024. Sekitar 75 persen batunya asli. Wikipedia menggolongkannya sebagai candi Hindu, sedangkan Popbela menulis Buddha.",
   "kelebihan": [
-   "Kisah pemindahannya unik",
+   "Punya kisah dipindahkan dua kali",
    "Baru selesai dipugar pada 2024",
    "Dekat jalan raya Talun-Muntilan"
   ],
   "kekurangan": [
    "Sebagian batu tubuh dan atap hilang",
-   "Info tiket, jam, dan parkir tidak ada",
    "Di lereng Merapi yang berstatus Siaga"
   ],
   "aktivitas": [
@@ -1275,12 +1270,12 @@
    "Mengunjungi Candi Asu dan Pendem sekalian"
   ],
   "fasilitas": [],
-  "tiket": null,
+  "tiket": "Belum ada info harga tiket dan jam buka.",
   "parkir": null,
   "jam": null,
   "akses": null,
-  "kabar": "Pemindahan dan pemugaran selesai 18 Oktober 2024. Merapi masih Siaga (Level III) per 18-24 Desember 2026: 15 awan panas guguran, terjauh 2,5 km. Sungai yang disebut dalam rekomendasi bahaya (berita 21-23 Desember 2026): Boyong 5 km, Bedog-Krasak-Bebeng 7 km, Woro 3 km, Gendol 5 km, serta lontaran radius 3 km dari puncak. Sengi tidak disebut di berita itu dan tidak ditemukan berita penutupan candi, tetapi keadaan bisa berubah. Pada 3 Maret 2026 banjir lahar Kali Senowo melanda beberapa desa di Kecamatan Dukun dan sekitarnya serta merusak 4 jembatan.",
-  "keamanan": "Berada di lereng barat Merapi yang berstatus Siaga. Cek info BPPTKG sebelum berangkat, jauhi alur sungai saat hujan karena bahaya lahar, dan batalkan bila ada peringatan baru. Jangan memanjat susunan batu candi.",
+  "kabar": "Merapi masih Siaga (Level III) per 18–24 Desember 2026. Berita rekomendasi bahaya 21–23 Desember 2026 tidak menyebut Sengi, lokasi candi ini, tetapi keadaan bisa berubah. Belum ada berita candi ini ditutup, jadi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Pada 18–24 Desember tercatat 15 awan panas guguran, terjauh 2,5 km. Pada 3 Maret 2026 banjir lahar Kali Senowo melanda beberapa desa di Kecamatan Dukun dan sekitarnya serta merusak 4 jembatan. Pemindahan dan pemugaran candi selesai 18 Oktober 2024.",
+  "keamanan": "Berada di lereng barat Merapi yang berstatus Siaga. Cek info BPPTKG (pemantau Merapi) sebelum berangkat, jauhi alur sungai saat hujan karena bahaya lahar, dan batalkan kalau ada peringatan baru. Jangan memanjat susunan batu candi.",
   "tips": [
    "Peta atau artikel lama bisa mengarah ke Tlatar, Sawangan; pilih lokasi di Sengi",
    "Kunjungi bersama Candi Asu dan Pendem",
@@ -1290,7 +1285,7 @@
    "level": "belum",
    "status": "Belum jelas",
    "jalan": "Dekat jalan raya menuju Pasar Talun dan Muntilan (2023)",
-   "parkiran": null,
+   "parkiran": "Belum ada info tempat parkir.",
    "jalanKaki": null,
    "singkat": "Dekat jalan, parkir belum pasti",
    "saran": "Link rute memakai titik koordinat di Sengi, karena peta lama bisa mengarah ke Tlatar."
@@ -1362,7 +1357,7 @@
   "abad": "Abad ke-9",
   "tutup": "Tutup sampai Agustus 2027",
   "ramah": null,
-  "deskripsi": "Candi Buddha sekitar 3 km dari Borobudur yang dikaitkan dengan Raja Indra dari Dinasti Syailendra. Prasasti Karangtengah tahun 824 menyebut bangunan suci yang diduga candi ini. Keistimewaannya adalah tiga arca besar di dalam bilik dan relief cerita binatang di tangga. SAAT INI DITUTUP untuk umum karena pemugaran sampai Agustus 2027.",
+  "deskripsi": "Candi Mendut sedang ditutup untuk umum karena pemugaran sampai Agustus 2027. Candi Buddha ini berjarak sekitar 3 km dari Borobudur dan dikaitkan dengan Raja Indra dari Dinasti Syailendra. Prasasti Karangtengah tahun 824 menyebut bangunan suci yang diduga candi ini. Keistimewaannya adalah tiga arca besar di dalam bilik dan relief cerita binatang di tangga.",
   "kelebihan": [
    "Tiga arca besar di dalam bilik candi",
    "Relief cerita binatang yang menarik",
@@ -1378,14 +1373,14 @@
    "Setelah dibuka lagi: melihat relief cerita binatang"
   ],
   "fasilitas": [],
-  "tiket": "Sedang tutup, tidak ada kunjungan umum. Tarif lama sebagai gambaran: Rp10.000 (2023); sumber lain menulis dewasa Rp10.500 dan anak Rp5.500 (tanpa tahun).",
+  "tiket": "Sedang tutup, jadi tidak ada kunjungan umum. Tarif lama sebagai gambaran Rp10.000 (2023). Ada juga yang menulis dewasa Rp10.500 dan anak Rp5.500 (tanpa tahun).",
   "parkir": "Rp5.000 untuk mobil (2023, sebelum ditutup)",
-  "jam": "Tutup 5 Agustus 2026-5 Agustus 2027",
+  "jam": "Tutup 5 Agustus 2026–5 Agustus 2027",
   "akses": null,
-  "kabar": "Ditutup untuk kunjungan umum selama setahun, 5 Agustus 2026-5 Agustus 2027, karena pemugaran tahap kedua (detik, 6 Agustus 2026). Pekerjaan memperbaiki atap bocor dan dinding yang menggembung; ditargetkan cukup siap untuk Waisak 2027 (ANTARA, 7 Agustus 2026).",
+  "kabar": "Ditutup untuk kunjungan umum selama setahun, 5 Agustus 2026–5 Agustus 2027, karena pemugaran tahap kedua (detik, 6 Agustus 2026). Pekerjaan memperbaiki atap bocor dan dinding yang menggembung; ditargetkan cukup siap untuk Waisak 2027 (ANTARA, 7 Agustus 2026).",
   "keamanan": "Candi ditutup dan menjadi area kerja pemugaran. Jangan masuk ke area proyek.",
   "tips": [
-   "Jangan jadikan tujuan pada libur Nataru 2026/2027",
+   "Jangan jadikan tujuan pada libur Natal dan Tahun Baru 2026/2027",
    "Cek pengumuman pembukaan menjelang Waisak atau Agustus 2027",
    "Candi Pawon berjarak sekitar 1,15 km dari sini"
   ],
@@ -1468,12 +1463,11 @@
   "kelebihan": [
    "Arca singa yang jarang ada di candi Jawa",
    "Suasana tenang",
-   "Dekat jalur utama Jogja-Magelang"
+   "Dekat jalur utama Jogja–Magelang"
   ],
   "kekurangan": [
-   "Hanya satu dari lima candi yang berdiri utuh",
-   "Informasi tiket dan izin tidak jelas",
-   "Tidak ada data parkiran khusus"
+   "Hanya satu dari lima candi yang berdiri cukup utuh",
+   "Parkirnya umumnya di tepi jalan"
   ],
   "aktivitas": [
    "Melihat arca singa di sudut candi",
@@ -1481,12 +1475,12 @@
    "Melihat arca Buddha"
   ],
   "fasilitas": [],
-  "tiket": "Tidak ditemukan tarif resmi. Laporan pengunjung berbeda: ada yang menyebut tanpa tiket, ada yang menyebut biaya atau izin untuk dokumentasi (tanpa tahun).",
+  "tiket": "Belum pasti, jadi tanyakan dulu ke penjaga. Ada pengunjung yang menyebut tanpa tiket, ada juga yang menyebut biaya atau izin untuk dokumentasi (tanpa tahun).",
   "parkir": null,
-  "jam": "08.00-16.00 menurut situs perjalanan (tanpa tahun); halaman yang sama juga menulis sampai 17.00",
+  "jam": "08.00–16.00 menurut situs perjalanan (tanpa tahun). Halaman yang sama juga menulis sampai 17.00.",
   "akses": null,
   "kabar": null,
-  "keamanan": "Aturan izin foto dan biaya masuk tidak konsisten menurut ulasan, jadi tanyakan dulu ke penjaga. Jangan memanjat batu candi atau arca.",
+  "keamanan": "Jangan memanjat batu candi atau arca. Tanyakan aturan foto ke penjaga.",
   "tips": [
    "Datang pagi atau hari kerja agar lebih sepi",
    "Tanyakan izin ke penjaga sebelum memotret dengan alat khusus"
@@ -1494,7 +1488,7 @@
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Dekat jalur utama Jogja-Magelang (2019); kondisi terbaru tidak ditemukan",
+   "jalan": "Dekat jalur utama Jogja–Magelang (2019). Kondisi terbarunya belum pasti.",
    "parkiran": "Umumnya di tepi jalan (situs perjalanan, tanpa tahun)",
    "jalanKaki": null,
    "singkat": "Parkir di tepi jalan",
@@ -1557,7 +1551,7 @@
   "abad": "Abad ke-8 sampai ke-9",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi Buddha kecil di antara Mendut dan Borobudur, sekitar 1,75 km dari Borobudur. Bersama keduanya, candi ini termasuk Warisan Dunia UNESCO sejak 1991. Bentuknya ramping dengan sisi 10 meter dan tinggi 13,3 meter. Dindingnya berhias relief pohon kalpataru yang diapit kinara-kinari. Candi dipugar pada 1903 dan kini berada di tengah permukiman warga.",
+  "deskripsi": "Candi Buddha kecil di antara Mendut dan Borobudur, sekitar 1,75 km dari Borobudur. Bersama keduanya, candi ini termasuk Warisan Dunia UNESCO sejak 1991. Bentuknya ramping dengan sisi 10 meter dan tinggi 13,3 meter. Dindingnya berhias relief kalpataru (pohon kehidupan) yang diapit kinara-kinari (makhluk setengah manusia setengah burung). Candi dipugar pada 1903 dan kini berada di tengah permukiman warga.",
   "kelebihan": [
    "Dekat sekali dengan Borobudur",
    "Bagian dari Warisan Dunia UNESCO",
@@ -1565,8 +1559,7 @@
   ],
   "kekurangan": [
    "Tidak ada lahan parkir mobil khusus",
-   "Kecil, kunjungannya cepat selesai",
-   "Harga dan jam resmi belum pasti"
+   "Kecil, kunjungannya cepat selesai"
   ],
   "aktivitas": [
    "Melihat relief kalpataru dan kinara-kinari",
@@ -1577,11 +1570,11 @@
    "Parkir berbayar di rumah warga",
    "Toilet milik warga"
   ],
-  "tiket": "Tarif resmi terbaru tidak ditemukan. Sumber tanpa tahun berbeda-beda: Rp5.000 dan Rp10.500 per orang. Dijual terpisah dari tiket Borobudur.",
+  "tiket": "Belum pasti. Ada yang menulis Rp5.000 dan ada yang menulis Rp10.500 per orang, semuanya tanpa tahun. Tiketnya dijual terpisah dari Borobudur.",
   "parkir": null,
-  "jam": "07.00-11.00 dan 12.00-16.00 menurut situs perjalanan (tanpa tahun); belum ada kepastian resmi",
+  "jam": "07.00–11.00 dan 12.00–16.00 menurut situs perjalanan (tanpa tahun). Jam resminya belum pasti.",
   "akses": null,
-  "kabar": "Tidak ditemukan berita penutupan Candi Pawon, tetapi status bukanya selama pemugaran Mendut juga belum terkonfirmasi. Pada 17 September 2026 pemerintah menyepakati Borobudur, Mendut, dan Pawon sebagai pusat kegiatan keagamaan Buddha.",
+  "kabar": "Belum ada kabar tutup, tetapi belum pasti juga apakah candi ini tetap buka selama pemugaran Mendut. Pastikan dulu sebelum berangkat. Pada 17 September 2026 pemerintah menyepakati Borobudur, Mendut, dan Pawon sebagai pusat kegiatan keagamaan Buddha.",
   "keamanan": "Di sekitar candi ada pedagang yang menurut ulasan cukup gigih menawarkan barang. Jangan memanjat dinding atau menyentuh relief.",
   "tips": [
    "Gabungkan dengan Borobudur karena kunjungannya singkat, sekitar 10 menit",
@@ -1662,9 +1655,9 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak karena jalurnya lewat sawah dan candi berada sekitar dua meter lebih rendah.",
-  "deskripsi": "Candi kecil di tengah persawahan Sengi yang letaknya sekitar dua meter di bawah permukaan tanah sekitarnya, sehingga dinamai 'pendem' atau terpendam. Candi ini diduga pernah tertimbun lahar Merapi. Yang tersisa adalah bagian bawah dan sebagian tubuh candi, dengan hiasan makhluk gana. Candi menghadap ke barat dan berjarak sekitar 190 meter di utara Candi Asu. Umumnya digolongkan candi Hindu, meski satu sumber menulis agamanya belum diketahui.",
+  "deskripsi": "Candi kecil di tengah persawahan Sengi yang letaknya sekitar dua meter di bawah permukaan tanah sekitarnya, sehingga dinamai 'pendem' atau terpendam. Candi ini diduga pernah tertimbun lahar Merapi. Yang tersisa adalah bagian bawah dan sebagian tubuh candi, dengan hiasan makhluk gana. Candi menghadap ke barat dan berjarak sekitar 190 meter di utara Candi Asu. Umumnya digolongkan candi Hindu, meski ada juga yang menulis agamanya belum diketahui.",
   "kelebihan": [
-   "Unik karena berada di bawah permukaan tanah",
+   "Berada di bawah permukaan tanah",
    "Dikelilingi sawah",
    "Dekat dengan Candi Asu"
   ],
@@ -1683,8 +1676,8 @@
   "parkir": null,
   "jam": null,
   "akses": null,
-  "kabar": "Merapi masih Siaga (Level III) per 18-24 Desember 2026: 15 awan panas guguran, terjauh 2,5 km. Sungai yang disebut dalam rekomendasi bahaya (berita 21-23 Desember 2026): Boyong 5 km, Bedog-Krasak-Bebeng 7 km, Woro 3 km, Gendol 5 km, serta lontaran radius 3 km dari puncak. Sengi tidak disebut di berita itu dan tidak ditemukan berita penutupan candi, tetapi keadaan bisa berubah. Pada 3 Maret 2026 banjir lahar Kali Senowo melanda beberapa desa di Kecamatan Dukun dan sekitarnya serta merusak 4 jembatan.",
-  "keamanan": "Berada di lereng barat Merapi yang berstatus Siaga. Cek info BPPTKG sebelum berangkat, jauhi alur sungai saat hujan karena bahaya lahar, dan batalkan bila ada peringatan baru. Jalur lewat sawah bisa licin, dan posisi candi yang rendah bisa becek saat musim hujan.",
+  "kabar": "Merapi masih Siaga (Level III) per 18–24 Desember 2026. Berita rekomendasi bahaya 21–23 Desember 2026 tidak menyebut Sengi, lokasi candi ini, tetapi keadaan bisa berubah. Belum ada berita candi ini ditutup, jadi pastikan dulu sebelum berangkat. Daerah bahaya mengikuti alur sungai: Boyong dan Gendol sampai 5 km, Bedog, Krasak, dan Bebeng sampai 7 km, Woro sampai 3 km. Lontaran saat letusan bisa mencapai 3 km dari puncak. Pada 18–24 Desember tercatat 15 awan panas guguran, terjauh 2,5 km. Pada 3 Maret 2026 banjir lahar Kali Senowo melanda beberapa desa di Kecamatan Dukun dan sekitarnya serta merusak 4 jembatan.",
+  "keamanan": "Berada di lereng barat Merapi yang berstatus Siaga. Cek info BPPTKG (pemantau Merapi) sebelum berangkat, jauhi alur sungai saat hujan karena bahaya lahar, dan batalkan kalau ada peringatan baru. Jalur lewat sawah bisa licin, dan posisi candi yang rendah bisa becek saat musim hujan.",
   "tips": [
    "Kunjungi setelah Candi Asu dan tanyakan jalur ke warga",
    "Pakai sepatu yang tidak licin",
@@ -1695,7 +1688,7 @@
    "status": "Belum jelas",
    "jalan": null,
    "parkiran": null,
-   "jalanKaki": "Harus berjalan lewat sawah. Blog 2010 menulis sekitar 1 km, sedangkan data lain menulis sekitar 190 m dari Candi Asu.",
+   "jalanKaki": "Harus berjalan lewat sawah, jaraknya belum pasti. Blog 2010 menulis sekitar 1 km, sedangkan data lain menulis sekitar 190 m dari Candi Asu.",
    "singkat": "Lanjut jalan kaki lewat sawah",
    "saran": null
   },
@@ -1769,21 +1762,20 @@
   "corak": "Buddha",
   "abad": "Abad ke-9",
   "tutup": null,
-  "ramah": "Mojok (2026) menyebut jalur kayunya nyaman untuk orang tua dan anak-anak. Keterangan soal kursi roda tidak ditemukan.",
-  "deskripsi": "Kompleks candi Buddha dengan dua candi induk kembar yang menghadap ke barat. Terbagi menjadi Plaosan Lor di utara dan Plaosan Kidul di selatan. Candi induk Plaosan Lor dikelilingi 174 candi kecil, termasuk 116 stupa. Candi ini sering dikaitkan dengan kisah Rakai Pikatan yang Hindu dan Pramodawardhani yang Buddha, walau kisah hadiah cinta itu banyak dibantah. Sebagian candi perwara masih dipugar.",
+  "ramah": "Mojok (2026) menyebut jalur kayunya nyaman untuk orang tua dan anak-anak. Belum ada info untuk kursi roda.",
+  "deskripsi": "Kompleks candi Buddha dengan dua candi induk kembar yang menghadap ke barat. Terbagi menjadi Plaosan Lor di utara dan Plaosan Kidul di selatan. Candi induk Plaosan Lor dikelilingi 174 candi kecil, termasuk 116 stupa. Candi ini sering dikaitkan dengan kisah Rakai Pikatan yang Hindu dan Pramodawardhani yang Buddha. Pemandu wisata setempat membantah cerita bahwa candi ini hadiah cinta (Mojok, 2026). Sebagian candi perwara (candi pendamping) masih dipugar.",
   "kelebihan": [
-   "Tiket murah, Rp10.000",
-   "Candi kembar yang indah saat senja",
+   "Dua candi induk kembar",
    "Parkiran dan toilet baru sejak 2026"
   ],
   "kekurangan": [
-   "Sebagian perwara masih dipugar",
+   "Sebagian candi pendamping masih dipugar",
    "Pagi dan sore biasanya lebih ramai",
    "Plaosan Kidul terpisah dari Plaosan Lor"
   ],
   "aktivitas": [
    "Melihat dua candi induk kembar dan reliefnya",
-   "Memotret candi saat pagi atau senja",
+   "Memotret candi saat pagi atau sore",
    "Berjalan ke Plaosan Kidul"
   ],
   "fasilitas": [
@@ -1795,21 +1787,21 @@
   ],
   "tiket": "Domestik Rp10.000 dewasa dan Rp2.000 anak, sama pada hari biasa dan akhir pekan (Mojok, April 2026). Laman Indonesia.travel masih menulis Rp5.000 tanpa tahun. Bisa bayar dengan QRIS.",
   "parkir": "Rp5.000 per mobil (Indonesia.travel, tanpa tahun)",
-  "jam": "Setiap hari 07.30-17.00 (Mojok, 2026; artikel Mojok lain menulis sampai 17.30)",
+  "jam": "Setiap hari 07.30–17.00 (Mojok, 2026). Artikel Mojok lain menulis sampai 17.30.",
   "akses": null,
-  "kabar": "Pintu masuk, parkiran, dan toilet baru diresmikan 21 Januari 2026. Lima candi perwara (nomor 1, 2, 3, 10, dan 50) dipugar dengan target selesai akhir 2026; kabar selesainya belum ditemukan.",
-  "keamanan": "Candi masih dipakai beribadah, jadi jaga sopan santun. Pada 2022 pengunjung belum boleh masuk candi induk; aturan terbarunya tidak ditemukan.",
+  "kabar": "Pintu masuk, parkiran, dan toilet baru diresmikan 21 Januari 2026. Lima candi perwara (nomor 1, 2, 3, 10, dan 50) dipugar dengan target selesai akhir 2026. Belum ada kabar pemugarannya sudah selesai.",
+  "keamanan": "Candi masih dipakai beribadah, jadi jaga sopan santun. Pada 2022 pengunjung belum boleh masuk candi induk, dan aturan terbarunya belum pasti.",
   "tips": [
-   "Datang pagi atau sore untuk cahaya yang bagus",
+   "Datang pagi atau sore untuk cahaya yang bagus, tetapi ingat candi tutup 17.00 atau 17.30",
    "Siapkan QRIS untuk membayar tiket",
-   "Lepas sepatu bila naik ke mandapa (imbauan pengelola, 2022)"
+   "Lepas sepatu sebelum naik ke candi (imbauan pengelola, 2022)"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": "Mudah dijangkau, sekitar 2,6 km dari Candi Prambanan (Mojok, April 2026)",
-   "parkiran": "Parkiran mobil, motor, dan bus baru, diresmikan Januari 2026; kapasitas tidak disebutkan",
-   "jalanKaki": "Ada jalur pejalan kaki dari kayu di dalam kompleks. Jarak dari parkiran tidak ditemukan.",
+   "parkiran": "Parkiran mobil, motor, dan bus baru, diresmikan Januari 2026. Daya tampungnya belum pasti.",
+   "jalanKaki": "Ada jalur pejalan kaki dari kayu di dalam kompleks. Jarak dari parkiran belum pasti.",
    "singkat": "Parkiran baru sejak 2026",
    "saran": null
   },
@@ -1884,11 +1876,11 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": "Tersedia kursi roda, ramp, kursi prioritas, dan ruang tunggu prioritas (Ombudsman, Oktober 2026). Bilik candi hanya bisa dicapai lewat tangga curam, jadi kurang cocok untuk stroller dan kursi roda.",
-  "deskripsi": "Kompleks candi Hindu dengan candi utama Siwa setinggi sekitar 47 meter, diapit Candi Brahma dan Candi Wisnu yang masing-masing sekitar 33 meter. Prasasti Siwagrha mencatat peresmian candi Siwa pada tahun 856. Kompleks ini semula punya sekitar 240 bangunan; delapan candi utama dan delapan candi kecil di halaman tengah sudah dibangun kembali, sedangkan sebagian besar candi perwara masih berupa reruntuhan. Di bilik Candi Siwa terdapat arca Siwa, Agastya, Ganesha, dan Durga. Kawasan ini termasuk Warisan Dunia UNESCO.",
+  "deskripsi": "Kompleks candi Hindu dengan candi utama Siwa setinggi sekitar 47 meter, diapit Candi Brahma dan Candi Wisnu yang masing-masing sekitar 33 meter. Prasasti Siwagrha mencatat peresmian candi Siwa pada tahun 856. Kompleks ini semula punya sekitar 240 bangunan; delapan candi utama dan delapan candi kecil di halaman tengah sudah dibangun kembali, sedangkan sebagian besar candi perwara (candi pendamping) masih berupa reruntuhan. Di bilik Candi Siwa terdapat arca Siwa, Agastya, Ganesha, dan Durga. Kawasan ini termasuk Warisan Dunia UNESCO.",
   "kelebihan": [
-   "Candi utama megah, tinggi sekitar 47 meter",
+   "Candi utama setinggi sekitar 47 meter",
    "Satu tiket untuk empat candi dan museum",
-   "Banyak pertunjukan saat libur Nataru"
+   "Banyak pertunjukan saat libur Natal dan Tahun Baru"
   ],
   "kekurangan": [
    "Tiketnya jauh lebih mahal daripada candi kecil",
@@ -1909,12 +1901,12 @@
    "Ruang tunggu prioritas",
    "Warung makan dekat pintu keluar"
   ],
-  "tiket": "Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3-10 tahun menurut Traveloka. Tiket mencakup Candi Prambanan, Lumbung, Bubrah, Sewu, dan Museum Prambanan. Harga di halaman resmi tidak terbaca, jadi cek ulang sebelum membeli. Aturan dan biaya khusus naik ke bilik candi tidak ditemukan.",
+  "tiket": "Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3–10 tahun menurut Traveloka. Tiket mencakup Candi Prambanan, Lumbung, Bubrah, Sewu, dan Museum Prambanan. Harga dari pengelola belum bisa dipastikan, jadi cek ulang sebelum membeli. Belum ada info aturan dan biaya khusus untuk naik ke bilik candi.",
   "parkir": "Rp10.000 per mobil, tarif tetap sampai kawasan tutup (Auto2000, 2025). Bisa berubah saat libur atau acara besar.",
-  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutup berbeda antarsumber: 17.00 (Traveloka) atau 17.30 (blog perjalanan). Syarat di Traveloka menyebut kunjungan hari Senin bisa dibatasi di area taman selama pemeliharaan; tanyakan dulu bila datang hari Senin.",
+  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutupnya 17.00 (Traveloka) atau 17.30 (blog perjalanan). Syarat di Traveloka menyebut kunjungan hari Senin bisa dibatasi di area taman selama pemeliharaan; tanyakan dulu kalau datang hari Senin.",
   "akses": null,
-  "kabar": "Libur Nataru: Sendratari Ramayana 26-31 Desember 2026 pukul 19.30, Roro Jonggrang 28-31 Desember pukul 17.30, Pasar Medang 27-31 Desember, dan konser Swara Prambanan 31 Desember dengan tiket terpisah Rp100.000. Pada 8 Juli 2026 Indonesia dan India meresmikan kerja sama pemugaran Prambanan, termasuk candi perwara.",
-  "keamanan": "Tangga menuju bilik candi curam. Halaman candi terbuka dan panas pada siang hari. Kawasan ramai saat Nataru, terutama 31 Desember karena ada konser.",
+  "kabar": "Agenda libur akhir tahun: Sendratari Ramayana 26–31 Desember 2026 pukul 19.30, Roro Jonggrang 28–31 Desember pukul 17.30, Pasar Medang 27–31 Desember, dan konser Swara Prambanan 31 Desember dengan tiket terpisah Rp100.000. Pada 8 Juli 2026 Indonesia dan India meresmikan kerja sama pemugaran Prambanan, termasuk candi perwara.",
+  "keamanan": "Tangga menuju bilik candi curam. Halaman candi terbuka dan panas pada siang hari. Kawasan ramai saat libur akhir tahun, terutama 31 Desember karena ada konser.",
   "tips": [
    "Datang saat buka agar lebih sejuk dan belum ramai",
    "Beli tiket daring supaya tidak antre di loket",
@@ -1923,9 +1915,9 @@
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Lewat jalan utama Jogja-Solo. Jalur fungsional Tol Prambanan-Purwomartani dibuka dua arah pukul 07.00-17.00 sampai 5 Januari 2027, dan bisa ditutup sementara oleh polisi saat padat.",
-   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja-Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
-   "jalanKaki": "Sekitar 300 m dari loket ke Candi Prambanan; bilik candi dicapai lewat tangga curam. Jarak dari parkiran ke loket tidak ditemukan.",
+   "jalan": "Lewat jalan utama Jogja–Solo. Tol Prambanan–Purwomartani dibuka sementara dan gratis untuk mobil sampai 5 Januari 2027. Jam bukanya berbeda: 07.00–17.00 menurut polisi (Radar Jogja) atau 06.00–18.00 menurut pengelola tol (Jogjavibes). Polisi bisa menutupnya sementara saat padat.",
+   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja–Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
+   "jalanKaki": "Sekitar 300 m dari loket ke Candi Prambanan. Bilik candi dicapai lewat tangga curam. Jarak dari parkiran ke loket belum pasti.",
    "singkat": "Parkir luas, tepi jalan utama",
    "saran": null
   },
@@ -1984,6 +1976,16 @@
     "judul": "Tiket Prambanan (Traveloka)",
     "url": "https://www.traveloka.com/en-en/activities/indonesia/product/2001162996889",
     "tahun": null
+   },
+   {
+    "judul": "Jam Operasional Tol Prambanan-Purwomartani (Radar Jogja)",
+    "url": "https://radarjogja.jawapos.com/sleman/2612210057/catat-jam-operasionalnya-tol-prambanan-purwomartani-diprediksi-dilintasi-19-ribu-kendaraan",
+    "tahun": 2026
+   },
+   {
+    "judul": "Tol Fungsional Prambanan-Purwomartani (Jogjavibes)",
+    "url": "https://jogjavibes.com/tol-fungsional-prambanan-purwomartani/",
+    "tahun": 2026
    }
   ]
  },
@@ -2004,12 +2006,12 @@
   "corak": "Hindu dan Buddha",
   "abad": "Abad ke-8",
   "tutup": null,
-  "ramah": "Kurang cocok untuk stroller dan kursi roda: kursi roda bisa sampai parkiran dan loket, tetapi tanjakan dan tangga menjadi kendala. Lansia dan anak bisa dengan langkah santai dan banyak istirahat.",
-  "deskripsi": "Ratu Boko bukan candi pemujaan biasa, melainkan sisa kompleks keraton di atas bukit setinggi sekitar 196 mdpl, kira-kira 3 km di selatan Prambanan. Prasasti tahun 792 M menyebut Rakai Panangkaran mendirikan wihara Buddha di sini, lalu tempat ini dikuasai penguasa Hindu Mataram dan dinamai Keraton Walaing. Yang paling terkenal adalah dua gapura batu berurutan, dengan tiga dan lima pintu. Di dalamnya ada Candi Pembakaran, paseban, pendopo, kolam keputren, serta Gua Lanang dan Gua Wadon.",
+  "ramah": "Kurang cocok untuk stroller dan kursi roda. Kursi roda bisa sampai parkiran dan loket, tetapi sesudahnya ada tanjakan dan tangga. Lansia dan anak perlu berjalan pelan dan sering beristirahat.",
+  "deskripsi": "Ratu Boko bukan candi pemujaan biasa, melainkan sisa kompleks keraton di atas bukit setinggi sekitar 196 meter di atas permukaan laut, kira-kira 3 km di selatan Prambanan. Prasasti tahun 792 M menyebut Rakai Panangkaran mendirikan wihara Buddha di sini, lalu tempat ini dikuasai penguasa Hindu Mataram dan dinamai Keraton Walaing. Yang paling terkenal adalah dua gapura batu berurutan, dengan tiga dan lima pintu. Di dalamnya ada Candi Pembakaran, paseban, pendapa, kolam keputren, serta Gua Lanang dan Gua Wadon.",
   "kelebihan": [
-   "Gapura megah, tempat senja yang terkenal",
+   "Gapura batu yang terkenal untuk menikmati senja",
    "Kompleks luas dengan banyak bagian untuk dijelajahi",
-   "Fasilitas lengkap dan parkiran mobil besar"
+   "Parkiran untuk sekitar 50 mobil"
   ],
   "kekurangan": [
    "Tiketnya termasuk mahal, Rp40.000–60.000",
@@ -2018,8 +2020,8 @@
   ],
   "aktivitas": [
    "Berfoto di gapura utama",
-   "Menunggu matahari terbenam bila cuaca cerah",
-   "Menjelajahi paseban, pendopo, dan kolam keputren",
+   "Menunggu matahari terbenam kalau cuaca cerah",
+   "Menjelajahi paseban, pendapa, dan kolam keputren",
    "Melihat Gua Lanang dan Gua Wadon",
    "Menonton tari Sandyakala Prabu Boko pada tanggal tertentu"
   ],
@@ -2032,24 +2034,24 @@
    "Pos informasi dan pemandu",
    "Taman dan gazebo"
   ],
-  "tiket": "Wisatawan domestik 2026: dewasa (di atas 10 tahun) Rp40.000 hari kerja, Rp60.000 akhir pekan dan hari libur; anak 3-10 tahun dan pelajar berkartu Rp20.000 / Rp30.000. Paket Prambanan-Ratu Boko dengan shuttle gratis: dewasa Rp85.000 / Rp100.000, anak Rp40.000 / Rp50.000. Tarif yang dipakai pada hari kerja selama libur Nataru tidak ditemukan; tanyakan di loket.",
-  "parkir": "Rp5.000 menurut panduan 24travel (April 2026); Viva (tanpa tanggal) menulis Rp10.000.",
-  "jam": "Loket masa Nataru 24 Desember 2026-2 Januari 2027: 07.00-17.15 WIB. Hari biasa: setiap hari 07.00-17.00 WIB.",
+  "tiket": "Dewasa (di atas 10 tahun) Rp40.000 pada hari kerja dan Rp60.000 pada akhir pekan dan hari libur, untuk wisatawan domestik (2026). Anak 3–10 tahun dan pelajar berkartu Rp20.000 pada hari kerja dan Rp30.000 pada akhir pekan dan hari libur. Paket Prambanan–Ratu Boko dengan shuttle gratis pada hari kerja Rp85.000 untuk dewasa dan Rp40.000 untuk anak. Pada akhir pekan dan hari libur paket itu Rp100.000 untuk dewasa dan Rp50.000 untuk anak. Tarif hari kerja selama libur Natal dan Tahun Baru belum pasti, jadi tanyakan di loket.",
+  "parkir": "Rp5.000 (24travel, April 2026). Viva (tanpa tanggal) menulis Rp10.000.",
+  "jam": "Setiap hari 07.00–17.00. Selama 24 Desember 2026–2 Januari 2027 loket buka 07.00–17.15.",
   "akses": null,
-  "kabar": "Nataru 24 Desember 2026-2 Januari 2027: target 8.694 wisatawan, tari Sandyakala Prabu Boko pada 26-27 Desember 2026 dan 1-2 Januari 2027. Pada 17 April 2026 Menteri Kebudayaan mendorong percepatan pemugaran Ratu Boko.",
+  "kabar": "Tari Sandyakala Prabu Boko tampil pada 26–27 Desember 2026 dan 1–2 Januari 2027. Target pengunjung selama 24 Desember 2026–2 Januari 2027 adalah 8.694 orang. Pada 17 April 2026 Menteri Kebudayaan mendorong percepatan pemugaran Ratu Boko.",
   "keamanan": "Dari parkiran ada tanjakan dan tangga batu yang bisa licin saat hujan. Dilarang memanjat bangunan, merokok, dan membawa hewan peliharaan; drone perlu izin pengelola.",
   "tips": [
-   "Untuk senja, datang 1-2 jam sebelum matahari terbenam.",
-   "Bawa payung atau jas hujan; hujan sore sering turun pada Desember.",
-   "Ambil paket terusan bila juga ke Prambanan pada hari yang sama.",
-   "Pakai sepatu yang tidak licin karena kompleksnya luas dan menanjak."
+   "Untuk senja, datang 1–2 jam sebelum matahari terbenam dan masuk sebelum loket tutup",
+   "Bawa payung atau jas hujan; hujan sore sering turun pada Desember",
+   "Ambil paket terusan kalau juga ke Prambanan pada hari yang sama",
+   "Pakai sepatu yang tidak licin karena kompleksnya luas dan menanjak"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
    "jalan": "Beraspal baik; tanjakan terakhir menuju pintu masuk berkemiringan sedang (2026).",
    "parkiran": "Di bawah kompleks, sekitar 50 mobil, bus terpisah (2026).",
-   "jalanKaki": "Sekitar 100-200 meter menanjak dengan tangga batu, 10-15 menit; masih ada anak tangga lagi di gapura.",
+   "jalanKaki": "Sekitar 100–200 meter menanjak dengan tangga batu, 10–15 menit; masih ada anak tangga lagi di gapura.",
    "singkat": "Aspal baik, parkir luas",
    "saran": null
   },
@@ -2117,7 +2119,7 @@
   "nama": "Candi Sambisari",
   "wilayah": "Sleman",
   "alamat": "Jl. Candi Sambisari, Sambisari, Purwomartani, Kalasan, Sleman",
-  "retribusi": "±Rp10.000",
+  "retribusi": "± Rp10.000",
   "lat": -7.76245,
   "lon": 110.44702,
   "x": 197,
@@ -2129,16 +2131,15 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": "Candi bisa dilihat dari tepi atas tanpa turun. Turun ke halaman candi sulit untuk stroller dan orang dengan keterbatasan gerak karena tangganya curam.",
-  "deskripsi": "Candi Sambisari unik karena berdiri di cekungan sekitar 6,5 meter di bawah permukaan tanah. Candi Hindu ini lama terkubur bahan letusan Gunung Merapi dan baru ditemukan seorang petani pada 1966. Kompleksnya terdiri dari satu candi utama dan tiga candi perwara yang tinggal bagian bawahnya, dikelilingi tembok batu. Di candi utama ada arca Durga, Ganesha, dan Agastya. Ada juga museum kecil berisi arca dan foto masa penggalian.",
+  "deskripsi": "Candi Sambisari berdiri di cekungan sekitar 6,5 meter di bawah permukaan tanah. Candi Hindu ini lama terkubur bahan letusan Gunung Merapi dan baru ditemukan seorang petani pada 1966. Kompleksnya terdiri dari satu candi utama dan tiga candi perwara (candi pendamping) yang tinggal bagian bawahnya, dikelilingi tembok batu. Di candi utama ada arca Durga, Ganesha, dan Agastya. Ada juga museum kecil berisi arca dan foto masa penggalian.",
   "kelebihan": [
-   "Candi unik di bawah permukaan tanah",
+   "Candi berada di cekungan di bawah permukaan tanah",
    "Jalan mudah dan parkiran luas",
    "Taman rumput nyaman untuk duduk santai"
   ],
   "kekurangan": [
    "Tangga turun ke candi cukup curam",
-   "Kompleksnya kecil, cepat selesai dilihat",
-   "Jam buka hari Senin tidak seragam"
+   "Kompleksnya kecil, cepat selesai dilihat"
   ],
   "aktivitas": [
    "Melihat candi dari tepi cekungan",
@@ -2154,23 +2155,23 @@
    "Ruang informasi dan museum kecil",
    "Warung di sekitar candi"
   ],
-  "tiket": "Tarif resmi 2026 (Perbup Sleman 119/2025): umum Rp9.750, pelajar Rp3.750 per orang. Tiket terusan umum: 3 candi Rp19.750, 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Sumber lama menulis Rp5.000 (IDN Times, 2025) dan Rp6.000 (IDN Times, 2024).",
-  "parkir": "Mobil Rp5.000 (GNFI dan detik, 2024). Tarif parkir resmi Sleman pada hari libur, Desember 2026: mobil Rp5.000.",
-  "jam": "Sumber berbeda: setiap hari 08.00-17.00 (detik, 2024; Travelspromo); Senin-Jumat 08.00-16.00 dan Sabtu-Minggu 07.00-17.00 (Homestaydijogja, Desember 2026); Selasa-Minggu 07.00-17.00 (IDN Times, 2025). Pastikan dulu bila datang hari Senin.",
+  "tiket": "Tarif resmi 2026: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan umum untuk 8 candi Rp39.750 (Gebang, Kalasan, Sambisari, Sari, Banyunibo, Ijo, Barong, Kedulan). Tiket terusan umum untuk 3 candi Rp19.750, dan tanyakan di loket candi mana saja yang termasuk. IDN Times menulis tarif lama Rp6.000 (2024) dan Rp5.000 (2025).",
+  "parkir": "Mobil Rp5.000 (GNFI dan detik, 2024), sama dengan tarif resmi Sleman pada hari libur (Desember 2026). Selama libur Natal dan Tahun Baru, tarif yang tidak wajar bisa dilaporkan ke Dishub Sleman (16 Desember 2026).",
+  "jam": "Paling aman Selasa–Jumat 08.00–16.00 dan Sabtu–Minggu 08.00–17.00. Hari Senin pastikan dulu, karena IDN Times (2025) menulis hanya Selasa–Minggu 07.00–17.00. Detik (2024) dan Travelspromo menulis setiap hari 08.00–17.00. Homestaydijogja (Desember 2026) menulis Senin–Jumat 08.00–16.00 dan Sabtu–Minggu 07.00–17.00.",
   "akses": null,
-  "kabar": "Dishub Sleman (16 Desember 2026) memantau tarif parkir selama libur Nataru dan meminta pungutan yang tidak wajar dilaporkan. Tidak ditemukan kabar penutupan Sambisari.",
+  "kabar": "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat.",
   "keamanan": "Untuk sampai ke halaman candi harus turun tangga yang cukup curam, lalu naik lagi. Awasi anak di tepi cekungan dan tangga.",
   "tips": [
-   "Datang pagi saat udara sejuk dan cahaya bagus.",
-   "Pakai tabir surya atau topi.",
-   "Coba soto di dekat candi setelah berkunjung."
+   "Datang pagi saat udara sejuk dan cahaya bagus",
+   "Pakai tabir surya atau topi",
+   "Coba soto di dekat candi setelah berkunjung"
   ],
   "mobil": {
    "level": "bisa",
    "status": "Bisa",
-   "jalan": "Jalan desa yang bisa dilalui mobil (2026); ulasan 2022-2023 menilai mudah dan banyak papan petunjuk.",
+   "jalan": "Jalan desa yang bisa dilalui mobil (2026); ulasan 2022–2023 menilai mudah dan banyak papan petunjuk.",
    "parkiran": "Area parkir luas di dekat candi.",
-   "jalanKaki": "Jarak dari parkiran tidak ditemukan; ke halaman candi turun puluhan anak tangga cukup curam.",
+   "jalanKaki": "Turun puluhan anak tangga yang cukup curam ke halaman candi. Jarak dari parkiran belum pasti.",
    "singkat": "Mudah, parkir luas",
    "saran": null
   },
@@ -2250,16 +2251,15 @@
   "abad": "Abad ke-8",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi ini diduga dulu menjadi asrama para biksu, berbeda dari kebanyakan candi yang dibuat untuk pemujaan. Bangunannya berukuran sekitar 17 x 10 meter, bertingkat dua dengan lantai kayu yang kini sudah hilang. Atapnya berhias sembilan stupa dalam tiga deret. Candi ini berkaitan dengan Candi Kalasan yang letaknya berdekatan. Pemugaran pertama dilakukan pada 1929-1930.",
+  "deskripsi": "Candi ini diduga dulu menjadi asrama para biksu, berbeda dari kebanyakan candi yang dibuat untuk pemujaan. Bangunannya berukuran sekitar 17 x 10 meter, bertingkat dua dengan lantai kayu yang kini sudah hilang. Atapnya berhias sembilan stupa dalam tiga deret. Letaknya berdekatan dengan Candi Kalasan. Pemugaran pertama dilakukan pada 1929–1930.",
   "kelebihan": [
    "Bentuk bertingkat yang jarang ada",
    "Dekat dengan Candi Kalasan",
-   "Tiket murah dan ada tiket terusan"
+   "Ada tiket terusan"
   ],
   "kekurangan": [
    "Bilik candi ditutup untuk pengunjung",
-   "Batu dan lapisan dinding mulai rusak",
-   "Info parkir mobil belum ditemukan"
+   "Batu dan lapisan dinding mulai rusak"
   ],
   "aktivitas": [
    "Melihat bentuk candi bertingkat dari luar",
@@ -2267,9 +2267,9 @@
    "Lanjut ke Candi Kalasan yang berdekatan"
   ],
   "fasilitas": [],
-  "tiket": "Tarif resmi Perbup Sleman No. 119 Tahun 2025: umum Rp9.750, pelajar Rp3.750. Tiket terusan 3 candi Rp19.750 (pelajar Rp9.750), terusan 8 candi Rp39.750 (pelajar Rp19.750). Visiting Jogja (2020) masih menulis Rp5.000.",
+  "tiket": "Tarif resmi: umum Rp9.750, pelajar Rp3.750 per orang (Peraturan Bupati Sleman 119/2025). Tiket terusan untuk 8 candi Rp39.750 (pelajar Rp19.750). Tiket terusan untuk 3 candi Rp19.750 (pelajar Rp9.750), dan tanyakan di loket candi mana saja yang termasuk. Visiting Jogja (2020) masih menulis Rp5.000.",
   "parkir": null,
-  "jam": "Setiap hari 09.00-17.00 (Visiting Jogja, 2020). Jam terbaru tidak ditemukan.",
+  "jam": "Setiap hari 09.00–17.00 (Visiting Jogja, 2020). Jam terbarunya belum pasti.",
   "akses": null,
   "kabar": "Akses masuk ke bilik candi ditutup karena struktur rusak, demi keselamatan pengunjung (Mongabay, 15 Desember 2026).",
   "keamanan": "Bilik candi ditutup, jadi candi hanya bisa dilihat dari luar. Batu retak dan lapisan dinding mudah terkelupas, jadi jangan menyentuh atau memanjat.",
@@ -2282,7 +2282,7 @@
    "level": "belum",
    "status": "Belum jelas",
    "jalan": null,
-   "parkiran": null,
+   "parkiran": "Belum ada info parkir mobil.",
    "jalanKaki": null,
    "singkat": "Info parkir mobil belum ada",
    "saran": null
@@ -2352,15 +2352,14 @@
   "corak": "Hindu",
   "abad": "Abad ke-8 sampai ke-9",
   "tutup": null,
-  "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak: jalan kaki 1,5-2 km dengan tanjakan curam di awal dan anak tangga tinggi di dekat candi.",
-  "deskripsi": "Candi Hindu kecil di ketinggian sekitar 740 meter, di lereng bukit sebelah timur Gunung Sumbing. Perjalanan menuju candi melewati sawah bertingkat yang menjadi daya tarik utamanya. Dindingnya memiliki lima relung berisi arca, antara lain Durga, Ganesha, dan Agastya, meski sebagian besar kepalanya hilang. Candi rusak oleh longsor pada 1995, dan pemugaran terakhirnya selesai pada 2019.",
+  "ramah": "Kurang cocok untuk stroller dan orang dengan keterbatasan gerak: jalan kaki 1,5–2 km dengan tanjakan curam di awal dan anak tangga tinggi di dekat candi.",
+  "deskripsi": "Candi Hindu kecil di ketinggian sekitar 740 meter, di lereng bukit sebelah timur Gunung Sumbing. Perjalanan menuju candi melewati sawah bertingkat yang menjadi daya tarik utamanya. Dindingnya memiliki lima relung berisi arca, antara lain Durga, Ganesha, dan Agastya, tetapi sebagian besar arcanya sudah tidak berkepala. Candi rusak oleh longsor pada 1995, dan pemugaran terakhirnya selesai pada 2019.",
   "kelebihan": [
-   "Pemandangan sawah bertingkat yang indah",
-   "Tiket murah",
+   "Pemandangan sawah bertingkat",
    "Ada pilihan jalur beraspal atau lewat sawah"
   ],
   "kekurangan": [
-   "Jalan kaki 1,5-2 km dengan tanjakan",
+   "Jalan kaki 1,5–2 km dengan tanjakan",
    "Jalan mobil sempit dan menanjak",
    "Parkir mobil sangat terbatas"
   ],
@@ -2372,12 +2371,12 @@
   "fasilitas": [
    "Loket tiket di ujung dusun"
   ],
-  "tiket": "Domestik Rp5.000 menurut panduan Trip.com (tanpa tahun pasti). Turis asing Rp50.000 (ulasan 2025). Tarif resmi 2026 tidak ditemukan.",
+  "tiket": "Domestik Rp5.000 (Trip.com, tanpa tahun pasti). Turis asing Rp50.000 (ulasan 2025). Tarif resmi 2026 belum pasti.",
   "parkir": "Sekitar Rp5.000 (Trip.com, tanpa tahun pasti)",
-  "jam": "08.00-16.00 setiap hari (Trip.com, tanpa tahun pasti)",
+  "jam": "08.00–16.00 setiap hari (Trip.com, tanpa tahun pasti)",
   "akses": null,
   "kabar": null,
-  "keamanan": "Jalan kaki sekitar 1,5-2 km sekali jalan, awalnya menanjak curam, dan sedikit tempat berteduh. Jalur sawah licin saat musim hujan. Lereng ini pernah longsor pada 1995, jadi hindari saat hujan deras.",
+  "keamanan": "Jalan kaki sekitar 1,5–2 km sekali jalan, awalnya menanjak curam, dan sedikit tempat berteduh. Jalur sawah licin saat musim hujan. Lereng ini pernah longsor pada 1995, jadi hindari saat hujan deras.",
   "tips": [
    "Mulai pagi agar tidak panas",
    "Hindari akhir pekan dan puncak liburan karena jalan aksesnya sempit",
@@ -2388,7 +2387,7 @@
    "status": "Bisa, hati-hati",
    "jalan": "Jalan ke loket hanya satu jalur dan menanjak, berbahaya saat ramai (ulasan Februari 2025)",
    "parkiran": "Sangat terbatas (ulasan 2018); pengunjung pada 2022 parkir di dekat masjid dusun",
-   "jalanKaki": "Sekitar 1,5-2 km, 30-45 menit; pilihan jalur beraspal atau lewat sawah, lalu tangga pendek di dekat candi",
+   "jalanKaki": "Sekitar 1,5–2 km, 30–45 menit; pilihan jalur beraspal atau lewat sawah, lalu tangga pendek di dekat candi",
    "singkat": "Sempit, lalu jalan kaki 2 km",
    "saran": null
   },
@@ -2448,8 +2447,8 @@
   "corak": "Buddha",
   "abad": "Abad ke-8",
   "tutup": null,
-  "ramah": "Bisa dicapai dengan kendaraan keliling sehingga tidak perlu berjalan jauh. Kawasan menyediakan kursi roda dan ramp, tetapi ketersediaannya khusus di Candi Sewu tidak ditemukan.",
-  "deskripsi": "Kompleks candi Buddha terbesar kedua di Jawa Tengah setelah Borobudur, sekitar 800 meter di utara Candi Prambanan. Nama aslinya dikaitkan dengan Manjusrigrha, artinya rumah Manjusri. Walau namanya berarti seribu, jumlah bangunannya 249, disusun mengikuti pola mandala dan dikaitkan dengan legenda Roro Jonggrang. Sepasang arca dwarapala menjaga pintu masuknya. Candi induk rusak akibat gempa 2006 dan sudah dipulihkan.",
+  "ramah": "Bisa dicapai dengan kendaraan keliling sehingga tidak perlu berjalan jauh. Kawasan menyediakan kursi roda dan ramp, tetapi belum pasti tersedia di Candi Sewu.",
+  "deskripsi": "Kompleks candi Buddha terbesar kedua di Jawa Tengah setelah Borobudur, di utara Candi Prambanan, sekitar 1,1 km berjalan kaki dari pintu keluarnya. Nama aslinya dikaitkan dengan Manjusrigrha, artinya rumah Manjusri. Walau namanya berarti seribu, jumlah bangunannya 249 dan disusun mengikuti pola mandala. Candi ini dikaitkan dengan legenda Roro Jonggrang. Sepasang arca dwarapala menjaga pintu masuknya. Candi induk rusak akibat gempa 2006 dan sudah dipulihkan.",
   "kelebihan": [
    "Kompleks sangat luas dengan 249 bangunan",
    "Sudah termasuk tiket Prambanan",
@@ -2462,7 +2461,7 @@
   ],
   "aktivitas": [
    "Melihat candi induk dan arca dwarapala",
-   "Menyusuri deretan candi perwara",
+   "Menyusuri deretan candi perwara (candi pendamping)",
    "Memotret suasana yang lebih lengang daripada Prambanan"
   ],
   "fasilitas": [
@@ -2471,14 +2470,14 @@
    "Kursi roda dan ramp di kawasan",
    "Kendaraan listrik keliling"
   ],
-  "tiket": "Satu tiket dengan Candi Prambanan (sudah termasuk Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan). Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3-10 tahun menurut Traveloka. ",
+  "tiket": "Satu tiket dengan Candi Prambanan (sudah termasuk Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan). Domestik sekitar Rp50.000 dewasa dan Rp25.000 anak (Metro TV, Juni 2026); usia anak 3–10 tahun menurut Traveloka. ",
   "parkir": "Rp10.000 per mobil, tarif tetap sampai kawasan tutup (Auto2000, 2025). Bisa berubah saat libur atau acara besar.",
-  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutup berbeda antarsumber: 17.00 (Traveloka) atau 17.30 (blog perjalanan).",
+  "jam": "Mulai 06.30 setiap hari (halaman tiket resmi). Jam tutupnya 17.00 (Traveloka) atau 17.30 (blog perjalanan).",
   "akses": null,
-  "kabar": "Agenda libur di kawasan: Pasar Medang 27-31 Desember 2026 dan konser Swara Prambanan 31 Desember 2026.",
-  "keamanan": "Letaknya paling jauh dari Candi Prambanan dan jalurnya panas pada siang hari. Kendaraan keliling hanya berhenti sebentar, sekitar 5-10 menit.",
+  "kabar": "Agenda libur di kawasan: Pasar Medang 27–31 Desember 2026 dan konser Swara Prambanan 31 Desember 2026.",
+  "keamanan": "Letaknya paling jauh dari Candi Prambanan dan jalurnya panas pada siang hari. Kendaraan keliling hanya berhenti sebentar, sekitar 5–10 menit.",
   "tips": [
-   "Naik kendaraan keliling bila tidak kuat berjalan jauh",
+   "Naik kendaraan keliling kalau tidak kuat berjalan jauh",
    "Jalan kaki saat pagi agar bisa singgah di Lumbung dan Bubrah",
    "Tanyakan tarif kendaraan keliling di lokasi; golf cart tercatat Rp200.000 untuk maksimal 6 orang (2023)"
   ],
@@ -2486,8 +2485,8 @@
    "level": "bisa",
    "status": "Bisa",
    "jalan": null,
-   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja-Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
-   "jalanKaki": "Urutan jalan kaki dari pintu keluar Candi Prambanan: Lumbung (sekitar 300 m), Bubrah (sekitar 300 m lagi), Sewu (sekitar 500 m lagi), lalu kembali ke arah pintu keluar. Total sekitar 1,1 km sekali jalan. Jalan Prambanan-Sewu beraspal. Kendaraan listrik keliling (Tayo) dan golf cart berangkat dari dekat pintu keluar Prambanan, hanya berhenti sekitar 5-10 menit di Sewu dan tidak berhenti di Lumbung serta Bubrah.",
+   "parkiran": "Pakai parkiran Taman Wisata Candi Prambanan: area reguler dekat pintu utama di Jalan Jogja–Solo, atau area Candi Nandi lewat Pos B yang lebih luas dan lebih lengang (2025).",
+   "jalanKaki": "Sekitar 1,1 km sekali jalan dari pintu keluar Candi Prambanan, dan jalannya beraspal. Urutannya Lumbung (sekitar 300 m), Bubrah (sekitar 300 m lagi), lalu Sewu (sekitar 500 m lagi). Kendaraan listrik keliling (Tayo) dan golf cart berangkat dari dekat pintu keluar Prambanan dan berhenti di Sewu sekitar 5–10 menit.",
    "singkat": "Parkir di Prambanan",
    "saran": "Parkir di Candi Prambanan, lalu lanjut di dalam kawasan. Link rute di halaman ini mengarah ke Candi Prambanan."
   },
@@ -2550,7 +2549,7 @@
   "nama": "Candi Sojiwan",
   "wilayah": "Klaten",
   "alamat": "Jl. Banjarsari, Kwaron, Desa Kebondalem Kidul, Kecamatan Prambanan, Kabupaten Klaten",
-  "retribusi": "Rp5.000",
+  "retribusi": "± Rp5.000",
   "lat": -7.76107,
   "lon": 110.49606,
   "x": 246.1,
@@ -2562,15 +2561,14 @@
   "abad": "Abad ke-9",
   "tutup": null,
   "ramah": null,
-  "deskripsi": "Candi Buddha setinggi sekitar 27 meter, kira-kira 2 km di selatan Candi Prambanan. Keunikannya adalah relief dongeng binatang di kaki candi, misalnya kisah kura-kura dan angsa. Dari sekitar 20 relief, 19 masih tersisa. Namanya dikaitkan dengan Rakryan Sanjiwana, yang diduga adalah Pramodawardhani. Pemugarannya selesai pada 2011.",
+  "deskripsi": "Candi Buddha setinggi sekitar 27 meter, kira-kira 2 km di selatan Candi Prambanan. Di kaki candi ada relief dongeng binatang, misalnya kisah kura-kura dan angsa. Dari sekitar 20 relief, 19 masih tersisa. Namanya dikaitkan dengan Rakryan Sanjiwana, yang diduga adalah Pramodawardhani. Pemugarannya selesai pada 2011.",
   "kelebihan": [
-   "Relief dongeng binatang yang unik",
+   "Relief dongeng binatang di kaki candi",
    "Lebih sepi daripada candi besar di sekitarnya",
    "Halaman bersih dan rapi"
   ],
   "kekurangan": [
-   "Papan penjelasan terbatas",
-   "Info parkir mobil belum ditemukan"
+   "Papan penjelasan terbatas"
   ],
   "aktivitas": [
    "Mencari relief dongeng binatang di kaki candi",
@@ -2580,22 +2578,22 @@
   "fasilitas": [
    "Area informasi kecil"
   ],
-  "tiket": "Rp5.000 per orang menurut ulasan pengunjung di Wanderlog (tanpa tahun). Tarif resmi 2025-2026 tidak ditemukan.",
+  "tiket": "Rp5.000 per orang menurut ulasan di Wanderlog (tanpa tahun). Tarif resmi 2025–2026 belum pasti.",
   "parkir": null,
-  "jam": "Setiap hari 08.00-17.00 (Wanderlog, tanpa tahun)",
+  "jam": "Setiap hari 08.00–17.00 (Wanderlog, tanpa tahun)",
   "akses": null,
-  "kabar": "Festival Candi Sojiwan ke-8 digelar 12 Juli 2026. Kabar khusus Nataru tidak ditemukan.",
-  "keamanan": "Sebagian relief sudah aus, jadi jangan disentuh. Pada 2022 pengunjung belum boleh masuk candi induk; aturan terbarunya tidak ditemukan.",
+  "kabar": "Belum ada kabar khusus untuk libur Natal dan Tahun Baru, jadi pastikan dulu sebelum berangkat. Festival Candi Sojiwan ke-8 digelar 12 Juli 2026.",
+  "keamanan": "Jangan menyentuh relief karena sebagian sudah aus. Pada 2022 pengunjung belum boleh masuk candi induk, dan aturan terbarunya belum pasti.",
   "tips": [
    "Datang pagi saat masih sejuk dan sepi",
    "Baca dulu kisah reliefnya karena papan penjelasan terbatas",
-   "Lepas sepatu bila naik ke mandapa (imbauan pengelola, 2022)"
+   "Lepas sepatu sebelum naik ke candi (imbauan pengelola, 2022)"
   ],
   "mobil": {
    "level": "belum",
    "status": "Belum jelas",
    "jalan": null,
-   "parkiran": null,
+   "parkiran": "Belum ada info parkir mobil.",
    "jalanKaki": null,
    "singkat": "Info parkir mobil belum ada",
    "saran": null

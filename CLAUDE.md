@@ -23,11 +23,12 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 - `src/data/kunjungan.ts`, `src/komponen/useSimpanKunjungan.ts`, dan `KunjunganSaya.tsx`: tanda sudah dikunjungi dan catatan pribadi, disimpan terpisah dari rencana (`pengguna/{uid}/kunjungan/utama`) dan digabung per tempat menurut `diubah`.
 - `src/halaman/Privasi.tsx` dan `src/komponen/HapusData.tsx`: penjelasan data pengguna dan tombol hapus akun. Kalau menambah layanan luar, data yang disimpan, iklan, atau analitik, ubah juga halaman ini dan tanggal berlakunya. Data yang hilang dari server padahal tadinya ada berarti akunnya dihapus di perangkat lain, jadi yang di browser ikut dikosongkan, jangan dikirim ulang.
 - `src/data/cuaca.ts`, `useCuaca.ts`, dan `PrakiraanCuaca.tsx`: prakiraan dari Open-Meteo (gratis untuk pemakaian nonkomersial, atribusinya wajib tampil). Yang dikirim hanya koordinat tempat wisata, jangan titik berangkat.
-- `src/data/biaya.ts`: perkiraan biaya. Harga tiket dibaca dari teks `retribusi`, jadi tulis dengan pola yang sudah ada (`Rp15.000`, `Rp5–10 ribu`, `± Rp5.000`, `Mulai Rp15.000`, `Gratis`, `Belum pasti`; harga yang bukan per orang diberi satuan seperti `Rp20 ribu/bungkus` dan tidak ikut dihitung). Harga oleh-oleh selalu diberi satuan. Harga BBM dan daftar `sekawasan` (satu tiket untuk beberapa tempat) juga di sana, dan perlu dicek ulang saat data diperbarui.
+- `src/data/biaya.ts`: perkiraan biaya. Harga tiket dibaca dari teks `retribusi`, jadi tulis dengan pola yang sudah ada (`Rp15.000`, `Rp5–10 ribu`, `± Rp5.000`, `Mulai Rp15.000`, `Gratis`, `Belum pasti`; harga yang bukan per orang diberi satuan seperti `Rp20 ribu/bungkus` dan tidak ikut dihitung; isi kurung seperti `(min. 5 orang)` atau `(2019)` diabaikan). Harga oleh-oleh selalu diberi satuan. Harga BBM dan daftar `sekawasan` (satu tiket untuk beberapa tempat) juga di sana, dan perlu dicek ulang saat data diperbarui.
 - `src/data/akses.ts` dan `halte.json`: akses motor, angkutan umum, dan saringan "Akses". Akses motor dianggap sama dengan `mobil`, kecuali yang tercatat di `khususMotor`. `halte.json` berisi halte Trans Jogja (paling jauh 1 km) dan stasiun KRL (paling jauh 2 km) dari OpenStreetMap, hanya untuk jalur yang masih aktif. Jadwal bus KSPN dan tarif perlu dicek ulang saat data diperbarui.
 - `src/data/jam.ts`: jam buka yang bisa dihitung, untuk peringatan di rencana (`cekJam`) dan saringan "Buka hari ini" (`bukaHariIni`). Disalin tangan dari teks `jam` di JSON, jadi kalau teksnya diubah, ubah juga di sini. `aman` adalah jam yang disepakati semua sumber, `longgar` jam terluas kalau sumbernya berbeda. Tempat yang jamnya belum pasti jangan diberi `aman`. Libur nasional baru sampai 2027, jadi tambahkan tahun berikutnya setelah SKB-nya terbit.
 - `src/pekerja/sw.js` (service worker), `src/pekerja/daftar.ts`, dan `StatusWeb.tsx`: web bisa dibuka tanpa sinyal dan dipasang di HP. Daftar berkasnya diisi `vite.config.ts` saat build, jadi hanya jalan di hasil build (`pnpm preview`), bukan `pnpm dev`. Yang disimpan hanya berkas web ini: inti sejak kunjungan pertama, foto yang pernah tampil paling banyak 300. Jangan menyimpan tile OpenStreetMap atau jawaban layanan luar. Versi baru dipakai setelah pengguna menekan "Muat ulang" atau menutup semua tabnya. Jarak rencana terakhir disimpan di `localStorage` (`simpanKaki`) dan ikut terhapus bersama titik berangkat.
 - `src/data/kalimat.ts` dan `src/komponen/TeksRapi.tsx`: memecah paragraf dari JSON menjadi poin, menebalkan harga dan jam, dan mengecilkan sumber dalam kurung. Dipakai `Keterangan.tsx` dan kabar di halaman detail. Kalimat pertama tampil sebagai jawaban utama, jadi tulis yang paling penting di depan, satu hal per kalimat.
+- `padanan` di `src/halaman/Daftar.tsx`: kata pencarian yang disamakan dengan kata di data, misalnya "camping" dengan "berkemah". Contoh pencarian di `isi` harus selalu ada hasilnya.
 - `src/halaman`: satu berkas per halaman. `Daftar` dan `Detail` dipakai bersama oleh semua kategori.
 - `src/komponen`: bagian yang dipakai ulang.
 - `src/index.css`: warna dan font (`@theme`), serta kelas dasar seperti `kotak`, `isian`, `tombol`, `lencana`, dan `tautan`.
@@ -49,7 +50,10 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 - Jangan mengarang. Isi `null` atau "Belum pasti" kalau tidak ada sumbernya.
 - Cantumkan sumber di `sumber`, dan sebut tahunnya di teks untuk harga, jam buka, dan kondisi jalan.
 - Kalau sumber berbeda, tulis perbedaannya.
-- Tidak menemukan kabar penutupan bukan berarti tempatnya pasti buka.
+- Tidak menemukan kabar penutupan bukan berarti tempatnya pasti buka. Tulis "Belum ada kabar tutup, tetapi pastikan dulu sebelum berangkat."
+- Tulis untuk pengunjung, bukan catatan riset. Pakai "belum pasti" atau "belum ada info", jangan "tidak ditemukan" atau "sumber lain". Istilah seperti TPR, JJLS, BPPTKG, palung, dan perwara diberi arti singkat.
+- Kekurangan data bukan kekurangan tempat, jadi jangan ditulis di `kekurangan`.
+- Rentang memakai tanda `–` (`08.00–17.00`, `Senin–Jumat`). Tips dan poin pendek tidak diakhiri titik.
 - Data dikumpulkan 27–28 Desember 2026 dan tidak diperbarui otomatis. Status Merapi, longsor, dan aturan Nataru cepat basi, jadi cek ulang sebelum mengandalkannya. Peringatannya ada di JSON dan di objek `isi` dalam `Daftar.tsx`. Kalau data diperbarui, ubah juga tanggal di footer `App.tsx`.
 
 ## Foto
@@ -84,3 +88,14 @@ Rute memakai `HashRouter` dan `base: './'` supaya bisa diunggah ke hosting stati
 ## Keputusan pemilik
 
 - PDF di `../Data Pantai Gunungkidul` terpisah dari web dan tidak ikut berubah saat JSON diubah.
+
+<!-- antislop:start -->
+## antislop
+For UI, copy, people, mobile layout, code comments, or a pixel clone from a reference, read these installed skill files directly (use these paths even if a same-named global skill exists):
+- Core filter, UI, copy, or code comments: `antislop`: `.claude/skills/antislop/SKILL.md`
+- Copy & text: `antislop-copywriting`: `.claude/skills/antislop-copywriting/SKILL.md`
+Before starting UI, web, copy, or code comment work, follow the core's "Two Usage Modes" section in strict order: explicit session instruction first, then global preference, then ask. A session instruction always wins. For a resolved mode, say `antislop active: <mode> (session override).` or `antislop active: <mode> (global preference).` once before presenting findings or making edits, using the actual mode and source. Acknowledging the user's request without naming the source does not replace this notice. For a task with no UI, copy, interface, or comment surface, do not load or apply antislop and do not ask the mode question.
+Only an explicit choice of antislop during or after selects a session mode. A request to review, audit, or avoid file edits does not select a mode; read the global preference in that case. Another skill's mode does not select antislop's mode.
+If the mode is unresolved, ask during/after and end the response; wait for the answer before any UI review, planning, or concept. For read-only tasks, put the active-mode notice only at the start of the final answer, never in progress messages. For editing tasks, announce before the first edit and omit it from the final answer.
+To update antislop later: `npx antislop-ai --update`, or run `npx antislop-ai` and pick Overwrite them.
+<!-- antislop:end -->

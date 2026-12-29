@@ -42,7 +42,7 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
           nilai={String(biaya.orang)}
           onGanti={(n) => aturBiaya({ orang: Number(n) })}
         />
-        <Pilihan label="Bensin" opsi={bbm.filter((b) => mobil || b.id !== 'biosolar').map((b) => ({ nilai: b.id, label: b.nama }))} nilai={biaya.bbm} onGanti={(id) => aturBiaya({ bbm: id })} />
+        <Pilihan label="BBM" opsi={bbm.filter((b) => mobil || b.id !== 'biosolar').map((b) => ({ nilai: b.id, label: b.nama }))} nilai={biaya.bbm} onGanti={(id) => aturBiaya({ bbm: id })} />
         <Pilihan
           label="Konsumsi"
           opsi={opsi(mobil ? [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 25] : [30, 35, 40, 45, 50, 55, 60], biaya.irit, (n) => `${n} km/liter`)}
@@ -74,7 +74,7 @@ export default function PerkiraanBiaya({ tiket, tempat, km }: Props) {
         <Baris label="Parkir" ket={`${rupiah(biaya.parkir)} × ${tiket.length} tempat${kali}`}>
           {rupiah(hasil.parkir)}
         </Baris>
-        <Baris label="Bensin" ket={km === undefined ? 'Menunggu jaraknya dihitung' : `± ${Math.round(km)} km${kali}, ${jenis.nama} ${rupiah(jenis.harga)} per liter`}>
+        <Baris label="BBM" ket={km === undefined ? 'Menunggu jaraknya dihitung' : `± ${Math.round(km)} km${kali}, ${jenis.nama} ${rupiah(jenis.harga)} per liter`}>
           {km === undefined ? '…' : `± ${rupiah(hasil.bensin)}`}
         </Baris>
         <Baris label="Total" tebal ket={belum.length ? `Belum termasuk ${belum.map((t) => tempat(t.kunci).pendek).join(', ')}` : undefined}>

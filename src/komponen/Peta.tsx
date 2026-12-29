@@ -130,7 +130,7 @@ export default function Peta({ kategori, terpilih, tampil = [], rute: hasilRute 
         aria-label={
           terpilih
             ? `Peta ${titik ? 'rute ke ' : ''}${namaJarak(terpilih)}`
-            : `Peta letak ${tampil.length} ${kategori ? sebutan[kategori] : 'destinasi'}`
+            : `Peta letak ${tampil.length} ${kategori ? sebutan[kategori] : 'tempat'}`
         }
         className={`w-full rounded-3xl bg-kabut ${bisaDipilih ? 'cursor-pointer outline-aksen focus:outline-none focus-visible:outline-3 focus-visible:outline-solid' : ''}`}
       >

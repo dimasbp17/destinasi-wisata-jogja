@@ -34,6 +34,7 @@ export type Harga = { min: number; maks: number; /** Harga terendah, bisa lebih 
 export function bacaHarga(teks: string): Harga | null {
   // Harga per jip, wahana, paket, atau bungkus tidak bisa dikalikan jumlah orang.
   if (/\/[a-z]/.test(teks)) return null
+  teks = teks.replace(/\(.*?\)/g, '') // Keterangan seperti "(min. 5 orang)" bukan harga.
   const kali = /ribu/.test(teks) ? 1000 : 1
   const angka = (teks.match(/\d[\d.]*(?:,\d+)?/g) ?? []).map((a) => Number(a.replaceAll('.', '').replace(',', '.')) * kali)
   if (/^Gratis/.test(teks)) angka.unshift(0)
