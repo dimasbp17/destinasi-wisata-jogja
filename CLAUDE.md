@@ -20,7 +20,7 @@ Belum ada tes otomatis atau linter. Setelah mengubah kode atau data, jalankan `p
 - `src/data/osrm.ts` dan `src/komponen/Berangkat.tsx`: titik berangkat pilihan pengguna. Di komponen, ambil data lewat `useBerangkat()`, bukan `perKategori` atau `semuaDestinasi`, supaya jarak dan urutannya ikut berubah. Tidak ada titik bawaan: selama `titik` bernilai `null`, `km` dan `menit` kosong dan jangan ditampilkan.
 - `src/komponen/PetaJalan.tsx` (halaman detail) dan `PetaDaftar.tsx` (halaman daftar, lewat tombol "Lihat di peta" atau `?tampilan=peta`): peta Leaflet dengan tile OpenStreetMap dari `petaDasar.ts`. Atribusinya wajib tampil. `Peta.tsx` (SVG) hanya cadangan saat peta dimuat atau tile gagal. `PetaJalan` hanya menampilkan letak tempatnya kalau titik berangkat belum diisi.
 - `src/data/rencana.ts`, `src/data/firebase.ts`, dan `src/komponen/Rencana.tsx`: rencana perjalanan. Tersimpan di `localStorage`, dan ikut ke Firestore (`pengguna/{uid}/rencana/utama`) kalau pengguna masuk dengan Google. Yang disimpan hanya kunci tempat seperti `pantai/drini` per hari, tanggal, jam berangkat, lama singgah, dan pilihan biaya, jadi mengganti `slug` akan menghilangkan tempat itu dari rencana lama. Titik berangkat jangan pernah ikut dikirim ke Firestore atau tautan. Impor `firebase.ts` hanya secara dinamis, karena ukurannya besar.
-- `src/data/contohRencana.ts` dan `KartuContoh.tsx`: contoh rencana di Beranda dan halaman rencana yang kosong. Kartunya membuka tautan rencana, supaya rencana yang sudah ada tidak tertimpa. Contoh yang salah satu tempatnya tutup atau punya peringatan otomatis tidak tampil. Kalau menambah contoh, cocokkan urutannya dengan jam buka (berangkat 08.00, singgah 1 jam).
+- `src/data/contohRencana.ts`, `SorotanRencana.tsx` (Beranda), dan `KartuContoh.tsx` (halaman rencana yang kosong): contoh rencana. Tombolnya membuka tautan rencana, supaya rencana yang sudah ada tidak tertimpa. Contoh yang salah satu tempatnya tutup atau punya peringatan otomatis tidak tampil. Kalau menambah contoh, cocokkan urutannya dengan jam buka (berangkat 08.00, singgah 1 jam).
 - `src/komponen/bagikan.ts`: membagikan tautan tempat dan rencana. Titik berangkat tidak boleh ikut.
 - `src/data/kunjungan.ts`, `src/komponen/useSimpanKunjungan.ts`, dan `KunjunganSaya.tsx`: tanda sudah dikunjungi dan catatan pribadi, disimpan terpisah dari rencana (`pengguna/{uid}/kunjungan/utama`) dan digabung per tempat menurut `diubah`.
 - `src/halaman/Privasi.tsx` dan `src/komponen/HapusData.tsx`: penjelasan data pengguna dan tombol hapus akun. Kalau menambah layanan luar, data yang disimpan, iklan, atau analitik, ubah juga halaman ini dan tanggal berlakunya. Data yang hilang dari server padahal tadinya ada berarti akunnya dihapus di perangkat lain, jadi yang di browser ikut dikosongkan, jangan dikirim ulang.
@@ -73,8 +73,10 @@ Saat build, `vite.config.ts` membuat satu `index.html` untuk tiap halaman dari `
 - Foto besar, tombol dan isian berbentuk pil, sudut membulat. Pakai warna dan kelas dasar dari `index.css`.
 - `aksen` untuk tombol, pilihan aktif, dan jarak. `awas` hanya untuk bahaya dan penutupan, supaya tidak tertukar dengan tombol.
 - Beranda dan halaman daftar dibuka dengan `Sampul.tsx`, dan menunya menumpang di atas foto. Kalau menambah halaman seperti ini, daftarkan rutenya di `berfoto` dalam `App.tsx`.
+- Beranda bergaya majalah perjalanan: foto besar, judul besar rata kiri, dan susunan tiap bagian berbeda. Jangan menambah motif, tepi lancip, bidang biru tua bermotif, atau ornamen lain; pemilik sudah menolaknya.
+- `IndeksKategori.tsx` memilih foto tiap kategori menurut `slug` dan urutan fotonya, jadi cek lagi kalau foto tempat itu diganti. Teks putih di atas foto harus tetap terbaca di HP (kontras 4,5:1, judul besar 3:1).
 - Jangan menambah rating, ulasan, atau angka yang tidak ada sumbernya.
-- Menu bawah (`Kaki.tsx`) dibuka dengan `Pemandangan.tsx`: siluet dari Merapi sampai Parangtritis yang bisa diklik. Tanahnya di `y = 170`, menyambung dengan latar `tinta` di bawahnya.
+- Menu bawah (`Kaki.tsx`) dibuka dengan `Pemandangan.tsx`: siluet dari Merapi sampai Parangtritis yang bisa diklik. Tanahnya di `y = 170`, menyambung dengan latar `tinta` di bawahnya. Di Beranda langitnya foto Parangtritis dari bagian penutup, yang menjorok ke bawah lewat margin negatif.
 - Untuk pilihan dropdown, pakai `komponen/Pilihan.tsx`, bukan `<select>` bawaan.
 - Menu atas (`Kepala.tsx`): di bawah `lg` semuanya ada di balik tombol ikon, di desktop berjajar. Kalau isinya lebih dari `maksBerjajar`, sisanya otomatis masuk dropdown "Lainnya". Baris atasnya harus tetap muat di layar 360px. Halaman Panduan disebut "Tips pantai" karena isinya khusus pantai.
 - Menu bersembunyi saat digulir turun dan muncul saat digulir naik (`Kepala.tsx`). Tingginya diatur `--tinggi-kepala` di `index.css`. Kartu samping yang menempel memakai kelas `lengket` supaya ikut naik saat menunya bersembunyi.
@@ -85,10 +87,10 @@ Saat build, `vite.config.ts` membuat satu `index.html` untuk tiap halaman dari `
 
 1. Buat `src/data/<kategori>.json`, lalu daftarkan di `src/data/index.ts` (`Kategori`, `perKategori`, `namaKategori`, `sebutan`, `semuaDestinasi`).
 2. Tambahkan dua rute dan `berfoto` di `App.tsx`. Halaman baru di luar kategori juga didaftarkan di `halaman` dalam `src/pracetak.tsx`.
-3. Lengkapi `Daftar.tsx` (`sampul`, `isi`), `TabKategori.tsx` (`tab`), `Ikon.tsx` (`bentuk`), `Kepala.tsx` (`menu`), `Kaki.tsx` (`kolom`), `Beranda.tsx` (`kategori`, `pilihan`), `Peta.tsx` (`bidang`), dan `TanpaFoto.tsx` (`bentuk`).
+3. Lengkapi `Daftar.tsx` (`sampul`, `isi`), `TabKategori.tsx` (`tab`), `Ikon.tsx` (`bentuk`), `Kepala.tsx` (`menu`), `Kaki.tsx` (`kolom`), `Beranda.tsx` (`kategori`, `pilihan`), `IndeksKategori.tsx` (`isi`), `Peta.tsx` (`bidang`), dan `TanpaFoto.tsx` (`bentuk`).
 4. Cari teks yang menyebut daftar kategori atau jumlah tempat, termasuk di `README.md` dan `src/pracetak.tsx`.
 
-`pnpm build` akan menunjukkan sebagian besar yang terlewat, kecuali `tab`, `menu`, `kolom`, `kategori` di `Beranda.tsx`, `berfoto` dan rute di `App.tsx`, serta teks.
+`pnpm build` akan menunjukkan sebagian besar yang terlewat, kecuali `tab`, `menu`, `kolom`, `kategori` di `Beranda.tsx`, `isi` di `IndeksKategori.tsx`, `berfoto` dan rute di `App.tsx`, serta teks.
 
 ## Keputusan pemilik
 

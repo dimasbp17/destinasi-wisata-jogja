@@ -2,19 +2,19 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useBerangkat } from '../komponen/Berangkat'
 import Deret from '../komponen/Deret'
-import Ikon, { type NamaIkon } from '../komponen/Ikon'
+import Ikon from '../komponen/Ikon'
+import IndeksKategori from '../komponen/IndeksKategori'
 import Kartu from '../komponen/Kartu'
 import Pilihan from '../komponen/Pilihan'
 import Sampul from '../komponen/Sampul'
 import TabKategori from '../komponen/TabKategori'
-import KartuContoh from '../komponen/KartuContoh'
+import SorotanRencana from '../komponen/SorotanRencana'
 import TanpaFoto from '../komponen/TanpaFoto'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { usePilihAcak } from '../komponen/usePilihAcak'
 import { namaKategori, sebutan, tautan, urlFoto, urlLisensi, type Kategori } from '../data'
 import { teksDicek } from '../data/musiman'
 import { opsiAkses } from '../data/akses'
-import { contohRencana } from '../data/contohRencana'
 import { kunci } from '../data/osrm'
 
 const kategori: Kategori[] = ['pantai', 'candi', 'alam', 'museum', 'kota', 'rekreasi', 'kuliner', 'oleh-oleh']
@@ -31,18 +31,10 @@ const pilihan: Record<Kategori, string[]> = {
   'oleh-oleh': ['geplak-mbok-tumpuk', 'cokelat-monggo', 'teras-malioboro', 'bakpia-pathok-25'],
 }
 
-const isiHalaman: { ikon: NamaIkon; judul: string; ket: string }[] = [
-  { ikon: 'pin', judul: 'Jarak dari tempatmu', ket: 'Isi titik berangkat untuk melihat jarak, waktu tanpa macet, dan jalurnya di peta.' },
-  { ikon: 'mobil', judul: 'Cara ke sana', ket: 'Naik mobil, motor, atau angkutan umum, dengan kondisi jalan dan parkirannya.' },
-  { ikon: 'kabar', judul: 'Biaya dan kabar', ket: 'Tiket, parkir, jam buka, dan penutupan. Sumber dan tahunnya ikut ditulis.' },
-]
-
-const ajakan: [Kategori, string, string][] = [
-  ['pantai', 'ngrenehan', 'h-40 lg:h-52'],
-  ['candi', 'sewu', 'h-40 lg:h-60 lg:-translate-y-10'],
-  ['alam', 'kaliadem', 'h-40 lg:h-60'],
-  ['museum', 'keraton', 'h-40 lg:h-60 lg:-translate-y-10'],
-  ['candi', 'ratu-boko', 'h-40 lg:h-52'],
+const isiHalaman: [judul: string, ket: string][] = [
+  ['Jarak dari tempatmu', 'Isi titik berangkat untuk melihat jarak, waktu tanpa macet, dan jalurnya di peta.'],
+  ['Cara ke sana', 'Naik mobil, motor, atau angkutan umum, dengan kondisi jalan dan parkirannya.'],
+  ['Biaya dan kabar', 'Tiket, parkir, jam buka, dan penutupan. Sumber dan tahunnya ikut ditulis.'],
 ]
 
 export default function Beranda() {
@@ -58,6 +50,8 @@ export default function Beranda() {
     ? pilihan[saring].map((s) => cariTempat(saring, s)!)
     : [0, 1].flatMap((i) => kategori.map((k) => cariTempat(k, pilihan[k][i])!))
   const peta = new Map(semua.map((d) => [kunci(d), d]))
+  const parangtritis = cariTempat('pantai', 'parangtritis')!
+  const penutup = parangtritis.foto[1]
   const perluCek = semua.filter((d) => d.tutup || d.peringatan)
 
   return (
@@ -66,12 +60,18 @@ export default function Beranda() {
       <Sampul
         foto="sampul-candi"
         posisi="object-top"
-        className="min-h-184"
+        bawah
+        className="min-h-176 lg:min-h-[min(100svh,64rem)]"
         tindih="h-40 lg:h-28"
         kredit={
           <>
             Foto:{' '}
-            <a className="underline underline-offset-3" href="https://commons.wikimedia.org/wiki/File:Kemegahan_Candi_Plaosan.jpg" target="_blank" rel="noreferrer">
+            <a
+              className="underline underline-offset-3"
+              href="https://commons.wikimedia.org/wiki/File:Kemegahan_Candi_Plaosan.jpg"
+              target="_blank"
+              rel="noreferrer"
+            >
               Candi Plaosan
             </a>
             , Yasuspade,{' '}
@@ -82,18 +82,12 @@ export default function Beranda() {
           </>
         }
       >
-        <h1 className="mt-40 max-w-4xl text-[2.6rem] text-white sm:mt-44 sm:text-6xl lg:text-7xl">
+        <h1 className="mt-48 max-w-5xl text-[clamp(2.3rem,11.2vw,2.75rem)] leading-[1.02] font-extrabold tracking-[-0.035em] text-white sm:text-7xl lg:text-[6.5rem]">
           Mau jalan-jalan <span className="whitespace-nowrap">ke mana</span> di Jogja?
         </h1>
         <p className="mt-5 max-w-xl text-lg">
           {semua.length} pantai, candi, wisata alam, museum, wisata kota, tempat rekreasi, tempat makan, dan tempat oleh-oleh di Jogja dan sekitarnya.
         </p>
-        <Link
-          to="/jelajah"
-          className="mt-7 inline-flex min-h-12 items-center rounded-full bg-white px-7 font-semibold text-tinta hover:bg-kabut"
-        >
-          Lihat semua tempat
-        </Link>
       </Sampul>
 
       <div className="wadah">
@@ -134,14 +128,18 @@ export default function Beranda() {
         </form>
       </div>
 
-      <section className="mt-20 overflow-hidden">
+      <section className="mt-16 lg:mt-24">
+        <IndeksKategori />
+      </section>
+
+      <section className="mt-20 overflow-hidden lg:mt-28">
         <Deret
           key={saring ?? 'semua'}
           label="tempat pilihan"
           className="items-start gap-5"
           kepala={
             <>
-              <h2 className="text-3xl sm:text-4xl">Tempat terkenal untuk memulai</h2>
+              <h2 className="text-4xl font-extrabold tracking-[-0.03em] sm:text-6xl">Tempat terkenal untuk memulai</h2>
               <div role="group" aria-label="Saring tempat pilihan" className="mt-5 -ml-1 flex flex-wrap">
                 {[undefined, ...kategori].map((k) => (
                   <button key={k ?? 'semua'} type="button" aria-pressed={k === saring} onClick={() => setSaring(k)} className="pil">
@@ -152,9 +150,13 @@ export default function Beranda() {
             </>
           }
         >
+          {/* Tinggi fotonya sama, lebarnya mengikuti bentuk foto aslinya. */}
           {terpilih.map((d) => (
-            <li key={d.kategori + d.slug} className="w-[74%] shrink-0 snap-start sm:w-72 lg:w-[calc((min(100%,72rem)-3rem-2.5rem)/3.3)]">
-              <Kartu data={d} rasio="aspect-square" tampilKategori={!saring} />
+            <li
+              key={d.kategori + d.slug}
+              className={`shrink-0 snap-start ${d.foto[0].tinggi > d.foto[0].lebar ? 'w-60 lg:w-72' : 'w-[84%] sm:w-120 lg:w-140'}`}
+            >
+              <Kartu data={d} rasio="h-72 lg:h-96" tampilKategori={!saring} />
             </li>
           ))}
         </Deret>
@@ -165,99 +167,82 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section className="mt-24 overflow-hidden">
+      <section className="mt-20 lg:mt-28">
+        <SorotanRencana peta={peta} />
+      </section>
+
+      <section className="wadah mt-20 grid gap-x-16 gap-y-8 lg:mt-32 lg:grid-cols-[1fr_1.4fr]">
+        <h2 className="text-3xl sm:text-4xl">Yang bisa kamu cek di tiap tempat</h2>
+        <dl className="divide-y divide-garis border-y border-garis">
+          {isiHalaman.map(([judul, ket]) => (
+            <div key={judul} className="py-5 sm:grid sm:grid-cols-[14rem_1fr] sm:gap-6">
+              <dt className="font-judul text-xl leading-snug font-bold">{judul}</dt>
+              <dd className="mt-1 text-redup sm:mt-0">{ket}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section className="mt-20 overflow-hidden bg-kabut py-16 lg:mt-28 lg:py-20">
         <Deret
-          label="contoh rencana"
+          label="tempat yang perlu dicek"
           kepala={
             <>
-              <h2 className="text-3xl sm:text-4xl">Contoh rencana perjalanan</h2>
-              <p className="mt-2 max-w-prose text-redup">Pilih satu, lalu ubah tempat, urutan, dan jamnya sesukamu.</p>
+              <h2 className="text-3xl sm:text-4xl">Cek dulu sebelum ke sini</h2>
+              <p className="mt-2 text-redup">
+                {perluCek.length} tempat sedang tutup atau punya peringatan, per {teksDicek}.
+              </p>
             </>
           }
         >
-          {contohRencana(peta).map((c) => (
-            <li key={c.judul} className="w-[84%] shrink-0 snap-start sm:w-80 lg:w-[calc((min(100%,72rem)-3rem-2.5rem)/3.3)]">
-              <KartuContoh contoh={c} peta={peta} />
+          {perluCek.map((d) => (
+            <li key={d.kategori + d.slug} className="w-[88%] shrink-0 snap-start sm:w-120">
+              <Link to={tautan(d)} className="group grid h-full grid-cols-[2fr_3fr] gap-4 rounded-2xl bg-white p-3 sm:grid-cols-2 sm:gap-6">
+                <span className="block min-h-52 overflow-hidden rounded-xl bg-kabut">
+                  {d.foto[0] ? (
+                    <img src={urlFoto(d.foto[0].file, true)} alt="" loading="lazy" className="size-full object-cover" />
+                  ) : (
+                    <TanpaFoto data={d} />
+                  )}
+                </span>
+                <span className="flex flex-col justify-between gap-4 py-2 pr-2">
+                  <span className="leading-snug font-semibold text-awas">
+                    <Ikon nama="awas" className="mb-2 size-6" />
+                    {d.tutup ?? d.peringatan}
+                  </span>
+                  <span>
+                    <span className="block font-judul text-lg leading-snug font-bold underline-offset-4 group-hover:underline">{d.nama}</span>
+                    <span className="block text-base text-redup">{[d.kapanewon, d.wilayah].filter(Boolean).join(', ')}</span>
+                  </span>
+                </span>
+              </Link>
             </li>
           ))}
         </Deret>
       </section>
 
-      <section className="mt-24 bg-linear-to-b from-white via-kabut to-kabut pb-20">
+      {/* Fotonya menerus ke belakang siluet di menu bawah. */}
+      <section className="relative isolate -mb-44 flex min-h-160 flex-col bg-tinta pt-24 pb-60 text-white sm:-mb-52 sm:pb-72 lg:-mb-60 lg:min-h-200 lg:pt-36">
+        <img
+          src={urlFoto(penutup.file)}
+          alt=""
+          width={penutup.lebar}
+          height={penutup.tinggi}
+          loading="lazy"
+          className="absolute inset-0 -z-20 size-full object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-linear-to-b from-tinta/70 via-tinta/40 to-transparent" />
         <div className="wadah">
-          <h2 className="text-center text-3xl sm:text-5xl">Yang bisa kamu cek di tiap tempat</h2>
-          <ul className="mt-10 grid divide-y divide-langit/50 border-y border-langit/50 md:grid-cols-3 md:divide-x md:divide-y-0">
-            {isiHalaman.map((b) => (
-              <li key={b.judul} className="py-7 md:px-8">
-                <span className="grid size-12 place-items-center rounded-full border border-garis bg-white text-aksen">
-                  <Ikon nama={b.ikon} />
-                </span>
-                <h3 className="mt-4 text-xl">{b.judul}</h3>
-                <p className="mt-1.5 text-redup">{b.ket}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div className="mt-20 overflow-hidden">
-          <Deret
-            label="tempat yang perlu dicek"
-            kepala={
-              <>
-                <h2 className="text-3xl sm:text-4xl">Cek dulu sebelum ke sini</h2>
-                <p className="mt-2 text-redup">{perluCek.length} tempat sedang tutup atau punya peringatan, per {teksDicek}.</p>
-              </>
-            }
-          >
-            {perluCek.map((d) => (
-              <li key={d.kategori + d.slug} className="w-[88%] shrink-0 snap-start sm:w-120">
-                <Link to={tautan(d)} className="group grid h-full grid-cols-[2fr_3fr] gap-4 rounded-2xl bg-white p-3 sm:grid-cols-2 sm:gap-6">
-                  <span className="block min-h-52 overflow-hidden rounded-xl bg-kabut">
-                    {d.foto[0] ? (
-                      <img src={urlFoto(d.foto[0].file, true)} alt="" loading="lazy" className="size-full object-cover" />
-                    ) : (
-                      <TanpaFoto data={d} />
-                    )}
-                  </span>
-                  <span className="flex flex-col justify-between gap-4 py-2 pr-2">
-                    <span className="leading-snug font-semibold text-awas">
-                      <Ikon nama="awas" className="mb-2 size-6" />
-                      {d.tutup ?? d.peringatan}
-                    </span>
-                    <span>
-                      <span className="block font-judul text-lg leading-snug font-bold underline-offset-4 group-hover:underline">{d.nama}</span>
-                      <span className="block text-base text-redup">{[d.kapanewon, d.wilayah].filter(Boolean).join(', ')}</span>
-                    </span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </Deret>
-        </div>
-
-        <div className="wadah mt-24 text-center">
-          <h2 className="mx-auto max-w-2xl text-3xl sm:text-5xl">Masih bingung mau ke mana?</h2>
-          <p className="mx-auto mt-4 max-w-lg text-redup">
-            Biar dipilihkan satu tempat yang jalannya mudah dan tidak sedang punya peringatan.
-          </p>
-          <button type="button" onClick={() => pilihAcak()} className="tombol mt-6">
+          <h2 className="max-w-3xl text-4xl font-extrabold tracking-[-0.03em] text-white sm:text-7xl">Masih bingung mau ke mana?</h2>
+          <p className="mt-5 max-w-lg text-lg">Biar dipilihkan satu tempat yang jalannya mudah dan tidak sedang punya peringatan.</p>
+          <button type="button" onClick={() => pilihAcak()} className="tombol mt-7">
             Pilihkan satu tempat
           </button>
-          <ul className="mt-10 grid grid-cols-2 items-end gap-3 sm:grid-cols-3 lg:mt-20 lg:grid-cols-5 lg:gap-5">
-            {ajakan.map(([k, s, tinggi], i) => {
-              const d = cariTempat(k, s)!
-              return (
-                <li key={s} className={`${i === 4 ? 'hidden lg:block' : i === 3 ? 'sm:hidden lg:block' : ''}`}>
-                  <Link to={tautan(d)} className={`relative block overflow-hidden rounded-2xl ${tinggi}`}>
-                    <img src={urlFoto(d.foto[0].file, true)} alt="" loading="lazy" className="size-full object-cover" />
-                    <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-tinta/85 to-transparent px-3 pt-10 pb-3 text-left font-semibold text-white">
-                      {d.pendek}
-                    </span>
-                  </Link>
-                </li>
-              )
-            })}
-          </ul>
+          <p className="mt-10 text-sm">
+            <Link to={tautan(parangtritis)} className="underline underline-offset-3">
+              Foto: {parangtritis.nama}
+            </Link>
+          </p>
         </div>
       </section>
     </>

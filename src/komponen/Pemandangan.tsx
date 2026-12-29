@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { formatKm, tautan, type Kategori } from '../data'
 import { useBerangkat } from './Berangkat'
 
@@ -71,11 +71,12 @@ const tempat: { kategori: Kategori; slug: string; nama: string; gambar: ReactNod
   },
 ]
 
-/** Pemandangan Jogja di atas menu bawah. Tiap gambar membuka halaman tempatnya. */
+/** Pemandangan Jogja di atas menu bawah. Tiap gambar membuka halaman tempatnya. Di Beranda langitnya foto dari bagian penutup. */
 export default function Pemandangan() {
   const { cari } = useBerangkat()
+  const diBeranda = useLocation().pathname === '/'
   return (
-    <nav aria-label="Dari Merapi sampai laut selatan" className="relative isolate overflow-hidden bg-kabut">
+    <nav aria-label="Dari Merapi sampai laut selatan" className={`relative isolate overflow-hidden ${diBeranda ? '' : 'bg-kabut'}`}>
       {/* Tanah gelap selebar layar di belakang nama tempat. */}
       <div className="absolute inset-x-0 bottom-0 -z-10 h-20 bg-tinta" />
       <ul className="deret lg:grid lg:grid-cols-5 lg:overflow-visible">
