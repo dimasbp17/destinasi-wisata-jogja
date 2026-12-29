@@ -10,6 +10,7 @@ import { useRencana } from '../komponen/Rencana'
 import Sampul from '../komponen/Sampul'
 import { catatDaftar } from '../komponen/daftarTerakhir'
 import { cocokAkses, levelAkses, opsiAkses } from '../data/akses'
+import { bukaHariIni, jamPasti, sekarangWib } from '../data/jam'
 import TabKategori from '../komponen/TabKategori'
 import { bukaTitikBerangkat } from '../komponen/TitikBerangkat'
 import { labelContoh, sebutan, tautan, type Destinasi, type Kategori } from '../data'
@@ -180,6 +181,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
   const [jenis, setJenis] = useState(param.get('jenis') ?? '')
   const [akses, setAkses] = useState(param.get('akses') ?? '')
   const [kunjungan, setKunjungan] = useState(param.get('kunjungan') ?? '')
+  const [buka, setBuka] = useState(param.get('buka') ?? '')
   const [tampilan, setTampilan] = useState(param.get('tampilan') ?? '')
 
   const tertulis = useRef(param.toString())
@@ -196,11 +198,12 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     setJenis(param.get('jenis') ?? '')
     setAkses(param.get('akses') ?? '')
     setKunjungan(param.get('kunjungan') ?? '')
+    setBuka(param.get('buka') ?? '')
     setTampilan(param.get('tampilan') ?? '')
   }, [param])
 
   useEffect(() => {
-    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, akses, kunjungan, tampilan }).filter(([, nilai]) => nilai))
+    const terisi = new URLSearchParams(Object.entries({ cari, wilayah, kapanewon, jenis, akses, kunjungan, buka, tampilan }).filter(([, nilai]) => nilai))
     if (terisi.toString() === tertulis.current) return
     const jeda = setTimeout(() => {
       tertulis.current = terisi.toString()
@@ -208,14 +211,14 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     }, 150)
     return () => clearTimeout(jeda)
     // setParam berganti identitas setiap URL berubah, jadi sengaja tidak dipantau.
-  }, [cari, wilayah, kapanewon, jenis, akses, kunjungan, tampilan])
+  }, [cari, wilayah, kapanewon, jenis, akses, kunjungan, buka, tampilan])
 
   const pilihanAkses = useMemo(() => {
     const ada = new Set<string>(data.map(levelAkses))
     return opsiAkses.filter(({ nilai }) => !nilai || ada.has(nilai) || (nilai === 'umum' && data.some((d) => cocokAkses(d, 'umum'))))
   }, [data])
 
-  const hasil = useMemo(() => {
+  const cocok = useMemo(() => {
     const kata = cari.trim().toLowerCase()
     return data.filter(
       (d) =>
@@ -227,6 +230,12 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
         (!kunjungan || !!catatan[kunci(d)]?.sudah === (kunjungan === 'sudah')),
     )
   }, [data, cari, wilayah, kapanewon, jenis, akses, kunjungan, catatan])
+  const jamHariIni = useMemo(() => {
+    const kini = sekarangWib()
+    return new Map(buka ? cocok.map((d) => [d, bukaHariIni(d, kini)]) : [])
+  }, [cocok, buka])
+  const hasil = useMemo(() => (buka ? cocok.filter((d) => jamHariIni.get(d)) : cocok), [cocok, buka, jamHariIni])
+  const tanpaJam = buka ? cocok.filter((d) => !d.tutup && !jamPasti(d)).length : 0
 
   const lebar = useRef(matchMedia('(min-width: 64rem)').matches).current
   const diPeta = tampilan === 'peta'
@@ -234,7 +243,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     setTampilan(diPeta ? '' : 'peta')
     if (!diPeta) requestAnimationFrame(() => daftar.current?.scrollIntoView())
   }
-  const adaSaringan = !!(cari || wilayah || kapanewon || jenis || akses || kunjungan)
+  const adaSaringan = !!(cari || wilayah || kapanewon || jenis || akses || kunjungan || buka)
   const hapusSaringan = () => {
     setCari('')
     setWilayah('')
@@ -242,6 +251,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
     setJenis('')
     setAkses('')
     setKunjungan('')
+    setBuka('')
   }
 
   const jumlahSudah = data.filter((d) => catatan[kunci(d)]?.sudah).length
@@ -284,7 +294,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
           <TabKategori
             aktif={kategori}
             alamat={(id) => {
-              const bawa = new URLSearchParams(Object.entries({ cari, kunjungan, tampilan }).filter(([, nilai]) => nilai))
+              const bawa = new URLSearchParams(Object.entries({ cari, kunjungan, buka, tampilan }).filter(([, nilai]) => nilai))
               return `/${id ?? 'jelajah'}${bawa.size ? `?${bawa}` : ''}`
             }}
           />
@@ -353,8 +363,17 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             <p className="font-judul text-2xl font-bold" aria-live="polite">
               {hasil.length} {satuan} ditemukan
             </p>
-            {hasil.length > 0 && (
+            {(hasil.length > 0 || buka) && (
               <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  className="tombol-garis aria-pressed:border-aksen aria-pressed:text-aksen"
+                  aria-pressed={!!buka}
+                  onClick={() => setBuka(buka ? '' : 'hari-ini')}
+                >
+                  {buka && <Ikon nama="centang" />}
+                  Buka hari ini
+                </button>
                 {!titik && (
                   <button type="button" className="tombol-garis" onClick={bukaTitikBerangkat}>
                     <Ikon nama="rencana" />
@@ -368,6 +387,12 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
               </div>
             )}
           </div>
+          {buka && (
+            <p className="mt-3 max-w-prose text-base text-redup">
+              Yang sudah tutup untuk hari ini tidak ditampilkan. Jamnya dari data 27–28 Desember 2026, jadi pastikan lagi sebelum berangkat.
+              {tanpaJam > 0 && ` ${tanpaJam} ${satuan} lain tidak ikut karena jam bukanya belum pasti.`}
+            </p>
+          )}
           {(jumlahSudah > 0 || kunjungan) && (
             <div role="group" aria-label="Kunjungan" className="mt-3 -ml-2.5 flex flex-wrap gap-1 sm:ml-0">
               {[
@@ -389,7 +414,7 @@ export default function Daftar({ kategori }: { kategori?: Kategori }) {
             <ol className="mt-5 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
               {hasil.map((d) => (
                 <li key={d.kategori + d.slug}>
-                  <Kartu data={d} tampilKategori={!kategori} />
+                  <Kartu data={d} tampilKategori={!kategori} jam={jamHariIni.get(d)} />
                 </li>
               ))}
             </ol>

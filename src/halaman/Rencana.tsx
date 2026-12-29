@@ -4,6 +4,7 @@ import { tautan, urlFoto } from '../data'
 import { levelAkses } from '../data/akses'
 import { hitungBiaya, rentang, tiketSehari } from '../data/biaya'
 import { artiKode, cuacaSinggah, hariPrakiraan, kategoriOmbak } from '../data/cuaca'
+import { cekJam } from '../data/jam'
 import { hitungPerjalanan, kunci, urutkanPerjalanan, type Perjalanan } from '../data/osrm'
 import {
   dariTeksTautan,
@@ -156,7 +157,16 @@ export default function Rencana() {
   const { cari: cariCuaca, gagal: cuacaGagal } = useCuaca(hari.filter(adaPrakiraan).flatMap((h) => h.isi.map((k) => peta.get(k)!)))
   const km = kaki?.flat().reduce((a, [k]) => a + k, 0)
   const tiket = hari.flatMap((h) => tiketSehari(h.isi.map((k) => ({ kunci: k, retribusi: peta.get(k)!.retribusi }))))
-  const sulit = tempat.filter((d) => d.tutup || d.peringatan || levelAkses(d) === 'tidak' || (biaya.kendaraan === 'mobil' && levelAkses(d) === 'motor'))
+  const jadwalHari = hari.map((h, n) => (kaki?.[n] ? susunJadwal(h.jam, kaki[n], h.isi.map(lama)) : undefined))
+  const soalJam = new Map(
+    hari.flatMap((h, n) =>
+      h.isi.map((k, i) => {
+        const waktu = jadwalHari[n]?.singgah[i]
+        return [k, waktu && cekJam(peta.get(k)!, h.tanggal, waktu.tiba, waktu.pergi)] as const
+      }),
+    ),
+  )
+  const sulit = tempat.filter((d) => soalJam.get(kunci(d))?.tegas || d.tutup || d.peringatan || levelAkses(d) === 'tidak' || (biaya.kendaraan === 'mobil' && levelAkses(d) === 'motor'))
 
   return (
     <div className="wadah py-8 lg:py-10">
@@ -231,7 +241,7 @@ export default function Rencana() {
             </p>
             {hari.map((h, n) => {
               const kakiHari = kaki?.[n]
-              const jadwal = kakiHari && susunJadwal(h.jam, kakiHari, h.isi.map(lama))
+              const jadwal = jadwalHari[n]
               return (
                 <div key={h.isi[0]} className={n ? 'mt-8 border-t border-garis pt-6' : 'mt-5'}>
                   {hari.length > 1 && <h3 className="mb-3 text-xl">Hari {n + 1}</h3>}
@@ -263,7 +273,7 @@ export default function Rencana() {
                   {!adaPrakiraan(h) || cuacaGagal ? (
                     <p className="mt-2 text-base text-redup">
                       {!h.tanggal
-                        ? 'Isi tanggalnya untuk melihat prakiraan cuaca.'
+                        ? 'Isi tanggalnya untuk mengecek jam buka dan melihat prakiraan cuaca.'
                         : h.tanggal < hariIni
                           ? 'Tanggal ini sudah lewat.'
                           : cuacaGagal
@@ -281,6 +291,7 @@ export default function Rencana() {
                       const nomor = tempat.indexOf(d) + 1
                       const waktu = jadwal?.singgah[i]
                       const cuaca = waktu && adaPrakiraan(h) ? cariCuaca(d) : undefined
+                      const soal = soalJam.get(k)
                       const saatItu = cuaca && cuacaSinggah(cuaca, h.tanggal, waktu!.tiba, waktu!.pergi)
                       return (
                         <li key={k}>
@@ -325,6 +336,9 @@ export default function Rencana() {
                                 {d.retribusi} <span className="text-redup">·</span> <StatusAkses data={d} />
                               </p>
                               <p className="mt-1 line-clamp-2 text-base leading-snug text-redup">Jam buka: {d.jam ?? 'Belum pasti'}</p>
+                              {soal && (
+                                <p className={`mt-1 text-base leading-snug font-semibold ${soal.tegas ? 'text-awas' : 'text-hati'}`}>{soal.teks}</p>
+                              )}
                               {(d.tutup || d.peringatan) && (
                                 <p className="mt-1 text-base leading-snug font-semibold text-awas">{d.tutup ?? d.peringatan}</p>
                               )}

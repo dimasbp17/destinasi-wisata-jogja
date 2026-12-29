@@ -12,10 +12,12 @@ type Props = {
   tampilKategori?: boolean
   /** Bentuk foto. Deretan di Beranda memakai foto persegi. */
   rasio?: string
+  /** Jam buka hari ini, tampil saat daftarnya disaring "Buka hari ini". */
+  jam?: string
 }
 
 /** Kartu foto untuk daftar dan rekomendasi. */
-export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect-4/3' }: Props) {
+export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect-4/3', jam }: Props) {
   const sudah = useRencana().kunjungan[kunci(d)]?.sudah
   const umum = angkutanUmum(d).ringkas
   return (
@@ -64,6 +66,7 @@ export default function Kartu({ data: d, tampilKategori = false, rasio = 'aspect
           <Ikon nama="pin" className="mt-0.5 size-5" />
           {[d.kapanewon, d.wilayah, d.jenis].filter(Boolean).join(', ')}
         </span>
+        {jam && <span className="mt-1 block text-base font-semibold text-aman">Hari ini buka {jam}</span>}
         <span className="mt-2 flex flex-wrap items-baseline justify-between gap-x-3">
           <span className="font-judul text-xl font-bold">{d.retribusi}</span>
           <span className="text-base">
